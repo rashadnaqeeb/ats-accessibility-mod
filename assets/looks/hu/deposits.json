@@ -1,0 +1,372 @@
+{
+	"Marsh Infinite Node Grain 1": {
+		"text": [
+			"Egyetlen óriási búzaszár, olyan vastag, mint egy fatörzs, a csúcsáról egy hatalmas mag lóg.",
+			"A szár csavarodott és barázdált, alul sötét kékeszöld, följebb barna, legfelül halvány szalmasárga, az egyik oldalán világító borostyánsárga csík fut végig.",
+			"Felfelé elkeskenyedik, és a végén kampószerűen lehajlik.",
+			"A mag sima és tojásdad, felül barna, alul aranysárga, a felső felét szakadozott, szalmaszínű levelek veszik körül.",
+			"Több ilyen csipkés, sárga és barna levél sűrűn nő a szár tövénél."
+		]
+	},
+	"Marsh Infinite Node Meat 1": {
+		"text": [
+			"Egy bálna formájú, elpusztult tengeri szörny, amely ívben meghajolva fekszik egy nyálkatóban.",
+			"A bőre sötét kékeszöld, a hátán sima és fényes, a feje körül mélyen ráncos.",
+			"A feje tompa, a legelején egy hatalmas, felhős fehér, véreres szem van vastag szemhéj alatt.",
+			"A szem alatt a szája tárva-nyitva lóg, rövid, hegyes, megsárgult fogakkal.",
+			"A szája mögött egy kis úszó van, a test pedig körbeívelve egy széles, sötét farokúszóban ér véget, amely a földön fekszik.",
+			"Halvány, szálas nyálka borítja a hasát és a hátának egy részét, és szakadozott lepelként szétterül a földön. Vékony, csupasz, ágas kinövések állnak ki a nyálkából és a hátából."
+		]
+	},
+	"Marsh Infinite Node Mushrooms 1": {
+		"text": [
+			"Egy óriási szürke gomba görbe száron, a kalapja tetején világító kék spirállal.",
+			"A kalap széles, nehéz kupola durva, rétegzett szürke húsból, a spirál élénkkék sávjai a közepe körül tekerednek.",
+			"A szár cikcakkban hajlik. A nagyon vastag tövéből először az egyik irányba dől, aztán visszahajlik, majd fölfelé fordul a kalap felé.",
+			"Apró kék gombák nőnek a szárból vékony, kunkorodó nyeleken, mindegyik körül halvány kék fény világít.",
+			"Vastag, kerek, türkizkék karéjokból álló gyűrű fekszik a földön a tő körül, világos foltokkal."
+		]
+	},
+	"Marsh Node Big Reptile Nest - Big 1": {
+		"text": [
+			"Egy hatalmas, kövér pióca, amelynek fóka uszonyaihoz hasonló uszonyai vannak, és döglötten fekszik a hasán.",
+			"A bőre kékeszöld és fényes, mély ráncok futnak körbe a testén, a duzzadt hátán barna foltok vannak.",
+			"A két széles uszony szétterülve fekszik az oldalánál, a hátsó vége pedig két hegyes farokúszóra hasad.",
+			"Elöl vastag, ráncos nyaka van, amely az egyik oldalra hajlik, és a vége felé nyers pirosra vált.",
+			"A nyakon nincs fej és arc. Egy kerek, nyitott szájban végződik, amelyet kis fehér szemfogak szegélyeznek."
+		]
+	},
+	"Marsh Node Big Reptile Nest - Small 1": {
+		"text": [
+			"Egy nagy, kövér pióca, amelynek fóka uszonyaihoz hasonló uszonyai vannak, és döglötten fekszik, hosszú nyaka kinyújtva a földön.",
+			"A teste sima kékeszöld púp, finom ráncokkal borított, a farka felé barnás, és néhány sötét folt van rajta.",
+			"A két széles uszony az oldalánál fekszik, a farka pedig két hegyes úszó.",
+			"A nyaka vastag, végig mélyen redőzött, és a vége felé nyers pirosra vált.",
+			"Nincs rajta arc, csak egy kerek, nyitott száj, amelynek belsejében kis éles fogak gyűrűje van."
+		]
+	},
+	"Marsh Node Insect Nest - Big 1": {
+		"text": [
+			"Egy óriási tok egy barna sárdomb tetején, a teteje három vastag, hegyes héjra hasadt szét.",
+			"A héjak gyűrűben állnak egyenesen, köztük mély rések vannak.",
+			"Kívül narancssárga, krémszínű és lila csíkosak, apró sötét lyukakkal és kerek, halvány dudorokkal. Belül sötétpirosak és húsosak.",
+			"Dundi, fényes sárga álcák töltik ki a tok alját, és még több fekszik sorokban a földön a domb lábánál.",
+			"Hosszú, egyenes, halványzöld tövisek állnak ki a sárból."
+		]
+	},
+	"Marsh Node Insect Nest - Small 1": {
+		"text": [
+			"Egy nagy tok egy barna sárgöröngyben, a teteje három vastag, hegyes héjra hasadt szét.",
+			"A héjak gyűrűben állnak egyenesen, köztük mély rések vannak.",
+			"Kívül narancssárga, krémszínű és lila csíkosak, apró sötét lyukakkal és kerek, halvány dudorokkal. Belül sötétpirosak és húsosak.",
+			"Egy kis halom dundi, fényes sárga álca fekszik a tok alján."
+		]
+	},
+	"Marsh Node Mushroom Deposit - Big 1": {
+		"text": [
+			"Egy széles folt körülbelül húsz narancssárga kalapú gombából, nagyokból és kicsikből, szorosan egymás mellett.",
+			"A kalapok fényesek, hullámos gyűrűk futnak rajtuk élénk narancssárgából és sötét vörösesbarnából, és mindegyiknek szakadozott fehér széle van.",
+			"Néhány kalap széles, alacsony kupola, mások hajlott csúcsban emelkednek.",
+			"A szárak vastagok, barázdáltak és szürkésfehérek, zöld foltokkal, és sok közülük kifelé dől."
+		]
+	},
+	"Marsh Node Mushroom Deposit - Small 1": {
+		"text": [
+			"Egy csoport körülbelül tíz vastag gomba fényes narancssárga kalappal.",
+			"Hullámos, sötét vörösesbarna gyűrűk futnak a kalapok körül, amelyek a legtetején egyszínű narancssárgák, és szakadozott fehér szélűek.",
+			"Néhány kalap széles, alacsony kupola. A többi magas és hegyes, és különböző irányokba dől.",
+			"A szárak barázdáltak és halvány szürkék, zöld foltokkal, és alul kiszélesednek."
+		]
+	},
+	"Marsh Node Small Reptile Nest - Big 1": {
+		"text": [
+			"Egy alacsony, kerek fészek sötét sárból, amely tucatnyi kis tojással van tele.",
+			"A tojások a hegyükön állnak, szorosan egymás mellett, halvány rózsaszín, krémszínű és kékesszürke árnyalatokban.",
+			"Göcsörtös barna földperem fut körülöttük.",
+			"A peremen kívül a sár laposan szétterül, kavicsok vannak benne, és szakadozott a széle.",
+			"Kígyó nincs itt."
+		]
+	},
+	"Marsh Node Small Reptile Nest - Small 1": {
+		"text": [
+			"Egy alacsony, kerek fészek sötét sárból, a közepén körülbelül egy tucat nagy tojás halmával.",
+			"A tojások simák és oválisak, halvány rózsaszínek és kékesszürkék, a legnagyobb pedig függőlegesen áll a többi fölött.",
+			"Göcsörtös barna földperem fut körülöttük.",
+			"A peremen kívül a sár laposan szétterül, szürke kavicsok vannak benne, és szakadozott a széle.",
+			"Kígyó nincs itt."
+		]
+	},
+	"Marsh Node Stone Deposit - Big 1": {
+		"text": [
+			"Egy sötétszürke sziklák nagy csoportja, részben zöld növényekkel borítva.",
+			"A legnagyobb egy göcsörtös, kerek tetejű szikla, a tetejét és az egyik oldalát élénkzöld moha és levelek borítják.",
+			"Több magas, hegyes kő áll szorosan körülötte, a legmagasabb magasabb a sziklánál.",
+			"Mellettük egy alacsonyabb, laposabb szikla van, a tetején bozontos kékeszöld levelekkel, az alján pedig kis sima kövek fekszenek."
+		]
+	},
+	"Marsh Node Stone Deposit - Small 1": {
+		"text": [
+			"Egy nagy, durva szikla, a tetején zöld növényekkel.",
+			"Élénkzöld moha és kis levelek borítják a tetejét, és lelógnak a hátoldalán, a két oldalán sötétebb levelű hajtások állnak ki.",
+			"Alul a csupasz szikla sötétszürke, mély repedésekkel.",
+			"Két magas, hegyes kő dől neki, egy-egy az egyik és a másik oldalán, az alján pedig kisebb, lapos kövek fekszenek."
+		]
+	},
+	"Moor Node Herbs - Big 1": {
+		"text": [
+			"Egy óriási harangvirágok sűrű csoportja, nagy virágaik mind lefelé lógnak.",
+			"Mindegyik virág mély ibolyakék harang, a teteje körül világosabb, hegyes szirmai alul kifelé fordulnak, ahol a szárhoz csatlakozik, egy kis zöld gallér van.",
+			"A szárak nagyon vastagok, alul sötétzöldek, ott pedig, ahol felül meghajlanak, élénkzöldek, és néhány kettéágazik, hogy két virágot hordozzon.",
+			"Széles, hegyes zöld levelek nőnek a szárakból, és kitöltik a virágok alatti teret."
+		]
+	},
+	"Moor Node Herbs - Small 1": {
+		"text": [
+			"Néhány óriási harangvirág vastag zöld száron, nagy virágaik lefelé lógnak.",
+			"A szárak egyenesen fölfelé nőnek, néhány kettéágazik, és mindegyik a tetején sima kampóban hajlik le.",
+			"Minden kampóról egy nagy, harang alakú virág lóg, sötétkék és ibolyaszínű, felül zöld gallérral, és hosszú sziromcsúcsai kifelé fordulnak.",
+			"Minden szárból néhány széles, erezett levél nő, némelyik hegyes, némelyik majdnem kerek."
+		]
+	},
+	"Moor Node Reed Deposit - Big 1": {
+		"text": [
+			"Gyékények nagy, sűrű csoportja, magas nádak hosszú barna fejjel.",
+			"A fejek vastagok, kerekdedek és bársonyosak, mindegyik csúcsáról egy hosszú, vékony szál kunkorodik le.",
+			"Több tucat van belőlük, sötét kékeszöld száron, minden irányba dőlnek.",
+			"Hosszú, lapos levelek nőnek alacsonyan a szárak között, némelyik szürkészöld, némelyik élénksárga."
+		]
+	},
+	"Moor Node Reed Deposit - Small 1": {
+		"text": [
+			"Néhány gyékénycsomó, magas nádak hosszú barna fejjel.",
+			"A fejek vastagok és kerekdedek, és mindegyik hosszú, vékony csúcsban keskenyedik el.",
+			"Minden szögben kifelé dőlnek sima, sötét kékeszöld száron, amelyek alul szorosan egymás mellett nőnek.",
+			"Hosszú, lapos levelek kunkorodnak ki körülöttük, többnyire fakó zöldek, néhány aranysárga."
+		]
+	},
+	"Moor Node Swamp Wheat - Big 1": {
+		"text": [
+			"Egy szalmaszínű növények sűrű, rendetlen csoportja széles, csipkés levelekkel.",
+			"Vastag csomókban nőnek egymás mellett, a legmagasabb csomók középen vannak.",
+			"Minden csomóban fűrészes szélű hosszú levelek szóródnak szét a gyökértől, és lehajolnak.",
+			"A levelek alul sötétbarnák, a hegyükön halvány aranyszínűek.",
+			"Vékony, merev aranyszínű kalászok állnak ki közöttük minden irányban."
+		]
+	},
+	"Moor Node Swamp Wheat - Small 1": {
+		"text": [
+			"Néhány vastag vadgabona-csomó, száraz szalma színű.",
+			"Hosszú, széles, fűrészes szélű levelek nőnek föl a földből, és kifelé hajlanak.",
+			"Alul sötétbarnák, a hegyük felé halvány aranyszínűek.",
+			"Vékony, merev aranyszínű kalászok állnak ki közöttük minden irányban."
+		]
+	},
+	"Universal Node Clay Deposit - Big 1": {
+		"text": [
+			"Négy nagy narancssárga agyagdomb, szorosan egymás mellett.",
+			"Három közülük magas, egy alacsony. Simák és kerekdedek, ráncokkal és redőkkel, a gerincük halványsárgán fénylik.",
+			"A szín az oldalukon barnára, a földnél sötétszürkére sötétedik.",
+			"Kis kékesszürke kövek fekszenek a szélük körül."
+		]
+	},
+	"Universal Node Clay Deposit - Small 1": {
+		"text": [
+			"Egyetlen nagy narancssárga agyagdomb, körülötte kékesszürke sziklákkal.",
+			"A domb az egyik végén magas és kerek, a másikon lejt, az egész felületén lágy redők és behorpadások vannak.",
+			"A tetején élénk narancssárga, alatta vöröses barna, alul szürke.",
+			"A körülötte lévő sziklák simák, durva szélűek, sötétebb erekkel."
+		]
+	},
+	"Universal Node Dewberries - Big 1": {
+		"text": [
+			"Öt kerek, leveles bokor áll szorosan egymás mellett, piros bogyókkal borítva.",
+			"Minden bokor vastag zöld levélkupola egymást fedő rétegekben, felül világoszöld, az árnyékban sötét kékeszöld.",
+			"A bogyók élénkpirosak, fényesek és nagyon nagyok, három-négyes csokrokban lógnak a bokrokon mindenfelé.",
+			"Néhány csupasz szürke vessző áll ki a levelek között, rajtuk még több bogyóval."
+		]
+	},
+	"Universal Node Dewberries - Small 1": {
+		"text": [
+			"Egyetlen kerek, leveles bokor, fényes piros bogyókkal borítva.",
+			"A levelei három szakadozott rétegben lógnak, felül világoszöldek, lefelé sötét kékeszöldek.",
+			"A bogyók nagyon nagyok és tökéletesen gömbölyűek, két-, három- vagy négyesével csokrokban nőnek.",
+			"Néhány görbe szürke vessző áll ki az oldalán, és alul egy rövid törzsdarab látszik."
+		]
+	},
+	"Universal Node Leather - Big 1": {
+		"text": [
+			"Egy hatalmas rovar üres bőre, hat hosszú, vékony lábon áll.",
+			"A teste púpos, üreges héj, amelyet a lábak a földtől felemelve tartanak; csontszínű lemezek borítják, köztük sötétbarna vonalakkal.",
+			"Hátul két merev lebenyre van felhasítva, amelyek szélesen szétállnak, és a belseje fekete.",
+			"Elöl a kis fej lelóg, vékony orral két hosszú, kampós csáp között.",
+			"A lábak zöldek és barnák. Közvetlenül a test alatt élesen megtörnek, aztán lefelé hosszú, vékony lábfejekben végződnek, amelyek laposan fekszenek a földön."
+		]
+	},
+	"Universal Node Leather - Big 2": {
+		"text": [
+			"Egy hatalmas rovar üres bőre, hat hosszú, vékony lábon áll fel.",
+			"A test élesen megdől, a fej van legfelül, a farokvég pedig alacsonyan lóg.",
+			"Két hosszú, kampós csáp áll fel a fejből.",
+			"A hátát csontszínű, kékeszöldes árnyalatú lemezek borítják, köztük sötétbarna vonalakkal.",
+			"Az alacsonyabb végén a héj két hosszú lebenyre van felhasítva, és a belseje fekete.",
+			"A lábak zöldek és bütykösek, hosszú, vékony lábfejeik a földön kinyúlnak."
+		]
+	},
+	"Universal Node Leather - Big 3": {
+		"text": [
+			"Egy hatalmas rovar üres bőre, hat hosszú, hajlott lábon guggol.",
+			"A lábak vékonyak és zöldesbarnák. A térdek a hát magasságában vannak, az egyik oldalon magasabban, mint a másikon.",
+			"A test köztük lóg, üreges héj, csontszínű lemezek borítják, köztük sötétbarna vonalakkal.",
+			"Hátul két vastag, ívelt lebenyre van felhasítva, és a belseje fekete.",
+			"Elöl a kis fej a föld felé hajol, vékony orral és két halvány, kampós csáppal, amelyek lelógnak róla."
+		]
+	},
+	"Universal Node Leather - Small 1": {
+		"text": [
+			"Egy nagy rovar üres bőre, hat hosszú, hajlott lábon guggol.",
+			"A lábak vékonyak és zöldesbarnák. A térdek a hát magasságában vannak, az egyik oldalon magasabban, mint a másikon.",
+			"A test köztük lóg, üreges héj, csontszínű lemezek borítják, köztük sötétbarna vonalakkal.",
+			"Hátul két vastag, ívelt lebenyre van felhasítva, és a belseje fekete.",
+			"Elöl a kis fej a föld felé hajol, vékony orral és két halvány, kampós csáppal, amelyek lelógnak róla."
+		]
+	},
+	"Universal Node Leather - Small 2": {
+		"text": [
+			"Egy nagy rovar üres bőre, hat hosszú, vékony lábon áll.",
+			"A teste púpos, üreges héj, amelyet a lábak a földtől felemelve tartanak; csontszínű lemezek borítják, köztük sötétbarna vonalakkal.",
+			"Hátul két merev lebenyre van felhasítva, amelyek szélesen szétállnak, és a belseje fekete.",
+			"Elöl a kis fej lelóg, vékony orral két hosszú, kampós csáp között.",
+			"A lábak zöldek és barnák. Közvetlenül a test alatt élesen megtörnek, aztán lefelé hosszú, vékony lábfejekben végződnek, amelyek laposan fekszenek a földön."
+		]
+	},
+	"Universal Node Mushroom Deposit - Big 1": {
+		"text": [
+			"Egy fehér gombák nagy csoportja, a kalapjukat mindenütt fényes fekete foltok borítják.",
+			"A foltok kerekek és nedvesnek látszanak, köztük vékony rozsdás narancssárga vonalak futnak.",
+			"Az egyes kalapok tetejénél vannak a legsűrűbben, egy kis fehér csillag körül, a peremük szürkén csíkos.",
+			"Néhány kalap sima kupola, mások hegyesek.",
+			"A szárak vastagok, barázdáltak és szürkék, zöld foltokkal, és szorosan egymás mellett állnak."
+		]
+	},
+	"Universal Node Mushroom Deposit - Small 1": {
+		"text": [
+			"Egy fehér gombák kis csoportja, minden kalap tetején fényes fekete foltokkal.",
+			"Rozsdás narancssárga vonalak futnak a foltok között, és a fehér a peremnél sötétszürke csíkokba megy át.",
+			"Egy széles, kerek tetejű gomba áll középen. A körülötte lévők többnyire kisebbek, és sok közülük hegyes, és elfelé dől tőle.",
+			"A szárak barázdáltak és szürkék, alul vastagok, és zölddel foltosak."
+		]
+	},
+	"Universal Node Root Deposit - Big 1": {
+		"text": [
+			"Egy vastag, halvány gyökerek nagy gubancja, amely hurkokban emelkedik ki a földből.",
+			"A legnagyobb gyökér, amely nagyon vastag, középen felívelődik, és kisebbek csavarodnak körülötte.",
+			"Sok vékony, kunkorodó hajtás nő belőlük, mindegyik éles csúcsban keskenyedik el.",
+			"A héj sima és krémszínű barna, barna csíkokkal, a föld közelében élénkzöld foltokkal, és néhány gyökérvég sötétzöld vagy rozsdavörös."
+		]
+	},
+	"Universal Node Root Deposit - Small 1": {
+		"text": [
+			"Egy vastag, sárgás gyökerek tömör gubancja a földön.",
+			"Egy nagy gyökér középen felívelődik, a többi szoros hurkokban tekeredik körülötte.",
+			"Vékony hajtások nőnek belőlük mindenfelé, görbék és élesen hegyesek.",
+			"A gyökerek homokbarnák, élénkzöld foltokkal, a végük sötétzöld vagy vöröses barna."
+		]
+	},
+	"Universal Node Sea Marrow Deposit - Big 1": {
+		"text": [
+			"Három kékeszöld szikla, tövises halak csontvázaival a tetejükön.",
+			"A sziklákat sötétszürke és fakósárga sávok csíkozzák.",
+			"A két legnagyobbon egy-egy bütykös szürke gerinc fekszik, rövid bordákkal és egy sor hosszú, függőleges tüskével. Az egyik végén sima koponya van üres szemgödrökkel és nyitott, csőr alakú szájjal.",
+			"A legkisebb sziklán csak egy gerincdarab van, és még több csont és egy különálló koponya fekszik a sziklák között a földön."
+		]
+	},
+	"Universal Node Sea Marrow Deposit - Small 1": {
+		"text": [
+			"Egy nagy kékeszöld szikla, a tetején egy tövises hal csontvázával.",
+			"A gerinc vastag és szürke, mindkét oldalán rövid, bütykös bordákkal, és egy sor magas, vékony tüske áll fel rajta.",
+			"Az egyik végén egy sima, halvány koponya lóg át a szikla szélén, üres szemgödrökkel és tárva-nyitva lévő, csőr alakú szájjal.",
+			"A sziklán sötét repedések és rozsdássárga foltok vannak."
+		]
+	},
+	"Universal Node Stone Deposit - Big 1": {
+		"text": [
+			"Egy csupasz kékesszürke sziklák nagy csoportja, némelyik kerek, némelyik hegyes.",
+			"Középen egy hatalmas, göcsörtös szikla van, a tetején kerek és mélyen repedezett, mellette egy alacsony, lapos tetejű szikla.",
+			"Több magas, hegyes kő áll egyenesen szorosan körülöttük, a legmagasabb magasabb a sziklánál.",
+			"Kisebb, simább sziklák sötét erekkel és halvány sárga foltokkal fekszenek az alján."
+		]
+	},
+	"Universal Node Stone Deposit - Small - Petrified Necropolis 1": {
+		"text": [
+			"Egy nagy, csupasz szikla sötét kékesszürke kőből, mellette két magas, hegyes kő.",
+			"A szikla az egyik végén göcsörtös, a másikon simán lejt, néhány rozsdaszínű folttal.",
+			"A hegyes kövek egyike egyenesen áll, a másik a szikla oldalának dől.",
+			"Kisebb, gömbölyű kövek sötét erekkel és fakósárga foltokkal fekszenek az alján."
+		]
+	},
+	"Universal Node Stormbird Nest - Big 1": {
+		"text": [
+			"Egy széles, mély, kerek fészek, olívazöld gallyakból szorosan szőve, tojásokkal tele.",
+			"Körülbelül tucatnyi tojás van benne, a nagyok a hegyükön állnak, a kicsik közéjük szorulnak.",
+			"Kékek, kékeszöldek és halványzöldek, sötétebb és világosabb foltokkal.",
+			"Vastag, görbe pálcák állnak ki az oldalából és a peremen át, csupasz szürke ágak fekszenek laposan alatta a földön. Madár nincs itt."
+		]
+	},
+	"Universal Node Stormbird Nest - Small 1": {
+		"text": [
+			"Egy kerek fészek, olívazöld gallyakból szorosan szőve, benne néhány nagy tojással.",
+			"A tojások függőlegesen állnak, a legnagyobbak jóval a perem fölé emelkednek. Némelyik kék, mások halványzöldek, mind sötétebb és világosabb foltokkal.",
+			"Vastag, görbe pálcák állnak ki az oldalából minden szögben.",
+			"Alatta vékony, csupasz szürke ágak fekszenek laposan a földön. Madár nincs itt."
+		]
+	},
+	"Wood Node Flax - Big 1": {
+		"text": [
+			"Egy magas növények sűrű csoportja halvány kék virágokkal.",
+			"A virágok kerek csokrokban nőnek a szárak tetején. Mindegyiknek öt széles, szürkéskék szirma van, a közepe felé sötétebbek, egy kis sárgászöld pont körül.",
+			"A szárak sötétzöldek és erősek, közvetlenül a virágok alatt elágaznak.",
+			"Hosszú, keskeny, élénkzöld levelek nőnek föl közöttük."
+		]
+	},
+	"Wood Node Flax - Small 1": {
+		"text": [
+			"Néhány magas növény, mindegyiknek a tetején egy csokor kék virág van.",
+			"A virágok szélesre nyíltak, öt kerek, szürkéskék szirmuk van, amelyek egy élénk sárgászöld pont körül sötétkékre váltanak.",
+			"A szárak sötétzöldek és vastagok, és a virágok alatt elágaznak.",
+			"Hosszú, sima, élénkzöld levelek nőnek körülöttük, némelyik egyenes, mások kifelé hajlanak."
+		]
+	},
+	"Wood Node Moss Broccoli - Big 1": {
+		"text": [
+			"Öt brokkolinövény csoportja, mindegyik egy kis fa alakú.",
+			"A tetején kerek, sötétzöld, ráncos felületű fejek csomója van, szorosan egymás mellé zsúfolva.",
+			"Alatta egy rövid barna szár vastag ágakra ágazik, amelyek tartják a fejeket.",
+			"Nagy, kerek végű levelek terülnek szét körben minden szár alján, középen sötét kékeszöldek, a szélükön élénkzöldek."
+		]
+	},
+	"Wood Node Moss Broccoli - Small 1": {
+		"text": [
+			"Három vastag brokkolinövény nő szorosan egymás mellett, mindegyik egy kis fa alakú.",
+			"Mindegyiknek rövid, halvány barna szára van, amely kerek, sötétzöld, ráncos felületű fejek csomója alatt ágazik szét.",
+			"Az egyik növény magasabb a másik kettőnél.",
+			"Széles, világoszöld szélű levelek terülnek szét a szárak alja körül, némelyik majdnem olyan széles, mint a fölöttük lévő csomók."
+		]
+	},
+	"Wood Node Snail Broodmother - Big 1": {
+		"text": [
+			"Egy óriási csigaház egy széles, csillag alakú, kék húsból álló talapzaton.",
+			"A ház magas és kupolás, krémszínű, szürkészöld és fakósárga sávokkal, mindkét oldalán egy-egy spirállal.",
+			"Több rövid, szögletes nyílás áll ki a tetejéből és a hátából, belül feketék.",
+			"Az alatta lévő hús a csiga saját teste, ráncos, fényes és türkizkék. Vastag csúcsokban terül szét körben, sötétpiros csúcsokkal.",
+			"Hosszú, halvány tüskék állnak ki a húsból a ház körül. Fej sehol sem látszik."
+		]
+	},
+	"Wood Node Snail Broodmother - Small 1": {
+		"text": [
+			"Egy nagy csigaház egy széles, csillag alakú, kék húsból álló talapzaton.",
+			"A ház magas, kupolás és zárt, halványzöld, krémszínű és fakósárga.",
+			"Széles bordás sáv fut át a tetején, mindkét oldalán pedig egy spirál van, mellette néhány horpadással.",
+			"Az alatta lévő hús a csiga saját teste, ráncos, fényes és türkizkék. Vastag csúcsokban terül szét körben, rozsdavörös csúcsokkal. Fej sehol sem látszik."
+		]
+	}
+}

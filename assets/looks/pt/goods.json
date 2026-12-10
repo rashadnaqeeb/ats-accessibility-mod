@@ -1,0 +1,446 @@
+{
+	"Blight Fuel": {
+		"text": [
+			"Um jato de fogo saindo da extremidade de um bico de aço.",
+			"As chamas são quase brancas onde começam e depois se abrem em amarelo, laranja e vermelho, e faixas de azul-vivo com bordas finas douradas rodeiam o bico."
+		]
+	},
+	"Hearth Parts": {
+		"text": [
+			"Um frasco redondo de vidro, fechado com uma rolha e preso com fio de ouro, cheio de fogo laranja em redemoinho.",
+			"No meio das chamas lá dentro há um único olho grande e claro, com a íris vermelho-vivo."
+		]
+	},
+	"[Crafting] Coal": {
+		"text": [
+			"Uma pequena pirâmide de pedaços pretos, queimando por dentro.",
+			"Luz amarela brilha pelas frestas entre eles, e um brilho vermelho-alaranjado envolve o monte inteiro."
+		]
+	},
+	"[Crafting] Dye": {
+		"text": [
+			"Três montes íngremes de pó colorido, sobre folhas amassadas de papel ou pano cor de creme.",
+			"O monte da frente é preto-carvão, e atrás dele há um azul-vivo e um vermelho-escuro."
+		]
+	},
+	"[Crafting] Flour": {
+		"text": [
+			"Um saco cheio de tecido marrom-dourado, com a boca enrolada para fora para mostrar um monte de pó branco e macio.",
+			"Um círculo marrom-escuro está estampado na frente, com hastes curvas e com folhas dentro dele."
+		]
+	},
+	"[Crafting] Oil": {
+		"text": [
+			"Uma garrafa de vidro com rolha, inclinada e quase cheia de um líquido dourado e transparente.",
+			"O rótulo largo cor de creme tem a borda marcada por uma linha vermelha fina e traz impresso um emblema vermelho irregular e enrolado."
+		]
+	},
+	"[Crafting] Salt": {
+		"text": [
+			"Dois pedaços ásperos de rocha azul, um pequeno apoiado em outro muito maior.",
+			"Eles são azul-claro onde a luz bate e azul-escuro nos lados na sombra."
+		]
+	},
+	"[Crafting] Sea Marrow": {
+		"text": [
+			"O crânio de um animal de mandíbula pesada, em osso amarelado, com a boca bem aberta.",
+			"A testa é lisa e arredondada sobre uma pequena órbita inclinada, e há presas curvas na frente das duas mandíbulas."
+		]
+	},
+	"[Food Processed] Biscuits": {
+		"text": [
+			"Três biscoitos grossos e redondos, assados em laranja-dourado por cima.",
+			"Os lados claros mostram muitas camadas finas e folhadas, e um biscoito está apoiado nos outros dois."
+		]
+	},
+	"[Food Processed] Jerky": {
+		"text": [
+			"Duas tiras longas e achatadas de carne seca, um pouco enroladas.",
+			"Elas são vermelho-tijolo, com sulcos escuros inclinados atravessando-as."
+		]
+	},
+	"[Food Processed] Paste": {
+		"text": [
+			"Uma tigela simples cinza-amarronzada com uma pasta grossa e brilhante, de cor castanho-alaranjada, amontoada em um pico macio.",
+			"Há óleo em volta das bordas, e um ramo de folhas pontudas verde-vivo está enfiado de um lado."
+		]
+	},
+	"[Food Processed] Pickled Goods": {
+		"text": [
+			"Um pote de vidro gordo cheio de tiras longas e curvas, vermelho-alaranjadas, que aparecem pela lateral.",
+			"Um pano azul-vivo cobre a tampa, com a borda franzida, e está amarrado com barbante marrom."
+		]
+	},
+	"[Food Processed] Pie": {
+		"text": [
+			"Uma fatia grossa de torta dourada, separada do resto para mostrar o interior.",
+			"O recheio é vermelho-amarronzado escuro e brilhante, e a massa tem cortes por cima e está polvilhada com ervas verdes picadas."
+		]
+	},
+	"[Food Processed] Porridge": {
+		"text": [
+			"Uma tigela verde-escura de mingau cremoso com três coberturas lado a lado: fatias de fruta rosa-vivo, um punhado de sementes marrons e um pequeno monte de tiras laranja.",
+			"O cabo azul-acinzentado de uma colher sai do mingau."
+		]
+	},
+	"[Food Processed] Skewers": {
+		"text": [
+			"Dois espetos de madeira pontudos cheios de pedaços de comida laranja grelhada.",
+			"Marcas escuras de grelha cruzam os pedaços, e entre eles há alguns chapéus de cogumelo redondos, cada um com uma estrela clara cortada em cima."
+		]
+	},
+	"[Food Raw] Berries": {
+		"text": [
+			"Um fruto vermelho, gordo e brilhante, quase em forma de coração, pendurado abaixo de duas folhas verdes.",
+			"O caule verde-vivo é coberto de espinhos e faz uma curva larga, e parte de um segundo fruto aparece acima."
+		]
+	},
+	"[Food Raw] Eggs": {
+		"text": [
+			"Dois ovos grandes, lado a lado.",
+			"O mais próximo fica em pé, cor de creme com pintas marrons e a base marrom lisa, e o que está atrás é coberto em sua maior parte por manchas marrons."
+		]
+	},
+	"[Food Raw] Fish": {
+		"text": [
+			"A cabeça de um peixe grande, azul-vivo, vista de lado.",
+			"Ele tem um olho redondo e escuro com a borda cor de âmbar e lábios grossos cor de turquesa, virados para baixo no canto, e escamas que se sobrepõem começam atrás da testa."
+		]
+	},
+	"[Food Raw] Grain": {
+		"text": [
+			"Um feixe de espigas maduras douradas, amarrado firme nos talos e pendurado com as pontas para baixo.",
+			"Os grãos cheios ficam bem juntos ao longo de cada espiga, e folhas secas e enroladas saem em volta do nó."
+		]
+	},
+	"[Food Raw] Herbs": {
+		"text": [
+			"Três tipos de ervas verdes frescas, reunidas em um maço.",
+			"De um lado há folhas longas e macias com bordas claras, do outro um conjunto de folhas redondas e brilhantes, e acima delas se curva um ramo com agulhas curtas e finas."
+		]
+	},
+	"[Food Raw] Insects": {
+		"text": [
+			"Uma larva gorda e brilhante, enrolada quase em forma de anel.",
+			"O corpo é feito de segmentos cor de âmbar e laranja e se estreita em uma cauda fina, e a cabeça pequena e clara termina em um par de pinças rombudas."
+		]
+	},
+	"[Food Raw] Meat": {
+		"text": [
+			"Uma posta grossa de carne crua, vermelho-vivo e com riscos brancos.",
+			"Um lado é cortado em uma curva lisa para dentro, e uma faixa de gordura cor de creme corre pela borda de baixo, acima de uma pele escura arroxeada."
+		]
+	},
+	"[Food Raw] Mushrooms": {
+		"text": [
+			"Quatro cogumelos de tamanhos diferentes, crescendo bem juntos, com chapéus laranja lisos.",
+			"A parte de baixo tem lâminas finas que descem até caules grossos cor de creme, cada um com anéis de pele rasgados em volta."
+		]
+	},
+	"[Food Raw] Roots": {
+		"text": [
+			"Uma raiz grossa, laranja-amarronzada, curvada em forma de gancho.",
+			"Ela é romba em cima e se estreita até uma ponta fina e enrolada, com vincos escuros e finos que formam uma espiral na lateral."
+		]
+	},
+	"[Food Raw] Vegetables": {
+		"text": [
+			"Um legume verde e grosso com uma cabeça arredondada e cheia de nós, parecido com uma couve-flor na forma.",
+			"A cabeça é verde-limão e fica entre folhas grandes e escuras com bordas onduladas, sobre um talo verde-claro."
+		]
+	},
+	"[Mat Processed] Bricks": {
+		"text": [
+			"Um canto de um tijolo grosso cor de areia, visto de perto.",
+			"Furos redondos descem pelo topo plano, as bordas estão um pouco gastas e a superfície é manchada de marrom mais escuro."
+		]
+	},
+	"[Mat Processed] Fabric": {
+		"text": [
+			"Tecido azul-vivo, caído em dobras largas e lisas.",
+			"O alto de cada dobra é azul-claro na luz, e as cavidades entre elas são azul-escuro."
+		]
+	},
+	"[Mat Processed] Parts": {
+		"text": [
+			"Uma engrenagem pesada de aço, inclinada para mostrar a face.",
+			"Dentes grossos e bem espaçados saem em volta da borda, e anéis em relevo rodeiam o furo no meio, tudo em metal cinza liso."
+		]
+	},
+	"[Mat Processed] Pipe": {
+		"text": [
+			"Um cano de cobre polido, laranja-amarronzado, com uma curva fechada.",
+			"A extremidade aberta aponta para um lado, com luz azul por dentro, e gotas de água azuis e brilhantes caem da borda."
+		]
+	},
+	"[Mat Processed] Planks": {
+		"text": [
+			"Duas tábuas grossas de madeira amarelo-claro, uma apoiada sobre a outra.",
+			"Elas são cortadas retas nas extremidades, mas as bordas compridas são cobertas de casca áspera e escura."
+		]
+	},
+	"[Mat Raw] Algae": {
+		"text": [
+			"Fios viscosos de verde-vivo, enrolados em espiral.",
+			"O meio é a parte mais clara, e fios mais escuros e irregulares se estendem nas bordas."
+		]
+	},
+	"[Mat Raw] Clay": {
+		"text": [
+			"Um bloco dourado-alaranjado de corte tosco, com bordas suaves.",
+			"A superfície é irregular e um pouco riscada, e o canto mais próximo é liso, claro e brilhante."
+		]
+	},
+	"[Mat Raw] Leather": {
+		"text": [
+			"Um pedaço de couro macio, castanho, com uma parte dobrada sobre o resto.",
+			"Vincos e arranhões claros marcam a superfície, e as bordas são grossas e cortadas de modo irregular."
+		]
+	},
+	"[Mat Raw] Plant Fibre": {
+		"text": [
+			"Um feixe grosso de fibras longas cor de palha.",
+			"Uma faixa cinza-esverdeada clara o prende firme perto do alto, e abaixo dela o feixe se alarga, com fios soltos saindo."
+		]
+	},
+	"[Mat Raw] Reeds": {
+		"text": [
+			"Um feixe apertado de hastes com nós, verde-vivo, deitado na diagonal.",
+			"Uma tira de pano branco está amarrada em volta delas perto das extremidades cortadas, e algumas folhas estreitas saem pelos lados."
+		]
+	},
+	"[Mat Raw] Resin": {
+		"text": [
+			"Uma vasilha rasa, redonda, cor de creme, cheia de um xarope escuro, vermelho-amarronzado.",
+			"A tampa abaulada está levantada para um lado, e fios claros e pegajosos se esticam entre a tampa e a borda."
+		]
+	},
+	"[Mat Raw] Scales": {
+		"text": [
+			"Escamas grandes, azul-esverdeadas, arredondadas em uma ponta e pontudas na outra, umas sobre as outras.",
+			"Fios finos e curvos em relevo as cruzam, e elas brilham de turquesa a azul-vivo, com toques de rosa e dourado perto das bordas."
+		]
+	},
+	"[Mat Raw] Sparkdew": {
+		"text": [
+			"Uma garrafa de vidro em forma de gota, com líquido azul-brilhante, com um cordão vermelho enrolado e com nó no gargalo.",
+			"Pequenos pontos vivos flutuam lá dentro, e há um leve rolo de azul mais claro no líquido mais escuro perto do alto."
+		]
+	},
+	"[Mat Raw] Stone": {
+		"text": [
+			"Uma pedra grande e angulosa, cinza, com o topo plano e um leve tom de violeta.",
+			"Rachaduras e saliências descem pelos lados, e pedaços menores de rocha ficam em volta da base."
+		]
+	},
+	"[Mat Raw] Wood": {
+		"text": [
+			"Troncos recém-cortados, empilhados deitados com as extremidades voltadas para fora.",
+			"As extremidades serradas são amarelo-claro com anéis de crescimento nítidos, e a casca marrom saiu em alguns pontos e mostra madeira clara por baixo."
+		]
+	},
+	"[Metal] Copper Bar": {
+		"text": [
+			"Uma barra grossa de metal laranja-vivo, em forma de tijolo com os cantos arredondados.",
+			"Há uma cavidade retangular funda no topo, e as bordas brilham onde a luz bate."
+		]
+	},
+	"[Metal] Copper Ore": {
+		"text": [
+			"Um bloco irregular de minério laranja-vivo, que sobe até uma ponta romba de um lado.",
+			"As faces ásperas e lascadas são cor de pêssego claro na luz e cor de ferrugem escura nas sombras."
+		]
+	},
+	"[Metal] Crystalized Dew": {
+		"text": [
+			"Uma barra lisa de metal azul-vivo, com o topo plano e os lados inclinados.",
+			"Linhas onduladas a atravessam em redemoinho, as bordas brilham em branco gelado e pequenas faíscas azuis estão espalhadas sobre ela."
+		]
+	},
+	"[Needs] Ale": {
+		"text": [
+			"Uma caneca de madeira robusta, feita de tábuas na vertical, com dois aros de metal escuro e uma alça grossa de metal.",
+			"Espuma cremosa escorre por cima da borda e por um lado, e um pouco de bebida avermelhada aparece no meio."
+		]
+	},
+	"[Needs] Boots": {
+		"text": [
+			"Um par de botas resistentes de cano curto, de couro marrom, uma na luz e a outra na sombra, atrás.",
+			"A bota da frente tem a ponta lisa cor de areia, cadarço cruzado subindo pelo lado e um cano largo e claro, dobrado para baixo até formar uma ponta."
+		]
+	},
+	"[Needs] Coats": {
+		"text": [
+			"A parte de cima de um casaco verde-vivo com capuz, em pé sozinho, sem ninguém dentro.",
+			"O capuz aberto é escuro por dentro, um acabamento amarelo o contorna e desce pela frente, e uma faixa amarela larga atravessa o peito."
+		]
+	},
+	"[Needs] Incense": {
+		"text": [
+			"Uma caixa redonda marrom-dourada cheia de cristais azul-vivo.",
+			"A tampa está apoiada meio aberta acima dos cristais, e a caixa e a tampa são entalhadas por toda a volta com espirais e volutas."
+		]
+	},
+	"[Needs] Scrolls": {
+		"text": [
+			"Uma tira longa de pergaminho amarelado, enrolada embaixo e caída em dobras soltas.",
+			"Uma caligrafia grande e cheia de laços, azul-escura quase preta, em uma escrita ilegível, a cobre, e as bordas são rasgadas e irregulares."
+		]
+	},
+	"[Needs] Scrolls - tutorial": {
+		"text": [
+			"Uma tira longa de pergaminho amarelado, enrolada embaixo e caída em dobras soltas.",
+			"Uma caligrafia grande e cheia de laços, azul-escura quase preta, em uma escrita ilegível, a cobre, e as bordas são rasgadas e irregulares."
+		]
+	},
+	"[Needs] Tea": {
+		"text": [
+			"Uma xícara azul-acinzentada sobre um pires igual, cheia de chá verde-brilhante.",
+			"Fios de luz formam uma rede sobre a superfície, faíscas verdes sobem dela, e folhas frescas de bordas recortadas ficam em pé na borda da xícara."
+		]
+	},
+	"[Needs] Training Gear": {
+		"text": [
+			"Uma espada de treino feita de tiras de bambu.",
+			"Pano branco envolve o cabo longo e prende a lâmina até certa altura, e um cordão vermelho está amarrado abaixo da guarda redonda de madeira, com a extremidade desfiada pendurada solta."
+		]
+	},
+	"[Needs] Wine": {
+		"text": [
+			"Uma jarra larga e redonda de vidro, com vinho roxo-vivo, com a metade de baixo em um cesto de vime trançado.",
+			"O vinho gira para cima, em direção ao gargalo com rolha, e uma alça de vime liga o gargalo ao cesto."
+		]
+	},
+	"[Other] Fertilizer": {
+		"text": [
+			"Um saco quadrado e cheio de tecido cor de areia, esticado em uma pequena ponta em cada um dos quatro cantos.",
+			"Um anel branco com um ramo de folhas dentro está estampado na frente, e um dos lados está fechado com pontos cruzados grosseiros."
+		]
+	},
+	"[Other] Fishing Bait": {
+		"text": [
+			"Uma tina quadrada azul-acinzentada, cheia até em cima de torrões macios de farelo esfarelento, laranja-amarronzado.",
+			"Uma pá de madeira está enfiada em um lado do monte, com o cabo para cima."
+		]
+	},
+	"[Other] Fuel Rod": {
+		"text": [
+			"Uma haste fina de metal com uma ponta afiada, azul-claro, na extremidade.",
+			"Linhas escuras e enroladas enfeitam o corpo prateado, o colar abaixo da ponta é azul-brilhante, e luz azul brilha em volta de toda a haste."
+		]
+	},
+	"[Packs] Pack of Building Materials": {
+		"text": [
+			"Uma caixa de madeira robusta e fechada, com o topo plano.",
+			"Tiras de metal cinza arranhado cobrem todas as bordas, e mais tiras cruzam na diagonal as tábuas da frente e do topo."
+		]
+	},
+	"[Packs] Pack of Crops": {
+		"text": [
+			"Um saco cheio, cor de creme, enfiado em um cesto redondo de madeira.",
+			"A boca do saco está amarrada com cordão marrom, com o alto franzido aberto acima do nó, e o pano claro aparece pelas frestas entre as ripas do cesto."
+		]
+	},
+	"[Packs] Pack of Luxury Goods": {
+		"text": [
+			"O canto de um baú de madeira polida, marrom-avermelhada, com moldura de metal prateado.",
+			"Uma placa quadrada de fechadura com um buraco de chave em forma de T está fixada na frente, ao lado de um rebite prateado em forma de losango, e um brilho branco cintila no canto de cima."
+		]
+	},
+	"[Packs] Pack of Provisions": {
+		"text": [
+			"Uma mochila cheia de tecido vermelho-vivo, com uma alça de carregar em cima.",
+			"Lã desgrenhada cor de creme enfeita a aba grande, e uma tira de couro marrom a prende com fivela na frente."
+		]
+	},
+	"[Packs] Pack of Trade Goods": {
+		"text": [
+			"Um baú roxo fechado com a tampa arredondada.",
+			"Metal grosso cinza-prateado emoldura as bordas, rebites escuros pontilham os painéis roxos, e há uma fechadura em forma de escudo na frente."
+		]
+	},
+	"[Tools] Simple Tools": {
+		"text": [
+			"A ponta curva de um pé de cabra de aço, dobrada em forma de letra U, com a ponta plana e com entalhes.",
+			"O metal tem um brilho azulado, e pano claro está enrolado no cabo."
+		]
+	},
+	"[Valuable] Amber": {
+		"text": [
+			"Um pedaço grosso e redondo de âmbar, cortado com faces planas em volta da borda.",
+			"Os lados são laranja-escuro e a frente plana é dourada, com um rolo mais escuro bem no fundo, e um brilho branco cintila na borda."
+		]
+	},
+	"[Valuable] Ancient Tablet": {
+		"text": [
+			"Uma lasca de pedra verde-clara, lascada e quebrada nas bordas.",
+			"A face é coberta de círculos entalhados, grandes e pequenos, com fileiras de símbolos minúsculos dentro deles, e sulcos retos e fundos cruzam a pedra entre eles."
+		]
+	},
+	"[Valuable] Thunderblight Shard": {
+		"text": [
+			"Lâminas grandes e afiadas de cristal, azul-vivo e violeta por dentro, inclinadas para cima lado a lado.",
+			"Cada borda brilha em azul-claro, e relâmpagos irregulares atravessam o ar azul-escuro em volta delas."
+		]
+	},
+	"[Vessel] Barrels": {
+		"text": [
+			"Um barril de madeira gordo, inclinado para mostrar a base plana.",
+			"Ele é feito de tábuas marrom-douradas que abaulam no meio, presas firmes por dois aros de metal preto."
+		]
+	},
+	"[Vessel] Pottery": {
+		"text": [
+			"Um pote redondo de argila, bege-claro e simples, sem pintura e liso.",
+			"Ele tem um gargalo curto, uma borda grossa e uma alça em arco de cada lado do gargalo."
+		]
+	},
+	"[Vessel] Waterskin": {
+		"text": [
+			"Um frasco de couro marrom, curvado para cima na extremidade, com uma rolha no gargalo estreito.",
+			"Um cordão grosso e claro prende a costura ao longo da curva interna, e uma tira longa de couro pende do gargalo."
+		]
+	},
+	"[WE] Fuel Core": {
+		"text": [
+			"Uma garrafa de vidro em forma de gota, com líquido azul-brilhante, com um cordão vermelho enrolado e com nó no gargalo.",
+			"Pequenos pontos vivos flutuam lá dentro, e há um leve rolo de azul mais claro no líquido mais escuro perto do alto."
+		]
+	},
+	"[Water] Clearance Water": {
+		"text": [
+			"Uma onda grande de líquido dourado, enrolando-se em volta de uma cavidade funda e escura.",
+			"Ela flui em faixas grossas de amarelo e laranja e se desfaz em ondulações e respingos claros embaixo."
+		]
+	},
+	"[Water] Drizzle Water": {
+		"text": [
+			"Uma folha verde larga, molhada de chuva, com uma segunda folha na sombra atrás dela.",
+			"Gotas redondas ficam sobre a superfície brilhante, e a água corre pela borda de baixo e cai em gotas claras com tom esverdeado."
+		]
+	},
+	"[Water] Storm Water": {
+		"text": [
+			"Uma bola brilhante de água azul, suspensa no meio de um redemoinho escuro de vento.",
+			"Faixas violeta-escuras giram em espiral em volta dela, levando pequenas gotas claras, e luz branca brilha na superfície ondulada."
+		]
+	},
+	"_Meta Artifacts": {
+		"text": [
+			"Uma gema azul lisa, pontuda em cima e embaixo, encaixada fundo em uma moldura pesada em forma de losango.",
+			"A moldura tem camadas de ouro e prata, com uma ponta curta em cada lado, e a gema vai de azul-claro a preto."
+		]
+	},
+	"_Meta Food Stockpiles": {
+		"text": [
+			"Uma tigela de pãezinhos redondos marrom-dourados, forrada com pano xadrez vermelho e branco.",
+			"Cada pãozinho tem uma cruz funda cortada na casca, que se abriu no forno e mostra o interior amarelo-claro."
+		]
+	},
+	"_Meta Machinery": {
+		"text": [
+			"Três engrenagens pesadas de aço, de tamanhos diferentes, bem juntas.",
+			"Elas são maciças e azul-acinzentadas, com dentes grossos e quadrados e um botão em relevo no centro de cada uma, e há uma estrutura de metal escura na sombra atrás delas."
+		]
+	}
+}

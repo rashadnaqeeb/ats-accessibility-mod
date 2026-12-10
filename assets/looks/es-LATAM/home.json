@@ -1,0 +1,190 @@
+{
+	"Ancient Artifact": {
+		"text": [
+			"En la esquina interior de la mesa de la derecha hay un artefacto antiguo, un óvalo grueso y plano de oro opaco, con punta en ambos extremos.",
+			"En el centro tiene engastada una gema larga, pulida y de azul intenso, con la misma forma."
+		]
+	},
+	"Board Game": {
+		"text": [
+			"Cerca del extremo interior de la mesa de la derecha hay una pieza grande de juego de mesa, tallada en gris azulado.",
+			"Es un hombre robusto y de ceño fruncido, con capucha, con un bigote largo y caído y una barba hasta el pecho, que sostiene un pico cruzado sobre el cuerpo."
+		]
+	},
+	"Domesticated Sea Tiger": {
+		"text": [
+			"Frente al fuego hay un tigre marino profundamente dormido, tan grande que llena el espacio entre las mesas.",
+			"Su pelaje enmarañado es de verde mar pálido con rayas azul oscuro, su barbilla descansa junto a una pata grande con garras negras, y su cuerpo se angosta hasta una cola gruesa que termina en una aleta bifurcada."
+		]
+	},
+	"Dueling Umbrella": {
+		"text": [
+			"En la pared de la derecha cuelga un paraguas de duelo con la punta hacia abajo, montado sobre una placa de madera.",
+			"Tiene un mango dorado en forma de gancho, una guarda dorada ancha con una gema azul engastada, y una tela azul enrollada con fuerza, sujeta por un broche dorado redondo y que termina en una punta de acero."
+		]
+	},
+	"Empty room": {
+		"text": [
+			"Una habitación soleada construida con vigas viejas y gruesas, con una chimenea de piedra en el centro de la pared del fondo, una ventana a la izquierda y dos mesas grandes en primer plano.",
+			"Vigas pesadas recorren el techo bajo de adelante hacia atrás y se apoyan en ménsulas de madera talladas en la parte alta de la pared del fondo.",
+			"Las paredes son de yeso color crema, entre postes de madera muy gruesos y curvos.",
+			"En la pared de la izquierda, una ventana pequeña y arqueada está abierta hacia un cielo azul pálido, con plantas verdes que cuelgan sobre su alféizar, y la luz del sol entra por ella sobre las tablas del piso.",
+			"La chimenea es de piedra gris oscuro, y su conducto se angosta hacia el techo.",
+			"Un fuego arde con fuerza bajo un arco redondo, y tiñe las piedras de rojo y naranja, y troncos partidos están apilados a la izquierda.",
+			"Dos ojos severos e inclinados con cejas de plumas están tallados en la piedra sobre el arco.",
+			"A la derecha de la chimenea hay un armario resistente, de amarillo pardo, abierto por el frente, con dos columnas de estantes.",
+			"Lo más cercano a ustedes son las dos mesas pesadas de tablas oscuras y pulidas, una a la izquierda y otra a la derecha, con un espacio amplio entre ellas que lleva hasta el fuego."
+		]
+	},
+	"Fishman Skull": {
+		"text": [
+			"En el estante inferior derecho del armario hay un cráneo de hombre pez.",
+			"Es liso, abombado y de color blanco hueso, con una cuenca ocular grande y redonda y mandíbulas anchas llenas de colmillos torcidos."
+		]
+	},
+	"Ibex Rug": {
+		"text": [
+			"Una alfombra grande y redonda de rojo y dorado está entre las dos mesas, frente a la chimenea.",
+			"En su centro hay un pequeño sol oscuro con rayos dorados ondulados y líneas de estrellitas, y una banda ancha de dibujos angulares recorre el borde."
+		]
+	},
+	"Inscribed Slab": {
+		"text": [
+			"Una losa rota de piedra gris azulada está cerca del frente de la mesa de la derecha.",
+			"Sus bordes están astillados y con muescas, y la parte de arriba está cubierta de círculos tallados, cada uno rodeado o lleno de signos diminutos e ilegibles."
+		]
+	},
+	"Landscape Painting": {
+		"text": [
+			"Una pintura de paisaje ancha, en un marco de madera dorado, cuelga en la pared del fondo, del lado de la ventana.",
+			"Muestra un arroyo pálido que corre entre rocas hacia una poza verde bajo un cielo negro, con un bosque oscuro en la orilla lejana y un árbol viejo y retorcido a la derecha."
+		]
+	},
+	"Marshglow Fungite": {
+		"text": [
+			"Bajo las vigas del techo, justo a la derecha de la chimenea, cuelga marshglow fungite, en mechones enmarañados con puntas rizadas.",
+			"Un mechón es de verde oscuro y los otros son de azul vivo, y pequeños hongos azules crecen a su alrededor."
+		]
+	},
+	"Mole Trophy": {
+		"text": [
+			"En la chimenea cuelga la cabeza de un topo, montada en un marco de madera puntiagudo con forma de gota.",
+			"Placas de piel de azul vivo le cubren la frente, sus ojos rojos y pequeños miran con furia, y tiene las mandíbulas muy abiertas, con una boca roja y estriada llena de colmillos blancos."
+		]
+	},
+	"Painting of the Ancient Hearth": {
+		"text": [
+			"Cerca del lado izquierdo de la chimenea cuelga una pintura pequeña y vertical en un marco dorado, que muestra un hogar antiguo.",
+			"En la pintura, una figura con una túnica oscura con capucha está de pie con un libro abierto frente a un dragón de piedra gigantesco con cuernos y colmillos, en un valle con neblina de azul y verde.",
+			"El cuerpo del dragón se curva sobre su cabeza en un arco alto de piedra."
+		]
+	},
+	"Plate of Food": {
+		"text": [
+			"Un tazón ancho de verde azulado, lleno de comida, está en el centro de la mesa de la derecha.",
+			"Fruta redonda de naranja y rojo con hojas de verde vivo está apilada detrás de uvas verdes y rojo oscuro, junto a una hogaza redonda y dorada con una cruz cortada en la corteza."
+		]
+	},
+	"Reefbloom": {
+		"text": [
+			"Un manojo enorme y enmarañado de reefbloom cuelga del techo cerca de la ventana, con hojas de verde oscuro que se vuelven de verde lima en la parte de abajo.",
+			"Ramas gruesas rosadas, bifurcadas y con las puntas naranjas, sobresalen entre las hojas, y dos manojos más pequeños y oscuros cuelgan detrás, salpicados de morado."
+		]
+	},
+	"Rosevine": {
+		"text": [
+			"Manojos gruesos de rosevine, con hojas verdes y azules, cuelgan de las vigas del techo a la derecha.",
+			"Tres flores enormes de rojo vivo cuelgan de ellos, con pétalos puntiagudos y centros oscuros salpicados de dorado pálido."
+		]
+	},
+	"Sparkdew Crystal": {
+		"text": [
+			"En el estante inferior izquierdo del armario hay un cristal de rocío chispeante, un trozo tosco de piedra azul oscuro.",
+			"Un lado está cortado para mostrar una cara lisa de turquesa vivo."
+		]
+	},
+	"Storm Orb": {
+		"text": [
+			"En el extremo exterior de la mesa de la derecha hay un orbe de tormenta, un globo grande de vidrio lleno de luz azul vivo.",
+			"En su interior, delgados relámpagos blancos parpadean alrededor de una pluma azul oscuro, y el soporte dorado tiene forma de ave con una cresta larga que apunta hacia atrás, con el ala enrollada alrededor del vidrio."
+		]
+	},
+	"The Sparkcaster": {
+		"text": [
+			"Un arma grande y pesada de acero azul, latón y madera pulida, la Sparkcaster, está colocada a lo largo de la parte superior del armario.",
+			"Tres cañones están unidos en la parte delantera, un tambor grueso y redondo está debajo del centro, y una manguera acanalada se curva desde el tambor hasta la culata de madera."
+		]
+	},
+	"Trade Contract": {
+		"text": [
+			"Cerca del borde delantero de la mesa de la derecha hay un contrato comercial, unas pocas hojas dobladas de pergamino amarillento, la de arriba cerrada con un sello redondo de cera de rojo vivo."
+		]
+	},
+	"Uniform 0 - Standard Uniform": {
+		"text": [
+			"Detrás de la mesa de la derecha, un uniforme está sobre una base de exhibición de madera: un impermeable largo de amarillo mostaza, con ribetes de bronce en las solapas anchas, puños grandes doblados hacia atrás y un cinturón oscuro liso.",
+			"La capucha puntiaguda está puesta, y dentro de ella solo hay sombra negra."
+		]
+	},
+	"Uniform 1 - Settler's Mask": {
+		"text": [
+			"Detrás de la mesa de la derecha, un uniforme está sobre una base de exhibición de madera: un impermeable largo amarillo con una capucha puntiaguda, un cinturón oscuro y ribetes de bronce en las solapas anchas.",
+			"Dentro de la capucha hay una máscara de colono, blanca y lisa, con una cresta afilada como nariz, sin boca y con dos ranuras oscuras como ojos."
+		]
+	},
+	"Uniform 2 - Pioneer's Mantle": {
+		"text": [
+			"Detrás de la mesa de la derecha, un uniforme está sobre una base de exhibición de madera: un abrigo amarillo largo y con cinturón, con ribetes de bronce, y una máscara pálida de nariz afilada dentro de su capucha puntiaguda.",
+			"Sobre los hombros hay un manto de pionero, una capa corta de tela azul intenso con un cuello rígido y un borde plateado con dibujos."
+		]
+	},
+	"Uniform 3 - Veteran's Shoulder Guard": {
+		"text": [
+			"Detrás de la mesa de la derecha, un uniforme está sobre una base de exhibición de madera: un abrigo amarillo largo y con cinturón, con solapas anchas ribeteadas de bronce y una capucha puntiaguda.",
+			"Dentro de la capucha hay una máscara pálida con una nariz afilada y ranuras oscuras como ojos, y un manto azul corto con borde plateado cubre los hombros.",
+			"Sobre el manto, en un hombro, hay una hombrera de veterano de dos placas azules curvas y superpuestas, grabadas con anillos y con borde plateado."
+		]
+	},
+	"Uniform 4 - Viceroy's Cape": {
+		"text": [
+			"Detrás de la mesa de la derecha, un uniforme está sobre una base de exhibición de madera: un abrigo amarillo largo con capucha, con ribetes de bronce y un cinturón oscuro, y una máscara blanca lisa dentro de la capucha.",
+			"Un manto azul corto con borde plateado cubre los hombros, con una armadura azul pesada sobre uno de ellos.",
+			"Del otro hombro cuelga la capa del Virrey, de azul intenso y cayendo en pliegues gruesos casi hasta el dobladillo del abrigo."
+		]
+	},
+	"Uniform 5 - Decorated Belt": {
+		"text": [
+			"Detrás de la mesa de la derecha, un uniforme está sobre una base de exhibición de madera: un abrigo amarillo largo con una capucha puntiaguda, y una máscara pálida y lisa dentro de la capucha.",
+			"Un manto azul corto con borde plateado cubre los hombros, con una armadura azul en capas sobre uno de ellos y una capa azul larga que cuelga del otro.",
+			"Un cinturón azul ancho cruza el pecho en diagonal, sujeto con un disco plateado grande."
+		]
+	},
+	"Uniform 6 - Royal Visage": {
+		"text": [
+			"Detrás de la mesa de la derecha, un uniforme está sobre una base de exhibición de madera: un abrigo amarillo largo con capucha bajo un manto azul, con armadura azul en un hombro y una capa azul larga que cuelga del otro.",
+			"Un cinturón azul con un disco plateado cruza el pecho.",
+			"Dentro de la capucha hay una máscara blanca, el rostro real, con los ojos delineados en dorado, una estrella roja y dorada entre ellos y más rojo y dorado en rizos a lo largo de la mejilla."
+		]
+	},
+	"Uniform 7 - Stornshorud Attire": {
+		"text": [
+			"Detrás de la mesa de la derecha, sobre una base de exhibición de madera, está el atuendo Stormshroud, un abrigo largo, con cinturón, de gris plateado, con una capucha puntiaguda, con ribete de dorado vivo.",
+			"Dentro de la capucha hay una máscara blanca marcada con una estrella roja y dorada.",
+			"Sobre el abrigo hay un manto azul, una armadura azul en capas en un hombro, una capa azul larga que cuelga del otro y un cinturón azul en diagonal con un disco plateado grande."
+		]
+	},
+	"Uniform 8 - Crimson Cloak": {
+		"text": [
+			"Detrás de la mesa de la derecha, un uniforme está sobre una base de exhibición de madera: un abrigo largo de gris plateado con capucha, con ribetes dorados, y una máscara blanca con una estrella roja y dorada entre los ojos.",
+			"Un manto azul cubre los hombros, y un cinturón azul con un disco plateado cruza el pecho.",
+			"Un hombro tiene una armadura de placas azules con borde plateado, y del otro cuelga una capa de rojo vivo, bordada en dorado desvaído con un escudo grande y ramitas rizadas con hojas."
+		]
+	},
+	"Uniform 9 - Queen's Hand Pauldron": {
+		"text": [
+			"Detrás de la mesa de la derecha, un uniforme está sobre una base de exhibición de madera: un abrigo largo de gris plateado con capucha, con ribetes dorados, y una máscara blanca con una estrella roja y dorada entre los ojos.",
+			"En un hombro está la hombrera de la Mano de la Reina, un cráneo de acero oscuro con ojos huecos y mandíbulas en forma de gancho, con un penacho espeso de plumas rojas y naranjas que está detrás.",
+			"Una capa de rojo vivo bordada en dorado cuelga de debajo del cráneo, un cinturón azul con un disco plateado cruza el pecho y una armadura azul en capas cubre el otro hombro."
+		]
+	}
+}

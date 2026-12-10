@@ -1,0 +1,372 @@
+{
+	"Marsh Infinite Node Grain 1": {
+		"text": [
+			"Tek bir dev buğday sapı; sap ağaç gövdesi kadar kalın ve ucundan tek bir kocaman tane sarkıyor.",
+			"Sap burgulu ve oluklu; altı koyu mavi-yeşil, sonra kahverengi, sonra soluk saman sarısı; bir yanında aşağı doğru inen parlayan bir kehribar çizgisi var.",
+			"Sap yukarıya doğru inceliyor ve kanca gibi öne doğru bükülüyor.",
+			"Tane pürüzsüz ve yumurta biçiminde; üstü kahverengi, altı altın sarısı; tanenin üst yarısının çevresinde saman renginde, düzensiz yapraklar sarkıyor.",
+			"Sapın dibinin çevresinde bu tırtıklı yapraklardan daha fazlası sık bir şekilde bitiyor; yapraklar sarı ve kahverengi."
+		]
+	},
+	"Marsh Infinite Node Meat 1": {
+		"text": [
+			"Ölü bir deniz canavarı; balina biçiminde ve bir sümük birikintisinin içinde bir kavis çizerek yatıyor.",
+			"Derisi koyu mavi-yeşil; sırtı boyunca pürüzsüz ve parlak, başının çevresi ise derin kırışık.",
+			"Baş künt; tam ön tarafta, kalın bir göz kapağının altında kocaman, bulanık beyaz ve kanlanmış bir göz var.",
+			"Gözün altında ağız sonuna kadar açık duruyor; içinde kısa, sivri, sararmış dişler var.",
+			"Ağzın arkasında küçük bir yüzgeç var; gövde kıvrılarak geniş, koyu renkli bir kuyruk yüzgecine uzanıyor ve kuyruk yüzgeci yerde yatıyor.",
+			"Soluk, lifli sümük karnı ve sırtın bir kısmını kaplıyor ve yerde düzensiz bir tabaka halinde yayılıyor. Sümüğün ve sırtın üzerinden ince, çıplak, dallanan çıkıntılar yukarı doğru uzanıyor."
+		]
+	},
+	"Marsh Infinite Node Mushrooms 1": {
+		"text": [
+			"Eğri bir sap üzerinde dev gri bir mantar; şapkasının üstünde parlayan mavi bir sarmal var.",
+			"Şapka geniş, ağır bir kubbe; katmanlı, pürüzlü gri etten oluşuyor; sarmalın canlı mavi şeritleri şapkanın ortasının çevresinde kıvrılıyor.",
+			"Sap zikzak şeklinde bükülmüş. Çok kalın bir tabandan bir yöne eğiliyor, geri dönüyor, sonra yukarı doğru şapkaya ulaşıyor.",
+			"Her birinin çevresinde yumuşak mavi bir parıltı olan küçük mavi mantarlar, ince ve kıvrımlı saplarla ana saptan çıkıyor.",
+			"Tabanın çevresinde yerde, parlak benekli, kalın, yuvarlak firuze renkli loblardan oluşan bir halka duruyor."
+		]
+	},
+	"Marsh Node Big Reptile Nest - Big 1": {
+		"text": [
+			"Dev, şişman bir sülük; fok yüzgeçlerine benzeyen yüzgeçleri var ve karnının üstünde ölü yatıyor.",
+			"Derisi mavi-yeşil ve parlak; gövdesinin çevresinde derin kırışıklıklar var ve şişkin sırtında kahverengi lekeler var.",
+			"İki geniş yüzgeç iki yanında açık yatıyor; arka uç iki sivri kuyruk yüzgecine ayrılıyor.",
+			"Ön tarafta kalın, kırışık bir boyun var; boyun bir yana bükülmüş ve ucuna doğru çiğ et kırmızısına dönüyor.",
+			"Boynun üzerinde baş ya da yüz yok. Boyun, küçük beyaz sivri dişlerle çevrili, yuvarlak, açık bir ağızla bitiyor."
+		]
+	},
+	"Marsh Node Big Reptile Nest - Small 1": {
+		"text": [
+			"Büyük, şişman bir sülük; fok yüzgeçlerine benzeyen yüzgeçleri var ve uzun boynu yerde uzanmış halde ölü yatıyor.",
+			"Gövde, ince kırışıklarla kaplı, pürüzsüz, mavi-yeşil bir kambur; kuyruğa doğru kahverengimsi ve birkaç koyu lekeyle işaretli.",
+			"İki geniş yüzgeç iki yanında yatıyor; kuyruk iki sivri yüzgeçten oluşuyor.",
+			"Boyun kalın ve baştan sona derin kıvrımlı; ucuna doğru çiğ et kırmızısına dönüyor.",
+			"Boyunda yüz yok, yalnızca yuvarlak, açık bir ağız var; ağzın içinde bir halka biçiminde keskin küçük dişler var."
+		]
+	},
+	"Marsh Node Insect Nest - Big 1": {
+		"text": [
+			"Kahverengi bir çamur tepeciğinin üstünde dev bir koza; üstten üç kalın, sivri kabuğa ayrılarak açılmış.",
+			"Kabuklar bir halka biçiminde dik duruyor; aralarında derin boşluklar var.",
+			"Dış yüzleri turuncu, krem ve mor çizgili; üzerlerinde küçük koyu delikler ve yuvarlak, soluk yumrular var. İç yüzleri koyu kırmızı ve etli.",
+			"Kozanın dibini tombul, parlak sarı kurtçuklar dolduruyor; tepeciğin eteğinde yerde de sıralar halinde daha fazlası yatıyor.",
+			"Çamurdan uzun, düz, soluk yeşil dikenler çıkıyor."
+		]
+	},
+	"Marsh Node Insect Nest - Small 1": {
+		"text": [
+			"Kahverengi bir çamur yığınına yerleşmiş büyük bir koza; üstten üç kalın, sivri kabuğa ayrılarak açılmış.",
+			"Kabuklar bir halka biçiminde dik duruyor; aralarında derin boşluklar var.",
+			"Dış yüzleri turuncu, krem ve mor çizgili; üzerlerinde küçük koyu delikler ve yuvarlak, soluk yumrular var. İç yüzleri koyu kırmızı ve etli.",
+			"Kozanın dibinde tombul, parlak sarı kurtçuklardan oluşan küçük bir yığın yatıyor."
+		]
+	},
+	"Marsh Node Mushroom Deposit - Big 1": {
+		"text": [
+			"Yaklaşık yirmi turuncu şapkalı mantardan oluşan geniş bir küme; mantarlar büyük ve küçük, birbirine yakın bitiyor.",
+			"Şapkalar parlak; üzerlerinde canlı turuncu ve koyu kırmızımsı kahverengi dalgalı halkalar var ve her birinin kenarı tırtıklı beyaz.",
+			"Bazı şapkalar geniş, alçak kubbeler; diğerleri eğri bir sivri uca doğru yükseliyor.",
+			"Saplar kalın, oluklu ve gri-beyaz; yeşil lekeleri var ve çoğu dışa doğru eğilmiş."
+		]
+	},
+	"Marsh Node Mushroom Deposit - Small 1": {
+		"text": [
+			"Parlak turuncu şapkalı, yaklaşık on kalın mantardan oluşan bir grup.",
+			"Şapkaların çevresinde koyu kırmızımsı kahverengi dalgalı halkalar var; şapkaların en üstü düz turuncu ve kenarları tırtıklı beyaz.",
+			"Bazı şapkalar geniş, alçak kubbeler. Diğerleri uzun ve sivri, farklı yönlere eğik.",
+			"Saplar oluklu ve soluk gri, yeşil lekeli ve altta genişliyor."
+		]
+	},
+	"Marsh Node Small Reptile Nest - Big 1": {
+		"text": [
+			"Koyu çamurdan yapılmış alçak, yuvarlak bir yuva; içi düzinelerce küçük yumurtayla dolu.",
+			"Yumurtalar dik duruyor ve birbirine sıkıca yaslanmış; renkleri yumuşak pembe, krem ve mavi-gri tonlarında.",
+			"Çevrelerinde kahverengi topraktan yumrulu bir kenar uzanıyor.",
+			"Kenarın dışında çamur düz bir şekilde yayılıyor; içinde çakıllar var ve kenarı düzensiz.",
+			"Burada yılan yok."
+		]
+	},
+	"Marsh Node Small Reptile Nest - Small 1": {
+		"text": [
+			"Koyu çamurdan yapılmış alçak, yuvarlak bir yuva; ortasında yaklaşık on iki büyük yumurtadan oluşan bir yığın var.",
+			"Yumurtalar pürüzsüz ve oval; soluk pembe ve mavi-gri renkte; en büyük yumurta diğerlerinin üstünde dik duruyor.",
+			"Çevrelerinde kahverengi topraktan yumrulu bir kenar uzanıyor.",
+			"Kenarın dışında çamur düz bir şekilde yayılıyor; içinde gri çakıllar var ve kenarı düzensiz.",
+			"Burada yılan yok."
+		]
+	},
+	"Marsh Node Stone Deposit - Big 1": {
+		"text": [
+			"Koyu gri kayalardan oluşan büyük bir grup; kayalar kısmen yeşil bitkilerle kaplı.",
+			"En büyüğü yumrulu, tepesi yuvarlak bir kaya; üstünde ve bir yanında canlı yeşil yosun ve yapraklar var.",
+			"Birkaç uzun, sivri taş çevresinde yakın duruyor; en uzunu kayadan daha yüksek.",
+			"Yanlarında daha alçak, daha düz bir kaya var; üstünde gür, mavi-yeşil yapraklar var; altında küçük, pürüzsüz taşlar yatıyor."
+		]
+	},
+	"Marsh Node Stone Deposit - Small 1": {
+		"text": [
+			"Büyük, pürüzlü bir kaya; üstünde yeşil bitkiler bitiyor.",
+			"Canlı yeşil yosun ve küçük yapraklar üstünü kaplıyor ve arkasından aşağı sarkıyor; yanlardan daha koyu yapraklardan oluşan dallar çıkıyor.",
+			"Alttaki çıplak kaya koyu gri ve derin çizgili.",
+			"İki uzun, sivri taş kayaya yaslanıyor, her yanında bir tane; daha küçük, düz taşlar altında yatıyor."
+		]
+	},
+	"Moor Node Herbs - Big 1": {
+		"text": [
+			"Dev çan çiçeklerinden oluşan sık bir küme; büyük çiçeklerin hepsi aşağı doğru sarkıyor.",
+			"Her çiçek koyu menekşe-mavi bir çan; üst kısmı daha soluk; sivri taç yaprakları altta dışa doğru dönük; sapa bağlandığı yerde küçük yeşil bir yaka var.",
+			"Saplar çok kalın; altta koyu yeşil, üstte kıvrıldıkları yerde canlı yeşil; bazıları ikiye ayrılıp iki çiçek taşıyor.",
+			"Saplardan geniş, sivri yeşil yapraklar çıkıyor ve çiçeklerin altındaki boşluğu dolduruyor."
+		]
+	},
+	"Moor Node Herbs - Small 1": {
+		"text": [
+			"Kalın yeşil saplar üzerinde birkaç dev çan çiçeği; büyük çiçekler aşağı doğru sarkıyor.",
+			"Saplar dümdüz yukarı çıkıyor; bazıları ikiye ayrılıyor ve her biri üstte düzgün bir kanca biçiminde kıvrılıyor.",
+			"Her kancadan büyük, çan biçiminde bir çiçek sarkıyor; çiçek koyu mavi ve menekşe renkli; üstünde yeşil bir yaka var ve uzun taç yaprağı uçları dışa dönük.",
+			"Her sapta birkaç geniş, damarlı yaprak var; bazıları sivri, bazıları neredeyse yuvarlak."
+		]
+	},
+	"Moor Node Reed Deposit - Big 1": {
+		"text": [
+			"Büyük, sık bir su kamışı kümesi; uzun kahverengi başlı, uzun sazlar.",
+			"Başlar kalın, yuvarlak ve kadifemsi; her birinin ucundan uzun, ince bir tutam kıvrılıyor.",
+			"Düzinelerce var ve koyu mavi-yeşil saplar üzerinde her yöne eğilmiş.",
+			"Uzun, yassı yapraklar saplar arasında alçakta bitiyor; bazıları grimsi yeşil, bazıları canlı sarı."
+		]
+	},
+	"Moor Node Reed Deposit - Small 1": {
+		"text": [
+			"Birkaç su kamışı öbeği; uzun kahverengi başlı, uzun sazlar.",
+			"Başlar kalın ve yuvarlak; her biri uzun, ince bir uca doğru daralıyor.",
+			"Pürüzsüz, koyu mavi-yeşil saplar üzerinde her açıda dışa doğru eğilmiş; saplar altta birbirine yakın bitiyor.",
+			"Uzun, yassı yapraklar çevrelerinde dışa doğru kıvrılıyor; çoğu soluk yeşil, bazıları altın sarısı."
+		]
+	},
+	"Moor Node Swamp Wheat - Big 1": {
+		"text": [
+			"Geniş, tırtıklı yapraklı, saman renginde bitkilerden oluşan sık ve dağınık bir küme.",
+			"Bitkiler sık öbekler halinde yan yana bitiyor; en uzun öbekler ortada.",
+			"Her öbekte, kenarları testere dişli uzun yapraklar kökten yayılıyor ve öne doğru kıvrılıyor.",
+			"Yapraklar altta koyu kahverengi, uçlarda soluk altın rengi.",
+			"Aralarından ince, sert, altın rengi başaklar her yöne doğru yukarı çıkıyor."
+		]
+	},
+	"Moor Node Swamp Wheat - Small 1": {
+		"text": [
+			"Kuru saman renginde, birkaç sık yabani tahıl öbeği.",
+			"Kenarları testere dişli uzun, geniş yapraklar yerden yukarı çıkıyor ve dışa doğru bükülüyor.",
+			"Altta koyu kahverengi, uçlara doğru soluk altın rengi.",
+			"Aralarından ince, sert, altın rengi başaklar her açıda dışarı çıkıyor."
+		]
+	},
+	"Universal Node Clay Deposit - Big 1": {
+		"text": [
+			"Birbirine yakın dört büyük turuncu kil yığını.",
+			"Üçü uzun, biri alçak; pürüzsüz ve yuvarlaklar. Çizgileri ve kıvrımları var ve sırtları yumuşak bir sarıyla parlıyor.",
+			"Renk yanlarında kahverengiye, yere yakın yerde koyu griye dönüyor.",
+			"Kenarların çevresinde küçük mavi-gri taşlar yatıyor."
+		]
+	},
+	"Universal Node Clay Deposit - Small 1": {
+		"text": [
+			"Tek bir büyük turuncu kil yığını; çevresinde mavi-gri kayalar yatıyor.",
+			"Yığın bir ucunda yüksek ve yuvarlak, diğer ucunda aşağı doğru eğimli; her yerinde yumuşak kıvrımlar ve çukurlar var.",
+			"Üstü canlı turuncu, sonra kırmızımsı kahverengi, altı gri.",
+			"Çevresindeki kayalar sade ve kenarları pürüzlü; üzerlerinde daha koyu damarlar var."
+		]
+	},
+	"Universal Node Dewberries - Big 1": {
+		"text": [
+			"Birbirine yakın büyüyen beş yuvarlak, yapraklı çalı; çalılar kırmızı yemişlerle kaplı.",
+			"Her çalı, üst üste binen katmanlardan oluşan kalın yeşil bir yaprak kubbesi; üstü açık yeşil, gölgedeki kısmı koyu mavi-yeşil.",
+			"Yemişler canlı kırmızı, parlak ve çok büyük; çalıların her yerinde üçlü ya da dörtlü salkımlar halinde sarkıyorlar.",
+			"Yaprakların arasından birkaç çıplak gri dal çıkıyor; dallarda da daha fazla yemiş var."
+		]
+	},
+	"Universal Node Dewberries - Small 1": {
+		"text": [
+			"Tek bir yuvarlak, yapraklı çalı; parlak kırmızı yemişlerle kaplı.",
+			"Yaprakları üç düzensiz katman halinde sarkıyor; üstte açık yeşil, alta doğru koyu mavi-yeşil.",
+			"Yemişler çok büyük ve tam yuvarlak; ikili, üçlü ya da dörtlü salkımlar halinde bitiyorlar.",
+			"Yanlardan birkaç eğri gri dal çıkıyor ve altta gövdenin kısa bir parçası görünüyor."
+		]
+	},
+	"Universal Node Leather - Big 1": {
+		"text": [
+			"Dev bir böceğin boş derisi; altı uzun, ince bacak üzerinde duruyor.",
+			"Gövde kambur, içi boş bir kabuk; yerden yukarıda tutuluyor ve kemik renginde plakalarla kaplı; plakaların arasında koyu kahverengi çizgiler var.",
+			"Arka tarafta iki sert kapağa ayrılıp ardına kadar açılmış; kapakların içi siyah.",
+			"Ön tarafta küçük başı aşağı sarkıyor; iki uzun, kancalı anten arasında ince bir burun var.",
+			"Bacaklar yeşil ve kahverengi. Gövdenin hemen altında keskin biçimde bükülüyor, sonra aşağı inerek yerde düz yatan uzun, ince ayaklara ulaşıyor."
+		]
+	},
+	"Universal Node Leather - Big 2": {
+		"text": [
+			"Dev bir böceğin boş derisi; altı uzun, ince bacak üzerinde arkasına yaslanmış duruyor.",
+			"Gövde dik bir açıyla eğik; baş üstte, kuyruk ucu alçakta sarkıyor.",
+			"Başın üzerinden iki uzun, kancalı anten yukarı doğru duruyor.",
+			"Sırt, mavi-yeşil tonlu, kemik renginde plakalarla kaplı; plakaların arasında koyu kahverengi çizgiler var.",
+			"Alçak uçta kabuk iki uzun kapağa ayrılmış ve içi siyah.",
+			"Bacaklar yeşil ve budaklı; uzun, ince ayaklar yer boyunca uzanıyor."
+		]
+	},
+	"Universal Node Leather - Big 3": {
+		"text": [
+			"Dev bir böceğin boş derisi; altı uzun, bükülmüş bacak üzerinde çömelmiş duruyor.",
+			"Bacaklar ince ve yeşilimsi kahverengi. Dizler sırtla aynı hizada ve bir yanda diğerinden daha yüksek.",
+			"Gövde bacakların arasında asılı duruyor; içi boş, kemik renginde plakalarla kaplı bir kabuk; plakaların arasında koyu kahverengi çizgiler var.",
+			"Arka tarafta iki kalın, kavisli kapağa ayrılıp açılmış ve içi siyah.",
+			"Ön tarafta küçük başı yere doğru eğik; ince bir burnu var ve başından iki soluk, kancalı anten sarkıyor."
+		]
+	},
+	"Universal Node Leather - Small 1": {
+		"text": [
+			"Büyük bir böceğin boş derisi; altı uzun, bükülmüş bacak üzerinde çömelmiş duruyor.",
+			"Bacaklar ince ve yeşilimsi kahverengi. Dizler sırtla aynı hizada ve bir yanda diğerinden daha yüksek.",
+			"Gövde bacakların arasında asılı duruyor; içi boş, kemik renginde plakalarla kaplı bir kabuk; plakaların arasında koyu kahverengi çizgiler var.",
+			"Arka tarafta iki kalın, kavisli kapağa ayrılıp açılmış ve içi siyah.",
+			"Ön tarafta küçük başı yere doğru eğik; ince bir burnu var ve başından iki soluk, kancalı anten sarkıyor."
+		]
+	},
+	"Universal Node Leather - Small 2": {
+		"text": [
+			"Büyük bir böceğin boş derisi; altı uzun, ince bacak üzerinde duruyor.",
+			"Gövde kambur, içi boş bir kabuk; yerden yukarıda tutuluyor ve kemik renginde plakalarla kaplı; plakaların arasında koyu kahverengi çizgiler var.",
+			"Arka tarafta iki sert kapağa ayrılıp ardına kadar açılmış; kapakların içi siyah.",
+			"Ön tarafta küçük başı aşağı sarkıyor; iki uzun, kancalı anten arasında ince bir burun var.",
+			"Bacaklar yeşil ve kahverengi. Gövdenin hemen altında keskin biçimde bükülüyor, sonra aşağı inerek yerde düz yatan uzun, ince ayaklara ulaşıyor."
+		]
+	},
+	"Universal Node Mushroom Deposit - Big 1": {
+		"text": [
+			"Beyaz mantarlardan oluşan büyük bir grup; şapkalarının her yerinde parlak siyah benekler var.",
+			"Benekler yuvarlak ve ıslak görünüyor; aralarında paslı turuncu ince çizgiler uzanıyor.",
+			"En sık oldukları yer her şapkanın üst kısmı, küçük bir beyaz yıldızın çevresi; kenarlar gri çizgili.",
+			"Bazı şapkalar pürüzsüz kubbe, bazıları sivri.",
+			"Saplar kalın, oluklu ve gri; yeşil lekeleri var ve birbirine yakın duruyorlar."
+		]
+	},
+	"Universal Node Mushroom Deposit - Small 1": {
+		"text": [
+			"Beyaz mantarlardan oluşan küçük bir grup; her şapkanın üstünde parlak siyah benekler var.",
+			"Benekler arasında paslı turuncu çizgiler uzanıyor ve beyaz renk kenarda koyu gri çizgilere dönüyor.",
+			"Ortada geniş, tepesi yuvarlak bir mantar duruyor. Çevresindekilerin çoğu daha küçük; birçoğu sivri ve ondan uzağa doğru eğik.",
+			"Saplar oluklu ve gri, altta kalın ve yeşil lekeli."
+		]
+	},
+	"Universal Node Root Deposit - Big 1": {
+		"text": [
+			"Kalın, soluk köklerden oluşan büyük bir yumak; kökler yerden halkalar halinde yükseliyor.",
+			"En büyük kök çok kalın ve ortada kemer gibi yukarı kalkıyor; daha küçük kökler çevresinde kıvrılıyor.",
+			"Üzerlerinden çok sayıda ince, kıvrımlı filiz çıkıyor; her biri keskin bir uca doğru daralıyor.",
+			"Kabuk pürüzsüz ve krem bej renginde; kahverengi çizgiler var ve toprağa yakın yerde canlı yeşil lekeler var; kök uçlarının birkaçı koyu yeşil ya da paslı kırmızı."
+		]
+	},
+	"Universal Node Root Deposit - Small 1": {
+		"text": [
+			"Yerde kalın, sarımsı köklerden oluşan sıkı bir yumak.",
+			"Büyük bir kök ortada kemer gibi yukarı kalkıyor; diğerleri çevresinde sıkı halkalar halinde kıvrılıyor.",
+			"Hepsinden her yerde ince filizler çıkıyor; filizler kıvrık ve keskin uçlu.",
+			"Kökler kum kahverengisi ve üzerlerinde canlı yeşil lekeler var; uçları koyu yeşil ya da kırmızımsı kahverengi."
+		]
+	},
+	"Universal Node Sea Marrow Deposit - Big 1": {
+		"text": [
+			"Üç mavi-yeşil kaya; üstlerinde dikenli balıkların iskeletleri yatıyor.",
+			"Kayalarda koyu gri ve soluk sarı bantlar çizgi çizgi görünüyor.",
+			"En büyük iki kayanın her birinde budaklı gri bir omurga yatıyor; kısa kaburgalar ve bir sıra uzun, dik diken var. Bir ucunda pürüzsüz bir kafatası var; gözleri boş ve ağzı gaga biçiminde, açık.",
+			"En küçük kayanın üstünde yalnızca bir parça omurga var; daha fazla kemik ve ayrı bir kafatası kayaların arasında yerde yatıyor."
+		]
+	},
+	"Universal Node Sea Marrow Deposit - Small 1": {
+		"text": [
+			"Büyük mavi-yeşil bir kaya; üstünde, boydan boya dikenli bir balığın iskeleti yatıyor.",
+			"Omurga kalın ve gri; iki yanında kısa, budaklı kaburgalar ve üzerinden yukarı doğru duran bir sıra uzun, ince diken var.",
+			"Bir ucunda pürüzsüz, soluk bir kafatası kayanın kenarından sarkıyor; gözleri boş, ağzı gaga biçiminde ve sonuna kadar açık.",
+			"Kayada koyu çatlaklar ve paslı sarı lekeler var."
+		]
+	},
+	"Universal Node Stone Deposit - Big 1": {
+		"text": [
+			"Çıplak mavi-gri kayalardan oluşan büyük bir grup; bazıları yuvarlak, bazıları sivri.",
+			"Ortada kocaman, yumrulu bir kaya var; üstü yuvarlak ve derin çizgili; yanında alçak, tepesi düz bir kaya duruyor.",
+			"Birkaç uzun, sivri taş çevrelerinde yakın ve dik duruyor; en uzunu büyük kayadan daha yüksek.",
+			"Daha küçük, daha pürüzsüz, koyu damarlı ve hafif sarı lekeli kayalar altta yatıyor."
+		]
+	},
+	"Universal Node Stone Deposit - Small - Petrified Necropolis 1": {
+		"text": [
+			"Koyu mavi-gri taştan büyük, çıplak bir kaya; yanında iki uzun, sivri taş var.",
+			"Kaya bir ucunda yumrulu, diğer ucunda pürüzsüz bir eğimle alçalıyor; birkaç pas renginde leke var.",
+			"Sivri taşlardan biri dik duruyor, diğeri kayanın yanına yaslanıyor.",
+			"Daha küçük, yuvarlak, koyu damarlı ve soluk sarı lekeli taşlar altta yatıyor."
+		]
+	},
+	"Universal Node Stormbird Nest - Big 1": {
+		"text": [
+			"Geniş, derin, yuvarlak bir yuva; zeytin yeşili dallarla sıkıca örülmüş ve yumurtalarla dolu.",
+			"Yaklaşık on iki yumurta var; büyükler dik duruyor, küçükler aralarına sıkışmış.",
+			"Mavi, mavi-yeşil ve yumuşak yeşil renkteler; daha koyu ve daha açık lekeleri var.",
+			"Kalın, eğri çubuklar yanlardan ve kenarın üzerinden dışarı çıkıyor; altta, yerde çıplak gri dallar düz yatıyor. Burada kuş yok."
+		]
+	},
+	"Universal Node Stormbird Nest - Small 1": {
+		"text": [
+			"Zeytin yeşili dallarla sıkıca örülmüş yuvarlak bir yuva; içinde birkaç büyük yumurta var.",
+			"Yumurtalar dik duruyor ve en büyükleri kenarın epey üstüne çıkıyor. Bazıları mavi, bazıları yumuşak yeşil; hepsinde daha koyu ve daha açık lekeler var.",
+			"Kalın, eğri çubuklar yanlardan her açıda dışarı çıkıyor.",
+			"Altta, yerde ince, çıplak gri dallar düz yatıyor. Burada kuş yok."
+		]
+	},
+	"Wood Node Flax - Big 1": {
+		"text": [
+			"Yumuşak mavi çiçekli uzun bitkilerden oluşan sık bir küme.",
+			"Çiçekler sapların tepesinde yuvarlak salkımlar halinde bitiyor. Her çiçeğin beş geniş, grimsi mavi taç yaprağı var; taç yaprakları ortaya doğru daha koyu ve küçük bir sarı-yeşil noktanın çevresinde duruyor.",
+			"Saplar koyu yeşil ve sağlam; çiçeklerin hemen altında ikiye ayrılıyor.",
+			"Aralarından uzun, dar, canlı yeşil yapraklar yukarı çıkıyor."
+		]
+	},
+	"Wood Node Flax - Small 1": {
+		"text": [
+			"Birkaç uzun bitki; her birinin tepesinde bir salkım mavi çiçek var.",
+			"Çiçekler tamamen açık; beş yuvarlak, grimsi mavi taç yaprağı var; taç yaprakları parlak sarı-yeşil bir noktanın çevresinde koyu maviye dönüyor.",
+			"Saplar koyu yeşil ve kalın; çiçeklerin altında dallanıyor.",
+			"Çevrelerinde uzun, pürüzsüz, canlı yeşil yapraklar bitiyor; bazıları düz, bazıları dışa doğru kıvrılıyor."
+		]
+	},
+	"Wood Node Moss Broccoli - Big 1": {
+		"text": [
+			"Beş brokoli bitkisinden oluşan bir küme; her biri küçük bir ağaç biçiminde.",
+			"Tepede, sıkıca bir araya toplanmış yuvarlak, koyu yeşil, yüzeyi kırışık başlardan oluşan bir küme var.",
+			"Altında kısa, bej bir gövde kalın dallara ayrılıyor ve başları yukarıda tutuyor.",
+			"Uçları yuvarlak büyük yapraklar her gövdenin altında bir daire biçiminde yayılıyor; ortada koyu mavi-yeşil, kenarlarda canlı yeşil."
+		]
+	},
+	"Wood Node Moss Broccoli - Small 1": {
+		"text": [
+			"Birbirine yakın büyüyen üç kalın brokoli bitkisi; her biri küçük bir ağaç biçiminde.",
+			"Her birinin kısa, soluk kahverengi bir gövdesi var; gövde, yuvarlak, koyu yeşil, yüzeyi kırışık başlardan oluşan bir kümenin altında dallanıyor.",
+			"Bir bitki diğer ikisinden daha uzun.",
+			"Geniş, kenarları açık yeşil yapraklar gövdelerin altında yayılıyor; bazıları üstlerindeki kümeler kadar geniş."
+		]
+	},
+	"Wood Node Snail Broodmother - Big 1": {
+		"text": [
+			"Dev bir salyangoz kabuğu; mavi etten yapılmış geniş, yıldız biçimli bir tabanın üstünde duruyor.",
+			"Kabuk uzun ve kubbeli; krem, grimsi yeşil ve soluk sarı bantları var ve her iki yanında bir sarmal var.",
+			"Üstünden ve arkasından birkaç kısa, kare açıklık dışarı çıkıyor; içleri siyah.",
+			"Altındaki et salyangozun kendi gövdesi; kırışık, parlak ve firuze renkli. Çevresinde her yöne kalın sivri uçlar halinde yayılıyor; uçları koyu kırmızı.",
+			"Kabuğun çevresinde etten uzun, soluk dikenler yukarı çıkıyor. Hiçbir yerde baş görünmüyor."
+		]
+	},
+	"Wood Node Snail Broodmother - Small 1": {
+		"text": [
+			"Büyük bir salyangoz kabuğu; mavi etten yapılmış geniş, yıldız biçimli bir tabanın üstünde duruyor.",
+			"Kabuk uzun, kubbeli ve kapalı; soluk yeşil, krem ve soluk sarı renkte.",
+			"Üstünden geniş, çizgili bir bant geçiyor; her yanında bir sarmal ve yanında birkaç çukur var.",
+			"Altındaki et salyangozun kendi gövdesi; kırışık, parlak ve firuze renkli. Çevresinde her yöne kalın sivri uçlar halinde yayılıyor; uçları paslı kırmızı. Hiçbir yerde baş görünmüyor."
+		]
+	}
+}

@@ -1,0 +1,44 @@
+{
+	"0_Square": {
+		"text": [
+			"Krzywe domy z muru pruskiego z jaskrawopomarańczowymi dachami, stłoczone blisko siebie pod niebieskim niebem.",
+			"Za nimi stoi ogromna szara kamienna wieża, tak duża, że w kadrze mieści się tylko jej podstawa."
+		]
+	},
+	"1_Forge": {
+		"text": [
+			"Gruba, kwadratowa wieża z białej cegły, z pasami ciemnego metalu wokół niej i mosiężnymi rurami wzdłuż boków.",
+			"Obok niej stoi dom z muru pruskiego z ciemnoniebieskim dachem, a za nim po niebie płynie czarny dym."
+		]
+	},
+	"2_Pionieer": {
+		"text": [
+			"Bok wysokiego budynku o konstrukcji szkieletowej, biały między brązowymi belkami, z drewnianym balkonem pod niebieskim dachem.",
+			"Niższe niebieskie dachy leżą po prawej stronie, przed zamglonym zielonym lasem i szarym niebem."
+		]
+	},
+	"3_Archives": {
+		"text": [
+			"Duże szare kamienne wejście, zwieńczone dwoma wygiętymi szczytami dachu ze złotymi krawędziami, jednym nad drugim.",
+			"Szerokie schody prowadzą do czerwonych drzwi z łukiem, a po obu stronach drzwi jest świecące bursztynowe okno. Zielone rośliny zwisają nad gzymsami."
+		]
+	},
+	"4_Temple": {
+		"text": [
+			"Biały kamienny kościół z grubymi, kwadratowymi wieżami i stromymi, bladoniebieskimi dachami.",
+			"Pomarańczowe światło wypełnia jego łukowe wejście i ostrołukowe okna, a niebo za kościołem jest ciężko szare."
+		]
+	},
+	"5_FirstDawn": {
+		"text": [
+			"Duża hala o konstrukcji szkieletowej na trawiastym wzniesieniu, z niebieskim dachem i dwiema okrągłymi drewnianymi wieżyczkami.",
+			"Trzy drewniane koła, z których największe ma połowę wysokości hali, są zamocowane na jej boku."
+		]
+	},
+	"6_ResearchTower": {
+		"text": [
+			"Cienka czarna wieża na nagiej skale, z niebieską błyskawicą wystrzeliwującą z jej szczytu.",
+			"Niebieskie światło świeci w jej wąskich oknach i między wygiętymi szponami na jej szczycie, a za nią pomarańczowa lawa spływa po ciemnej górze."
+		]
+	}
+}

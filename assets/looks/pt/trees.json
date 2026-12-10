@@ -1,0 +1,125 @@
+{
+	"Abyssal Tree": {
+		"text": [
+			"Um monstro marinho brilhante, azul-escuro quase preto, preso ao chão pelas raízes no lugar de uma árvore.",
+			"Cada um fica sobre um anel de raízes grossas e pontiagudas, abertas em forma de estrela. O que sai do meio do anel tem várias formas.",
+			"Alguns são um par de mandíbulas enormes e longas, apontando direto para cima e bem abertas, com espinhos longos e finos no lugar dos dentes.",
+			"Alguns são cones altos e pontiagudos, com a borda de baixo irregular. Em um lado do cone há uma fenda cheia de dentes ou um rosto de peixe com olhos saltados e uma boca larga, gritando.",
+			"Outros são cabeças largas, com capuz, sobre pescoços grossos, com uma boca larga e cheia de presas na frente e um grupo de olhos brilhantes e saltados atrás.",
+			"Alguns poucos são talos grossos e escamosos que se abrem no alto em uma flor vermelha, com as pétalas bordadas de dentes."
+		]
+	},
+	"Ashen Tree": {
+		"text": [
+			"Uma árvore com casca clara, branco-cinza, quase sempre sob uma copa pontuda de folhas grandes que se sobrepõem.",
+			"As folhas são amarelo opaco ou verde-oliva escuro por cima, e azul-esverdeado escuro na parte de baixo da copa.",
+			"Algumas copas são tão largas e baixas que quase escondem o tronco. Outras ficam no alto de um tronco nu, com poucos galhos brancos e curtos, e algumas têm uma segunda ponta, menor, ao lado da primeira.",
+			"Algumas dessas árvores não têm copa nenhuma e são apenas tocos quebrados, ocos e lascados no alto.",
+			"Rachaduras irregulares que brilham em vermelho e laranja descem pelos tocos e por alguns dos troncos.",
+			"Plantas verdes, esfarrapadas e de aspecto de couro crescem em volta das raízes."
+		]
+	},
+	"Basalt Tree": {
+		"text": [
+			"Uma árvore estranha, metade madeira cinza nua e metade rocha azul, quase sempre com uma grande pedra no alto no lugar das folhas.",
+			"A pedra é azul-vivo e irregular, com um ou mais picos afiados e musgo verde-amarelado nas rachaduras.",
+			"Algumas dessas árvores têm um tronco grosso e retorcido sob a pedra, com raízes longas pendendo em volta dele.",
+			"Outras não têm tronco nenhum, e a pedra é sustentada no ar por várias raízes finas e tortas.",
+			"Em algumas, a pedra fica no chão, e galhos cinza nus crescem retos para cima a partir dela.",
+			"Pedras azuis e lisas estão empilhadas em volta da base."
+		]
+	},
+	"Coppervein Tree": {
+		"text": [
+			"Uma árvore espinhosa, com casca azul-esverdeada e folhas largas dispostas em forma de flores grandes.",
+			"A maioria tem um tronco grosso e retorcido, que se curva rente ao chão e depois vira para cima, com espinhos grandes por toda parte.",
+			"As folhas são largas e pontiagudas, e crescem em círculos em camadas nas pontas dos galhos. São vermelho-vivo com pontas violeta ou lilás-acinzentado com bordas amarelo-claras.",
+			"Outras têm um tronco reto e rígido, com anéis irregulares até o alto, e uma única bola grande de folhas sobrepostas, cinza-arroxeadas, no topo.",
+			"Em volta da base há raízes nuas e cheias de nós, muitas vezes com hastes finas de folhas cor de ferrugem, ou samambaias vermelhas ou azul-vivo."
+		]
+	},
+	"Crimsonreach Tree": {
+		"text": [
+			"Um enorme coral rosa sobre um tronco verde e grosso, em forma de uma mão em concha com os dedos apontando para cima.",
+			"O coral é uma tigela irregular, aberta no alto, com pontas altas e rombudas subindo da borda, mais longas de um lado.",
+			"Ele é rosa-escuro e vermelho, passando a violeta por baixo, e o interior tem listras de lilás-claro.",
+			"Uma tigela menor do mesmo coral sai de um dos lados.",
+			"O tronco é curto e liso, largo na base, verde-mar escuro, passando a roxo onde encontra o coral.",
+			"Hastes eretas de alga verde-escura, com folhas franzidas, ficam em volta dele."
+		]
+	},
+	"Dying Tree": {
+		"text": [
+			"Uma árvore azul-acinzentada, de aspecto morto, sem folhas, só com madeira nua e pontas afiadas.",
+			"Algumas têm um único tronco fino que se estreita até uma ponta no alto, com dois ou três galhos curtos e espinhosos e uma mancha amarelo dourado na casca, na parte de baixo.",
+			"Outras têm um tronco grosso e com sulcos fundos, que se inclina para um lado e se divide em poucos galhos curtos e em forma de gancho.",
+			"Samambaias espinhosas crescem em volta da base, violeta-escuro com pontas azul-vivas, no meio de um emaranhado de raízes claras e cheias de nós."
+		]
+	},
+	"Kelpwood": {
+		"text": [
+			"Uma planta marinha do tamanho de uma árvore, que cresce de um anel largo de folhas longas, azul-escuro, deitadas no chão.",
+			"A Kelpwood existe em dois tipos bem diferentes.",
+			"Algumas plantas são grandes touceiras de kelp, com folhas verdes, longas e onduladas em volta de um caule central. As folhas podem ser soltas e estreitas, curtas e pontudas com algumas amarelo dourado, ou grossas e caídas.",
+			"Outras são plantas carnívoras em forma de jarro, com o formato de um jarro gordo.",
+			"O jarro é aberto no alto, com um lábio grosso e com sulcos, marrom ou vermelho-vivo, e um líquido turquesa por dentro, e uma única folha se arqueia sobre a abertura.",
+			"A casca dela é verde-vivo, ou marrom-alaranjada com manchas azul-acinzentadas."
+		]
+	},
+	"Lush Tree": {
+		"text": [
+			"Uma árvore de floresta verde-escura, quase sempre um abeto alto e bem pontudo.",
+			"Os galhos dos abetos pendem em camadas irregulares, verde mais claro no alto e mais escuro embaixo.",
+			"Alguns abetos são retos e cheios, com galhos que chegam quase ao chão. Outros têm só uma copa pequena e pontuda sobre um tronco longo e nu, que pode se inclinar ou se curvar de um lado para o outro, com galhos curtos, afiados e quebrados.",
+			"A casca deles é marrom-escuro, passando a laranja nas raízes e nos nós.",
+			"Algumas das árvores não são abetos, mas árvores velhas e enormes, com uma copa larga e arredondada de folhas e um tronco grosso, cinza e com dobras profundas.",
+			"Plantas verdes de folhas largas e pequenas mudas nuas crescem em volta da base."
+		]
+	},
+	"Mushwood": {
+		"text": [
+			"Quase sempre um cogumelo azul do tamanho de uma árvore, pontilhado de buracos escuros.",
+			"Quase todos ficam sobre um anel de lóbulos chatos, arredondados, azul-esverdeados, que ficam deitados no chão e têm as mesmas manchas escuras.",
+			"Alguns têm um chapéu caído, com a borda irregular, sobre um caule grosso e cinza com uma gola franzida em volta. Em muitos deles, um inseto gigante azul-acinzentado, com asas laranja cheias de veios, fica deitado sobre o chapéu.",
+			"Alguns têm um chapéu muito largo e plano sobre um caule fino.",
+			"Outros se abrem para cima em uma tigela larga e com sulcos, com pequenos cogumelos azul-vivos crescendo nela sobre caules longos e curvos.",
+			"E alguns não são cogumelos, mas conchas enormes de caracol, azul-claro, com espinhos altos e finos subindo do alto."
+		]
+	},
+	"Musselsprout Tree": {
+		"text": [
+			"Uma concha gigante crescendo no alto de um tronco de árvore curto e grosso.",
+			"O tronco é verde-mar e com sulcos, e se alarga na base. Alga verde-escura costuma pender em volta do alto dele.",
+			"A concha é feita de duas metades arredondadas, abertas em uma borda. Ela é muito mais larga que o tronco e roxo-escuro por dentro.",
+			"Algumas conchas são listradas em faixas curvas de verde, azul e rosa-acinzentado, e outras são verde-claro com uma espiral em cada metade.",
+			"Algumas estão abertas só um pouco. As outras estão mais abertas, com coral lilás liso crescendo para fora delas, ramificado como chifres de cervo.",
+			"Muitas vezes uma concha menor, às vezes azul-vivo, cresce no tronco ou nas costas da concha grande."
+		]
+	},
+	"Overgrown Abyssal Tree": {
+		"text": [
+			"Um monstro claro e carnudo, preso ao chão no lugar de uma árvore por um anel de raízes grossas, pontiagudas e azul-escuro.",
+			"A pele é branco-azulada, e ele existe em dois tipos.",
+			"Um é um par de mandíbulas gigantes, como as de um crocodilo, apontando direto para cima e bem abertas, com uma garganta enrugada e inchada embaixo. O interior é vermelho-escuro e cheio de ganchos pretos, e espinhos longos e escuros saem de entre as mandíbulas.",
+			"O outro é um talo grosso coberto de escamas brancas, cada uma contornada de preto. No alto ele se abre em uma flor grande, com pétalas vermelho-escuras de borda branca que terminam em fios longos, em volta de um buraco preto cheio de gravetos finos e espinhosos."
+		]
+	},
+	"Plateleaf Tree": {
+		"text": [
+			"Uma planta do tamanho de uma árvore, com folhas enormes e redondas sobre hastes altas e dobradas.",
+			"Cada haste é azul-escuro e lisa, e se dobra no alto, de modo que a folha fica inclinada para um lado.",
+			"As folhas têm bordas onduladas e veios escuros. Algumas são verde-vivo, e outras têm desenhos em violeta, azul-esverdeado e verde.",
+			"Um tipo tem uma única haste com uma única folha roxa e verde, e hastes eretas de alga verde-escura em volta da base.",
+			"O outro tipo é um feixe de hastes, com folhas em todas as alturas e algumas folhas pequenas e laranja perto da base."
+		]
+	},
+	"Tearsap Bamboo": {
+		"text": [
+			"Uma touceira espessa de bambu, com a metade de cima escondida sob folhas verdes, longas e pendentes.",
+			"Vários colmos grossos e com anéis ficam juntos no meio, verdes, azul-acinzentados ou amarelados.",
+			"As folhas são estreitas e pendem em muitas camadas sobrepostas. Elas terminam em ponta no alto e se alargam mais embaixo, de modo que a planta inteira tem forma de cone.",
+			"Algumas são verde-vivo no alto e outras verde-escuras, e muitas ficam azul-escuras perto da borda de baixo.",
+			"Brotos mais curtos e pontiagudos, com algumas folhas soltas, ficam em volta por fora, e leques largos de folhas verde-claras cobrem o chão por baixo."
+		]
+	}
+}

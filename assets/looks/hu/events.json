@@ -1,0 +1,775 @@
+{
+	"AncientBurrialGrounds": {
+		"text": [
+			"Egy kicsi, négyzet alakú, romos temető, felül nyitott az ég felé, körülötte alacsony, törött fal, belül négy sírkő áll.",
+			"A fal minden sarkánál egy rövid, vastag oszlop áll, tetején lapos, narancsszínű rézsapka van csipkés csillag formájában.",
+			"Mindegyik oldal közepén egy boltív áll, magasabb az oszlopoknál, halvány kékeszöld kőből épült, arany szegéllyel. Két boltív ép. A másik kettő félúton letört, így csak egy ívelt fele maradt meg.",
+			"A sírkövek repedezett burkolaton állnak, mindegyik egy kis kőhalomban. Halvány krémszínű kövek, felül lekerekítettek, és mindegyikbe tüskés fekete nap van faragva egy hosszú fekete vonal fölé.",
+			"Két vastag barna gyökér nő ki a földből. Az egyik egy letört boltív fölé hajlik, a másik az egyik sarokban átfekszik a falon."
+		]
+	},
+	"AncientGate": {
+		"text": [
+			"Egy nagy kőboltív, amelyet élénk fény tölt ki, kisebb boltívek gyűrűjének közepén áll.",
+			"A nagy boltív önmagában áll két nehéz oszlopon. Kékeszöld és vöröses barna tömbökből épült, a tetején arany sáv fut körbe.",
+			"A fény az egész nyílást kitölti az egyik oldaltól a másikig, középen türkizkék, a szélén mély ibolyakék.",
+			"A kisebb boltívek ugyanabból a kőből és aranyból vannak. Egymás mellett állnak, mindegyik a következővel osztozik az oszlopain, és a gyűrű elöl nyitott, hogy legyen bejárat.",
+			"A gyűrű belsejében a padló egy széles, halványzöld kőkorong, amelybe göndör rézvonalakból álló gyűrűk vannak beágyazva.",
+			"A gyűrű mögött egy hatalmas barna gyökér emelkedik ki a törött burkolatból, és a csúcsa a boltívek fölé hajlik."
+		]
+	},
+	"AncientShrine_T1": {
+		"text": [
+			"Három nagy kőboltív áll egymás mögött, egy rövid átjáró maradványai, amelynek ívelt tetejéből a legtöbb elveszett.",
+			"Az első és az utolsó boltív ép. Vastag félkörök kékeszöld és vöröses barna tömbökből, kopott arany szegéllyel, és rozsdavörös sávos, négyzet alakú oszlopokon állnak.",
+			"A középső boltív a teteje közelében letört, és az arany szegélyének vége kiáll a levegőbe.",
+			"Az egyik oldalon a tető egy ívelt darabja megmaradt a középső és az utolsó boltív között. Halvány tömbjeit sárgászöld moha foltozza.",
+			"Az oszlopokat az oldalakon összekötő falak többnyire összeomlottak, alacsonyak és csipkések.",
+			"Az átjáró padlóján egy kis kerek lap van, amelybe rézgyűrűk vannak beágyazva, és kék kő éles darabjai állnak függőlegesen rajta és körülötte."
+		]
+	},
+	"AncientTemple": {
+		"text": [
+			"Egy nagyjából négyzet alakú templom romjai, felül nyitottak az ég felé, az oldalai mentén törött boltívekkel.",
+			"A bejárat két egymás melletti kerek boltívön át vezet.",
+			"Velük szemben egyenesen, a hátsó fal közepén egy nagyobb boltív áll, amelyet egy hatalmas, függőleges, krémszínű és narancssárga sziklatábla zár el.",
+			"A táblába hullámos sugarú fekete nap van vésve. A nap közepén narancssárga tűz foltja izzik, és egy hosszú fekete rés fut le belőle. A tábla hátoldalán ugyanez a nap van.",
+			"Mindkét oldalon a boltívek félúton letörtek, és közöttük ívelt, mohás tető foltjai maradtak meg.",
+			"Az összes boltív kékeszöld és vöröses barna kőből van, arany szegéllyel.",
+			"A padló közepén egy széles, halvány korong van, amelybe rézgyűrűk vannak beágyazva, két oldalán pedig egy-egy vastag barna gyökér hajlik át a fal fölött."
+		]
+	},
+	"AngryGhostChest_T1": {
+		"text": [
+			"Egy nagy kincsesláda magas, ívelt fedéllel, az elején oroszlán arcával.",
+			"Az arc ezüstös kőből van faragva, egy kerek lapon, amely a fedéltől majdnem a földig ér.",
+			"Haragosnak látszik, nehéz szemöldökkel, széles, lapos orral és keskeny narancssárga szemekkel, a szája nyitva lóg vastag bajusz alatt.",
+			"A fedél vörösesbarna fa, sötét, szögletes, kampós vonalak vannak beágyazva.",
+			"Vastag, kékesszürke fémpántok mennek át rajta elölről hátra, kettő a közepén, és több szorosan egymás mellett a két végén.",
+			"A fedél alatti doboz alacsony, piros deszkákból készült, nehéz fém talpban. Kulcslyukas, négyszögletes zárak tartják hozzá a külső pántokat elöl és hátul."
+		]
+	},
+	"BatBattleground_T1": {
+		"text": [
+			"Két emberméretű, elpusztult denevér fekszik a hátán, lábuk összetéve, szárnyuk szétterítve a földön.",
+			"A szárnyaikban hosszú, csontos fehér ujjak vannak, köztük élénkpiros bőr feszül. Az arcuk hosszú orrú, sötét, fehér jelekkel.",
+			"Az egyik denevér rövid piros köpenyt és arannyal szegett csuklyát visel, és barna nadrágot. A feje egy szürke szikla ellen támaszkodik.",
+			"A másik sötétlilába öltözött a csuklyától a csizmáig.",
+			"Mindkét denevér mellkasára sárgaréz gép van szíjazva, kerek, izzó piros lencsével. Két csuklós fémkarja van, karomban végződnek, amelyek a denevér oldalánál fekszenek.",
+			"Egy hosszú acélfejű csákány fekszik a két test között, egy rövid nyelű ásó fekszik a szikla mellett, és csupasz, villás gallyak állnak ki a földből mindenfelé."
+		]
+	},
+	"BeaverBattleground_T1": {
+		"text": [
+			"Két köpcös, elpusztult hód halványzöld, csuklyás kabátban fekszik a földön, a fejszéik mellettük.",
+			"Az egyik a hátán fekszik, karja és lába szélesen szétterítve. Nyitott csuklyájában narancssárga szőr, sötét orr és egy hosszú, halvány szakáll van, amely a mellkasát takarja.",
+			"A másik arccal lefelé fekszik, a kabátja körül barna bőrövvel és nagy barna kesztyűben. Egy lapos, kerek szürke farok áll ki a kabát alja alól.",
+			"Mindkét fejsze feje sötétkék acél, a nyele vastag, vörösesbarna.",
+			"Néhány halvány, levéltelen gally áll ki a földből a testek körül."
+		]
+	},
+	"Black Stag": {
+		"text": [
+			"Egy sötét kékesszürke szarvas izzó piros agancsokkal és csupasz csontból álló arccal, felemelt fejjel áll.",
+			"Az agancsok ott sötétek, ahol a fejből kilépnek, aztán élénkpirosra váltanak. Messze kifelé ívelnek oldalt, és felfelé éles csúcsokban ágaznak el.",
+			"Köztük aranyszínű fényből álló négyágú csillag lóg, körülötte piros ragyogással.",
+			"Az arc halvány, repedezett koponya, sötét orral és nagy, élénkpiros, árnyékkal övezett szemekkel.",
+			"Vastag, bozontos kékesszürke sörény takarja a nyakát és a mellkasát.",
+			"A teste erős és sima, a lábai a pataiknál majdnem feketére sötétednek.",
+			"Sárga fény izzik a földön a szarvas alatt, arany és narancssárga szikrák szállnak fölfelé. Széles, ívelt sárga fénycsíkok köröznek az egész állat körül."
+		]
+	},
+	"Blight Bomb": {
+		"text": [
+			"Egy hatalmas hordó fekszik az oldalán egy kis négyzetben, amelyet négy rövid fa cölöp közé kifeszített kötél választ el.",
+			"A hordó nehéz, aranybarna fából van, két széles kékesszürke fémabroncs van rajta, és egy durva fémlapon nyugszik, amelyet nagy csavarok tartanak a helyén.",
+			"Az egyik vég közepén sárgaréz gallér van, rajta élénkpiros szelepkerékkel.",
+			"A másik végén sima, fakósárga sapka van, amely kifelé dülled.",
+			"A cölöpök közötti kötél sötét és laza, és egy kis üres fatábla áll a szelepkerék előtt."
+		]
+	},
+	"Blightrot - Clone": {
+		"text": [
+			"Egy nagy piros virág rövid, vastag száron, hosszú sziromlevelei körös-körül lógnak le, majdnem a földig.",
+			"A legtetején fényes fekete és piros gomb van, körülötte fényes piros gyöngyök gyűrűje.",
+			"Széles, élénkpiros szirmok terülnek szét a gomb alatt, és minden oldalon lehajlanak. Sötét ereik vannak, és a hegyüknél feketébe fakulnak.",
+			"Közöttük hosszabb, vékonyabb szirmok lógnak, amelyek félúton lehajlanak, és éles csúcsban végződnek.",
+			"A szár sötét, csavarodott fa, és alul több vastag gyökérre hasad, amelyek a földön állnak."
+		]
+	},
+	"Blightrot Cauldron": {
+		"text": [
+			"Egy kövér vas üst áll négy hosszú gépi lábon, a tetejéből öt csáp nő ki.",
+			"A lábak szélesen kinyúlnak az üst alól, térdig emelkednek, majd élesen lefelé hajlanak hegyes talpakban. Kék fémlemezek borítják őket, fakó arany szegéllyel, és az ízületeknél nagy kerek csavarok vannak.",
+			"Az üst kékesszürke, karcos, horpadt és rozsdafoltos, vastag, lekerekített peremmel.",
+			"Valami élénk bíbor fény izzik benne, és a csápok ebből a fényből nőnek ki fölfelé.",
+			"Fakó lilák, a tetejükön repedezettek, alul halvány, bordázottak, és sötét, kunkorodó csúcsokban keskenyednek el. Az egyik egyenesen fölfelé emelkedik, a többi a perem fölé hajlik, és lefelé lóg a föld felé.",
+			"Sűrű bíbor köd emelkedik magas, villódzó csíkokban, és minden oldalon szétterül a földön, izzó rózsaszín pöttyök úsznak benne."
+		]
+	},
+	"Camp_T1": {
+		"text": [
+			"Egy kicsi, egyszerű tábor, középen kőkörrel, mögötte egy alacsony sátorral, és néhány falusi áll körülötte.",
+			"A kör szürkéskék kövekből áll, és egy rendezett kúp alakú tűzifa van benne. Láng nincs, de hosszú szürke füstcsík emelkedik belőle az égbe.",
+			"A falusiak különböző fajokhoz tartoznak, és közel állnak a füstölgő fához.",
+			"A sátor egy durva fakeretre terített ponyva, mindkét végén nyitott, és középen megereszkedik. A ponyva krémszínű és mustársárga, élénkzöld és türkizkék csíkkal.",
+			"A kövek egyik oldalán egy karókból és rudakból álló kerítés sarka áll, benne deszkapad, a padon pedig egy fa vödör.",
+			"A másik oldalon egy kis farönk-halom fekszik."
+		]
+	},
+	"Camp_T2": {
+		"text": [
+			"Egy egyszerű tábor, középen tűzzel, az egyik oldalán két alacsony sátorral, a másikon két paddal.",
+			"A tűz sárgán és narancssárgán ég szürkéskék kövek gyűrűjében. Szikrák szállnak fel belőle, és halvány szürke füstcsík emelkedik magasra fölötte. Néhány különböző fajú falusi áll a lángok körül.",
+			"A padok egyszerű deszkák, közel a tűzhöz állítva.",
+			"A sátrak fakeretekre terített, megereszkedő ponyvák, mindkét végükön nyitottak. A ponyva krémszínű és mustársárga, élénkzöld és türkizkék csíkokkal, és az egyik sátor mögött egy fa vödör áll.",
+			"Ennek a sátornak a mellett farönk-halom van, a rönkök mellett pedig egy nagy fatuskó, amelynek tetejébe fejsze van vágva.",
+			"Vastag fa kerítések állnak a tábor két átellenes sarka körül, az egyik a sátrak mögött, a másik a padok mögött."
+		]
+	},
+	"Caravan_T1": {
+		"text": [
+			"Egy fedett szekér ívelt tetővel, az egyik sarkán lebillent, ahol leesett egy kerék.",
+			"A tető élénkpiros deszkákból van, kék fémszegéllyel.",
+			"Mindkét oldal közepén egy hegyes zöld és arany zászló lóg, mögötte a sötétkék falakra egymást keresztező fehér sávok vannak festve.",
+			"Sárga deszkákból álló alacsony kerítés fut körbe a szekér alján, egy nehéz kék kereten.",
+			"A kerekek közül három a helyén van, nagyok és küllősek, kék abronccsal. A negyedik annak a saroknak dől, ahonnan leesett.",
+			"A rakomány a földön fekszik a szekér két oldalán: fém szegélyű kis ládák, egy oldalára fordult hordó és nyitott zsákok. Egy fejsze az egyik ládának dől, egy csákány pedig a porban fekszik."
+		]
+	},
+	"Caravan_T2": {
+		"text": [
+			"Két fedett szekér ívelt tetővel áll egymás mögött, a második szögben elfordítva.",
+			"A tetők élénkpiros deszkákból vannak, kék fémszegéllyel.",
+			"Mindkét oldal közepén egy hegyes zöld és arany zászló lóg, mögötte a sötétkék falakra egymást keresztező fehér sávok vannak festve.",
+			"Sárga deszkákból álló alacsony kerítés fut körbe mindkét szekér alján.",
+			"Mindkét szekér laposan ül a földön a nehéz kék keretén, kerekek nélkül alatta.",
+			"A nagy, küllős kerekek a közelben vannak, némelyik félig a földbe süllyedt, mások laposan fekszenek.",
+			"Egy kis, ívelt fa ajtó dől az egyik szekér végének.",
+			"A rakomány mindkét oldal mentén fekszik: hordók, fém szegélyű kis ládák, barna zsákok és kerek zöld tégelyek. Egy csákány van a földön, és egy fejsze fekszik át az egyik lapos keréken."
+		]
+	},
+	"Corrupted Caravan": {
+		"text": [
+			"Két összetört szekér áll szorosan egymás mellett, mindegyik tetején egy hatalmas virág nő, és egy harmadik virág a mögöttük lévő ládákon.",
+			"A virágok majdnem olyan szélesek, mint a szekerek. Lecsüngő szirmaik halvány ibolyák, a hegyükön sötétkékek, kerek piros és türkizkék foltokkal.",
+			"Mindegyik virág közepén sötét, nyitott állkapocs van görbe, sárgás fogakkal, és hosszú, vékony tapogatók, amelyek izzó türkizkék csúcsokban kunkorodnak fölfelé.",
+			"A szekerek sárgásbarna fából készült nyitott keretek, kék fém illesztésekkel.",
+			"Az egyik egyenesen áll, kerek tetején szakadt narancssárga ponyvával, amelyet kék cikcakkok mintáznak.",
+			"A másik előre billent, a tetején szakadt piros ponyvával, és az egyik tömör kereke laposan fekszik a földön mellette.",
+			"A szekerek melletti földön egy szakállas hód zöld kabátban a hátán fekszik, halott, egy fejsze mellett. Egy sárgába öltözött személy arccal lefelé fekszik a túloldalon."
+		]
+	},
+	"Decay Altar": {
+		"text": [
+			"Egy magas kőszobor egy csuklyás alakról, amely egy élénk rózsaszín fényű tál fölött áll, a hátából kőcsápok nőnek ki.",
+			"Minden kékeszöld kőből van faragva, egy kerek, lépcsőzetes talapzaton, amelybe kis spirálok vannak vésve.",
+			"A mély csuklya belsejében csak sötétség van, két vékony rózsaszín résszel szemek helyett.",
+			"A köntös a csuklya alatt nyitott, és a belül látszó mellkast ívelt, húsos lila gerincek borítják.",
+			"Az alak előtt egy vastag szár emelkedik a talapzatból, és kunkorodó csápokra ágazik, amelyek minden oldalról tartják a tálat. Éles kőtüskék állnak fel a perem körül.",
+			"A tálban fénygömb ég, a közepén fehér, körülötte élénk rózsaszín, belőle vékony ibolya és kék lángok emelkednek.",
+			"Az alak hátán lévő csápok vastagok, és minden irányba kunkorodnak, tompa végeiket sötét tapadókorongok pöttyözik."
+		]
+	},
+	"Escaped Convicts": {
+		"text": [
+			"Egy kis tábor áll egy tűz körül, mögötte két magas vasketrec áll üresen, előtte két alacsony sátor.",
+			"A ketrecek elég nagyok ahhoz, hogy egy ember beleálljon, vastag kékesfekete rudakból vannak, minden felső sarkukon egy tüske van. Az egyiknek az ajtaja részben nyitva van, a másiknak az eleje tárva-nyitva.",
+			"Szökött foglyok állnak a tűz közelében, különböző fajokból. Sárgán és narancssárgán ég kövek gyűrűjében, szikrák és szürke füstoszlop száll fel belőle.",
+			"A sátrak megereszkedő, krémszínű és mustársárga ponyvák zöld és türkizkék csíkokkal, mindkét végükön nyitottak.",
+			"A ketrecek egyik oldalán ládák és hordók halma van, a másikon egy pajzs és egy kard áll.",
+			"A tábor minden sarkánál vastag fa cölöpök sora áll, a sarok körül elhajlítva. Halvány hegyűre vannak kihegyezve, és mindegyiken tüskés vas gallér van."
+		]
+	},
+	"Feast Hall - Funeral Event 1": {
+		"text": [
+			"Egy hosszú, alacsony csarnok lekerekített sarkokkal, fehér falakkal és lila tetővel, fölötte lila ponyvából nagy előtető van kifeszítve.",
+			"A előtető félkör alakú, a tető hátsó részén egy vastag oszlop tartja. Az oszlop tetejéből öt hosszú sárgaréz és kék rúd nyúlik szét, köztük a ponyva megereszkedik.",
+			"A előtető alatt a tető közepe nyitott az ég felé.",
+			"A nyílás elején és hátulján lekerekített, színes üvegablakok sora fut, kék, ibolya, türkizkék és zöld színekben.",
+			"Mindkét végén a tető lila lépcsőkben lejt le, a szélén kék és sárgaréz csövekkel.",
+			"Az elülső fal keskeny, ívelt ajtónyílások sora ívelt arany oszlopok között, amelyeket egy sáv világoslila ponyva árnyékol. Fehér cserépben egy hegyes örökzöld áll minden elülső sarkon."
+		]
+	},
+	"Fishmen Cave": {
+		"text": [
+			"Egy szürkéskék sziklából álló domb, elöl egy kis fa ajtóval, az ajtó fölött egy hal koponyájával, és mindkét oldalán tüskékkel.",
+			"A szikla ráncos és redős, tompa csúcsban emelkedik, és zöld moha foltjai futnak le a hátán.",
+			"Az ajtó egyszerű, sötétbarna deszkákból van, két szikladuzzanat közé mélyen beillesztve.",
+			"A koponya egy kerek fémkeretben lóg fölötte, olyan nagy, hogy eltakarja az ajtónyílás tetejét. Halvány, kerek fekete szemüregekkel, és vékony alsó állkapcsa nyitva lóg.",
+			"A tüskék egyenetlen csoportban állnak ki a földből az ajtó mindkét oldalán, kifelé dőlnek. Mindegyik szürke fémmel átkötött fa szár, hosszú, éles csonttal a hegyén.",
+			"Oldalt, a szikla alján egy kerek koponya és egy különálló csont fekszik."
+		]
+	},
+	"Fishmen Lighthouse": {
+		"text": [
+			"Egy magas, karcsú fa torony csontokkal és agyarakkal borítva, sötét sziklák halmán áll, a teteje közelében zöld fény világít.",
+			"A tető hegyes sapka pikkelyes, aranybarna bőrből, alul szaggatott csúcsokra vágva.",
+			"Nyolc hosszú, halvány agyar tartja lent a bőrt. A csúcson egy fém gallér köti össze őket, onnan a sapka fölött lefelé ívelnek, és éles csúcsban végződnek kifelé.",
+			"Közvetlenül a sapka alatt a torony körös-körül nyitott, és élénkzöld fény és zöld szikrák jönnek ki a résből.",
+			"Alatta a törzs barna fa, három szegecselt vasgyűrű van rajta. Hosszú, vékony csontok vannak keresztbe kötve a fán, és három sor hatalmas, ívelt szemfog áll fel körülötte, egyik sor a másik fölött.",
+			"A sziklák körül a földön csonttal hegyezett fa cölöpök csomói dőlnek kifelé."
+		]
+	},
+	"Fishmen Outpost": {
+		"text": [
+			"Egy kicsi, zsúfolt hadi tábor két sátorral, magas cölöpökből álló kerítésen belül, mindkét végén egy kapuval.",
+			"A cölöpök vastag fából vannak, szürke fémmel átkötve, hegyükön hosszú, repedezett, halvány csonttüskékkel.",
+			"Mindegyik kapu két magas oszlopból és egy keresztrúdból áll. Csonttüskék mutatnak fölfelé az oszlopokból, és kifelé a rúd végeiből.",
+			"Mindegyik keresztrúd közepén egy nagy halkoponya van kerek fémkeretben, kifelé néz, vékony állkapcsa nyitva lóg.",
+			"A belül lévő sátrak fakeretekre terített, lejtős bőrlapok. A bőr alul téglavörös, fölötte szalmasárga, festett csúcsok sorával, legfelül élénkzöld.",
+			"Az egyik kapu mellett fehér zsákok halma és két zöld tégely van. A másik mellett egy rövid, egymásra rakott csontokból álló oszlop egy kerek pajzsot tart."
+		]
+	},
+	"Fishmen Soothsayer": {
+		"states": {
+			"working": [
+				"no",
+				"Blue",
+				"Red"
+			]
+		},
+		"text": [
+			"Egy nagy, púpos teremtmény, félig ember, félig angolna, fényes kék bőrrel és hatalmas farokkal.",
+			"A feje hosszú és tompa, vastag nyakon előre nyúlik, kicsi borostyánszínű szemekkel és széles, görbe szemfogakkal teli szájjal.",
+			"Az alsó állkapcsa és a torka oldala élénkpiros.",
+			"Magas piros uszony fut a feje hátuljától az ívelt gerince mentén lefelé.",
+			"Széles, izmos emberi mellkasa van, halvány hassal, piros alkarokkal és karmos piros kezekkel. A lába úszóhártyás, az ujjai között bíborral.",
+			"A farka vastagabb a lábainál, és hosszabb a termeténél. Mögötte körbeível, végig piros uszony fut rajta.",
+			{
+				"working=no": "A jós mélyen meghajol, a kezeit szorosan maga elé tartva.",
+				"working=Blue": "Vékony kék fénylemezek kavarognak a jós teste és farka körül, és a keze kinyúlik maga elé.",
+				"working=Red": "A jós keze fel van emelve és piros fénnyel izzik. Vékony piros fénylemezek kavarognak a teste körül, és szaggatott, sötétpiros alakzatok emelkednek a levegőben fölötte."
+			}
+		]
+	},
+	"Fishmen Totem": {
+		"text": [
+			"Egy rövid, csontokból készült oszlop, elöl egy nagy halkoponyával és a tetején egy nagy tüskével.",
+			"A tüske repedezett, elefántcsontszínű csontból álló hosszú kúp, szaggatott fa gallérba illesztve, egyenesen fölfelé mutat.",
+			"Közvetlenül alatta egy kerek fém pajzs van, és a koponya a pajzs közepéből áll ki.",
+			"A koponya sima és kupolás, mély, sötét szemüregekkel, kicsi, tompa orral és vékony, nyitva lógó állkapoccsal.",
+			"A pajzs alatt az oszlopot három vastag, göcsörtös gerincdarab borítja egymás fölött. Mindegyikből egy vastag, rövid csont ível fölfelé mindkét oldalon, és egy vékony, ívelt tüske áll ki a hátából.",
+			"Az oszlop alja egyszerű fém hüvely."
+		]
+	},
+	"ForsakenCrypt": {
+		"text": [
+			"Egy nagy kőmellszobor áll talapzaton, egy tömör, lekerekített tetejű fal előtt.",
+			"A mellszobor magasabb a talapzatánál, sima szürke kőből van faragva. Mély csuklyás alakot ábrázol, köpenye lent nehéz redőkbe gyűlik.",
+			"A csuklya alatt nincs arc, csak sötétség és két kicsi, ferde narancssárga szem.",
+			"A mögötte lévő fal kékeszöld és vöröses barna tömbökből épült, ívelt teteje körül arany szegéllyel.",
+			"A fal közepén magasan egy nagy aranykorong van, a szélén szegecsekkel. Rajta egy szörny arca látható négy keskeny lila szemmel és hosszú, hegyes fogakkal teli széles vigyorral. A fal hátoldalán ugyanez az arc van.",
+			"A két oldalon lévő falakból csak csonkok maradtak, és halványkék kő szaggatott darabjai állnak a csupasz földön előtte."
+		]
+	},
+	"FoxBattleground_T1": {
+		"text": [
+			"Két elpusztult róka, karcsúak és hosszú végtagúak, néhány lépésre egymástól fekszenek, körülöttük csapdák és fegyverek.",
+			"Az egyik a hátán fekszik, fekete keze a feje fölé nyújtva. Levélzöldbe öltözött, vörösesbarna övvel, élénk narancssárga sörénye és kék füle van.",
+			"A másik arccal lefelé fekszik, levélmintás kékeszöld tunikában. Sötét, hegyes tüskék állnak fel a feje körül, keskeny narancssárga és fehér pofája oldalra fordul.",
+			"Mindkettőnek hosszú, vastag farka van, narancssárga és szürke csíkokkal, a hegyén fehérrel.",
+			"A második róka pofájának közvetlen közelében egy nyitott acélcsapda van, hegyes fogak gyűrűje, a csapda mögött pedig három vastag, kihegyezett cölöp áll.",
+			"A rókák keze közelében egy kerek fa pajzs fekszik széles acél peremmel és egy rövid nyelű sarló. Száraz, villás gallyak állnak ki a földből itt-ott."
+		]
+	},
+	"FrogBattleground_T1": {
+		"text": [
+			"Két emberméretű, elpusztult béka fekszik szorosan egymás mellett építőkövek és eldobott szerszámok között.",
+			"Az egyik nagyon kövér, csupasz, halványzöld teste nehéz redőkben ráncolódik. Fehér és bordó szoknyát visel, és fűzős bőrmandzsettát.",
+			"Egy piros szeme nyitva van széles fejének oldalán, és az egyik karja egy nagy fakalapács felé nyúlik.",
+			"A másik béka karcsúbb, hegyes piros taréja van, és piros jelek vannak a szeme körül. Fehér tunikát visel széles arany gallérral és arany karpántokkal, karjai egyenesen oldalra kinyújtva.",
+			"Mindkettőnek kék keze és hosszú, lapos kék lába van.",
+			"A testek egyik oldalán két szépen megmunkált szürke tömb van egymáson, mellettük egy ásó. A másik oldalon egy harmadik tömb áll egy vastag, repedezett deszka mellett."
+		]
+	},
+	"Fuming Machinery": {
+		"text": [
+			"Egy nagy fém tartály áll függőlegesen, hajlott csövek jönnek ki belőle, és fehér gőzfelhők vannak mindkét oldalán.",
+			"A tartály kerek és vastag, poros kék, három nehéz sárgaréz abronccsal és sima, kupolás fedéllel.",
+			"Mindkét oldalról egy vastag cső hajlik le a földig, félúton egy kis piros szelepkerékkel. Erős fehér gőzsugár lövell kifelé minden kerék mellett, és vastag felhőbe terül szét.",
+			"Egy harmadik cső ível le a tartály elejéről egy alacsony, kerek égő tetejébe, és ahol találkoznak, még több gőz száll fel.",
+			"Az égő felül kék fém, alul sötét, megperzselt deszkák, egy szakadozott sárgaréz lemezen, a teteje körül fakó piros izzással.",
+			"Rövid csőrök állnak ki körülötte mindenfelé, és belül narancssárgán izzanak."
+		]
+	},
+	"Gargoyle": {
+		"text": [
+			"Egy magas kőszobor egy hosszú, bő ruhás hölgyről, akinek denevérfeje és szárnyakban végződő keze van.",
+			"A fülei nagyon nagyok, egyenesen felfelé állnak. Alatta az arca csupa orr és száj, ráncos, látható szemek nélkül, az állkapcsa nyitva van, éles szemfogakat mutat.",
+			"Nagyon egyenesen áll, keskeny derékkal, lekerekített, puffos vállakkal és szorosan simuló, mély V alakúra vágott felsővel.",
+			"A karjai a szoknya elején lógnak le, és ott a kezei szárnyakban végződnek. Hosszú, csontos ujjak érnek majdnem a földig, köztük kőből való hártya, amely a szoknya mindkét oldalát beborítja.",
+			"Mögötte a szoknya hosszú, hegyes részekből álló rétegekben lóg le egy alacsony, kerek, egyenetlen talapzatig.",
+			"A kő kékesszürke és finoman repedezett. Sötétpiros van a mélyedésekben és a szárnyak szélén, és egy nagy élénkpiros folt van a vállai között."
+		]
+	},
+	"Ghost Treasure Stag": {
+		"text": [
+			"Egy szarvas szelleme, élénkkék fényből, nyugodtan áll felemelt fejjel.",
+			"A ragyogás a körvonala mentén a legerősebb, a test belseje lágyabb és sötétebb.",
+			"Az agancsok oldalt kifelé ívelnek, és vékony, éles csúcsokban ágaznak fölfelé, a hegyük felé pirosra váltanak.",
+			"Aranyszínű csillag fénylik köztük, kerek, meleg ragyogásban.",
+			"A szarvas arca hosszú, csontos és tele van repedésekkel, sötét szemüregekkel, bennük halvány piros csillanással.",
+			"A nyakán és a mellkasán bozontos szőr vehető ki.",
+			"A lábai alul fehérre váltanak, ahol aranyszínű fény izzik a földön. Körülötte halványkék fény vékony csíkjai szállnak a levegőbe, közöttük apró arany és kék pontok úszkálnak."
+		]
+	},
+	"Giant Stormbird": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy hatalmas kék madár áll a tojásai fölött egy széles fészekben egy halvány szikla tetején.",
+			"Részben holló, részben sárkány, szakadozott, sötétkék tollakkal, tüskés tarajjal és nehéz, kampós ezüst csőrrel.",
+			{
+				"working=no": "A madár feje fel van emelve, a csőre zárva, és apró, élénkkék szemei a körülötte lévő tájat figyelik.",
+				"working=yes": "A madár mélyen a fészek fölé hajol, nyaka kinyújtva, csőre tárva-nyitva dühös sikolyra, apró szemei élénkkéken ragyognak."
+			},
+			"A szárnyai csupasz, bőrszerű bőrből vannak, a karnál ibolyák, alatta halvány kékesszürkék. Mindkét oldalon kifelé ívelnek, és a fészek pereme mellett lelógnak.",
+			"Hosszú, hegyes tollakból álló farok áll ki mögötte.",
+			"Sötét, karmos lábai előtt három foltos, halvány türkizkék tojás fekszik.",
+			"A fészek lapos tál összetömörített barna gallyakból, görbe gyökerek állnak ki a pereme körül.",
+			"Az alatta lévő szikla keskenyebb a fészeknél. Fehéres kő sárga és zöld foltokkal, az alján kisebb kövek vannak."
+		]
+	},
+	"Glade Trader - The Hermit": {
+		"text": [
+			"Egy sovány, szarvas róka finom kékeszöld páncélban áll egy nehéz fa szekér mellett.",
+			"Az arca élénk narancssárga, fehér állkapoccsal és élénkkék szemekkel, és két hosszú kékeszöld szarv ível fölfelé és hátra a fejéből.",
+			"Testhez álló mellvértet és széles vállvédőt visel fényes kékeszöld színben, kunkorodó réz szegéllyel, a vállairól levél alakú lemezek lógnak.",
+			"Barna öv alatt bő kékeszöld nadrágja bőrrel van foltozva és a térdnél összefogva, mindkét combján örvénylő fekete és arany jelkép van.",
+			"A karját fehér szőr borítja, keze hosszú és fekete, lába fekete és mezítelen.",
+			"A mellette lévő szekér fent nyitott, négy nagy vasalt kerékkel, vastag, négyzetes sarokoszlopokkal és ívelt fa oldalakkal. Deszkarámpa vezet le az egyik végéről.",
+			"Tele van ládákkal, edényekkel és zsákokkal, mellettük egy csákány, egy ásó és egy tekercs kék ponyva.",
+			"A szekér mellett egy durva rönkpad áll, rajta egy fém edény."
+		]
+	},
+	"Glade Trader - The Seer": {
+		"text": [
+			"Egy karcsú, szarvas rókanő áll egy nyitott szekér mellett, amely tele van edényekkel és zsákokkal.",
+			"Keskeny narancssárga és fehér arca, sötét orra és élénkkék szeme van, és két hosszú kékesszürke szarv ível hátra a homlokáról.",
+			"Narancssárga haja egymást fedő, hegyes pamacsokban lóg le mögötte.",
+			"Világoszöld felsőt visel leveles vállvédővel, vörösesbarna derékpánttal és szűk zöld leggingset sötét levélerek mintájával.",
+			"A karja fehér, a könyökénél hegyes pamacsokkal és hosszú fekete kezekkel, mögötte vastag, narancssárga és fehér csíkos farok van.",
+			"A szekér alacsony, nyitott aranyszínű fa doboz négy vaspántos küllős kerékkel, és mély zöld ponyva lóg az oldalai mentén.",
+			"Benne nagy ezüstös edények, ládák, foltozott zsákok és egy tekercs kék ponyva vannak.",
+			"Elöl két vastag rúd áll ki, köztük tüskés vaslánc lóg, hátul pedig régi deszkákból álló megdöntött hátsó ajtó van."
+		]
+	},
+	"Glade Trader - The Shaman": {
+		"text": [
+			"Egy görnyedt gyík széles szalmakalapban egy izzó lámpást tart egy fedett szekér mellett.",
+			"A kalap kerek, közepén fém hegy van, és alatta csak hosszú, kampós barna orrának hegye és halvány alsó állkapcsa látszik.",
+			"Sötétlila tunikát visel, amely a mellkasán keresztezve van, a vállainál szaggatott csúcsokkal, és a hátán bozontos, rozsdaszínű bunda van. A nadrágja bő, a csizmája magas és sötét.",
+			"A karja és a keze szürke kötésekbe van tekerve, és a mögötte kinyúló hosszú farka is.",
+			"A lámpás meleg narancssárga fényt ad.",
+			"A szekere magas és oldalt nyitott, négy tömör fa keréken kékeszöld fém abronccsal. Élénklila ponyva van kifeszítve a tetejének ívelt bordáin.",
+			"Ládák, edények és zsákok vannak beléjük zsúfolva, és deszkarámpa vezet fel az egyik végén.",
+			"Mellette egy kis rönkpad áll, rajta egy agyagtégely."
+		]
+	},
+	"Gold Stag": {
+		"text": [
+			"Egy aranyszínű szarvas izzó agancsokkal, felemelt fejjel áll.",
+			"Az agancsok halvány, élénk sárgák. Messze kifelé ívelnek oldalt, és hosszú, éles csúcsokban ágaznak fölfelé.",
+			"Négy hosszú csúcsú csillag fénylik köztük, élénk aranyszínű ragyogással körülötte.",
+			"A szarvas arca sötét és sima, füstös kék finom repedésekkel, a homloka körül barna jelekkel és keskeny, élénkkék szemekkel.",
+			"Vastag, göndör fehér sörény takarja a nyakát és a mellkasát.",
+			"A bundája meleg arany erős, széles testen, és a lábán lefelé barnára vált, a farka rövid és bolyhos.",
+			"Aranyszínű fény izzik a földön a szarvas alatt, és apró sárga fények lebegnek körülötte. Széles, ívelt sárga fénycsíkok köröznek a levegőben mindkét oldalon."
+		]
+	},
+	"Harmony Spirit Altar": {
+		"text": [
+			"Egy szarvas kőszobra nagy arany agancsokkal, fejét egy üres tűztál fölé hajtja egy alacsony, kerek emelvényen.",
+			"Az agancsok majdnem olyan magasak, mint a szobor többi része. Szélesek és csavarodottak, fölfelé és kifelé ívelnek kampós csúcsokig.",
+			"A fej kicsi, a homlokán hegyes arany dísz van, és lépcsős arany gallér van a nyaka körül.",
+			"A gallér alatt nincs állattest, csak egy üreges, sima kékeszöld kőből álló köpeny, elöl nyitva. Két széle előre és lefelé ível a tál két oldalán.",
+			"A tál széles és kerek, hegyes, ívelt kövek állnak fel a pereme körül.",
+			"Az emelvény lépcsőkben emelkedik, spirálokkal és körökkel faragva, sárgászöld moha foltozza.",
+			"A köpeny hátoldalára fekete fa van festve, ágai és gyökerei spirálokká kunkorodnak."
+		]
+	},
+	"HarpyBattleground_T1": {
+		"text": [
+			"Két elpusztult hárpia fekszik a hátán, talpuk egymás felé, fehér szárnyuk szétterítve a földön.",
+			"Magasak és nagyon soványak, félig emberek, félig madarak. Karjuk helyén szárnyuk van, a vállnál fehér, a hegyén kék, hosszú fekete madárlábuk karmos kékesszürke lábfejben végződik.",
+			"Mindegyik mély fehér csuklyát visel, madárcsőr alakút, és a belül látszó arcok halványkékek.",
+			"A ruhájuk testhez álló lila öltözet arany szegéllyel, halvány, nyitott kabát alatt, és az egyiken élénkpiros sáv fut át a mellkasán.",
+			"Az egyik oldalukon acélkeretes fa láda áll, a másikon egy nagy hordó fekszik az oldalán.",
+			"Csupasz gallyak állnak ki a földből körülöttük."
+		]
+	},
+	"HumanBattleground_T1": {
+		"text": [
+			"Két elpusztult ember élénksárga kabátban fekszik arccal lefelé, csuklyájuk felhúzva.",
+			"A nagyobbik egy széles férfi, karjai mindkét oldalra kinyújtva, keze csupasz. Hosszú kabátján barna bőröv van, és szétterül a lába körül, sötét nadrág és nehéz barna csizma fölött.",
+			"A kisebb személy néhány lépésre fekszik, mindkét karja behajlítva, a sárga alatt sötétszürke tunikában, fekete kesztyűben és csizmában.",
+			"Egyik arc sem látszik.",
+			"Egy sötét acélfejű csákány fekszik a férfi csuklyáján túl, és egy üres fa vödör kék szalaggal áll a lábánál. Száraz, halvány gallyak állnak ki a földből a testek körül."
+		]
+	},
+	"Infected Mole": {
+		"text": [
+			"Egy óriási, beteg vakond, a teste elülső fele kint van a földben lévő lyukból, a háta pedig középen végig felhasadt.",
+			"Két erős kar nyugszik a lyuk két oldalán, csontos fehér kézben végződnek, nagyon hosszú karmokkal.",
+			"A bőre ráncos, kék és ibolya, és élénkpiros kéreg borítja a hátának púpját.",
+			"A seb a gerinc mentén fut a vállaktól a nyakig. Belül halvány bordák két sora találkozik középen, körülöttük nyers piros hússal.",
+			"A feje alacsonyan lóg. Hegyes és piros foltos, különböző méretű fényes fekete szemek csoportja van rajta, és görbe fogak az állkapocs mentén.",
+			"Orr helyett húsos rózsaszín csápok csokra van rajta.",
+			"A test többi része nem látszik a sötét lyukban, és szakadozott gyűrű alakú, felszakadt föld fekszik körülötte."
+		]
+	},
+	"Infected Tree": {
+		"text": [
+			"Egy fa vastag, duzzadt kék csonkja, a tetején szélesre hasadva.",
+			"Két magas, kunkorodó kéregcsík áll fel a nyílás két oldalán, az egyik magasabb a másiknál. A belsejük rózsaszín, nedvesnek látszó hús szaggatott szélekkel.",
+			"Köztük a törzs üreges és fekete, és vékony, száraz ágak állnak ki a lyukból.",
+			"Még több csupasz, sötét gally áll ki mindkét oldalra, közvetlenül a kéregcsíkok alatt.",
+			"A törzs rövid, élénkkék kéreggel, ráncos és csavarodott, és mély ovális lyuk van a hátán.",
+			"Alul a szokásos gyökerek helyett néhány kövér, fakó kék csáp fekszik felgöngyölődve a földön, kunkorodó csúcsokkal."
+		]
+	},
+	"Kelpie": {
+		"text": [
+			"Egy karcsú, erős zöld ló, sörény helyett uszonnyal és halfarokkal.",
+			"A háta mentén sötét kékeszöld, a lábán élénkzöld, a mellkasán sárgászöld, a hasa alatt krémszínű.",
+			"Az arca hosszú és keskeny, halvány szemei nehéz szemhéjak alatt vannak. Kemény sárga gerinc fut a homlokától az orráig, ahol csőrben végződik.",
+			"Magas, sötét, hullámos szélű uszony áll az ívelt nyaka mentén, és fekete csíkok keresztezik a nyak oldalát alatta.",
+			"A teste és a patái lóéi, de szakadozott uszony lóg mindkét hátsó lába mögött.",
+			"A farka vastag és tüskés, és majdnem olyan hosszú, mint az állat többi része. Az egyik oldalra ível, és két hegyű kék uszonyban végződik."
+		]
+	},
+	"Leaking Cauldron": {
+		"text": [
+			"Egy kövér kék üst áll négy hosszú gépi lábon, tele bugyborékoló zöld folyadékkal.",
+			"Az üst mindenütt horpadt és lyukacsos, vastag, durva peremmel.",
+			"A folyadék majdnem a tetejéig ér. Zavaros és élénkzöld, narancssárga csíkokkal, és fényes zöld buborékok szállnak fel róla.",
+			"Élénk, izzó zöld köd terül szét az üstből mindenre a közelben, zöld fény cseppjei lebegnek benne.",
+			"A lábak alacsonyan nyúlnak ki az üst alól, térdig emelkednek, és keskeny csúcsokban jönnek le. Egymást fedő kék fémlemezek borítják őket bronz szegéllyel, az ízületeken nagy, halvány csavarok mennek át.",
+			"Az üst és a térd között minden lábon egy pár kis, halvány vízikerék van, és zöld folyadék csobban és csöpög némelyikből."
+		]
+	},
+	"Lightning Catcher": {
+		"text": [
+			"Egy magas, karcsú fém torony három részből: egy kerek vas talp, azon egy kupolás aranyszínű ketrec, és egy vékony oszlop, amely tüskében végződik.",
+			"A tüske egyszerű, sötét kúp.",
+			"Alatta az oszlop kékesszürke fém, három vastag gallér van körülötte, a legszélesebb alul. Mindegyik gallér egy pár acélkorong, köztük sárgaréz fogak gyűrűjével.",
+			"A legalsó gallér a ketreccen nyugszik. Széles aranyszínű sáv fut a ketrec teteje körül, négyzetes mintákkal vágva, és ívelt aranyszínű bordák mennek le a sávtól a talpig. A köztük lévő sötét térben gépezet van.",
+			"A talp nehéz, fekete vasgyűrű a bordák alja körül.",
+			"Négy vastag vasgerenda áll ki belőle keresztben, és a tetejüket szaggatott, rozsdavörös vonalak jelölik."
+		]
+	},
+	"LizardBattleground_T1": {
+		"text": [
+			"Két elpusztult gyík sötét ruhában fekszik egy magas piros zászló közelében.",
+			"A zászló vastag fa oszlopról lóg egy keresztrúdon, amely a végein fölfelé ível, és éles fehér jelek futnak végig rajta.",
+			"Az egyik gyík arccal lefelé fekszik előtte, vállán vörösesbarna bundával. Széles, kerek, acélhegyű kalap takarja a fejét.",
+			"Vastag farka a lábai között fekszik, és a farkát és a karját szürke szövet tekeri körül.",
+			"A másik gyík a hátán fekszik, karja szétterítve, sötétlilába öltözve. Csontos, aranybarna orra az ég felé mutat, és kalapja hátradőlve fekszik a földön a feje mögött.",
+			"Egy harmadik kalap önmagában fekszik, egy fejsze keresztben rajta, és egy második fejsze fekszik a zászló közelében. Halvány, villás gallyak állnak ki a földből körülöttük."
+		]
+	},
+	"Merchant Ship Wreck": {
+		"text": [
+			"Egy kis fa hajó elülső fele fekszik egy szikla tetején, orra felfelé billenve a levegőbe.",
+			"A hajótest barna deszkákból van, nehéz, sötét korlátokkal, és láncok hurkai lógnak az oldalai mentén.",
+			"Hosszú rúd mutat fölfelé az orr hegyéből. A másik, alacsonyabb végén a hajótest törött deszkák során ér véget.",
+			"A főárboc annál a letört végnél áll, hátradőlve, a teteje közelében keresztrúddal, és szakadt vitorla lóg róla.",
+			"A vitorla élénk narancsvörös, az oldalain hosszú csíkokra szakadt. Rá dühös aranyszínű álarc van festve, résszemekkel, szarvakkal és éles arccsontokkal.",
+			"A felemelt orr alatt a földön a hajótest egy másik törött darabja fekszik az oldalára dőlve, így az üreges belseje látszik, hiányzó deszkákkal.",
+			"Szürke sziklák fekszenek a szikla körül, és egy éles kő kiáll a fedélzeten át."
+		]
+	},
+	"Mistworm_T1": {
+		"text": [
+			"Egy vastag, rövid fehér féreg, fogakkal teli hatalmas szájjal, egyenesen fölfelé áll ki a földből.",
+			"Csak a feje és a nyakának egy kis része látszik. A feje tompa, a bőre laza és ráncos, és alul redőkben szétterül.",
+			"Nincs szeme és nincs orra.",
+			"A feje hátrabillen, egy széles száj fut át a tetején. Fölül hosszú elefántcsontszínű fogak sora áll széles, nedves piros íny sávban, alul nehéz ajak van, amely a sarkainál lefelé fordul.",
+			"Hátulról a féreg sima, halvány, kerekded púp.",
+			"Körülötte egy felemelkedett barna földből és törött kövekből álló gyűrű van, szaggatott szélekkel."
+		]
+	},
+	"Mole": {
+		"text": [
+			"Egy óriási kék vakond, a teste elülső fele kint van a földben lévő lyukból.",
+			"Két nagy kar nyugszik a lyuk két oldalán, a vállnál kék, a könyöktől lefelé halvány.",
+			"A kezek fehérek és csontosak, nagyon hosszú, ívelt karmokkal, szétterítve a földön.",
+			"A karok között púpos hát van, vastag bőr borítja, mély, ráncos gerincekkel, amelyek körbefutnak a testén.",
+			"A feje a méretéhez képest kicsi, és alacsonyan lóg. Hosszú, csupasz, rózsaszínes barna orrba keskenyedik sötét, nedves orrhegyel, és az alatta lévő piros száj nyitva van. Szemek nem láthatók.",
+			"A test többi része nem látszik a sötét lyukban, és szakadozott gyűrű alakú barna föld és kövek fekszenek körülötte."
+		]
+	},
+	"Monolith": {
+		"text": [
+			"Egy vastag, négyoldalú türkizkék kőoszlop éles heggyel, egy barna sziklahalomban áll.",
+			"A hegy magas, sima, halvány piramis.",
+			"Alatta az oszlop minden oldalán egy magas, bemélyedő, hegyes tetejű mező van.",
+			"Minden mezőben ugyanaz a jel világít élénkkéken: két összekapcsolt gyűrű egy lefelé mutató levél alakú jel fölött.",
+			"A jel alatt apró sötét jelek sora fut.",
+			"Az oszlop alul kissé kiszélesedik, ahol a barna szikla nehéz, redőzött rétegekben fekszik körülötte, a mélyedésekben némi zölddel.",
+			"Néhány törött kőlap fekszik az alján."
+		]
+	},
+	"Noxious Machinery": {
+		"text": [
+			"Egy régi gépek csoportja, egy magas tartály és egy kövér kazán, csővel összekötve, a tetejükön három hatalmas virág nő.",
+			"A tartály függőlegesen áll, kék fém sárgaréz abroncsokkal, és az egyik virág nő a tetején.",
+			"A kazán az oldalán fekszik rövid fém támaszokon, és a másik két virág nő a tetején, egy-egy a két végén.",
+			"A kazán közepét arany borítja, mindkét oldalán vigyorgó békaarc alakú, élénk türkizkék szemekkel.",
+			"A virágok majdnem olyan nagyok, mint a tartály. Lecsüngő szirmaik halvány ibolyák, a hegyükön sötétkékek, kerek piros és türkizkék foltokkal.",
+			"Mindegyik virág közepén tágra nyílt állkapocs van görbe sárga szemfogakkal, és hosszú, vékony tapogatók kunkorodnak ki az állkapocs mellett, lapos, izzó türkizkék csúcsokban végződve.",
+			"A tartály előtt két fogaskerék felső fele áll ki fém talpakból. A gépek mögött egy hordó élénkkék víz, két kerek palack és néhány láda van."
+		]
+	},
+	"PetrifiedTree_T1": {
+		"text": [
+			"Egy vastag, csupasz fa, amely messze az egyik oldalra dől, alul borostyánszínű és vörösesbarna, ágai fehérek.",
+			"A törzs sima, az egyik oldalán élénk borostyánszínű, a másikon mély vörösesbarna, hullámos erezettel.",
+			"Ahogy emelkedik, ívben hajlik, és a hajlatnál egy második, kisebb ág nő ki az ellenkező irányba, így a fa egyenetlen Y alakú.",
+			"Mindkét ág mentén félúton a fa fehér kővé változik. Onnantól az ágak rövidek, élesek és villásak, egyetlen levél nélkül.",
+			"A fehér szaggatott csíkokban fut le a borostyánszínű részbe.",
+			"Alul vastag, hegyes gyökerek terülnek szét minden oldalon, és három vékony, száraz szürke gally áll a földben körülöttük."
+		]
+	},
+	"Rain Totem": {
+		"text": [
+			"Egy négylábú szörny fa rudakból és csontokból építve, elöl hosszú koponyával, hátul gerincből álló farokkal.",
+			"A koponya keskeny és halvány, ferde, üreges szemekkel és vékony, nyitva lógó alsó állkapoccsal. Egy kerek, szürke fém pajzs közepéről előre és lefelé mutat.",
+			"A pajzs egy fa keresztrúd közepére van rögzítve, a rúd mindkét végén éles csonttüskével.",
+			"A lábak rudak, a rúd mindkét végénél kettő, a tetejük közelében keresztezik egymást, alul szétállnak.",
+			"A rudak felül magas, repedezett csonttüskékben végződnek, amelyek a koponya két oldalán állnak fel.",
+			"A gerinc a pajzs mögött kezdődik, átível, és a föld felé kunkorodik le. A csontjai egymás után lógnak, köztük hézagokkal, és mindegyikből vékony, ívelt tüske áll ki."
+		]
+	},
+	"Rainpunk Drill - Coal": {
+		"text": [
+			"Egy óriási fúró előre billenve, a hegye a földben van, a hátsó vége egy alacsony fakereten nyugszik.",
+			"A fúró eleje egy nagy kúp kékesszürke acélból. Éles gerincek futnak fölfelé az oldalán a hegyétől, és a széles végén kifelé ívelnek. A fém karcos és rozsdafoltos.",
+			"A kúp mögött van az a gépezet, amely forgatja: egy kövér dob acél abroncsokkal, a közepe körül sárgaréz szélű fogak gyűrűje és a végén sötét vas sapka.",
+			"A keret két vastag, négyzetes oszlop, amelyeket egy nehéz keresztgerenda köt össze, az egész aranyszínű fából. Az oszlopokon vastag vasgallérok vannak, és a fa végeibe kerek minta van faragva.",
+			"Sötét sziklák fekszenek az oszlopok alja körül, és egy csákány fekszik a földön mögöttük."
+		]
+	},
+	"RainpunkFactory": {
+		"text": [
+			"Egy magas, négyzet alakú, tető nélküli fa műhely, a tetejéből tűz tör fel, mellette a földön egy nagy kazán fekszik.",
+			"Három nagy kerék áll függőlegesen egy sorban a nyitott tetejében, és kiállnak a falak fölé. Sárgaréz fogaik és küllőik vannak.",
+			"Magas narancssárga lángoszlop emelkedik köztük, aranyszínű szikrákkal és vékony szürke füstcsíkkal.",
+			"A falak sárga deszkák, alul zöld sávval, sötét vas nehéz keretén belül, és az egész épület rövid, vastag oszlopokon áll.",
+			"Elöl egy fekete sávos piros ajtó nyílik egy megdőlt fa tornácra, és egy kis létra dől ferdén a tornác széléhez.",
+			"A kazán az oldalán fekszik. Az eleje lekerekített és kék, izzó résekkel, és mindkét oldalán vigyorgó aranyszínű békaarc van.",
+			"Egy cső fut a kazán tetejéről a műhely falába, és egy másik csőnek egy törött darabja fekszik a földön előtte."
+		]
+	},
+	"RewardChest_T1": {
+		"text": [
+			"Egy nagy fa láda áll megdőlve a földön, két tégely van szorosan mellette.",
+			"A láda narancsbarna deszkákból álló kocka, kopott kékesszürke fém vastag keretében.",
+			"Mindkét tégely alacsony és kerek, olívazöld, a közepén türkizkék sávval, széles szájuk nyitva van.",
+			"Az egyik függőlegesen áll, a másik a láda felé dől."
+		]
+	},
+	"RewardChest_T2": {
+		"text": [
+			"Egy rendezett rakomány halom három nagy láda körül, kettő a földön és egy fölöttük.",
+			"A ládák narancsbarna deszkákból vannak, kopott kékesszürke fém vastag keretében, és egy fakalapács fekszik az alsó kettő egyikén.",
+			"Elöl egy nyitott barna zsák és egy kerek zöld tégely áll türkizkék sávval, és ugyanolyan másik tégely áll mögötte.",
+			"Oldalt egy vastag hordó van két sötétkék abronccsal, és egy kis halom lapos fehér zsák, durva barna öltésekkel összevarrva és sárgával foltozva."
+		]
+	},
+	"RewardChest_T3": {
+		"text": [
+			"Egy nagy, rendetlen rakományhalom: ládák, hordók, tégelyek és zsákok.",
+			"Középen nagy ládák vannak kétszintesen egymásra rakva. Narancsbarna deszkákból vannak, kopott kékesszürke fém vastag keretében, és egy fakalapács fekszik az egyiken.",
+			"A halom előtt két kisebb láda fekszik az élére billenve.",
+			"Egy üres fadoboz fedél nélkül áll kissé arrébb oldalt.",
+			"A halom körül két vastag hordó van sötétkék abroncsokkal, kerek zöld tégelyek türkizkék sávval, egy nyitott barna zsák és egy kis fakád. Lapos fehér zsákok halma is van, durva öltésekkel összevarrva és sárgával foltozva."
+		]
+	},
+	"Sacrifice Totem": {
+		"text": [
+			"Egy hatalmas halkoponya két keresztbe tett fa rúdra szerelve, éles csonttüskék állnak ki minden oldalán.",
+			"A koponya kupolás és elefántcsontsárga, kerek fekete szemüregekkel és tárva-nyitva lógó vékony állkapoccsal. Kopott szürke fémgyűrű veszi körül.",
+			"A rudak az áll alatt keresztezik egymást, ahol fémpántok tartják össze őket.",
+			"Mindegyik végüket csont hegyezi. Két tüske a földön nyugszik, és kettő fölfelé mutat a koponya két oldalán.",
+			"A koponya mögötti keresztrúd mind a bal, mind a jobb végén egy-egy újabb tüskében végződik.",
+			"Hátul halgerincből álló nehéz oszlop lóg a fémgyűrűtől le a földig. Minden darabján mindkét oldalon van egy vastag, rövid csont, és hátul vékony, ívelt tüske áll ki."
+		]
+	},
+	"Scorpion 1": {
+		"text": [
+			"Egy szürkésbarna sziklák széles halma, egy hatalmas sziklatábla emelkedik ki belőle, és kőtüskék gyűrűje van a szélén.",
+			"A tábla az egyik oldalra dől, és éles csúcsban végződik.",
+			"Kerek sziklák tömörülnek az alja körül.",
+			"A szél mentén lévő tüskék mindenféle magasságúak, a rövid csonkoktól néhány magas, karcsúig.",
+			"A sziklák között az alatta lévő kő ráncos és redős, és néhány vékony repedése vörösesnarancsszínben izzik.",
+			"Csontok sehol sem látszanak."
+		]
+	},
+	"Scorpion 2": {
+		"text": [
+			"Egy sötét sziklából álló széles, sekély mélyedés, csontok szóródnak szét rajta, és szaggatott kőtüskék gyűrűje van a szélén.",
+			"A legmagasabb tüskék a sarkoknál állnak, a többi rövid, tompa és egyenetlen.",
+			"A gyűrűn belüli kő szürkésbarna és mélyen ráncos, rövid repedésekkel, amelyek vörösesnarancsszínben izzanak.",
+			"A mélyedés egyik lejtőjén egy nagy, halvány koponya fekszik nehéz szemöldökkel, mély szemüregekkel és hosszú, ívelt szemfogakkal teli orral.",
+			"Különálló lábcsontok fekszenek körülötte. Némelyiknek göcsörtös a vége, némelyik kampós csúcsban keskenyedik el."
+		]
+	},
+	"Scorpion 3": {
+		"text": [
+			"Egy óriási skorpió csontváza fekszik a hasán egy sötét sziklából álló széles mélyedésben.",
+			"Vastag gerinc fekszik a mélyedés közepén keresztben.",
+			"Az egyik végén hosszú farokban folytatódik, amely lelóg a peremen, minden ízületén ívelt fehér tüskével.",
+			"A másik végén nincs egész koponya, csak egy üreges, ívelt csontdarab, körülötte nagy szemfogakkal.",
+			"Ízelt lábak terülnek szét a gerinc két oldalán, és némelyik nagy, ívelt csontpengékben végződik, amelyek kifelé mutatnak.",
+			"A csontok alatti kő szürkésbarna és ráncos, vörösesnarancsszínben izzó repedésekkel. Kőtüskék gyűrűje áll a mélyedés körül, a legmagasabbak a sarkoknál."
+		]
+	},
+	"SealedTomb_T1": {
+		"text": [
+			"Egy kerek verem egy kis romos épület padlójában, hatalmas fedelét félig félretolták.",
+			"A veremnek vastag pereme van halvány kőtömbökből, körülötte kopott arany lépcsővel.",
+			"A fedél nehéz aranykorong, a szélén szegecsekkel. Rajta egy szörny arca látható négy ferde lila szemmel és szaggatott fogakkal teli hatalmas vigyorral.",
+			"A fedél melletti résben a verem élénklila és bíbor szálak kusza halmával van tele.",
+			"A verem körül egy kerek fal egy része áll, rézsapkás oszlopokkal és rézzel keretezett csúcsíves ablakokkal.",
+			"Egy letört kupola mohás darabjai emelkednek a fal tetejéből, és befelé ívelnek.",
+			"Az eleje tárva-nyitva van, törött tömbök fekszenek a földön, és hátul egy vastag barna gyökér hajlik be a fal fölött."
+		]
+	},
+	"Snake 1": {
+		"text": [
+			"Egy szürkésbarna sziklák széles halma, egy hatalmas sziklatábla emelkedik ki belőle, és kőtüskék gyűrűje van a szélén.",
+			"A tábla az egyik oldalra dől, és éles csúcsban végződik.",
+			"Kerek sziklák tömörülnek az alja körül.",
+			"A szél mentén lévő tüskék mindenféle magasságúak, a rövid csonkoktól néhány magas, karcsúig.",
+			"A sziklák között az alatta lévő kő ráncos és redős, és néhány vékony repedése vörösesnarancsszínben izzik.",
+			"Csontok sehol sem látszanak."
+		]
+	},
+	"Snake 2": {
+		"text": [
+			"Egy sötét sziklából álló széles, sekély mélyedés, csontok szóródnak szét rajta, és szaggatott kőtüskék gyűrűje van a szélén.",
+			"A legmagasabb tüskék a sarkoknál állnak, a többi rövid, tompa és egyenetlen.",
+			"A gyűrűn belüli kő szürkésbarna és mélyen ráncos, rövid repedésekkel, amelyek vörösesnarancsszínben izzanak.",
+			"A mélyedés egyik lejtőjén egy nagy, halvány koponya fekszik nehéz szemöldökkel, mély szemüregekkel és hosszú, ívelt szemfogakkal teli orral.",
+			"Különálló lábcsontok fekszenek körülötte. Némelyiknek göcsörtös a vége, némelyik kampós csúcsban keskenyedik el."
+		]
+	},
+	"Snake 3": {
+		"text": [
+			"Egy óriási kígyó csontváza fekszik részben betemetve egy sötét sziklából álló széles mélyedésben, így csak a feje, a nyakának egy darabja és a farokvég látszik.",
+			"A koponya a mélyedés egyik oldalán fekszik, hátrabillentve, állkapcsa tárva-nyitva. Hosszú, ívelt szemfogai, mély, kerek szemüregje és csontos tüskékből álló tarajja van hátul.",
+			"A koponya mellett a nyak egy rövid darabja ívelt bordákkal jön ki a sziklából, és megint visszamegy bele.",
+			"A mélyedés túloldalán a test többi része egyetlen magas gerincívben emelkedik, minden csonton magas, tompa tüskével.",
+			"A csontok a vég felé kisebbek lesznek, és a farok hegye az ív alá kunkorodik.",
+			"A csontok körüli kő szürkésbarna és ráncos, vörösesnarancsszínben izzó repedésekkel, és szaggatott kőtüskék gyűrűje áll a szélén."
+		]
+	},
+	"Spider 1": {
+		"text": [
+			"Egy szürkésbarna sziklák széles halma, egy hatalmas sziklatábla emelkedik ki belőle, és kőtüskék gyűrűje van a szélén.",
+			"A tábla az egyik oldalra dől, és éles csúcsban végződik.",
+			"Kerek sziklák tömörülnek az alja körül.",
+			"A szél mentén lévő tüskék mindenféle magasságúak, a rövid csonkoktól néhány magas, karcsúig.",
+			"A sziklák között az alatta lévő kő ráncos és redős, és néhány vékony repedése vörösesnarancsszínben izzik.",
+			"Csontok sehol sem látszanak."
+		]
+	},
+	"Spider 2": {
+		"text": [
+			"Egy sötét sziklából álló széles, sekély mélyedés, csontok szóródnak szét rajta, és szaggatott kőtüskék gyűrűje van a szélén.",
+			"A legmagasabb tüskék a sarkoknál állnak, a többi rövid, tompa és egyenetlen.",
+			"A gyűrűn belüli kő szürkésbarna és mélyen ráncos, rövid repedésekkel, amelyek vörösesnarancsszínben izzanak.",
+			"A mélyedés egyik lejtőjén egy nagy, halvány koponya fekszik nehéz szemöldökkel, mély szemüregekkel és hosszú, ívelt szemfogakkal teli orral.",
+			"Különálló lábcsontok fekszenek körülötte. Némelyiknek göcsörtös a vége, némelyik kampós csúcsban keskenyedik el."
+		]
+	},
+	"Spider 3": {
+		"text": [
+			"Egy óriási pók csontváza fekszik a hátán, lábai a levegőben, egy sötét sziklából álló széles mélyedésben.",
+			"Az egyik végén a has hosszú, nyitott bordakosár, a halvány bordák fölfelé ívelnek, alattuk tompa tüskék sora áll.",
+			"Négy hosszú, ízelt láb emelkedik a test közepéből. A térdüknél hajlanak, és nehéz, kampós karmokban végződnek, amelyek lelógnak a bordák fölé.",
+			"A másik végén kicsi, keskeny fej van vékony tüskékkel és hosszú, hegyes állkapocspárral.",
+			"A csontok körüli kő szürkésbarna és ráncos, vörösesnarancsszínben izzó rövid repedésekkel. Szaggatott kőtüskék gyűrűje áll a mélyedés körül, a legmagasabbak a sarkoknál."
+		]
+	},
+	"Stormforge": {
+		"text": [
+			"Egy kicsi, sötét kovácsműhely fekete kőből és aranyból, két részből: egy alacsony, kerek tetejű épületből és egy magas kéményes toronyból, amely az oldalához csatlakozik.",
+			"Az épület tetejét egymást fedő, hegyes fekete lemezek borítják. Az elejébe öt réses vasrács van illesztve, és élénk narancssárga tűz látszik át rajtuk.",
+			"A rács alatt az elülső falban egy nehéz aranyszínű boltív keretez egy rövid kőlépcsősort, amely egy második izzó rácshoz vezet fel.",
+			"A tornyon magas, vékony izzó narancssárga sávok futnak le. A kéménye mélypiros, felfelé keskenyedik, és széles aranyszínű peremben ér véget.",
+			"Egy kövér fekete cső jön ki a toronyból, végigfut a kerek tető tetején, és a túlsó végén lehajlik.",
+			"Egy vas üllő áll a földön a torony mellett.",
+			"Halványkék, kísérteties fény úszik a kovácsműhely körül. Csíkokban emelkedik a tető mögött és az üllő mellett, és kék ködként lóg a boltívben."
+		]
+	},
+	"Termite Burrow": {
+		"text": [
+			"Egy magas, meredek barna földkúp, tele kerek lyukakkal.",
+			"Az oldalai tetőtől talpig mélyen barázdáltak.",
+			"A teteje kis, szaggatott csúcsok csoportjában végződik, lejjebb pedig keskenyebb csúcsok állnak az oldalaihoz különböző magasságokban.",
+			"A lyukak feketék, és körbefutnak, a teteje közelében kicsik, lefelé szélesebbek.",
+			"Az alján kiásott, vöröses barna föld és kövek gyűrűje fekszik, szakadozott szegéllyel. Rovarok nem látszanak."
+		]
+	},
+	"Toxic Slug": {
+		"text": [
+			"Egy kövér, szemölcsös zöld szörny, félig csiga, félig varangy, izzó nyálka kis tavából emelkedik ki, körülötte szürke sziklák gyűrűje áll.",
+			"A szörny bőre vastag, nedves redőkben lóg, az oldalán olívazöld, a torkán és a hasán krémszínű.",
+			"A szája tárva-nyitva, fönt kis szemfogakkal, és az alsó állkapcsa hosszú, sötétkék, kifelé álló tüskékkel teli.",
+			"Két hosszú, sötét tapogató, a végükön kerek gombbal, hullámzik a kidülledő szemei fölött.",
+			"Szakadozott, tüskés, élénkkék uszony fut le a hátán.",
+			"A tó élénk sárgászöld, fénye és gőzei fölfelé úsznak a szörny és a sziklák fölé.",
+			"Az egyik szikla egy magas, hegyes tábla, amely magasan áll a szörny mögött, és leveles zöld növények nőnek a gyűrű külső oldala mentén."
+		]
+	},
+	"Traders Cemetery": {
+		"text": [
+			"Hat sír áll szorosan egymás mellett, két sorban hármasával, mohás, törött burkolat foltjain.",
+			"Mindegyiket egy hosszú fehér kőlap borítja, amely csíkokra repedt át, az egyik végén fejfával.",
+			"A fejfák közül öt alacsony és felül lekerekített, kékeszöld kőből van, elöl sötét, üres, besüllyesztett mezővel. Ezek egyike megdőlt.",
+			"A hatodik, a hátsó sor közepén, sokkal magasabb. Keskeny ajtónyílás alakú, kis hegyes tetővel, és két zöld tégely áll mellette.",
+			"Egy csokor kék virág fekszik az egyik kőlapon, és egy kerek fa pajzs fém peremmel dől egy másiknak.",
+			"A harmadik sírnál egy kard áll a földbe szúrva egy hatalmas, sárgás koponya mellett."
+		]
+	},
+	"War Beast Cage": {
+		"text": [
+			"Egy nagy vasketrec, amelynek az egyik oldala fel van tépve, körülötte két test és csonthalmok fekszenek.",
+			"A ketrec kissé hosszabb, mint széles doboz, elég nagy egy medvének, vastag kékesszürke gerendákból épült, minden sarkán tompa tüskével. A hosszú gerendák elgörbültek.",
+			"Az egyik teljes hosszú oldala nyitva van, és a kapu laposan fekszik a földön előtte, hegyes végű rudakból álló nehéz rács.",
+			"A testek a kapu két oldalán fekszenek, arccal lefelé, karjuk kinyújtva.",
+			"Az egyik csuklyás sárga kabátot és csizmát visel, és egy fejsze fekszik az egyik keze közelében.",
+			"A másik egy gyík sötét ruhában, vállán bozontos, rozsdaszínű bundával, fején széles, kerek szalmakalappal és hosszú, kötözött farokkal.",
+			"A gyík feje közelében, a nagy, halvány csontok között, egy koponya, egy kerek fa pajzs és egy függőlegesen a földbe szúrt kard van."
+		]
+	},
+	"White Stag": {
+		"text": [
+			"Egy fehér szarvas izzó zöld agancsokkal nyugodtan áll felemelt fejjel.",
+			"Az agancsok messze kifelé ívelnek oldalt, aztán karcsú, egyenes csúcsokra válnak szét. A fej közelében halványzöldek, a hegyük felé élénkzöldek.",
+			"Zöld fény felhője veszi körül őket, a közepén aranyszínű négyágú csillag fénylik.",
+			"A szarvas arca hosszú, keskeny és ezüstös, a szeme élénkzöld, pupilla nélkül.",
+			"A nyakán és a mellkasán a szőr vastag és göndör, kékesszürke árnyékokkal.",
+			"A teste erős és tiszta fehér, kis csomó farokkal, és a lábai a térdtől lefelé szürkére váltanak.",
+			"Borostyánszínű fény izzik a földön a szarvas alatt, és apró aranyszínű szikrák szállnak fel a levegőben. Ívelt sárga fénycsík kering körülötte."
+		]
+	},
+	"Wildfire": {
+		"text": [
+			"Egy hatalmas szörnykoponya lebeg a levegőben egy nagy tűz közepén, alsó állkapcsa külön lóg alatta.",
+			"A csont kék és ibolya, ráncos és lyukacsos, izzó narancssárga szélekkel.",
+			"A koponya teteje hosszú, sima kupola, amely hátrafelé ível, és hátul kiszélesedik.",
+			"Az arc alsó részén két kis, ferde, izzó narancssárga szem van, szorosan egymás mellett, haragos összehúzott szemmel.",
+			"Mindkét oldalukon nehéz pofacsont ível hátra, kampós végig.",
+			"Az alsó állkapocs egyáltalán nincs a többihez csatlakoztatva. V alakú, elöl két magas szemfoggal és mögöttük néhány rövidebb foggal.",
+			"A csont minden üregén tűz tör át, és magasan emelkedik a koponya mögött. A közepén élénksárga, aztán narancssárga, a szélén szakadozott piros, és megvilágítja a földet alatta."
+		]
+	}
+}

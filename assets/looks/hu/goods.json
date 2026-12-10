@@ -1,0 +1,446 @@
+{
+	"Blight Fuel": {
+		"text": [
+			"Tűzsugár lövell ki egy acélfúvóka végéből.",
+			"A lángok ott, ahol kezdődnek, majdnem fehérek, aztán szélesen szétterülnek sárgában, narancssárgában és pirosban, és élénkkék sávok, vékony arany szegéllyel, futnak körbe a fúvóka körül."
+		]
+	},
+	"Hearth Parts": {
+		"text": [
+			"Egy kerek üvegpalack, parafadugóval lezárva és aranyhuzallal átkötve, tele kavargó narancssárga tűzzel.",
+			"A lángok között bent egyetlen nagy, halvány szem van élénkpiros szivárványhártyával."
+		]
+	},
+	"[Crafting] Coal": {
+		"text": [
+			"Egy fekete darabokból álló kis piramis, belülről ég.",
+			"Sárga fény süt át a köztük lévő réseken, és vörösesnarancs ragyogás veszi körül az egész halmot."
+		]
+	},
+	"[Crafting] Dye": {
+		"text": [
+			"Három meredek halom színes por, krémszínű papír vagy szövet ráncos lapjain.",
+			"Az elöl lévő halom szénfekete, mögötte egy élénkkék és egy mélypiros van."
+		]
+	},
+	"[Crafting] Flour": {
+		"text": [
+			"Egy teli zsák aranybarna szövetből, a tetején feltűrve, hogy puha, fehér por halma látszik.",
+			"Az elején sötétbarna kör van rányomva, benne ívelt, leveles szárakkal."
+		]
+	},
+	"[Crafting] Oil": {
+		"text": [
+			"Egy üvegpalack parafadugóval, ferdén megdöntve, majdnem tele tiszta, aranyszínű folyadékkal.",
+			"Széles krémszínű címkéjét vékony piros vonal szegi, és recés, kunkorodó piros jelkép van rányomtatva."
+		]
+	},
+	"[Crafting] Salt": {
+		"text": [
+			"Két durva darab kék kő, egy kicsi támaszkodik egy sokkal nagyobbnak.",
+			"Világoskékek, ahol a fény éri, és mélykékek az árnyékos oldalukon."
+		]
+	},
+	"[Crafting] Sea Marrow": {
+		"text": [
+			"Egy erős állkapcsú vadállat koponyája sárgás csontból, szája tágra nyitva.",
+			"A szemöldök sima és boltozatos egy kis, ferde szemüreg fölött, és horgas szemfogak vannak mindkét állkapocs elején."
+		]
+	},
+	"[Food Processed] Biscuits": {
+		"text": [
+			"Három vastag, kerek péksütemény, a tetején narancsarany színűre sütve.",
+			"Halvány oldalukon sok vékony, pelyhes réteg látszik, és az egyik péksütemény a másik kettőnek dől."
+		]
+	},
+	"[Food Processed] Jerky": {
+		"text": [
+			"Két hosszú, lapos szelet szárított hús, kissé felkunkorodva.",
+			"Téglavörösek, és sötét redők futnak rajtuk ferdén keresztül."
+		]
+	},
+	"[Food Processed] Paste": {
+		"text": [
+			"Egy egyszerű szürkésbarna tál, vastag, fényes, barnás narancssárga pasztával, puha csúcsban felhalmozva.",
+			"Olaj van a pereme körül, és egy csokor élénkzöld, hegyes levél van betűzve az egyik oldalán."
+		]
+	},
+	"[Food Processed] Pickled Goods": {
+		"text": [
+			"Egy kövér befőttesüveg tele hosszú, ívelt, narancsvörös szálakkal, amelyek az oldalán átlátszanak.",
+			"Élénkkék szövet takarja a fedelét fodros szegéllyel, és barna zsineggel van lekötve."
+		]
+	},
+	"[Food Processed] Pie": {
+		"text": [
+			"Egy vastag szelet aranyszínű pite, kihúzva a többitől, hogy a belseje látsszon.",
+			"A töltelék sötét vörösesbarna és fényes, a tészta tetején bevágások vannak, és apróra vágott zöld fűszernövénnyel van meghintve."
+		]
+	},
+	"[Food Processed] Porridge": {
+		"text": [
+			"Egy mélyzöld tál krémes zabkása, három feltéttel egymás mellett: élénkrózsaszín gyümölcsszeletek, szétszórt barna magok és egy kis halom narancssárga szál.",
+			"Egy kanál kékesszürke nyele áll ki belőle."
+		]
+	},
+	"[Food Processed] Skewers": {
+		"text": [
+			"Két hegyes fapálca tele grillezett narancssárga ételdarabokkal.",
+			"Sötét grillnyomok keresztezik a darabokat, és köztük néhány kerek gombakalap van, mindegyik tetejébe halvány csillag van vágva."
+		]
+	},
+	"[Food Raw] Berries": {
+		"text": [
+			"Egy dundi, fényes piros bogyó, majdnem szív alakú, két zöld levél alatt lóg.",
+			"Élénkzöld szárát tövisek borítják, és széles ívben görbül, és egy második bogyó egy része látszik fölötte."
+		]
+	},
+	"[Food Raw] Eggs": {
+		"text": [
+			"Két nagy tojás egymás mellett.",
+			"A közelebbi függőlegesen áll, krémszínű barna pettyekkel és tömör barna aljjal, a mögötte lévőt többnyire barna foltok borítják."
+		]
+	},
+	"[Food Raw] Fish": {
+		"text": [
+			"Egy nagy, élénkkék hal feje oldalról nézve.",
+			"Kerek, sötét szeme van borostyánszínű szegéllyel, és vastag türkiz ajka, amely a sarkánál lefelé hajlik, és egymást átfedő pikkelyek kezdődnek a szemöldök mögött."
+		]
+	},
+	"[Food Raw] Grain": {
+		"text": [
+			"Egy kötegnyi érett, aranyszínű kalász, a szárainál szorosan összekötve, fejjel lefelé lóg.",
+			"A dús szemek szorosan sorakoznak minden kalász mentén, és száraz, kunkorodó levelek állnak ki a csomó körül."
+		]
+	},
+	"[Food Raw] Herbs": {
+		"text": [
+			"Háromfajta friss zöld gyógynövény, csokorba kötve.",
+			"Az egyik oldalon hosszú, puha, halvány szélű levelek vannak, a másikon fényes, kerek levelek csoportja, és fölöttük rövid, vékony tűkkel ívelő ágacska."
+		]
+	},
+	"[Food Raw] Insects": {
+		"text": [
+			"Egy kövér, fényes lárva, majdnem gyűrűvé összegörbülve.",
+			"A teste borostyán és narancssárga szelvényekből áll, és vékony farokban végződik, kis, halvány feje pedig egy pár tompa fogóban végződik."
+		]
+	},
+	"[Food Raw] Meat": {
+		"text": [
+			"Egy vastag szelet nyers hús, élénkpiros és fehér erekkel átszőve.",
+			"Az egyik oldala sima, befelé hajló ívben van vágva, és krémszínű zsír sávja fut az alsó széle mentén, sötét, lilás bőr fölött."
+		]
+	},
+	"[Food Raw] Mushrooms": {
+		"text": [
+			"Négy különböző méretű gomba, szorosan egymás mellett nő, sima narancssárga kalappal.",
+			"Az alsó oldalukat finom lemezek borítják, amelyek vastag, krémszínű tönkökbe futnak le, mindegyik körül szakadozott bőrgyűrűkkel."
+		]
+	},
+	"[Food Raw] Roots": {
+		"text": [
+			"Egy vastag, narancsbarna gyökér, horog alakúra görbülve.",
+			"Felül tompa, és vékony, kunkorodó csúcsban keskenyedik, az oldalán finom, sötét ráncok spirált alkotnak."
+		]
+	},
+	"[Food Raw] Vegetables": {
+		"text": [
+			"Egy vastag zöld zöldség, kerek, bütykös fejjel, alakjában a karfiolhoz hasonló.",
+			"A feje élénk lime-zöld, és nagy, sötét, fodros szélű levelek között ül, halványzöld száron."
+		]
+	},
+	"[Mat Processed] Bricks": {
+		"text": [
+			"Egy vastag, barnássárga tégla egyik sarka közelről nézve.",
+			"Kerek lyukak futnak le a lapos tetején, az élei kissé kopottak, és a felülete sötétebb barnával foltos."
+		]
+	},
+	"[Mat Processed] Fabric": {
+		"text": [
+			"Egy élénkkék szövet, széles, sima redőkben fekszik.",
+			"Minden redő teteje világoskék a fényben, és a köztük lévő mélyedések sötétkékek."
+		]
+	},
+	"[Mat Processed] Parts": {
+		"text": [
+			"Egy nehéz acél fogaskerék, megdöntve, hogy az arca látsszon.",
+			"Vastag, szélesen elosztott fogak állnak ki a pereme körül, és kiemelkedő gyűrűk veszik körül a közepén lévő lyukat, mind sima, szürke fémből."
+		]
+	},
+	"[Mat Processed] Pipe": {
+		"text": [
+			"Egy fényezett, narancsbarna rézcső éles hajlattal.",
+			"A nyitott vége oldalra mutat, benne kék fény van, és világító kék vízcseppek hullanak a pereméről."
+		]
+	},
+	"[Mat Processed] Planks": {
+		"text": [
+			"Két vastag deszka halványsárga fából, az egyik a másikon fekszik.",
+			"A végeiken egyenesen vannak levágva, de hosszú éleiket durva, sötét kéreg borítja."
+		]
+	},
+	"[Mat Raw] Algae": {
+		"text": [
+			"Egy nyálkás, élénkzöld szálak, spirálba kavarodva.",
+			"A közepe a legélénkebb rész, és sötétebb, szakadozott szálak húzódnak ki a szélein."
+		]
+	},
+	"[Mat Raw] Clay": {
+		"text": [
+			"Egy durván vágott, aranynarancs tömb puha élekkel.",
+			"A felülete egyenetlen és kissé kivájt, és a legközelebbi sarka sima, halvány és fényes."
+		]
+	},
+	"[Mat Raw] Leather": {
+		"text": [
+			"Egy darab puha, gesztenyebarna irha, az egyik része a többi fölé hajtva.",
+			"A felületén halvány ráncok és kopásnyomok vannak, és a szélei vastagok és durván, szaggatottan vágottak."
+		]
+	},
+	"[Mat Raw] Plant Fibre": {
+		"text": [
+			"Egy vastag köteg hosszú, szalmaszínű rost.",
+			"Halvány szürkészöld sáv köti át szorosan a teteje közelében, alatta pedig kiszélesedik, kiálló laza szálakkal."
+		]
+	},
+	"[Mat Raw] Reeds": {
+		"text": [
+			"Egy szoros köteg élénkzöld, ízes szár, ferdén fekszik.",
+			"Fehér szövetcsík van köréjük csomózva a vágott végeik közelében, és néhány keskeny levél áll ki az oldalukon."
+		]
+	},
+	"[Mat Raw] Resin": {
+		"text": [
+			"Egy sekély, kerek, krémszínű fazék, tele sötét, vörösesbarna sűrű folyadékkal.",
+			"Boltozatos fedele az egyik oldalra van emelve, és halvány, ragacsos szálak feszülnek a fedél és a perem között."
+		]
+	},
+	"[Mat Raw] Scales": {
+		"text": [
+			"Egy nagy, kékeszöld pikkelyek, az egyik végükön lekerekítve, a másikon hegyesen, egymáson fekszenek.",
+			"Finom, ívelt gerincek keresztezik őket, és a türkizről az élénkkékre csillognak, a szélük közelében rózsaszín és arany foltokkal."
+		]
+	},
+	"[Mat Raw] Sparkdew": {
+		"text": [
+			"Egy cseppformájú üvegpalack, világító kék folyadékkal, nyakán piros zsinórral körbetekerve és megcsomózva.",
+			"Apró, fényes pöttyök úsznak benne, és a sötétebb folyadékban a teteje közelében halvány, világosabb kék kunkor látszik."
+		]
+	},
+	"[Mat Raw] Stone": {
+		"text": [
+			"Egy nagy, tömbszerű szürke szikla lapos tetővel és halvány ibolyás árnyalattal.",
+			"Repedések és párkányok futnak le az oldalán, és kisebb kőtömbök fekszenek az alja körül."
+		]
+	},
+	"[Mat Raw] Wood": {
+		"text": [
+			"Frissen vágott rönkök, az oldalukra halmozva, a végük kifelé néz.",
+			"A fűrészelt végek halványsárgák, tiszta évgyűrűkkel, és a barna kéreg helyenként leesett, hogy alatta világos fa látszik."
+		]
+	},
+	"[Metal] Copper Bar": {
+		"text": [
+			"Egy vastag, élénk narancssárga fémrúd, lekerekített sarkú tégla alakú.",
+			"Mély, téglalap alakú mélyedés van a tetején, és a szélei csillognak, ahol a fény éri."
+		]
+	},
+	"[Metal] Copper Ore": {
+		"text": [
+			"Egy recés darab élénk narancssárga érc, az egyik oldalán tompa csúcsban emelkedik.",
+			"Durva, szilánkos lapjai halvány barackszínűek a fényben, és sötét rozsdaszínűek az árnyékban."
+		]
+	},
+	"[Metal] Crystalized Dew": {
+		"text": [
+			"Egy sima, élénkkék fémrúd lapos tetővel és lejtős oldalakkal.",
+			"Hullámos vonalak kavarognak benne, a szélei jégfehéren csillognak, és apró kék szikrák vannak szétszórva rajta."
+		]
+	},
+	"[Needs] Ale": {
+		"text": [
+			"Egy zömök fa kanta függőleges deszkákból, két sötét fémabroncssal és vastag fémfüllel.",
+			"Krémes hab fut át a peremén és le az egyik oldalán, és egy kis vöröses ital látszik a közepén."
+		]
+	},
+	"[Needs] Boots": {
+		"text": [
+			"Egy pár erős barna bőr bokacsizma, az egyik a fényben, a másik árnyékban mögötte.",
+			"A közelebbi csizmának sima barnássárga orra van, keresztezett fűzés fut fel az oldalán, és széles, halvány mandzsetta van lehajtva csúcsban végződve."
+		]
+	},
+	"[Needs] Coats": {
+		"text": [
+			"Egy élénkzöld csuklyás kabát felső része, függőlegesen áll, senki nincs benne.",
+			"A nyitott csuklya belül sötét, sárga szegély fut körülötte és le az elején, és széles sárga csík keresztezi a mellkasát."
+		]
+	},
+	"[Needs] Incense": {
+		"text": [
+			"Egy kerek aranybarna doboz tele élénkkék kristályokkal.",
+			"A fedele félig nyitva van támasztva fölöttük, és mind a doboz, mind a fedél körben spirálokkal és kunkorokkal van faragva."
+		]
+	},
+	"[Needs] Scrolls": {
+		"text": [
+			"Egy hosszú szelet megsárgult pergamen, az alján feltekerve, laza redőkben fekszik.",
+			"Nagy, kunkorodó kékesfekete kézírás borítja olvashatatlan írással, és a szélei szakadtak és rojtosak."
+		]
+	},
+	"[Needs] Scrolls - tutorial": {
+		"text": [
+			"Egy hosszú szelet megsárgult pergamen, az alján feltekerve, laza redőkben fekszik.",
+			"Nagy, kunkorodó kékesfekete kézírás borítja olvashatatlan írással, és a szélei szakadtak és rojtosak."
+		]
+	},
+	"[Needs] Tea": {
+		"text": [
+			"Egy kékesszürke csésze hozzáillő csészealjon, tele világító zöld teával.",
+			"Fényszálak hálót alkotnak a felszínén, zöld szikrák szállnak fel belőle, és friss, recés szélű levelek állnak a peremén."
+		]
+	},
+	"[Needs] Training Gear": {
+		"text": [
+			"Egy gyakorlókard bambuszcsíkokból.",
+			"Fehér szövet tekeredik a hosszú markolatra, és a penge egy részét is átköti, és piros zsinór van megkötve a kerek fa kard védője alatt, rojtos vége lazán lóg."
+		]
+	},
+	"[Needs] Wine": {
+		"text": [
+			"Egy széles, kerek üvegkancsó élénklila borral, az alsó fele fonott vesszőkosárban van.",
+			"A bor a parafadugós nyak felé kavarog, és egy vesszőfül köti össze a nyakat a kosárral."
+		]
+	},
+	"[Other] Fertilizer": {
+		"text": [
+			"Egy teli, négyzet alakú, barnássárga szövetzsák, mind a négy sarkán kis csúcsban kihúzva.",
+			"Fehér gyűrű, benne leveles ágacskával, van az elejére nyomva, és az egyik oldalát durva keresztöltések zárják."
+		]
+	},
+	"[Other] Fishing Bait": {
+		"text": [
+			"Egy négyzet alakú, kékesszürke dézsa magasra halmozva puha, morzsalékos, narancsbarna dara csomóival.",
+			"Fakanál van a halom egyik oldalába szúrva, a nyele kiáll."
+		]
+	},
+	"[Other] Fuel Rod": {
+		"text": [
+			"Egy vékony fémrúd, hegyén éles, halványkék tüskével.",
+			"Sötét, kunkorodó vonalak díszítik az ezüstös szárat, a tüske alatti gallér fényes kék, és kék fény ragyog körülötte."
+		]
+	},
+	"[Packs] Pack of Building Materials": {
+		"text": [
+			"Egy erős, zárt fa láda lapos tetővel.",
+			"Kopott szürke fémcsíkok borítják minden élét, és még több fut ferdén keresztül az elülső oldal és a teteje deszkáin."
+		]
+	},
+	"[Packs] Pack of Crops": {
+		"text": [
+			"Egy teli, krémszínű zsák, egy kerek fakosárba csomagolva.",
+			"A zsák nyaka barna zsineggel van lekötve, fodros teteje nyitva a csomó fölött, és a halvány szövet átlátszik a kosár lécei közötti réseken."
+		]
+	},
+	"[Packs] Pack of Luxury Goods": {
+		"text": [
+			"Egy láda sarka fényezett, vörösesbarna fából, ezüstös fémmel keretezve.",
+			"Négyzet alakú zárlemez, T alakú kulcslyukkal, van az elejébe illesztve, egy rombusz alakú ezüst szeg mellett, és fehér szikra villan a felső sarkán."
+		]
+	},
+	"[Packs] Pack of Provisions": {
+		"text": [
+			"Egy teli hátizsák élénkpiros szövetből, a tetején hordfüllel.",
+			"Bozontos, krémszínű gyapjú szegi a nagy fedőlapot, és barna bőrszíj csatolja le elöl."
+		]
+	},
+	"[Packs] Pack of Trade Goods": {
+		"text": [
+			"Egy zárt lila láda kerek fedéllel.",
+			"Vastag ezüstszürke fém keretezi az élét, sötét szegek pettyezik a lila paneleket, és pajzs alakú zár van elöl."
+		]
+	},
+	"[Tools] Simple Tools": {
+		"text": [
+			"Egy acél feszítővas kampós vége, U betű alakúra hajlítva, lapos, bevágott heggyel.",
+			"A fémnek kék csillogása van, és halvány szövet van a szárára tekerve."
+		]
+	},
+	"[Valuable] Amber": {
+		"text": [
+			"Egy vastag, kerek borostyándarab, a széle körül lapos lapokkal vágva.",
+			"Az oldala sötét narancssárga, lapos eleje aranyszínű, mélyén sötétebb kunkorral, és fehér szikra villan a peremén."
+		]
+	},
+	"[Valuable] Ancient Tablet": {
+		"text": [
+			"Egy halványzöld kőlap, a szélein kicsorbulva és letörve.",
+			"A felületét faragott körök borítják, nagyok és kicsik, bennük apró jelek sorai, és mély, egyenes barázdák futnak át a kövön közöttük."
+		]
+	},
+	"[Valuable] Thunderblight Shard": {
+		"text": [
+			"Egy nagy, éles kristálypengék, belül élénkkékek és ibolyaszínűek, egymás mellett felfelé ferdén állnak.",
+			"Minden élük halványkéken világít, és recés villám fut át a körülöttük lévő sötétkék levegőben."
+		]
+	},
+	"[Vessel] Barrels": {
+		"text": [
+			"Egy kövér fahordó, megdöntve, hogy a lapos vége látsszon.",
+			"Aranybarna deszkákból készült, amelyek a közepén kidudorodnak, két fekete fémabroncs tartja szorosan."
+		]
+	},
+	"[Vessel] Pottery": {
+		"text": [
+			"Egy kerek agyagtégely egyszerű, halvány bézs színben, festetlen és sima.",
+			"Rövid nyaka, vastag pereme és a nyak mindkét oldalán hurkos füle van."
+		]
+	},
+	"[Vessel] Waterskin": {
+		"text": [
+			"Egy barna bőr flaska, a végén felfelé görbülve, a keskeny nyakában parafadugóval.",
+			"Vastag, halvány zsinór fűzi a belső ív mentén a varratot, és hosszú bőrszíj lóg a nyakáról."
+		]
+	},
+	"[WE] Fuel Core": {
+		"text": [
+			"Egy cseppformájú üvegpalack, világító kék folyadékkal, nyakán piros zsinórral körbetekerve és megcsomózva.",
+			"Apró, fényes pöttyök úsznak benne, és a sötétebb folyadékban a teteje közelében halvány, világosabb kék kunkor látszik."
+		]
+	},
+	"[Water] Clearance Water": {
+		"text": [
+			"Egy aranyszínű folyadék nagy hulláma, egy mély, sötét üreg körül kunkorodik.",
+			"Vastag sárga és narancssárga csíkokban folyik, és az alján élénk hullámokra és fröccsenésekre törik."
+		]
+	},
+	"[Water] Drizzle Water": {
+		"text": [
+			"Egy széles zöld levél, esőtől nedves, mögötte egy második árnyékban.",
+			"Kerek cseppek ülnek a fényes felszínén, és víz fut az alsó éle mentén, és élénk, zöldes árnyalatú cseppekben hull."
+		]
+	},
+	"[Water] Storm Water": {
+		"text": [
+			"Egy csillogó kék víz gömb, egy sötét szélörvény közepén lebeg.",
+			"Sötét ibolyaszínű csíkok spiráloznak körülötte, apró, fényes cseppeket hordozva, és fehér fény ragyog a hullámzó felszínén."
+		]
+	},
+	"_Meta Artifacts": {
+		"text": [
+			"Egy sima kék drágakő, fent és lent hegyes, mélyen egy nehéz, rombusz alakú keretbe foglalva.",
+			"A keretnek arany és ezüst rétegei vannak, mindkét oldalán rövid heggyel, és a drágakő halványkéktől feketéig megy."
+		]
+	},
+	"_Meta Food Stockpiles": {
+		"text": [
+			"Egy tál kerek, aranybarna zsemle, piros-fehér kockás szövettel bélelve.",
+			"Minden zsemlébe mély kereszt van vágva a héján, amely a sütésben felrepedt, hogy a halványsárga belseje látsszon."
+		]
+	},
+	"_Meta Machinery": {
+		"text": [
+			"Három nehéz acél fogaskerék különböző méretben, szorosan egymás mellett.",
+			"Tömörek és kékesszürkék, vastag, szögletes fogakkal és kiemelkedő gombbal mindegyik közepén, és sötét fémváz van az árnyékban mögöttük."
+		]
+	}
+}

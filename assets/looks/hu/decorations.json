@@ -1,0 +1,707 @@
+{
+	"Aestherics 2x2 - Garden": {
+		"text": [
+			"Egy nagy kék fém teáskanna csuklós fémlábakon, egy négyzet alakú, kerítéssel körbevett virágágyás közepén áll.",
+			"A kerítés barna fa lécekből áll, vastag oszlopokkal, amelyek kék kőtömbökbe vannak állítva.",
+			"Benne széles zöld levelek és kerek fehér virágok szárai nőnek.",
+			"A kanna lábai sötétkékek, és szélesen szétterülnek a növények között, rájuk kis barna lapátkerekek vannak erősítve.",
+			"A kanna alatt egyetlen vastag szárban találkoznak.",
+			"A kanna kerek, széles és horpadt, és a görbe kiöntője felé billen.",
+			"Halványkék gőz száll a kiöntő körül.",
+			"A kannának nincs fedele, tele van élénkzöld folyadékkal, a nyílása körül sárgaréz peremmel.",
+			"A nyíláson át egy rúd fekszik, amely egy kis sárgaréz virágtartót tart tüskés zöld levelekkel.",
+			"Vastag, élénksárga füst száll fel a virágtartóból, magasan a levegőbe."
+		]
+	},
+	"Aestherics 2x2 - Groundwater Extractor": {
+		"text": [
+			"Egy kerek kék víztartály, mindkét oldalán egy vastag csővel, előtte egy nagy kerék felső fele áll.",
+			"A tartályt három sárgaréz abroncs fogja körül, a teteje kupola alakú, kékeszöld.",
+			"A csövek az oldalából indulnak, és lefelé hajlanak a földön lévő sárgaréz gyűrűkbe.",
+			"Mindegyik csövön a hajlatnál egy piros szelepkerék van, és egy harmadik piros kerék van a tartály hátulján.",
+			"A félkerék egy sötét fémlapon áll, és zöld fém lapátjai vannak két vésett sárgaréz perem között."
+		]
+	},
+	"Ancient Gravestone": {
+		"text": [
+			"Egy vastag, függőleges aranyszínű homokkő lap, lekerekített tetővel, egy halom szaggatott kék szikla között áll.",
+			"Faragott kampók és spirálok szegélye követi a teteje ívét.",
+			"A lap közepén egy hullámos sugarú fekete nap van mélyen a kőbe vágva, a közepén kis narancssárgás sárga fény izzik.",
+			"Egy egyenes fekete barázda fut a naptól le a sziklákig, és a barázda két oldalán a kő rozsdás narancssárgára van foltosodva.",
+			"A lap mindkét oldala ugyanúgy van faragva."
+		]
+	},
+	"Anvil": {
+		"text": [
+			"Egy nehéz kovácsüllő kékesfekete vasból.",
+			"Hosszú, lapos teteje van, az egyik végén egy rövid szarv, amely tompa csúcsban keskenyedik.",
+			"A teteje alatt az üllő keskeny, és széles talpba szélesedik egyenetlen szélekkel.",
+			"A szélek halványkék fényesre kopottak, és a tetején és az oldalain piros rozsdafoltok vannak."
+		]
+	},
+	"Arch": {
+		"text": [
+			"Egy magas kőív, egyedül áll két vastag, négyzet alakú pilléren.",
+			"A teteje kékeszöld, repedezett kövekből álló félkör, a pillérek közelében barnára váltva, és egy kiemelkedő aranyszínű kősáv fut át rajta az egyik oldalról a másikra.",
+			"A pillérek ugyanezekből a kékeszöld kövekből épültek, az oldalukon aranyszínű kősávokkal és egy kevés sárgászöld mohával.",
+			"Keskeny arany és rozsdapiros kő párkányok futnak körbe minden pilléren fent és lent."
+		]
+	},
+	"Archaeology Scorpion Positive": {
+		"text": [
+			"Egy hatalmas skorpió csontváza, támadásra készen, egy kiemelt, kerek emelvény tetején.",
+			"A csontok halvány elefántcsontszínűek.",
+			"Elöl egy kicsi, keskeny fej van, tetején tüskékkel, a szeme helyén fekete és arany rések vannak.",
+			"A fej két oldalán egy-egy kar nyúlik ki, amely ott, ahol ollónak kellene lennie, egy hosszú, szemfogakkal teli koponyában végződik.",
+			"Ezek közül az egyik koponya fel van emelve, a másik alacsonyan áll.",
+			"Hátul a farok tüskés csontok lánca, amely magasan a test fölé ível, és egy nehéz, horgas fullánkban végződik.",
+			"Arany fény süt fel az emelvény közepéről, a csontok között.",
+			"Az emelvény egy nagy, sötétkék fém fogaskerék, amely laposan fekszik egy vastag, kerek pilléren, és a fogairól narancssárga lámpások lógnak.",
+			"A pillér mellett a földön gőz száll fel egy kisebb fogaskerékből, amely függőlegesen áll egy vályúban."
+		]
+	},
+	"Archaeology Snake Positive": {
+		"text": [
+			"Egy óriáskígyó csontváza, amely feltekeredett farkából emelkedik fel egy kiemelt, kerek emelvény tetején.",
+			"A farok halvány elefántcsontszínű csontokból álló lapos spirálban fekszik, mentén egy sor vékony, függőleges tüskével, és a spirál közepén élénk arany fény izzik.",
+			"Onnan a test S alakban emelkedik, eleinte vékony, szorosan álló bordákkal, feljebb szélesebb, nyitottabb bordákkal.",
+			"A nyak a tetején átível, a hátulján horgas tüskékkel, és a hosszú, szemfogas koponya lefelé néz.",
+			"Az emelvény egy nagy, sötétkék fém fogaskerék, laposan fekszik egy vastag, kerek pilléren, a fogairól narancssárga lámpások lógnak.",
+			"A pillér mellett a földön gőz száll fel egy kisebb fogaskerékből, amely függőlegesen áll egy vályúban."
+		]
+	},
+	"Archaeology Spider Positive": {
+		"text": [
+			"Egy hatalmas pók csontváza, guggolva egy kiemelt, kerek emelvény tetején.",
+			"A csontok halvány elefántcsontszínűek.",
+			"A teste bordákból álló széles, lekerekített ketrec, a hátán egy sor magas, ívelt tüskével.",
+			"Elöl egy keskeny, hegyes koponya lóg, több kerek szemüreggel.",
+			"A hosszú lábak magasan felívelnek mindkét oldalon, az ízületeknél tövisekkel, és hosszú, ívelt karmokban végződnek.",
+			"Élénk arany fény süt fel az emelvényről a csontok mögött.",
+			"Az emelvény egy nagy, sötétkék fém fogaskerék, laposan fekszik egy vastag, kerek pilléren, a fogairól narancssárga lámpások lógnak.",
+			"A pillér mellett a földön gőz száll fel egy kisebb fogaskerékből, amely függőlegesen áll egy vályúban."
+		]
+	},
+	"Archeology office": {
+		"text": [
+			"Egy kicsi, négyzet alakú ház halvány kőből és barna faanyagból, a bejárati ajtó fölött egy nagy állatkoponyával, a jobb oldalán pedig fedett teraszszal.",
+			"A ház hátsó felének lapos deszkatetője van, jobbra egy kerek kék kéménnyel, balra egy nagy, sötét ládával, amelynek ívelt fedele van.",
+			"Az első fele alacsonyabb, és mohos kék pala teteje mély ívben lejt előre, vastag fa gerendák között.",
+			"A koponya egy fémgyűrűben van rögzítve a palatető elülső szélén, csőre van, amely nyitva lóg.",
+			"Alatta széles deszkalépcső vezet fel egy piros ajtóhoz.",
+			"A lépcsőtől balra egy lámpás világít narancssárgán a ház sarkán, jobbra pedig halvány kék sziklák halma fekszik.",
+			"A teraszon mintás szövet napellenző van barna, zöld és sárga színben.",
+			"A napellenző alatt zsákok, zöld edények, további koponyák és egy kerek pajzs van, rajta vigyorgó arc lila szemekkel.",
+			"Az ablakok a bal és a hátsó falban kicsik, felül hegyesek, borostyánszínű üveggel."
+		]
+	},
+	"Bamboo Plant": {
+		"text": [
+			"Egy magas bambuszcsomó egy kis, négyzet alakú ágyásban, alul csupasz szárakkal, felül vastag kúp alakú levélzettel.",
+			"A levelek sűrű, egymást átfedő rétegekben lógnak le.",
+			"A csúcsukon élénkzöldek, lefelé haladva sötétednek, a szakadozott alsó szélükön mélykékek.",
+			"A szárak vastagok és kékeszöldek, sötét gyűrűkkel körülöttük, és néhány vékonyabb szár kifelé hajlik az oldalakon.",
+			"Az ágyás csupasz barna föld egy kékesszürke fém keretben, minden sarkán egy négyzet alakú tömbbel."
+		]
+	},
+	"Bank": {
+		"text": [
+			"Egy egyszerű, háttámla nélküli pad, egyetlen vastag aranybarna fatömbből, két vastag, sötét támaszon.",
+			"A felső rajzolat két nagy ovális kavargást formál, az ülés mindkét felén egyet.",
+			"A tömb szélei sötétebbek, repedezettek és durvák."
+		]
+	},
+	"Barrels": {
+		"text": [
+			"Három fa hordó áll szorosan egymás mellett, mellettük két zöld agyagedény.",
+			"A hordók sötét vörösesbarnák, mindegyiken két vastag kék abroncs van, a fedelük aranyszínű fa, kissé a perem alá illesztve.",
+			"Az edények körülbelül fele olyan magasak, mint a hordók.",
+			"Üresek és kissé repedezettek, széles peremmel és a közepük körül egy sáv türkiz négyzetekkel."
+		]
+	},
+	"Bat Fence": {
+		"text": [
+			"Egy rövid darab nehéz kőkerítés: két sötét pillér, köztük egy alacsony fal, és a falon egy nagy arany félhold áll.",
+			"A pillérek durva kékesfekete kövekből vannak, mindegyik széles talpon áll, és vastag, négyzet alakú, foltos rézsapka van a tetején.",
+			"A fal ugyanilyen sötét kő, réz párkánnyal.",
+			"A félhold csúcsai felfelé néznek, mindegyik egy-egy pillérnek támaszkodik, és a belső széle kis lépcsőkbe van vágva."
+		]
+	},
+	"Bat Fence Corner": {
+		"text": [
+			"Egy sarok nehéz kőkerítésből: három sötét pillér L alakban, két alacsony fallal összekötve.",
+			"A pillérek durva kékesfekete kövekből vannak, mindegyik széles talpon áll, és vastag, négyzet alakú, foltos rézsapka van a tetején.",
+			"A falak ugyanilyen sötét kőből vannak, réz párkánnyal.",
+			"Mindegyik falon egy nagy arany félhold áll, csúcsai felfelé néznek, és kitölti a teret két pillér között.",
+			"Minden félhold belső széle kis lépcsőkbe van vágva."
+		]
+	},
+	"Bonfire": {
+		"text": [
+			"Egy tábortűz kövek gyűrűjében, fölötte egy nagy vaskondér lóg.",
+			"A kövek durvák és kékesszürkék, és a gyűrűn belül kis sárga lángok égnek elszenesedett rönkökön, izzó narancssárga parázságy fölött.",
+			"A tűz fölött egy vastag, halvány fa rúd van, mindkét végén két keresztbe tett cövek tartja.",
+			"A kondér kerek és kékesfekete, fedele a helyén van, és a rúd közepéről lóg egy nehéz horgon.",
+			"Mindkét oldalán egy kis vödör víz lóg.",
+			"Egy hosszú nyelű serpenyő támaszkodik az egyik cövekhez."
+		]
+	},
+	"Bush": {
+		"text": [
+			"Egy alacsony, leveles bokor egy négyzet alakú kerti ágyásban.",
+			"A levelei szélesek, hegyesek és sötétzöldek világosabb csíkokkal, és körben kifelé terülnek szét.",
+			"Egy csupasz, halvány barna ág áll fel a közepén, és kettéágazik.",
+			"A bokor körül vékony, olajzöld gyomok csomói nőnek vörösesbarna talajban.",
+			"Az ágyásnak durva fa gerendákból álló kerete van, minden sarkán egy kékesszürke fémtömbbel."
+		]
+	},
+	"Cages": {
+		"text": [
+			"Négy üres sötétkék vasketrec áll szorosan egymás mellett a földön.",
+			"Kettő négyzet alakú, egy nagy és egy kicsi, vastag keretekkel és tömör tetővel, amely középen besüpped.",
+			"A másik kettő kerek és keskenyebb, alacsony, hegyes fedéllel.",
+			"Mind a négynek vastag, függőleges, szorosan álló rácsai vannak, és egyiknek sincs ajtaja.",
+			"A fém foltos és homályos, a szélein halvány kékeszöld."
+		]
+	},
+	"Cave Plant": {
+		"text": [
+			"Egy csupasz, feketésbarna fa nő ki egy kék szikla tetejéből, egy kis, négyzet alakú kerti ágyásban.",
+			"A fának egy vastag, görbe törzse van, vékonyabb, lombtalan ágak ívelnek fel körülötte körülbelül a magasságának feléig.",
+			"A szikla göcsörtös, a tetején két tompa sziklacsúccsal, és sárgászöld moha van a repedéseiben.",
+			"Szürke, tövises szárak fekszenek összegubancolódva a szikla alja körül.",
+			"Az ágyás barna föld egy rozsdás kékesszürke fém keretben."
+		]
+	},
+	"Chest": {
+		"text": [
+			"Egy fa kincsesláda magas, ívelt fedéllel, zárva és lezárva.",
+			"Barna deszkákból készült, és vastag türkizkék fémpántok fogják.",
+			"Nagy hatszögletű csavarok állnak ki a pántokból, a láda sarkainál és a fedél mindkét végén.",
+			"Egy nagy zár, nagy, sötét kulcslyukkal, van az eleje közepén, és mindkét végén egy kerek fémgyűrű lóg a hordozáshoz."
+		]
+	},
+	"Chest Syndicate": {
+		"text": [
+			"Egy hatalmas fából és fémből készült kincsesláda, magas, ívelt fedéllel és egy nagy fém arccal elöl.",
+			"Az alja egy alacsony vörösesbarna fa doboz egy nehéz kékesszürke fém keretben, elöl két nagy zárral, hátul még kettővel.",
+			"A fedél ugyanolyan vörösesbarna fa, sötét, szögletes kampókkal kirakva, és két széles fémpánt fut át rajta.",
+			"Vastag fém ív borítja a fedél mindkét végét.",
+			"Az arc egy kerek szürke korongba van illesztve az eleje közepén.",
+			"Egy mogorva öregember, nehéz szemöldökkel, hosszú bajusszal, vastag szakállal és izzó narancssárga szemekkel."
+		]
+	},
+	"Coastal Grove Plant": {
+		"text": [
+			"Egy vastag, váza alakú növény, tetején széles, nyitott szájjal, egy alacsony, négyzet alakú ágyásban nő.",
+			"Egyetlen levél fedi a száj egy részét, egy ívelt szár tartja hátul.",
+			"A levél sárgászöld, szaggatott szélű, a közepén élénk vöröses narancssárga.",
+			"A száj pereme vastag, bordázott és vörösesbarna, a belseje sima és türkiz.",
+			"A száj alatt a növény kidudorodik, az oldalain és hátul zöld, elöl krémfehér és ráncos.",
+			"Hosszú, mélykék levelek gyűrűje terül szét alul, és néhányuk átnyúlik az ágyás kékesszürke fém keretén."
+		]
+	},
+	"Comfort 2x2 - Park": {
+		"text": [
+			"Egy négyzet alakú virágoskert, sűrűn beültetve, körülötte léckerítéssel.",
+			"Élénk ibolyaszínű virágok csoportjai nőnek a közepén, és kerek fehér virágok magas szárai emelkednek közöttük, és kihajolnak az oldalak fölé.",
+			"Széles zöld levelek fedik a talaj szinte egészét.",
+			"A kerítés barna fa, egyenetlen magasságú lécekkel vastag oszlopok között.",
+			"Az oszlopoknak hegyes sapkájuk van, és sötétkék kőtömbökbe vannak állítva."
+		]
+	},
+	"Coral Decor": {
+		"text": [
+			"Egy növény csavarodott kék szárakkal és széles, lapos, lekerekített levelekkel, egy négyzet alakú ágyásban nő.",
+			"A szárak egyetlen vastag kötegben emelkednek ki a talajból, aztán kifelé hajlanak, és a tetejükön élesen meghajlanak.",
+			"Mindegyik egyetlen, fodros szélű levélben végződik, sötét, elágazó erekkel.",
+			"A legnagyobb levelek fent vannak, egyik a másik fölött, némelyik élénkzöld, némelyik türkiz lila foltokkal.",
+			"Néhány kis narancssárga levél nő közvetlenül a föld közelében.",
+			"Az ágyás csupasz barna föld egy rozsdás kékesszürke fém keretben."
+		]
+	},
+	"CornerFence": {
+		"text": [
+			"Egy sarok fa léckerítésből, három vastag oszloppal és két rövid lécsorral, amelyek derékszögben találkoznak.",
+			"Az oszlopok durva barna fából vannak, a közepükön kissé keskenyebbek, hegyes, négyoldalú sapkával és sötétkék kő talppal.",
+			"A lécek hegyesek és egyenetlen magasságúak, és mindkét oldalukon egy fa korlát fut végig.",
+			"Egy alacsony kék fém gerendán állnak, amely rozsdától foltos."
+		]
+	},
+	"Crates": {
+		"text": [
+			"Négy nagy ládából álló halom: három a földön különböző szögekben, egy pedig rajtuk.",
+			"Mind egyformák: narancsbarna deszkákból álló kockák vastag, sötét kékeszöld fém keretekben.",
+			"A deszkákon sötét foltok vannak, a keretek pedig a széleiken kicsorbultak és halványra kopottak."
+		]
+	},
+	"Decay Altar Positive": {
+		"text": [
+			"Egy csuklyás alak magas szobra kékeszöld kőből, egy tűzzel teli tál mögött áll egy kerek, lépcsős talapzaton.",
+			"A mély csuklya belsejében csak feketeség és két vékony rózsaszín szem van.",
+			"A köntös a mellkasnál nyitva van, lila árnyalatú húsredők fölött.",
+			"Vastag csápok nőnek a szobor hátából, és minden irányban kifelé kunkorodnak, a végükön sötét tapadókorongokkal.",
+			"A tálat egy kőszár tartja, amely további csápokra ágazik, és kő szemfogak állnak a pereme körül.",
+			"Belül rózsaszínen és narancssárgán izzik, és sárga lángok emelkednek belőle a szobor mellkasáig.",
+			"Egy vékony piros tűzcsík megy fel a csuklya mellett.",
+			"A talapzat lépcsői apró spirálokkal vannak kifaragva."
+		]
+	},
+	"Fence": {
+		"text": [
+			"Egy rövid darab fa léckerítés két vastag oszlop között.",
+			"Az oszlopok durva barna fából vannak, a közepükön kissé keskenyebbek, hegyes, négyoldalú sapkával és sötétkék kő talppal.",
+			"Köztük négy hegyes léc áll, az egyik magasabb a többinél, és mindkét oldalukon egy fa korlát fut végig.",
+			"A lécek egy alacsony kék fém gerendán állnak, amely rozsdától foltos."
+		]
+	},
+	"Fire Shrine": {
+		"text": [
+			"Egy nagy, nyílt tűz egy alacsony, négyzet alakú kőkerítésben.",
+			"Minden sarkon egy vastag, halvány szürke kőpillér áll, alul szélesebb, lapos teteje szinte fehér.",
+			"A pillérek között durva kőtömbökből álló alacsony falak vannak, mindegyiknek a tetején egy nehéz, sötét, rozsdás vasgerenda fut.",
+			"Két szemközti oldalon egy régi fa szekérkerék lóg a gerenda külső oldalán.",
+			"Élénksárga tűz tölti meg a belső teret, és narancssárga lángok emelkednek magasan a pillérek fölé, szikrákkal és sötét füsttel."
+		]
+	},
+	"Fish": {
+		"text": [
+			"Egy hatalmas narancssárga hal lóg a szájánál fogva egy vastag fa cölöpről.",
+			"A hal majdnem olyan hosszú, mint amilyen magas a cölöp, és fejjel felfelé lóg, hasával a cölöp felé.",
+			"Egy kis fém horog tartja a nyitott, halvány állkapcsánál.",
+			"Cápa alakja van, széles feje, narancssárga és piros pikkelyei és krémfehér hasa.",
+			"Ívelt tüskék állnak ki a hátán, és mindkét oldalán egy nagy uszony áll ki.",
+			"A cölöp szürke fa, a teteje közelében négyzet alakú sötétkék fém gallérral, és egy nehéz kék kő talpon áll."
+		]
+	},
+	"Fishmen Lighthouse Positive": {
+		"text": [
+			"Egy magas, keskeny, kerek torony barna deszkákból és halvány agyarakból, tetején tűz ég egy hegyes tető alatt.",
+			"A tető narancssárga, pikkelyes bőrből van, hosszú agyarak közé kifeszítve, amelyek alul kifelé ívelnek.",
+			"Alatta a tűz egy széles türkiz tálban ég, minden oldalról nyitva a levegőre, és megvilágítja a bőrt.",
+			"Három rövid tüskés fémgallér fogja körül a tornyot, egy a tál alatt, egy félúton lefelé, és egy az alja közelében.",
+			"Nagy, ívelt agyarak gyűrűje mered felfelé minden gallérból, és a felső gyűrű a tűz körül áll.",
+			"A gallérok között fehér csontokból álló láncok vannak a deszkák köré hurkolva.",
+			"A torony sötét sziklák halmán áll, és körülöttük csontvégű fa cölöpök állnak ki a földből minden szögben."
+		]
+	},
+	"Flower Bed": {
+		"text": [
+			"Öt nagy lilás rózsaszín virág nő egy alacsony, négyzet alakú virágtartóban.",
+			"A szirmaik szélesek és lekerekítettek, és egy kis zöld közép felé sötétednek.",
+			"Élénk lime-zöld levelek állnak ki alattuk, és néhány átnyúlik a peremen.",
+			"A virágtartó nehéz kékesszürke fémrudakból álló keret, horpadt és rozsdafoltos, minden sarkán egy négyzet alakú tömbbel, belül vörösesbarna talajjal."
+		]
+	},
+	"Fountain": {
+		"text": [
+			"Egy sötét kékesszürke kőből épült szökőkút, egy kis medencével, amely egy vastag száron emelkedik egy széles tó fölé, a tetején négy halvány kő csikóhallal.",
+			"A csikóhalak függőlegesen állnak a medence pereme körül, egymással szemben, farkuk alájuk kunkorodva.",
+			"Élénk türkiz víz ömlik hosszú orrukból a medence közepébe.",
+			"Onnan hosszú, sima sugarakban folyik át a peremen, le a tóba.",
+			"Hatalmas, erekkel faragott kő levelek fekszenek a földön a tó körül, mind ugyanarra ívelve."
+		]
+	},
+	"Fox Fence": {
+		"text": [
+			"Két hajlított ág alacsony íve, alatta nagy türkiz levelek lógnak.",
+			"Az ágak vastagok, durvák és barnák, egymás felé dőlnek, a tetején keresztezik egymást, és hosszú, ívelt csúcsban végződnek, az egyik magasabban, mint a másik.",
+			"A levelek szélesek és legyező alakúak, sötét erekkel, a szár közelében barna csíkokkal és halvány, hullámos széllel.",
+			"Szakadozott rétegekben lógnak, és jóval a föld fölött véget érnek."
+		]
+	},
+	"Fox Fence Corner": {
+		"text": [
+			"Egy hajlított ágakból álló két alacsony ív, derékszögben állítva, sarkot alkotva, alattuk nagy türkiz levelek lógnak.",
+			"Az ívek egy vastag oszlopon osztoznak, ahol találkoznak, amely két összepréselt törzsből áll.",
+			"Minden ív egy pár durva barna ág, amelyek a tetején keresztezik egymást, és éles, ívelt csúcsban végződnek.",
+			"A levelek szélesek és legyező alakúak, sötét erekkel, a szár közelében barna csíkokkal és halvány, hullámos széllel.",
+			"Szakadozott rétegekben lógnak, és jóval a föld fölött véget érnek."
+		]
+	},
+	"Frog Tree": {
+		"text": [
+			"Egy magas, karcsú örökzöld cserje egy kis kőedényben.",
+			"A cserje sima és sűrű, az edény fölött kissé magasabban a legszélesebb, onnan éles csúcsig keskenyedik.",
+			"A levelei a csúcsán élénkzöldek, lejjebb sötétebb kékeszöldek.",
+			"Az edény alacsony és kerek, repedezett szürke kőből, széles, halvány peremmel."
+		]
+	},
+	"Gargoyle Positive": {
+		"text": [
+			"Egy denevérdémon magas, karcsú szobra kékesszürke kőből, összehajtott szárnyai hosszú, széles szoknyát alkotnak.",
+			"Két nagy, lekerekített füle egyenesen felfelé áll, arca tompa, szem nélküli, szája nyitott és szemfogas.",
+			"A vállai szélesek, a dereka nagyon keskeny.",
+			"A karjai hajlottak, a kezei a derekánál vannak, és onnan rendkívül hosszú ujjak nyúlnak le majdnem a földig.",
+			"A szárnyak ezen ujjak között feszülnek, és a szoknya két oldalát alkotják, karmok kunkorodnak kifelé az alsó szélük mentén.",
+			"További kőredők lógnak le hátul, és húzódnak a földön.",
+			"A szárnyak szélei és a test mélyedései sötétpirosra vannak foltosodva.",
+			"A szobor egy alacsony sziklalapon áll, elöl és az oldalakon különböző magasságú meggyújtott gyertyákkal."
+		]
+	},
+	"Gate": {
+		"text": [
+			"Egy kő kapuház: két vastag, négyzet alakú torony, egy rövid falszakasszal összekötve, amelyen keskeny, nyitott boltív van át.",
+			"A kő szürkészöld, nagy, repedezett kövekből áll, és a tornyok alul szélesebbek, mint felül.",
+			"Egy hosszú kék pala tető borítja a tornyokat és a falat, vastag barna gerendák keretezik, és a lejtői alul kifelé ívelnek.",
+			"Mindegyik torony elején és hátulján a tetőnek egy kis csúcsa van, két ívelt gerenda szegélyezi.",
+			"A tornyokon sötét, ívelt támaszok tartják a tető széleit.",
+			"Hegyes rudakból álló vas korlát fut a tető tetején végig egyik végétől a másikig, és egy rövidebb korlát keresztezi minden torony fölött."
+		]
+	},
+	"Golden Leaf": {
+		"text": [
+			"Egy alacsony növény nagyon nagy, halvány arany levelekkel, egy négyzet alakú virágtartóban nő.",
+			"A levelek a közepéből minden irányba szétterülnek és kifelé ívelnek, a csúcsaik a virágtartó oldalai fölött lógnak.",
+			"Mindegyik hosszú, a széle szakadozott, csúcsokkal és kampókkal.",
+			"Néhány vékony, csupasz vessző áll fel a növény közepén, némelyik fekete, némelyik rozsdavörös, és még több nő a körülötte lévő barna talajból.",
+			"A virágtartó megviselt kékesszürke fémből készült, minden sarkán egy négyzet alakú tömbbel."
+		]
+	},
+	"Harmony Spirit Altar Positive": {
+		"text": [
+			"Egy szarvas kő szobra ül egy kerek, lépcsős talapzaton, az elülső lábai között egy tűzzel teli tállal.",
+			"A teste sima, kékeszöld kő, kis feje a láng felé hajol.",
+			"Az agancsa hatalmas és arany, felfelé és kifelé ível, szúrós végekben végződik.",
+			"A szarvas homlokán hegyes arany szalag van, és széles arany nyakörv.",
+			"Négy kő szemfog áll a tál pereme körül.",
+			"A benne lévő tűz sárga és narancssárga, és egy vékony piros láng emelkedik a szarvas orra mellett, és fel az agancsok közé.",
+			"A szarvas hátán egy fa sötét festménye van, ágakkal és gyökerekkel, amelyek spirálokba kunkorodnak.",
+			"A talapzat lépcsői kavargó mintával vannak kifaragva, és mohával pöttyözöttek."
+		]
+	},
+	"Industrial Chimney": {
+		"text": [
+			"Egy vastag, kerek téglatorony a tetején egy keskeny kémény, boros palack alakú.",
+			"A kémény mélypiros, az alján feketére sötétedik, sárgaréz peremmel, és a nyitott teteje alatt közvetlenül egy gyűrű sárgaréz pikkellyel.",
+			"A kémény alja körül a torony teteje lekerekített, és sötét vas, egymást átfedő lemezek borítják.",
+			"Sárgaréz pántok fogják körül a tornyot közvetlenül a lemezek alatt.",
+			"A pántoktól magas, keskeny rések futnak sárgaréz keretekben majdnem a földig minden oldalon, sárgán és narancssárgán izzva.",
+			"A köztük lévő téglák fent sötétpirosak, lejjebb kékesszürkék."
+		]
+	},
+	"Lamp": {
+		"text": [
+			"Egy vastag, görbe fa lámpaoszlop, egy lámpással, amely egy rövid fém karról lóg.",
+			"Az oszlop egyetlen szürkésbarna fadarab, és a fűrészelt teteje egy sötétkék fém gallérból áll ki.",
+			"A kékeszöld kar a gallér egyik oldalából indul.",
+			"A lámpás alul szélesebb, mint felül, narancssárga üveggel egy sötét fém keretben.",
+			"Az oszlop alja egy nehéz, kicsorbult kék fémtömbbe van illesztve."
+		]
+	},
+	"Lizard Post": {
+		"text": [
+			"Egy hatalmas fa oszlop, szinte teljesen sötét kő borítja, a teteje közelében két hosszú piros zászlóval.",
+			"A kő kékesfekete és repedezett, és három fő darabból áll: egy négyzet alakú sapkából felül, egy hosszú tömbből, amely lefelé szélesedik, és egy vastag, lekerekített talpból.",
+			"Közvetlenül a sapka alatt a fa egy rövid szakaszon csupasz, és abból egy ívelt fa keresztrúd áll ki két szemközti oldalon.",
+			"Mindegyik keresztrúdról egy zászló lóg.",
+			"A zászlók keskenyek, villás végűek, és éles, ívelt fehér jelek borítják őket."
+		]
+	},
+	"Lore Tablet 1": {
+		"text": [
+			"Egy vastag, függőleges aranyszínű homokkő lap, lekerekített tetővel, egy halom szaggatott kék szikla között áll.",
+			"Faragott kampók és spirálok szegélye követi a teteje ívét.",
+			"A lap közepén egy hullámos sugarú fekete nap van mélyen a kőbe vágva, a közepén kis narancssárgás sárga fény izzik.",
+			"Egy egyenes fekete barázda fut a naptól le a sziklákig, és a barázda két oldalán a kő rozsdás narancssárgára van foltosodva.",
+			"A lap mindkét oldala ugyanúgy van faragva."
+		]
+	},
+	"Monolith Positive": {
+		"text": [
+			"Egy vastag, négyoldalú türkiz kőoszlop hegyes teteje van, alul kissé szélesebb.",
+			"Minden oldalán egy magas, bemélyedő mező van egy izzó kék jellel, amely összekapcsolt körökből és hegyes hurkokból áll.",
+			"Minden jel alatt apró, sötét, faragott kanyarok sora van.",
+			"Az oszlop alja körül a barna föld és a burkolat meredek redőkbe van felnyomva, és törött lapok fekszenek a földön.",
+			"Türkiz fény izzik az oszlop körül, benne apró, fényes pontok lebegnek, és ugyanennek a fénynek hosszú, vékony sugarai emelkednek a csúcs mellett az égbe."
+		]
+	},
+	"Moument of Greed": {
+		"text": [
+			"Egy nagyon kövér arany varangy szobra ül egy négyzet alakú márvány talapzaton.",
+			"A szája széles, lapos és zárt, egy duzzadt torok fölött, amely az elülső lábak között kidudorodik.",
+			"Két halvány, résnyi pupillájú szem néz ki a vastag szemöldök alól, és duzzogó külsőt ad neki.",
+			"Az arany finom vonalak hálójával borított, a szemöldökön és a térdeken fényes, alatta sötétebb, kékeszöld patinafoltokkal.",
+			"A talapzat két szürkészöld márványlap, köztük egy keskenyebb arany sávval, és a varangy majdnem kitölti a tetejét."
+		]
+	},
+	"Mushroom Decor": {
+		"text": [
+			"Egy széles, tál alakú türkiz gomba egy négyzet alakú virágtartóban, a közepéből kis kék gombák csoportja nő fel.",
+			"A kis gombáknak pöttyös, élénkkék kalapjuk van, némelyik hegyes, némelyik lekerekített.",
+			"Különböző magasságban állnak hosszú, vékony, ívelt száron, amely felül kékből fehéren át barnába halványodik.",
+			"A tál belseje bordázott, olajzöld és sötétbarna színű.",
+			"A tál alatt fekete pöttyös, lapos türkiz kalapok terülnek szét a barna talajon.",
+			"A virágtartó rozsdás kékesszürke fémből készült, minden sarkán egy négyzet alakú tömbbel."
+		]
+	},
+	"Nightfern": {
+		"text": [
+			"Egy tüskés, sötétkék páfrány egy alacsony, négyzet alakú virágtartóban, a közepén egy magas levéllel, amely majdnem függőlegesen áll.",
+			"További levelek terülnek szét körülötte, és a legalsók szinte laposan fekszenek, és túlnyúlnak a virágtartó szélén.",
+			"Minden levél hosszú és merev, mindkét oldalán horgas fogakkal, és alul sötét ibolyaszínből a csúcsán világoskékbe megy át.",
+			"Halvány szürke, tövises szárak kunkorodnak a narancsbarna talaj fölött.",
+			"A virágtartó horpadt kékesszürke fém keret, minden sarkán egy négyzet alakú tömbbel."
+		]
+	},
+	"Ornate Column": {
+		"text": [
+			"Egy vastag, négyzet alakú, zöld kő oszlop aranyszegéllyel, egyedül áll, semmi sincs a tetején.",
+			"Egy széles, lapos, kékkel pettyezett halvány márványlapban végződik, alatta egy keskeny arany sávval és egy márvány párkánnyal.",
+			"Az oszlop közepe sötét kékeszöld, élénk mohazöld foltokkal.",
+			"Az alja közelében egy szélesebb arany sáv lejt kifelé két szürke márvány párkány között.",
+			"Az oszlop egy négyzet alakú emelvényen áll, amely nagy, halványzöld kövekből van."
+		]
+	},
+	"Pipe": {
+		"text": [
+			"Egy rövid, egyenes, nagyon vastag fémcső, két rönk tartja a föld fölött.",
+			"A fém kék, rozsdafoltos, mindkét vége közelében egy hegyes lemezzel, amely rá van szegecselve.",
+			"Mindkét végén széles sárgaréz gallér van, bordák és egymásba illeszkedő lemezek borítják, körülötte halvány, kopott acélgyűrű egy kerek fekete nyílás körül.",
+			"A két durva rönk V alakot formál, alul közel egymáshoz, és a cső közöttük nyugszik."
+		]
+	},
+	"Pipe Cross": {
+		"text": [
+			"Négy rövid, vastag fémcső keresztben összekapcsolva, vízszintesen fekszik, és rönkök tartják a föld fölött.",
+			"A csövek sima kék fémek, kissé horpadtak.",
+			"Mindegyik széles, szegecselt sárgaréz gallérban végződik, kopott kék acélgyűrűvel egy kerek fekete nyílás körül.",
+			"Négy durva rönk tartja a keresztet, egy-egy minden sarokban a csövek között.",
+			"A rönkök alul közel állnak egymáshoz, és kifelé dőlnek."
+		]
+	},
+	"Pipe Elbow": {
+		"text": [
+			"Egy rövid, vastag fémcső, amely sarkot kanyarodik, két rönk tartja a föld fölött.",
+			"A fém mélykék és rozsdafoltos, mindkét vége közelében egy szegecselt lemezzel.",
+			"Mindkét végén széles sárgaréz gallér van, bordák és egymásba illeszkedő lemezek borítják, körülötte halványkék acélgyűrű egy sötét, kerek nyílás körül.",
+			"A két durva rönk V alakot formál, alul közel egymáshoz, és a cső közöttük nyugszik."
+		]
+	},
+	"Pipe End": {
+		"text": [
+			"Egy rövid, vastag fémcső, amely egyenesen kijön a földből és előre hajlik, a nyitott vége előre néz.",
+			"Egy széles, vastag sárgaréz gyűrűből emelkedik ki, amely laposan fekszik a földön, szegecsek és egymásba illeszkedő lemezek borítják.",
+			"A cső mélykék, hátul két szegecselt lemezzel és egy kevés rozsdával.",
+			"A nyitott vég körül egy második sárgaréz gallér van, kissé kisebb, mint a földön lévő gyűrű, belül karcos, halványkék acélperemmel."
+		]
+	},
+	"Pipe T Cross": {
+		"text": [
+			"Három rövid, vastag fémcső T alakban összekapcsolva, vízszintesen fekszik, és rönkök tartják a föld fölött.",
+			"A csövek kékeszöldek és kissé horpadtak, az egyenes szakaszon szegecselt, rozsdával szegélyezett lemezek vannak.",
+			"A három vég mindegyikén széles sárgaréz gallér van, kopott kék acélgyűrűvel egy kerek fekete nyílás körül.",
+			"Három durva rönk tartja a csöveket, alul közel egymáshoz, és kifelé dőlve."
+		]
+	},
+	"Pipe Valve": {
+		"text": [
+			"Egy rövid, vastag kék cső, a tetején egy nagy piros szelepkerékkel, két rönk tartja a föld fölött.",
+			"A kerék laposan fekszik, sötétpiros, vastag küllőkkel és egy fényes, élénkpiros gombbal a közepén.",
+			"Alatta a cső kidudorodik, és a fémje gyűrött és rozsdapettyes.",
+			"Mindkét végén széles, szegecselt sárgaréz gallér van, halványkék acélgyűrűvel egy kerek fekete nyílás körül.",
+			"A két durva rönk V alakot formál, alul közel egymáshoz, és a cső közöttük nyugszik."
+		]
+	},
+	"Rain Totem Positive": {
+		"text": [
+			"Egy négylábú vadállat nyers alakja, csontokból és fa rudakból építve, minden lábánál egy kis tűzzel.",
+			"A lábak barna rudak, mindkét oldalon kettő.",
+			"Mindegyik pár egymásnak dől, és a tetején keresztezi egymást, ahol fémpántok tartják, és hosszú, éles csonttüskék vannak a végeikhez erősítve.",
+			"A fej a két lábpár között van, egy hosszú, keskeny koponya üres szemüregekkel és vékony, lógó állkapoccsal, egy vastag fémgyűrűbe illesztve.",
+			"A gyűrű mögött nagy csigolyákból álló gerinc ível lefelé a föld felé, mentén vékony tüskékkel.",
+			"A tüzek sötét tálakban égnek, mindegyik egy kis, négyzet alakú, halvány szürke téglatalapzaton."
+		]
+	},
+	"Rainpunk Barrels": {
+		"text": [
+			"Három fa hordó fekszik az oldalán egy halomban, kettő alul és egy felül, mind ugyanarra néz.",
+			"Vörösesbarnák, a rajzolatban csomókkal és kavargásokkal, és mindegyiken két vastag kék fém abroncs van.",
+			"Mindegyik hordó elülső végén halvány fából durva perem van, benne egy fényes, kidudorodó sötétkék korong.",
+			"A hátsó végek egyszerűek, sötét fából."
+		]
+	},
+	"Road Sign": {
+		"text": [
+			"Egy görbe útjelző oszlop két nyíl alakú táblával, amelyek derékszögben mutatnak egymásra.",
+			"A táblák szürkésbarna fából vannak, élénk türkiz fém keretben, éles csúcsokkal, és mindegyiken egy sor sötét, kunkorodó betű van ismeretlen írással.",
+			"Egy sötétkék fém gallérhoz vannak erősítve az oszlop teteje közelében.",
+			"Az oszlop egyetlen vastag szürkésbarna fadarab, enyhén S alakú hajlattal, és az alja egy nehéz, kicsorbult kék fémtömbbe van illesztve."
+		]
+	},
+	"Sacrifice Totem Positive": {
+		"text": [
+			"Egy nagy koponya két keresztezett fa rúdra szerelve, körülötte négy kis tűzzel.",
+			"A koponya kerek, teknősbéka csőre van, mély szemüregekkel és vékony alsó állkapoccsal, amely tágra nyitva lóg.",
+			"Egy nehéz sötét fémgyűrűbe van illesztve.",
+			"Halvány csonttal végződő fa tüskék állnak ki a gyűrűből, kettő balra és kettő jobbra.",
+			"A gyűrű alatt a barna rudak X alakban keresztezik egymást, és csontvégeik a földbe vannak szúrva.",
+			"Széles csigolyákból álló gerinc lóg le hátul.",
+			"A tüzek magasan és narancssárgán égnek, sötét tálakban, halvány szürke téglából álló négyzet alakú talapzatokon, egy-egy minden sarokban."
+		]
+	},
+	"Scarlet Decor": {
+		"text": [
+			"Egy tüskés növény egy alacsony, négyzet alakú virágtartóban, a közepén magas szürke nádakkal, körülöttük piros végű levelek gyűrűjével.",
+			"A nádak merevek és hegyesek, némelyik függőleges, némelyik dől.",
+			"Keskeny, fogazott szélű levelek állnak ki belőlük, szürkék narancssárga foltokkal.",
+			"A lenti gyűrű levelei vastagok és szakadozottak, a közepükön szürkéskékek, a végeik felé élénkpirosak, a végeik lefelé kunkorodnak.",
+			"Tövises kékesszürke szárak csavarodnak a barna talaj fölött és ki a virágtartó szélén át, amely vastag, rozsdás fémrudakból készült."
+		]
+	},
+	"Seal Guidepost": {
+		"text": [
+			"Egy magas kő alak csuklyában és hosszú köntösben, a válla mögött egy nagy gyűrű áll függőlegesen, és szárnyak terülnek szét a gyűrűből.",
+			"A hegyes csuklya alatt nincs arc, csak feketeség és két ferde, élénkzöld szem.",
+			"Az alak faragott vállvértekkel rendelkezik, és a mellkasán egy nagy, könnycsepp alakú melltű van ezüstös kővel.",
+			"A köntös egyenesen lóg a földig, felül halvány zöldes arany, lejjebb tompa kék, elöl egy fekete mezővel.",
+			"A gyűrű ugyanolyan halvány arany, és felül nyitott, ahol a két vége vékony tüskékbe fordul fel.",
+			"Mindkét oldalán három kis szárnyas van, tollak helyett hosszú, ívelt pengékkel.",
+			"Élénkkék fény kavargása lebeg a csuklya fölött, a gyűrűn belül, és egy hosszú kék sugár mutat ki belőle egy irányba."
+		]
+	},
+	"Signboard": {
+		"text": [
+			"Egy vastag, görbe fa oszlop, egy rövid fém karról egy kis üres tábla lóg.",
+			"A tábla felül lapos, alul hegyes, egyszerű aranybarna fa mezővel, vastag zöldeskék fém keretben.",
+			"A kar egy sötétkék fém gallérból áll ki az oszlop teteje közelében.",
+			"Az oszlop szürkésbarna, és az alja egy nehéz, kopott kék fémtömbbe van illesztve."
+		]
+	},
+	"Stone Fence": {
+		"text": [
+			"Egy rövid, egyenes darab alacsony kőkorlát két négyzet alakú pillér között.",
+			"A pillérek lépcsős talppal és széles, lapos, kékkel pettyezett halvány kő tetővel rendelkeznek.",
+			"Közöttük vastag kapaszkodó fut, két egyszerű, négyzet alakú oszlopon nyugszik, amelyek között nyílt tér van.",
+			"Az oszlopok alacsony, sárgás árnyalatú kősoron állnak.",
+			"A kő többi része szürke és tengerzöld keveréke, kicsorbult és foltos."
+		]
+	},
+	"Stone Fence Corner": {
+		"text": [
+			"Egy sarok alacsony kőkorlátból, két rövid, egyenes darabbal, amelyek derékszögben találkoznak.",
+			"Egy négyzet alakú pillér áll a sarkon, és egy-egy a két végén, lépcsős talppal és széles, lapos, kékkel pettyezett halvány kő tetővel.",
+			"A pillérek között vastag kapaszkodók futnak, mindegyik két egyszerű, négyzet alakú oszlopon nyugszik, amelyek között nyílt tér van.",
+			"Az oszlopok alacsony, sárgás árnyalatú kősoron állnak.",
+			"A kő többi része szürke és tengerzöld keveréke, kicsorbult és foltos."
+		]
+	},
+	"Stormbird Positive": {
+		"text": [
+			"Egy nagy kék madár denevérszerű szárnyakkal, tojásai fölött kuporog egy fészekben egy szikla tetején.",
+			"A fészek széles, sekély és barna gallyakból készült, az alatta lévő szikla szürkészöld és mohos, körülötte kisebb sziklákkal.",
+			"A madár testét szakadozott, mélykék tollak borítják, és hosszú, bojtos farok áll ki hátul.",
+			"A feje előre és alacsonyan nyúlik, élénkkék szemekkel és horgas, halványszürke csőrrel, amely nyitva van, és piros szájat mutat.",
+			"A szárnyak halványkék bőrből vannak, ibolyaszínű szélekkel, mindkét oldalon kiívelnek, és a fészek pereme mellett lógnak le.",
+			"Három pöttyös, halványkék tojás fekszik karmos lábainál."
+		]
+	},
+	"Termite Burrow Positive": {
+		"text": [
+			"Egy magas, durva barna földkúp, tele kerek fekete lyukakkal, belőle egy vastag kék cső jön ki.",
+			"A kúp oldalai mélyen barázdáltak, és több szakadozott csúcsban keskenyedik.",
+			"Kék fém gyűrű fekszik az alja körül, négy nehéz konzollal, sötét, kunkorodó jelekkel jelölve.",
+			"A cső alacsonyan jön ki az egyik oldalán, és lefelé hajlik a földbe, sárgaréz gallérokkal körülötte, és a tetején egy élénkpiros szelepkerékkel.",
+			"A talaj a kúp körül mindenütt sötét sár."
+		]
+	},
+	"Tomb": {
+		"text": [
+			"Egy kicsi, négyzet alakú sírbolt sötét kőből, magas, hegyes kék tetővel és réz tornyocskákkal.",
+			"A tetőt nagy, lekerekített pikkelyek borítják, és a tetején egy hosszú réz tornyocska áll.",
+			"Négy rövidebb, tövisekkel gyűrűzött tornyocska áll a tető körül a falak sarkain.",
+			"Az első kettő között egy szürke kő szörny szarvakkal, hegyes orral és kiterjesztett denevérszárnyakkal kuporog a fal tetején.",
+			"Minden fal közepén egy zárt kő ajtó van, hegyes, rézbarna ívben.",
+			"Hosszú, élénkpiros zászlók lógnak az elülső és a hátsó ajtó két oldalán.",
+			"Sötét kőből álló, négyzet alakú lépcsők vezetnek le a földre minden oldalon."
+		]
+	},
+	"Tower": {
+		"text": [
+			"Egy alacsony, vastag, négyzet alakú torony szürkészöld kőből, mind a négy oldalán egyforma, kék pala tetővel.",
+			"A falak nagy, repedezett kövek, ajtók és ablakok nélkül, és a teteje felé befelé dőlnek.",
+			"A tetőnek két gerince van, amelyek középen keresztezik egymást, így minden fal fölött van egy kis csúcs.",
+			"Vastag barna gerendák szegélyezik az összes csúcsot, és lefelé és kifelé ívelnek a sarkokig, ahol sötét, ívelt támaszok tartják őket.",
+			"Hegyes rudakból álló vas korlátok állnak mindkét gerinc mentén, és középen keresztezik egymást."
+		]
+	},
+	"Town Board": {
+		"text": [
+			"Egy széles fa hirdetőtábla két vastag oszlopra emelve, a tetején piros tüskék sorával, és mindkét oldalán piros zászlókkal.",
+			"A tábla barna deszkákból áll egy sötét fém keretben, és rongyos papírok vannak rá tűzve, némelyiken firkált vonalak, egy kicsin pedig egy durva fekete tintarajz.",
+			"A tüskék piros fából készült öt háromszög, sötét fémmel szegélyezve, a középső a legmagasabb.",
+			"A zászlók két fa rúdról lógnak, amelyek ferdén felfelé és kifelé állnak a tábla oldalaiból, és a végükön acél lándzsahegyek vannak.",
+			"A papírok alatt vastag fa párkány van, és az oszlopok az alatt állnak.",
+			"A hátulja ugyanilyen, a papírokkal együtt."
+		]
+	},
+	"Umbrella": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy óriási mechanikus esernyő lila szövetből és sárgarézből, függőlegesen áll egy vastag kék fém talpban.",
+			{
+				"storm=no": "Az esernyő csukva van, és magas, keskeny kúpot alkot.",
+				"storm=yes": "Az esernyő tágra nyitva van, és széles lila kupolát alkot, jóval szélesebbet, mint a talp."
+			},
+			{
+				"storm=no": "Nehéz, csuklós sárgaréz bordák vannak lehajtva a szövet külső oldalán, amely alul lila redőkben dudorodik.",
+				"storm=yes": "Nehéz, csuklós sárgaréz bordák futnak le a szövet külső oldalán a tetejétől, és vékony, horgas végük túlnyúlik a hegyes szélen."
+			},
+			"A szövet alatt egy rövid sárgaréz rúd megy le a talpba, amely sima, mélykék henger, tetején sárgaréz gallérral és alján sárgaréz peremmel."
+		]
+	},
+	"Wall": {
+		"text": [
+			"Egy rövid darab vastag, magas kőfal, a tetején saját keskeny tetővel.",
+			"A fal nagy, repedezett, szürkészöld kövekből épült, mindkét végén egy vastagabb pillérrel, amely a föld felé szélesedik.",
+			"A tető kék pala, nehéz barna gerendák keretezik, mindkét oldalon lejt, és alul kifelé ível a fal mellett.",
+			"A pilléreken sötét, ívelt támaszok tartják a tető széleit.",
+			"Hegyes rudakból álló vas korlát fut a tető tetején."
+		]
+	},
+	"Wall Corner": {
+		"text": [
+			"Egy sarok vastag, magas kőfalból, a tetején keskeny tetővel, amely vele együtt fordul.",
+			"A fal nagy, repedezett, szürkészöld kövekből épült, és alul szélesebb, mint felül.",
+			"A sarok külső oldalán a fal középső része egy kicsit hátrébb áll.",
+			"A tető kék pala, nehéz barna gerendák keretezik, és lejtői alul kifelé ívelnek a fal mellett.",
+			"A falon sötét, ívelt támaszok tartják a tető széleit.",
+			"Hegyes rudakból álló vas korlát fut a tető tetején, és derékszögben elfordul."
+		]
+	},
+	"Water Barrels": {
+		"text": [
+			"Három fa hordó áll szorosan egymás mellett, felül nyitva és majdnem tele vízzel.",
+			"A víz élénk türkiz, a felszínén apró gyűrűkkel mindenütt.",
+			"A hordók sötétbarnák, a rajzolatban csomókkal és kavargásokkal, vastag peremük halvány és szálkás.",
+			"Mindegyiken két nehéz horpadt kék fém abroncs van."
+		]
+	},
+	"Water Shrine": {
+		"text": [
+			"Egy kerek, nyitott templom halvány, mohos kőből, a tetején egy élénkkék medencével, és alatta a padlón egy másikkal.",
+			"A tetőn lévő medence körül alacsony kőkorlát van, és a korláton kívül a tető széles, kör alakú lépcsőkben megy le.",
+			"Fehér fény kavarog a vízben.",
+			"Oszlopok köre tartja a tetőt, felül csupasz szürke kő, alul mélykékre festve.",
+			"Az oszlopok között nincsenek falak.",
+			"Az alsó medence kitölti a padló közepét, és ugyanolyan világoskéken ragyog.",
+			"További kör alakú lépcsők, mohától zöldek, vezetnek le a földre."
+		]
+	},
+	"Well": {
+		"text": [
+			"Egy kerek kő kút egy meredek piros tető alatt, körülötte növényekkel.",
+			"Két vastag, görbe fatörzs, a kút mindkét oldalán egy-egy, tartja a tetőt.",
+			"A tetőn vastag, egyenetlen piros zsindely van, sárgászöld mohával csíkozva, és a tetején egy hosszú gerenda, amely mindkét végén hegyesen felível.",
+			"Egy izzó narancssárga üvegű lámpás lóg a tető egyik végén egy rövid gerendáról.",
+			"A törzsek között egy fa csörlő van négykarú kurbliával, és egy kötél lóg le róla a kútba.",
+			"A kút kék kőből épült, két fa abroncs fogja körül.",
+			"Leveles kúszónövények lógnak a pereme fölött, és páfrányok nőnek az alja körül, kék kövekkel kirakott kerek padlón."
+		]
+	}
+}

@@ -1,0 +1,50 @@
+{
+	"0 Normal Seal": {
+		"text": [
+			"Una runa frastagliata verde lime vivo, con un morbido bagliore verde.",
+			"La sua parte principale è un anello spesso e angolare, aperto in basso a destra, con un piccolo rombo separato nello spazio aperto e un uncino curvo e appuntito che sale dall'alto a destra."
+		]
+	},
+	"1 Hard Seal": {
+		"text": [
+			"Una runa irregolare e spinosa azzurro cielo, con un bagliore blu.",
+			"Punte uncinate sporgono da tutti i lati, e sul lato in basso a destra della runa c'è una tacca profonda e rotonda."
+		]
+	},
+	"13 Ascension X Seal": {
+		"text": [
+			"Un anello blu cobalto scuro con gli angoli netti, in un bagliore violetto.",
+			"L'anello non si chiude del tutto: a destra le sue due estremità lunghe e appuntite si protendono l'una verso l'altra."
+		]
+	},
+	"18 Ascension XV Seal": {
+		"text": [
+			"Una runa pesante rosso vivo a forma di U, con bracci spessi, frastagliati e appuntiti.",
+			"Due piccoli punti rossi sono sospesi uno sopra l'altro tra i bracci, e una scheggia curva separata si trova in basso a destra."
+		]
+	},
+	"2 Very Hard Seal": {
+		"text": [
+			"Una runa alta viola vivo, con due lunghe punte rivolte verso l'alto nella parte superiore.",
+			"Nella parte inferiore la runa si divide in due rebbi, uno lungo a sinistra e uno corto a destra, con un ricciolo separato a forma di virgola tra i due."
+		]
+	},
+	"23 Ascension XX Seal": {
+		"text": [
+			"Un anello angolare argento pallido, aperto in alto, con un bagliore rosa intenso.",
+			"L'anello termina a punta in basso, e le sue due estremità affilate si inclinano l'una verso l'altra in alto."
+		]
+	},
+	"3 Impossible Seal": {
+		"text": [
+			"Una runa spessa e dorata a forma di arco, con un bagliore arancione.",
+			"Il lato sinistro dell'arco è sottile e appuntito, il lato destro è largo e curvo, e un piccolo pezzo separato si trova in alto a sinistra."
+		]
+	},
+	"8 Ascension V Seal": {
+		"text": [
+			"Una runa bianco ghiaccio con punte affilate, con un bagliore blu freddo.",
+			"Due lunghi montanti si restringono a punta in basso, e la barra che li unisce in alto si abbassa al centro e sale a punta a ogni estremità."
+		]
+	}
+}

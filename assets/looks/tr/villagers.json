@@ -1,0 +1,163 @@
+{
+	"Bat female": {
+		"text": [
+			"İki ayağı üzerinde duran, uzun boylu, ince yapılı bir yarasa; koyu mavi giyinmiş, kollar yerine kanatları ve pirinçten ikinci bir çift kolu var.",
+			"Açık mavi kenarlı başlığının üstünden iki kısa, sivri kulak yukarı kalkar.",
+			"Başlığın içinde iki kırmızı göz, alnında sivri bir gümüş parça ve burnunu ile ağzını örten, iki uzun köpek dişli, gri metal bir maske var.",
+			"Omuzları çıplaktır ve kanatlar buradan başlar: kancalı pençeli uzun gri kollar ve parmak kemiklerinin arasına gerilmiş koyu kırmızı deri.",
+			"Belinin çevresine bir pirinç plaka bağlanmıştır; ortasında yuvarlak, kırmızı, parlayan bir mercek vardır.",
+			"Pirinç kollar plakanın yanlarına takılıdır; kalın, kutu biçimli manşetleri ve eller yerine kavisli kıskaçları vardır.",
+			"Pantolonu mavidir ve uzun siyah botları pençelerle biter."
+		]
+	},
+	"Bat male": {
+		"text": [
+			"İki ayağı üzerinde duran, zayıf bir yarasa; kollar yerine uzun kanatları ve pirinçten ikinci bir çift kolu var.",
+			"Kırmızı bir başlık giyer; başlık mat altın kenarlı kısa bir pelerine genişler; iki uzun, dar, gri kulak başlığın tepesinden dışarı çıkar.",
+			"Başlığın içinde, nefes delikleri olan gri metal bir maske ve iki uzun beyaz köpek dişi yüzünü örter.",
+			"Kanatlar pelerinin altından çıkar: arduvaz mavisi pençeli uzun, soluk gri kollar ve parmak kemiklerinin arasına gerilmiş koyu kırmızı deri.",
+			"Bir pirinç plaka gövdesinin ön tarafını kaplar; ortasında yuvarlak, kırmızı, parlayan bir mercek vardır.",
+			"Pirinç kollar plakanın yanlarına takılıdır; kalın, kutu biçimli manşetleri ve eller yerine kavisli kıskaçları vardır.",
+			"Pantolonu kahverengidir ve koyu botları pençelerle biter."
+		]
+	},
+	"Beaver female": {
+		"text": [
+			"İki ayağı üzerinde duran, kısa boylu, tıknaz bir kunduz; parlak yeşil bir başlık giyiyor.",
+			"Yuvarlak, tüylü yüzü yanaklarda altın turuncusu, gözlerin çevresinde ve ağzın üstünde beyaz.",
+			"Kahverengi gözleri ve koyu kirpikleri, dar, mavi-gri bir burnu ve köşeleri aşağı dönük küçük bir ağzı var.",
+			"Başlık omuzlarının üzerinde kısa, yıpranmış bir pelerine yayılıyor; altında yeşil kollar ve uzun kahverengi eldivenler var.",
+			"Kapitone, mavi bir üst giyiyor; karnının üzerinde önünden bağcıklı, kahverengi deri bir korse var.",
+			"Altında gümüş tokalı geniş bir kemer, kahverengi deri pantolon ve çamurlu gri botlar var.",
+			"Kemerin arkasından uzun yeşil bir etek sarkıyor; eteğin önü açık ve eteğin kenarının altından, pul desenli, geniş, düz, gri bir kuyruk dışarı çıkıyor."
+		]
+	},
+	"Beaver male": {
+		"text": [
+			"İki ayağı üzerinde duran, kısa boylu, çok geniş yapılı yaşlı bir kunduz; derin başlıklı, uzun, yeşil bir kaban giyiyor.",
+			"Yüzü turuncu-kahverengi tüylerle kaplı; gözleri küçük, burnu parlak, mavi-gri ve kaşları çatık.",
+			"Kalın, beyaz bir bıyığı ve göğsünün altında sivrilen uzun, krem rengi bir sakalı var.",
+			"Kaban, koyu kahverengi bir gömleğin üzerinde açık duruyor; belinde kahverengi deri bir kemer onu tutuyor.",
+			"Kabanın kolları kaba dikişlerle dikilmiş; ağır deri eldivenler ellerini ve ön kollarını kaplıyor.",
+			"Bacakları kısa ve kalın; siyah pantolon ve yuvarlak burunlu, büyük, kahverengi botlar giyiyor.",
+			"Kabanın arkasının altından geniş, düz, gri bir kuyruk dışarı çıkıyor."
+		]
+	},
+	"Foxes female": {
+		"text": [
+			"İki ayağı üzerinde duran, ince yapılı bir tilki; yeşil giyinmiş; ön kollarından ve baldırlarından uzun, kavisli dikenler çıkıyor.",
+			"Yüzü üstte turuncu, altta beyaz; gözleri eğik, parlayan, açık mavi ve her gözün altında mavi bir leke var.",
+			"Deniz mavisi-yeşili kulakları uzun, sert ve geriye dönük.",
+			"Saçı uçları beyaz, iri turuncu yapraklardan oluşuyor ve kürek kemiklerine kadar katmanlar halinde iniyor.",
+			"Yaprak desenli, kısa, yeşil bir üst giyiyor; kırmızı-kahverengi beli açık; sağ omzunda bir plaka var.",
+			"Kemerinin altında kahverengi kalça plakaları ve dar, yeşil taytlar var.",
+			"Kollarındaki tüyler soluk renkli ve kabarık; ellerine doğru siyaha koyulaşıyor; çıplak ayakları siyah.",
+			"Arkasında, yere kadar sarkan kalın, turuncu bir kuyruk var; ortasında yeşil ok uçları ve beyaz bir ucu var."
+		]
+	},
+	"Foxes male": {
+		"text": [
+			"İki ayağı üzerinde duran, zayıf bir tilki; deniz mavisi-yeşili ve bakır rengi zırh giyiyor; ön kollarından ve baldırlarından uzun, kavisli dikenler çıkıyor.",
+			"Yüzü üstte turuncu, altta beyaz; burnu mavimsi siyah ve gözleri eğik, parlayan, açık mavi.",
+			"Deniz mavisi-yeşili kulakları uzun, sert ve geriye dönük; kulakların altında boynundan iki eğri gri boynuz çıkıyor.",
+			"Geniş, sivri plakalar omuzlarını kaplıyor; sağ plakanın altından deniz mavisi-yeşili tüyler sarkıyor; deniz mavisi-yeşili göğüs zırhında yaprak deseni var.",
+			"Dizlerinde büzülen, bol, deniz mavisi-yeşili ve kahverengi bir pantolon giyiyor.",
+			"Kollarındaki tüyler beyaz ve ellerine doğru siyaha koyulaşıyor; kaval kemikleri pas kırmızısı; altında çıplak, siyah ayaklar var.",
+			"Arkasında, yere kadar sarkan uzun, turuncu bir kuyruk var; ortasında deniz mavisi-yeşili ok uçları ve beyaz bir ucu var."
+		]
+	},
+	"Frog female": {
+		"text": [
+			"İki ayağı üzerinde duran, kalçaları geniş, güçlü yapılı bir kurbağa; her gözünün üstünde keskin, kırmızı bir boynuz var; kısa, açık mavi bir elbise giyiyor.",
+			"Başı pürüzsüz ve yeşil; ağzı geniş, soluk renkli ve hafif aşağı dönük; gözleri kırmızı, göz kapakları ağır ve siyah kenarlı.",
+			"Boynuzlar ince; yukarı ve dışarı doğru kıvrılıyor.",
+			"Yanaklarında küçük sarı benekler var ve başının arkasından aşağı kırmızı çizgiler iniyor.",
+			"Elbisenin kolu yok.",
+			"Elbisenin önde sivrilen geniş, altın renkli bir yakası var; ayrıca nilüfer yaprağı biçiminde yuvarlak bir tokası olan altın renkli bir kemeri var.",
+			"Üst kollarında, bileklerinde ve ayak bileklerinde altın ve kahverengi bantlar dolanıyor.",
+			"Ön kolları kalın ve güçlü; elleri büyük ve mavi; kaslı bacakları mat yeşil ve ayakları uzun, düz ve çıplak."
+		]
+	},
+	"Frog male": {
+		"text": [
+			"İki ayağı üzerinde duran, kocaman, ağır bir kurbağa; her gözünün üstünde bir boynuz, büyük yuvarlak bir göbek ve çok kaslı kolları var.",
+			"Başı geniş ve düzdür; boynu yoktur; geniş ağzı çift çenenin üzerinde aşağı döner.",
+			"Gözleri parlak kırmızıdır; boynuzları kalın ve yeşildir, uçları mavimsi siyahtır; başının iki yanında kulak yerine birer soluk disk vardır.",
+			"Sırtı ve kolları parlak yeşildir; göğsü ve göbeği çıplak, soluk renkli ve pürüzsüzdür.",
+			"Yalnızca kısa, pilili, beyaz bir etek giyer; eteğe kenarları altınla çevrili koyu kırmızı sarkıtlar asılıdır; ön kollarında bağcıklı koyu kırmızı korumalar, kaval kemiklerinde koyu kırmızı sargılar vardır.",
+			"Büyük elleri mavidir; parmakları kalın ve künttür.",
+			"Çıplak ayakları mavimsi yeşildir; uzun ve düzdür, parmak uçlarında geniştir."
+		]
+	},
+	"Harpy female": {
+		"text": [
+			"Uzun boylu, ince yapılı, mavi tenli bir kadın; kolları tüylü, bacakları bir kuşun uzun ve ince bacakları; beyaz bir başlık ve kaban giyiyor.",
+			"Başlık alnının üzerinde gaga gibi uzun bir sivri uçla öne çıkıyor; tepesinde küçük, mavi bir ibik ve altın renkli bir astar var.",
+			"İçinde beyaz saçlar, ince yapılı bir insan yüzünü çerçeveliyor; yüzde koyu, kemerli kaşlar, kehribar rengi gözler ve küçük, koyu bir ağız var.",
+			"Altın süslemeli, dar, mor bir korse ve altın bantlı koyu mor taytlar giyiyor.",
+			"Beyaz kaban önden açık ve arkasında geniş açılıyor.",
+			"Beyaz tüyler kollarını, mavi ellerine kadar kaplıyor.",
+			"Daha uzun tüyler ellerinin arkasından dizlerinin altına kadar sarkıyor; uçları arduvaz mavisi.",
+			"Taytların altında bacakları siyah ve çok ince; büyük, gri-mavi kuş ayakları var."
+		]
+	},
+	"Harpy male": {
+		"text": [
+			"Uzun boylu, ince, mavi tenli bir adam; kolları tüylü, bacakları bir kuşun bacakları; beyaz bir başlık ve frak giyiyor.",
+			"Başlık alnının üzerinde gaga gibi uzun bir sivri uçla öne çıkıyor; tepesinde küçük, mavi bir ibik var.",
+			"İçinde ince bir insan yüzü var; yüzde koyu kaşlar, çukur, kırmızı-kahverengi gözler ve gülmeyen bir ağız bulunuyor; her iki yanda uzun birer beyaz saç tutamı sarkıyor.",
+			"Soluk renkli frakın altınla süslü koyu yakaları var ve frak kırmızı bir yeleğin üzerinde açık.",
+			"Kalın, beyaz tüyler kollarını, kırmızı-kahverengi ellerine kadar kaplıyor.",
+			"Daha uzun tüyler ellerinin arkasından dizlerinin altına kadar sarkıyor; beyazdan arduvaz mavisine dönüyor.",
+			"Mavimsi mor pantolonu dizin altında büzülüyor.",
+			"Bacakları oradan aşağıda siyah ve çok ince; büyük, mavimsi gri kuş ayakları var."
+		]
+	},
+	"Human female": {
+		"text": [
+			"Uzun, sarı bir kaban giyen genç bir kadın; sırtında neredeyse kendi boyunda, ahşap bir kabuk var.",
+			"Kabuk yarım yumurta biçimindedir; sivri ucu tepededir ve çukur yanı kadına dönüktür.",
+			"Eskimiş kalaslardan ve çapraz yerleştirilmiş ahşap şeritlerden yapılmıştır.",
+			"Kabuğun tepesi kadının başının üzerinden öne uzanır ve yanları çevresinde kıvrılır; bu yüzden arkadan yalnızca kabanın etek ucu ve botları görünür.",
+			"Sarı başlığının altında, koyu renkli kâkül, kahverengi gözlü, çenesi sivri, soluk renkli ve ince bir yüzün üzerine düşer.",
+			"Koyu renkli deri, kabanın büyük bölümünü kaplar: göğsünde çivili bir yelek, çelik tokalı bir korse, kalın, kahverengi bir kemer ve eteğin yanlarında inen paneller.",
+			"Kolları geniş manşetlerle biter ve etek ucu çamurludur.",
+			"Eldivenleri ve botları siyahtır."
+		]
+	},
+	"Human male": {
+		"text": [
+			"Uzun, sarı bir yağmurluk giyen, sağlam yapılı bir adam; sırtına kayışlarla bağlanmış kocaman, ahşap bir kabuk var.",
+			"Kabuk yarım yumurta biçiminde; sivri ucu tepede ve çukur yanı adama dönük.",
+			"Kabuğun tepesi adamın başının üzerinden öne uzanıyor, yanları çevresinde kıvrılıyor ve neredeyse botlarına kadar iniyor.",
+			"Dış yüzü eskimiş kalaslardan ve çapraz yerleştirilmiş ahşap şeritlerden yapılmış; bu yüzden arkadan adam neredeyse tamamen gizleniyor.",
+			"Sarı başlığının altında soluk renkli, ince, yorgun bir yüz var; kahverengi kaşları aşağı inmiş, çenesinde gri kirli sakal var ve ağzı aşağı dönük.",
+			"Kabuğun koyu kayışları, kabanın kısa, düğmeli pelerinin üzerinden geçiyor.",
+			"Kabanın kollarında kaba dikişler, geniş manşetler, kırmızı-kahverengi bir kemer ve çamurlu bir etek ucu var.",
+			"Kahverengi eldivenler ve gri lastik botlar giyiyor."
+		]
+	},
+	"Lizard female": {
+		"text": [
+			"İki ayağı üzerinde duran, güçlü yapılı bir kertenkele; çelik uçlu, geniş ve sığ bir hasır şapka takıyor.",
+			"Pürüzsüz, ten rengi bir burnu, soluk renkli bir alt çenesi ve altın rengi gözleri var.",
+			"Şapkanın altından, sırtına doğru uzun, düz, kırmızı saçlar iniyor.",
+			"Beyaz kürkle süslü, kısa, siyah bir ceket giyiyor; ceketin altında belinden bağcıklı, parlak kırmızı bir üst var.",
+			"Taytları önde kırmızı, yanlarda koyu; kenarları aynı beyaz kürkle süslü.",
+			"Elleri koyu renkli; uzun, koyu botlarının burnunun üzerinde soluk renkli bir plaka var.",
+			"Arkasında, neredeyse yere kadar aşağı kıvrılan kalın, ten rengi bir kuyruk var."
+		]
+	},
+	"Lizard male": {
+		"text": [
+			"İki ayağı üzerinde duran, bodur bir kertenkele; geniş bir hasır şapka takıyor, sırtı kamburdur ve dizleri bükülüdür.",
+			"Şapka çelik uçlu, geniş, sığ bir konidir ve o kadar aşağı oturur ki gözlerini gizler.",
+			"Kenarın altında, üstü turuncu-kahverengi, altı krem rengi, ağır, kör bir burun ve uzun, dalgalı, kapalı bir ağız vardır.",
+			"Kabarık, kırmızımsı kahverengi bir post kalın boynunun çevresinde dikilir ve sırtından düzensiz bir uca kadar sarkar.",
+			"Koyu mavimsi mor bir tunik giyiyor; tunik göğsünde çapraz sarılıdır, kahverengi bir kemerle bağlıdır, omuzlarında tırtıklı uçlar ve kısa, ten rengi kolları vardır.",
+			"Ön kollarına ve ellerine gri bandajlar sarılıdır.",
+			"Bol pantolonu uzun, siyah botlarının içine sokulmuştur.",
+			"Arkasında uzun, kalın bir kuyruk sarkar; kuyruk baştan sona gri bandajlarla sarılıdır."
+		]
+	}
+}

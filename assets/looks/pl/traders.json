@@ -1,0 +1,123 @@
+{
+	"Trader - Glade 01": {
+		"text": [
+			"Lis w profilu, z wysoko uniesioną brodą, na tle w ciemnozielonym kolorze.",
+			"Widoczne oko jest puste i srebrzystobiałe, a od niego w dół po policzku biegną rozgałęzione czarne smugi.",
+			"Jaskrawopomarańczowe futro pokrywa brew i policzek w spiczastych kępkach, a pysk i gardło są kremowobiałe, z zamkniętymi ustami i ciemnym nosem.",
+			"Długie uszy są położone płasko do tyłu, niebieskoszare i twarde, zrobione z czegoś bliższego rogowi niż futru.",
+			"Zakrzywiony szary kolec wystaje z boku szczęki, a kudłate futro na szyi jest mieszanką szarego, białego i pomarańczowego.",
+			"Lis wygląda na poważnego i rozmarzonego."
+		]
+	},
+	"Trader - Glade 02": {
+		"text": [
+			"Stare, zgarbione stworzenie przypominające gada, z ogromnym, zaokrąglonym pyskiem i długimi białymi włosami.",
+			"Włosy są proste, rozdzielone pośrodku i opadają po obu stronach twarzy.",
+			"Skóra jest skórzasta, piaskowożółta na pysku i niebieskoszara wokół oczu.",
+			"Symbol z jednej kanciastej, krętej linii jest namalowany na boku pyska w bladoniebieskim kolorze.",
+			"Widać jedno małe, czerwonawe oko, z ciężką powieką, smutne.",
+			"Usta są lekko otwarte i widać kilka tępych zębów, a wzdłuż dolnej szczęki rośnie niechlujna broda.",
+			"Tło jest ciemnoniebieskie, a stworzenie wygląda na zmęczone i łagodne."
+		]
+	},
+	"Trader - Glade 03": {
+		"text": [
+			"Głowa lisa, pokryta dużymi łuskami w kształcie liści od czubka głowy aż po nos.",
+			"Łuski są postrzępione i użyłkowane, nachodzą na siebie na czole i wzdłuż górnej części pyska, od ciemnej czerwieni i pomarańczu na czubku głowy do złocistej żółci przy nosie.",
+			"Dwoje świecących niebieskich oczu patrzy po obu stronach łusek, spod najeżonych białych brwi.",
+			"Policzki są czerwono-białe, a pod nimi długie białe kępki na szczęce twardnieją w gładkie, zakrzywione haki.",
+			"Na szyi widać szarą, popękaną skórę.",
+			"Głowa jest pochylona i częściowo odwrócona w bok, na tle w przygaszonym oliwkowoszarym kolorze, a spojrzenie lisa jest nieruchome i groźne."
+		]
+	},
+	"Trader 0 - General": {
+		"text": [
+			"Młoda kobieta w żółtym kapturze przeciwdeszczowym, patrząca w górę i w bok z lekkim, pełnym nadziei uśmiechem.",
+			"Jej falowane, granatowoczarne włosy są przemoczone, a luźne loki kleją się do czoła i policzków.",
+			"Ma duże, ciemnobrązowe oczy, ciemne brwi, jasnobrązową skórę i pełne, różowe usta, a na jej policzku błyszczą krople deszczu.",
+			"Kaptur jest szeroki i miękki, jaskrawożółty tam, gdzie pada na niego światło, i złocistobrązowy w fałdach.",
+			"Deszcz pada długimi, ukośnymi liniami na szaroniebieskim niebie, które jest jaśniejsze przed jej twarzą.",
+			"Kobieta wygląda ciepło i przyjaźnie, a deszcz jej nie przeszkadza."
+		]
+	},
+	"Trader 1 - First Dawn Company": {
+		"text": [
+			"Żaba o bardzo grubej twarzy, z chytrym uśmiechem z fioletowymi wargami, który ciągnie się od jednego boku głowy do drugiego.",
+			"Twarz wypełnia prawie cały portret, szeroka i okrągła, wewnątrz ciemnej krawędzi kaptura.",
+			"Dwie duże, guzowate brwi wybrzuszają się znad głowy i naciskają na małe, żółtopomarańczowe oczy, jedno otwarte, a drugie zwężone w cieniu.",
+			"Skóra jest cętkowana w kolorach mchowej zieleni, żółci i szarości, brodawkowata i pomarszczona, z cienką blizną na jednej brwi.",
+			"Pod ustami opadają w grubych, miękkich fałdach blade podbródki.",
+			"Tło jest w matowym, purpurowobrązowym kolorze, a żaba wygląda na zadowoloną z siebie i rozbawioną."
+		]
+	},
+	"Trader 2 - Brass Order": {
+		"text": [
+			"Szorstki stary bóbr z podniesioną brodą w ulewnym deszczu, uśmiechnięty i pokazujący złoty ząb.",
+			"Czubek jego głowy pokrywa mokre, głęboko niebieskie futro, które sterczy na brwiach, a oczy są zwężone do bladych szparek.",
+			"Ma szeroki, ciemnoszary nos i bujne, kremowe wąsy, które układają się do tyłu na policzkach.",
+			"Jego ogromna broda jest rudokremowa, splecona w bardzo grube warkocze, które wypełniają cały dolny obszar portretu.",
+			"Jego przedni ząb to duży złoty klocek, a zęby obok niego lśnią pomarańczowo.",
+			"Białe smugi deszczu przecinają ukośnie zimne, szaroniebieskie niebo, a bóbr wygląda na twardego i upartego."
+		]
+	},
+	"Trader 3 - Ancient": {
+		"text": [
+			"Ciężkie stworzenie bez oczu, z dużą, złotą głową w kształcie kopuły, otoczoną długimi białymi włosami.",
+			"Górna część twarzy to w całości guzowata żółtopomarańczowa skóra, lśniąca na wierzchu, z okrągłym wirem zmarszczek z jednej strony.",
+			"Pod kopułą jeden szeroki, zamknięty pysk biegnie przez całą głowę, a jego górna warga jest zebrana w rząd grubych fałd.",
+			"Kudłate włosy opadają z czubka głowy na ramiona, gdzie ciemnieją do szarości i brązu.",
+			"Tło jest jednolite, w głębokim niebieskim kolorze, a stworzenie siedzi spokojnie, bez wyrazu, który dałoby się odczytać."
+		]
+	},
+	"Trader 4 - Vanguard of the Stolen Keys": {
+		"text": [
+			"Elegancka kobieta jaszczurka z gęstą grzywą włosów, zerkająca w dół i w bok z lekkim, chłodnym uśmiechem.",
+			"Jej twarz jest długa i gładka, z zaokrąglonym, piaskowym pyskiem, który zakrzywia się w dół, i z białym meszkiem wzdłuż policzka.",
+			"Widać jedno bursztynowe oko, z pionową źrenicą i grubą czarną obwódką.",
+			"Jej włosy są ciemne, granatowoczarne, z długą grzywką w kolorze kasztanowego brązu, i opadają luźnymi falami za jej długą szyję.",
+			"Nosi ciemny kołnierz obszyty metalem i kryzę z białego i szarego futra na jednym ramieniu.",
+			"Miękkie światło z liliowo-różowego nieba pada na brzeg jej włosów, a kobieta wygląda na pewną siebie i mądrą."
+		]
+	},
+	"Trader 5 - Royal Trading Company": {
+		"text": [
+			"Rycerz z głową ptaka, w stalowym hełmie, widziany z boku na tle w jaskrawopomarańczowym kolorze.",
+			"Hełm jest gładki i niebieskoszary, ukształtowany jak głowa papugi, z wzniesionym grzebieniem na górze i ostrym, zakrzywionym metalowym dziobem z przodu.",
+			"Przez duży, ukośny otwór na oko wyziera pojedyncze żółte oko, osadzone w pomarszczonej ciemnej skórze.",
+			"Pod nim zakrzywiona szczelina z boku metalowego dzioba pokazuje wewnątrz własny, granatowoczarny dziób rycerza, lekko otwarty.",
+			"Wzdłuż szczęki wyryte są cienkie, wirujące linie.",
+			"Grube, ciemnoczerwone pióra sterczą spod hełmu, obok ciężkiej, zaokrąglonej płyty naramiennej.",
+			"Głowa jest pochylona do przodu, a rycerz wygląda surowo."
+		]
+	},
+	"Trader 6 - Wandering Merchant": {
+		"text": [
+			"Piękna kobieta podobna do sowy, patrząca prosto przed siebie spod ciemnego, spiczastego kaptura, spokojna i trochę smutna.",
+			"Jej skóra jest bladoniebieska, usta niebieskoszare, nos mały, a podbródek spiczasty.",
+			"Białe i pomarańczowe pióra rosną na jej twarzy w kształcie maski, rozchodząc się od nasady nosa po kościach policzkowych i kończąc się ostrymi czubkami.",
+			"Jej bursztynowe oczy są duże, z ciemnymi powiekami i długimi czarnymi rzęsami.",
+			"Więcej białych piór pokrywa jej czoło, a długie pióra białe, szare i w rdzawym pomarańczowym kolorze zwisają po obu stronach twarzy zamiast włosów.",
+			"Światło jest miękkie i pada tylko na jej twarz."
+		]
+	},
+	"Trader 7 - Trickster": {
+		"text": [
+			"Ciemna postać w kapturze, z głową konia, pochylona i milcząca.",
+			"Ciężki, dymnoszary płaszcz okrywa głowę i szyję, a jego przednia krawędź jest poszarpana w długie czarne szpice, które zwisają poniżej brwi.",
+			"Wyraźnie widać tylko dolną część twarzy: długi, ciemnoszary pysk, cienki i pokryty drobnymi liniami, z szerokim nozdrzem i zamkniętym, opadającym pyskiem.",
+			"Materiał całkowicie zakrywa oczy, ale przez niego świeci przygaszone czerwone światło w miejscu, gdzie byłoby jedno oko, nad skupiskiem słabych, zwiniętych linii.",
+			"Nad postacią tło jest pokryte smugami burzowego błękitu, a pod pyskiem przechodzi w ciepłe, zamglone złoto.",
+			"Nastrój jest niesamowity i smutny."
+		]
+	},
+	"Trader 8 - Syndicate": {
+		"text": [
+			"Głowa stworzenia podobnego do owada, przechylona na bok i wyglądająca spod kaptura.",
+			"Kaptur jest z ciemnoniebieskoszarej tkaniny, z szeroką, kanciastą obwódką w matowym złotym kolorze.",
+			"Twarz w jego wnętrzu jest twarda, szarobiała i popękana, z ciemnym wgłębieniem na czole.",
+			"Widać jedno oko, wąskie i świecące na czerwono, z pionową źrenicą, a druga strona twarzy jest w cieniu kaptura.",
+			"Zamiast szczęki dwie pary zakrzywionych, świecących czerwonych kłów zamykają się wokół czarnego pyska, jedna para wewnątrz drugiej.",
+			"Blade, pierścieniowate fałdy ciała podobnego do larwy widać pod kapturem po lewej, a tło jest ciemnozielone."
+		]
+	}
+}

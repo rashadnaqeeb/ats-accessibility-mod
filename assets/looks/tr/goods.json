@@ -1,0 +1,446 @@
+{
+	"Blight Fuel": {
+		"text": [
+			"Çelik bir memenin ucundan fışkıran bir ateş huzmesi.",
+			"Alevler başladıkları yerde neredeyse beyaz, sonra sarı, turuncu ve kırmızı olarak geniş yayılıyor; memenin çevresinden ince altın kenarlı parlak mavi bantlar geçiyor."
+		]
+	},
+	"Hearth Parts": {
+		"text": [
+			"Mantar tıpayla kapatılmış, altın telle sarılmış, içinde dönen turuncu ateş dolu yuvarlak bir cam balon.",
+			"İçindeki alevlerin arasında, parlak kırmızı irisli, tek, büyük, soluk bir göz var."
+		]
+	},
+	"[Crafting] Coal": {
+		"text": [
+			"İçinden yanan, siyah topaklardan küçük bir piramit.",
+			"Topakların arasındaki çatlaklardan sarı ışık sızıyor ve bütün yığının çevresinde kırmızı-turuncu bir parıltı var."
+		]
+	},
+	"[Crafting] Dye": {
+		"text": [
+			"Kırışık krem rengi kâğıt ya da kumaş tabakalar üzerinde, renkli tozdan üç dik yığın.",
+			"Öndeki yığın kömür siyahı, arkasında parlak mavi bir yığın ve koyu kırmızı bir yığın var."
+		]
+	},
+	"[Crafting] Flour": {
+		"text": [
+			"Altın kahverengi kumaştan dolu bir çuval; ağzı yukarıda açık sarılmış ve içinde yumuşak beyaz bir toz yığını görünüyor.",
+			"Ön yüzüne koyu kahverengi bir daire basılmış ve içinde kıvrımlı, yapraklı saplar var."
+		]
+	},
+	"[Crafting] Oil": {
+		"text": [
+			"Mantar tıpalı, eğik duran ve neredeyse tamamen berrak altın rengi sıvıyla dolu bir cam şişe.",
+			"Geniş krem rengi etiketinin kenarında ince kırmızı bir çizgi var ve üzerine tırtıklı, kıvrımlı kırmızı bir amblem basılmış."
+		]
+	},
+	"[Crafting] Salt": {
+		"text": [
+			"Mavi kayadan iki kaba parça; küçük olan, çok daha büyük olana yaslanıyor.",
+			"Işık düşen yerde soluk mavi, gölgede kalan yanlarda koyu mavi."
+		]
+	},
+	"[Crafting] Sea Marrow": {
+		"text": [
+			"Çenesi ağır bir hayvanın kafatası; sarımsı kemik rengi ve ağzı sonuna kadar açık.",
+			"Alın düz ve kubbeli, küçük, eğik bir göz çukurunun üstünde duruyor; her iki çenenin önünde kancalı dişler var."
+		]
+	},
+	"[Food Processed] Biscuits": {
+		"text": [
+			"Üç kalın, yuvarlak çörek; üstleri turuncu-altın renginde pişmiş.",
+			"Soluk renkli yanlarında birçok ince, kat kat tabaka görünüyor ve bir çörek öbür ikisine yaslanıyor."
+		]
+	},
+	"[Food Processed] Jerky": {
+		"text": [
+			"Kurutulmuş etten iki uzun, yassı şerit; hafifçe kıvrılmışlar.",
+			"Tuğla kırmızısı ve üzerlerinde çapraz uzanan koyu çıkıntılar var."
+		]
+	},
+	"[Food Processed] Paste": {
+		"text": [
+			"Düz gri-kahverengi bir kasede, yumuşak bir tepe halinde yığılmış kalın, parlak, açık kahve-turuncu püre.",
+			"Kenarlarında yağ birikmiş ve bir yanına parlak yeşil, sivri yapraklı bir dal sokulmuş."
+		]
+	},
+	"[Food Processed] Pickled Goods": {
+		"text": [
+			"Yan tarafından görünen, uzun, kıvrımlı, turuncu-kırmızı şeritlerle dolu şişman bir cam kavanoz.",
+			"Kapağı parlak mavi bir kumaşla örtülü; kumaşın kenarı fırfırlı ve kahverengi iple bağlı."
+		]
+	},
+	"[Food Processed] Pie": {
+		"text": [
+			"İçini göstermek için diğer kısımdan ayrılmış, altın renkli kalın bir pasta dilimi.",
+			"İç harç koyu kırmızımsı kahverengi ve parlak; hamurun üstünde yarıklar var ve doğranmış yeşil otlar serpilmiş."
+		]
+	},
+	"[Food Processed] Porridge": {
+		"text": [
+			"Koyu yeşil bir kasede kremsi yulaf lapası; üstünde yan yana üç malzeme var: parlak pembe meyve dilimleri, serpilmiş kahverengi tohumlar ve küçük bir yığın turuncu şerit.",
+			"İçinden bir kaşığın mavi-gri sapı çıkıyor."
+		]
+	},
+	"[Food Processed] Skewers": {
+		"text": [
+			"Izgara turuncu yiyecek parçalarıyla dolu iki sivri ahşap çöp.",
+			"Parçaların üzerinde koyu ızgara izleri var; aralarında yuvarlak birkaç mantar şapkası var ve her birinin üstüne soluk bir yıldız kesilmiş."
+		]
+	},
+	"[Food Raw] Berries": {
+		"text": [
+			"İki yeşil yaprağın altında sarkan, dolgun, parlak kırmızı, neredeyse kalp biçiminde bir yemiş.",
+			"Parlak yeşil sapı dikenlerle kaplı ve geniş bir yay çizerek kıvrılıyor; üstte ikinci bir yemişin bir kısmı görünüyor."
+		]
+	},
+	"[Food Raw] Eggs": {
+		"text": [
+			"Yan yana iki büyük yumurta.",
+			"Öndeki dik duruyor; krem rengi, kahverengi benekli ve tabanı düz kahverengi; arkasındaki yumurtanın çoğu kahverengi lekelerle kaplı."
+		]
+	},
+	"[Food Raw] Fish": {
+		"text": [
+			"Yandan görünen, büyük, parlak mavi bir balığın başı.",
+			"Yuvarlak, koyu bir gözü var ve gözün kenarı kehribar rengi; kalın turkuaz dudaklarının köşesi aşağı dönük ve kaşın arkasından üst üste binen pullar başlıyor."
+		]
+	},
+	"[Food Raw] Grain": {
+		"text": [
+			"Saplarından sıkıca bağlanmış, başları aşağıda sarkan olgun, altın renkli başaklar demeti.",
+			"Dolgun taneler her başakta sıkıca dizilmiş ve bağın çevresinden kuru, kıvrık yapraklar dışarı çıkıyor."
+		]
+	},
+	"[Food Raw] Herbs": {
+		"text": [
+			"Bir araya toplanmış üç çeşit taze yeşil ot.",
+			"Bir yanda kenarları soluk, uzun, yumuşak yapraklar, öbür yanda bir küme parlak, yuvarlak yaprak var; üstlerinde kısa, ince iğne yapraklı bir dal kıvrılıyor."
+		]
+	},
+	"[Food Raw] Insects": {
+		"text": [
+			"Neredeyse halka olacak kadar kıvrılmış, şişman, parlak bir kurt.",
+			"Gövdesi kehribar ve turuncu boğumlardan oluşuyor ve ince bir kuyruğa doğru daralıyor; küçük, soluk başının ucunda bir çift kütleşmiş kıskaç var."
+		]
+	},
+	"[Food Raw] Meat": {
+		"text": [
+			"Kalın bir parça çiğ et; parlak kırmızı ve beyaz çizgili.",
+			"Bir yanı içe doğru düzgün bir kavisle kesilmiş; alt kenar boyunca krem rengi bir yağ şeridi uzanıyor ve onun altında koyu, morumsu deri var."
+		]
+	},
+	"[Food Raw] Mushrooms": {
+		"text": [
+			"Birbirine yakın büyüyen, düz turuncu şapkalı, farklı boyutlarda dört mantar.",
+			"Şapkaların alt yüzü ince lamellerle çizgili; lameller, her birinin çevresinde düzensiz deri halkalar bulunan, kalın, krem rengi saplara iniyor."
+		]
+	},
+	"[Food Raw] Roots": {
+		"text": [
+			"Kanca biçiminde kıvrılmış, kalın, turuncu-kahverengi tek bir kök.",
+			"Üstte kütleşmiş, ince, kıvrık bir uca doğru daralıyor; yanında, spiral oluşturan ince koyu kırışıklıklar var."
+		]
+	},
+	"[Food Raw] Vegetables": {
+		"text": [
+			"Yuvarlak, yumrulu başlı, biçim olarak karnabahara yakın, kalın yeşil bir sebze.",
+			"Baş limon yeşili ve kenarları kıvırcık büyük, koyu yapraklar arasında, soluk yeşil bir sap üzerinde duruyor."
+		]
+	},
+	"[Mat Processed] Bricks": {
+		"text": [
+			"Kalın, açık kahverengi bir tuğlanın yakından görünen bir köşesi.",
+			"Düz üst yüzünden aşağı yuvarlak delikler iniyor; kenarları hafifçe aşınmış ve yüzeyi daha koyu kahverengi lekeli."
+		]
+	},
+	"[Mat Processed] Fabric": {
+		"text": [
+			"Geniş, düz kıvrımlar halinde duran parlak mavi kumaş.",
+			"Her kıvrımın üstü ışıkta soluk mavi, aralarındaki çukurlar koyu mavi."
+		]
+	},
+	"[Mat Processed] Parts": {
+		"text": [
+			"Yüzünü göstermek için eğik duran ağır bir çelik çark.",
+			"Kenarında kalın, geniş aralıklı dişler dışarı çıkıyor ve ortadaki deliğin çevresinde kabartma halkalar var; hepsi düz gri metalden."
+		]
+	},
+	"[Mat Processed] Pipe": {
+		"text": [
+			"Keskin bir dirseği olan, cilalı, turuncu-kahverengi bir bakır boru.",
+			"Açık ucu bir yana bakıyor, içinde mavi ışık var ve kenarından parlayan mavi su damlaları düşüyor."
+		]
+	},
+	"[Mat Processed] Planks": {
+		"text": [
+			"Biri diğerinin üstünde duran, soluk sarı odundan iki kalın tahta.",
+			"Uçları düz kesilmiş, ama uzun kenarları kaba, koyu kabukla kaplı."
+		]
+	},
+	"[Mat Raw] Algae": {
+		"text": [
+			"Spiral biçiminde dönen, parlak yeşil, sümüksü iplikler.",
+			"Orta kısım en parlak yer ve kenarlarda daha koyu, düzensiz iplikler uzanıyor."
+		]
+	},
+	"[Mat Raw] Clay": {
+		"text": [
+			"Kaba kesilmiş, altın-turuncu, kenarları yumuşak bir blok.",
+			"Yüzeyi düzensiz ve hafifçe oyuk; en yakın köşe düz, soluk ve parlak."
+		]
+	},
+	"[Mat Raw] Leather": {
+		"text": [
+			"Bir kısmı geri kalanın üzerine katlanmış, yumuşak, kestane kahvesi bir deri parçası.",
+			"Yüzeyde soluk kırışıklıklar ve sıyrıklar var; kenarlar kalın ve düzensiz kesilmiş."
+		]
+	},
+	"[Mat Raw] Plant Fibre": {
+		"text": [
+			"Uzun, saman renkli liflerden kalın bir demet.",
+			"Üst kısmına yakın bir yerden soluk gri-yeşil bir bant onu sıkıca bağlıyor; bandın altında demet genişliyor ve gevşek teller dışarı çıkıyor."
+		]
+	},
+	"[Mat Raw] Reeds": {
+		"text": [
+			"Eğik yatan, parlak yeşil, boğumlu saplardan sıkı bir demet.",
+			"Kesik uçlarının yakınında bir şerit beyaz kumaş sapların çevresine düğümlenmiş ve yanlarından birkaç dar yaprak dışarı çıkıyor."
+		]
+	},
+	"[Mat Raw] Resin": {
+		"text": [
+			"Koyu, kırmızımsı kahverengi şuruplu, sığ, yuvarlak, krem rengi bir kap.",
+			"Kubbeli kapağı bir yana kaldırılmış ve kapakla kenar arasında soluk, yapışkan iplikler uzanıyor."
+		]
+	},
+	"[Mat Raw] Scales": {
+		"text": [
+			"Bir ucu yuvarlak, öbür ucu sivri, üst üste duran büyük mavi-yeşil pullar.",
+			"Üzerlerinde ince kıvrık çıkıntılar var ve turkuazdan parlak maviye kadar parlıyorlar; kenarlarına yakın yerlerde pembe ve altın dokunuşlar var."
+		]
+	},
+	"[Mat Raw] Sparkdew": {
+		"text": [
+			"Parlayan mavi sıvıyla dolu, damla biçimli bir cam şişe; boynuna kırmızı bir ip sarılıp düğümlenmiş.",
+			"İçinde küçük, parlak benekler yüzüyor ve üste yakın koyu sıvının içinde daha açık mavi, hafif bir kıvrım var."
+		]
+	},
+	"[Mat Raw] Stone": {
+		"text": [
+			"Üstü düz, hafif mor tonlu, büyük, bloklu gri bir kaya parçası.",
+			"Yanlarından çatlaklar ve çıkıntılar iniyor ve dibinde daha küçük kaya parçaları duruyor."
+		]
+	},
+	"[Mat Raw] Wood": {
+		"text": [
+			"Yan yatırılmış, uçları dışa bakan, taze kesilmiş tomruklar.",
+			"Kesilmiş uçlar soluk sarı ve belirgin yaş halkalı; kahverengi kabuk bazı yerlerde soyulmuş ve altındaki açık renkli odun görünüyor."
+		]
+	},
+	"[Metal] Copper Bar": {
+		"text": [
+			"Köşeleri yuvarlak bir tuğla biçiminde, kalın, parlak turuncu bir metal külçe.",
+			"Üstünde derin, dikdörtgen bir çukur var ve ışık düşen yerlerde kenarlar parlıyor."
+		]
+	},
+	"[Metal] Copper Ore": {
+		"text": [
+			"Bir yanında kütleşmiş bir uca yükselen, tırtıklı, parlak turuncu bir cevher parçası.",
+			"Kaba, kıymık gibi yüzleri ışıkta soluk şeftali rengi, gölgede koyu pas rengi."
+		]
+	},
+	"[Metal] Crystalized Dew": {
+		"text": [
+			"Üstü düz, yanları eğimli, düz, parlak mavi bir metal külçe.",
+			"İçinden dalgalı çizgiler dönüyor, kenarlar buz beyazı parlıyor ve üzerine küçük mavi parıltılar dağılmış."
+		]
+	},
+	"[Needs] Ale": {
+		"text": [
+			"Dik tahtalardan yapılmış, iki koyu metal çemberli ve kalın metal saplı, sağlam bir ahşap bira kupası.",
+			"Kremsi köpük kenardan taşıp bir yandan aşağı akıyor ve ortada biraz kırmızımsı içki görünüyor."
+		]
+	},
+	"[Needs] Boots": {
+		"text": [
+			"Bir çift sağlam kahverengi deri bilek botu; biri ışıkta, öbürü arkasında gölgede.",
+			"Öndeki botun ucu düz açık kahverengi, yanında yukarı çapraz bağcıkları var ve geniş, soluk renkli kıvrık ağzı sivri uçla aşağı katlanmış."
+		]
+	},
+	"[Needs] Coats": {
+		"text": [
+			"İçinde kimse olmadan dik duran, parlak yeşil kapüşonlu bir kabanın üst kısmı.",
+			"Açık kapüşonun içi koyu; çevresinde ve ön tarafında aşağı doğru sarı bir şerit uzanıyor ve göğüs boyunca geniş bir sarı çizgi geçiyor."
+		]
+	},
+	"[Needs] Incense": {
+		"text": [
+			"Parlak mavi kristallerle dolu, yuvarlak, altın kahverengi bir kutu.",
+			"Kapak kristallerin üstünde yarı açık duruyor ve kutu ile kapağın her yanı spiraller ve kıvrımlarla oyulmuş."
+		]
+	},
+	"[Needs] Scrolls": {
+		"text": [
+			"Altta sarılı, gevşek kıvrımlar halinde duran, sararmış tek bir uzun parşömen şeridi.",
+			"Okunamayan bir yazıyla yazılmış, büyük, kıvrımlı, mavimsi siyah el yazısı üzerini kaplıyor ve kenarları yırtık ve düzensiz."
+		]
+	},
+	"[Needs] Scrolls - tutorial": {
+		"text": [
+			"Altta sarılı, gevşek kıvrımlar halinde duran, sararmış tek bir uzun parşömen şeridi.",
+			"Okunamayan bir yazıyla yazılmış, büyük, kıvrımlı, mavimsi siyah el yazısı üzerini kaplıyor ve kenarları yırtık ve düzensiz."
+		]
+	},
+	"[Needs] Tea": {
+		"text": [
+			"Aynı renkte bir tabağın üstünde, parlayan yeşil çayla dolu mavi-gri bir fincan.",
+			"Yüzeyinde ışık iplikleri bir ağ oluşturuyor, yeşil kıvılcımlar yukarı süzülüyor ve kenarında kenarları tırtıklı taze yapraklar duruyor."
+		]
+	},
+	"[Needs] Training Gear": {
+		"text": [
+			"Bambu şeritlerden yapılmış bir talim kılıcı.",
+			"Uzun sapı beyaz kumaş sarıyor ve bıçağı yarıya kadar bağlıyor; yuvarlak ahşap kabzanın altında kırmızı bir ip bağlı ve püsküllenmiş ucu serbest sarkıyor."
+		]
+	},
+	"[Needs] Wine": {
+		"text": [
+			"Alt yarısı örme hasır bir sepetin içinde olan, parlak mor şarapla dolu geniş, yuvarlak bir cam testi.",
+			"Şarap mantar tıpalı boyna doğru dönüyor ve hasır bir sap boynu sepete bağlıyor."
+		]
+	},
+	"[Other] Fertilizer": {
+		"text": [
+			"Dört köşesinin her biri küçük bir uca doğru çekilmiş, dolu, kare, açık kahverengi kumaş bir çuval.",
+			"Ön yüzüne içinde yapraklı bir dal olan beyaz bir halka basılmış ve bir yanı kaba çapraz dikişlerle kapatılmış."
+		]
+	},
+	"[Other] Fishing Bait": {
+		"text": [
+			"Yumuşak, ufalanan, turuncu-kahverengi yem öbekleriyle tepeleme dolu, kare, mavi-gri bir kova.",
+			"Yığının bir yanına ahşap bir kepçe saplanmış ve sapı yukarı çıkıyor."
+		]
+	},
+	"[Other] Fuel Rod": {
+		"text": [
+			"Ucunda keskin, soluk mavi sivri bir uç olan ince bir metal çubuk.",
+			"Gümüşi gövdesinde koyu, kıvrımlı çizgiler var, sivri ucun altındaki halka parlak mavi ve her yanında mavi ışık parlıyor."
+		]
+	},
+	"[Packs] Pack of Building Materials": {
+		"text": [
+			"Üstü düz, kapalı, sağlam bir ahşap sandık.",
+			"Her kenarı sıyrılmış gri metal şeritlerle kaplı ve daha fazla şerit ön ve üst kalasların üzerinden çapraz geçiyor."
+		]
+	},
+	"[Packs] Pack of Crops": {
+		"text": [
+			"Yuvarlak bir ahşap sepete yerleştirilmiş, dolu, krem rengi bir çuval.",
+			"Çuvalın boynu kahverengi iple bağlı ve kırışık üst kısmı düğümün üstünde açık; soluk kumaş sepetin çıtaları arasındaki boşluklardan görünüyor."
+		]
+	},
+	"[Packs] Pack of Luxury Goods": {
+		"text": [
+			"Cilalı, kırmızımsı kahverengi odundan, gümüşi metal çerçeveli bir sandığın köşesi.",
+			"Önüne T biçimli anahtar deliği olan kare bir kilit plakası yerleştirilmiş; yanında elmas biçimli gümüş bir perçin var ve üst köşede beyaz bir parıltı çakıyor."
+		]
+	},
+	"[Packs] Pack of Provisions": {
+		"text": [
+			"Parlak kırmızı kumaştan, üstünde taşıma halkası olan dolu bir sırt çantası.",
+			"Büyük kapağı kabarık, krem rengi yünle kenarlanmış ve kahverengi deri bir kayış önde tokayla kapatıyor."
+		]
+	},
+	"[Packs] Pack of Trade Goods": {
+		"text": [
+			"Kapağı yuvarlak, kapalı mor bir sandık.",
+			"Kalın gümüş-gri metal kenarlarını çerçeveliyor, mor panellerde koyu perçinler var ve önde kalkan biçimli bir kilit duruyor."
+		]
+	},
+	"[Tools] Simple Tools": {
+		"text": [
+			"U harfi biçiminde bükülmüş, ucu düz ve çentikli bir çelik levyenin kancalı ucu.",
+			"Metal mavi bir parlaklığa sahip ve sapın çevresine soluk renkli kumaş sarılmış."
+		]
+	},
+	"[Valuable] Amber": {
+		"text": [
+			"Kenarında düz yüzler kesilmiş, kalın, yuvarlak bir kehribar parçası.",
+			"Yanları koyu turuncu, düz ön yüzü altın rengi; derinlerde daha koyu bir kıvrım var ve kenarında beyaz bir parıltı çakıyor."
+		]
+	},
+	"[Valuable] Ancient Tablet": {
+		"text": [
+			"Kenarları çentikli ve kırık, soluk yeşil taştan bir levha.",
+			"Yüzü büyük ve küçük oyulmuş dairelerle kaplı ve dairelerin içinde sıra sıra küçük semboller var; aralarında taşın üzerinden derin, düz oluklar geçiyor."
+		]
+	},
+	"[Valuable] Thunderblight Shard": {
+		"text": [
+			"Yan yana yukarı doğru eğik duran, içi parlak mavi ve mor, büyük, keskin kristal bıçaklar.",
+			"Her kenar soluk mavi parlıyor ve çevrelerindeki koyu mavi havada tırtıklı yıldırım geçiyor."
+		]
+	},
+	"[Vessel] Barrels": {
+		"text": [
+			"Düz yüzünü göstermek için eğik duran şişman bir ahşap fıçı.",
+			"Ortada şişkinleşen, altın kahverengi tahtalardan yapılmış ve iki siyah metal çemberle sıkıca tutulmuş."
+		]
+	},
+	"[Vessel] Pottery": {
+		"text": [
+			"Düz, soluk bej renkli, boyasız ve pürüzsüz, yuvarlak bir kil kavanoz.",
+			"Kısa bir boynu, kalın bir ağzı ve boynun her iki yanında halka biçimli bir kulpu var."
+		]
+	},
+	"[Vessel] Waterskin": {
+		"text": [
+			"Ucu yukarı kıvrılmış, dar boynunda mantar tıpa olan kahverengi deri bir matara.",
+			"İç kavis boyunca dikişi kalın, soluk renkli bir ip bağlıyor ve boyundan uzun bir deri kayış sarkıyor."
+		]
+	},
+	"[WE] Fuel Core": {
+		"text": [
+			"Parlayan mavi sıvıyla dolu, damla biçimli bir cam şişe; boynuna kırmızı bir ip sarılıp düğümlenmiş.",
+			"İçinde küçük, parlak benekler yüzüyor ve üste yakın koyu sıvının içinde daha açık mavi, hafif bir kıvrım var."
+		]
+	},
+	"[Water] Clearance Water": {
+		"text": [
+			"Derin, koyu bir çukurun çevresinde kıvrılan, altın renkli sıvıdan büyük bir dalga.",
+			"Kalın sarı ve turuncu çizgiler halinde akıyor ve altta parlak dalgacıklara ve sıçramalara dönüşüyor."
+		]
+	},
+	"[Water] Drizzle Water": {
+		"text": [
+			"Yağmurdan ıslanmış geniş yeşil bir yaprak; arkasında gölgede ikinci bir yaprak daha var.",
+			"Parlak yüzeyinde yuvarlak damlalar duruyor ve su alt kenar boyunca akıp parlak, yeşilimsi damlalar halinde düşüyor."
+		]
+	},
+	"[Water] Storm Water": {
+		"text": [
+			"Koyu bir rüzgar girdabının ortasında asılı duran, parlayan mavi bir su küresi.",
+			"Koyu mor çizgiler küçük, parlak damlalar taşıyarak çevresinde spiral çiziyor ve dalgalı yüzeyinde beyaz ışık parlıyor."
+		]
+	},
+	"_Meta Artifacts": {
+		"text": [
+			"Ağır, elmas biçimli bir çerçevenin içine derin oturtulmuş, alt ve üst ucu sivri, düz mavi bir değerli taş.",
+			"Çerçeve altın ve gümüş katmanlardan oluşuyor ve her yanında kısa bir sivrilik var; taş soluk maviden siyaha geçiyor."
+		]
+	},
+	"_Meta Food Stockpiles": {
+		"text": [
+			"Kırmızı beyaz kareli kumaş serilmiş bir kasede yuvarlak, altın kahverengi ekmek topları.",
+			"Her ekmeğin hamuruna derin bir çarpı kesilmiş; hamur pişerken yarılmış ve içindeki soluk sarı kısım görünüyor."
+		]
+	},
+	"_Meta Machinery": {
+		"text": [
+			"Birbirine yakın duran, farklı boyutlarda üç ağır çelik çark.",
+			"Sağlam ve mavi-gri, kalın, kare dişli ve her birinin ortasında kabarık bir topuz var; arkalarında gölgede koyu bir metal iskelet duruyor."
+		]
+	}
+}

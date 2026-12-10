@@ -1,0 +1,85 @@
+{
+	"construction": {
+		"text": [
+			{
+				"site=early": "Un andamio de madera sin revestimiento, con cubiertas de tablas sobre postes, sujeto con uniones de metal, y con polvo que se levanta a su alrededor.",
+				"site=middle": "Un andamio de madera alto, con cubiertas de tablas sobre postes, sujeto con uniones de metal, y con un edificio medio enterrado que sale del suelo en su interior.",
+				"site=late": "Un andamio de madera bajo se encuentra alrededor de las paredes."
+			}
+		]
+	},
+	"cysts": {
+		"text": [
+			{
+				"cysts=one&storm=no": "Un capullo cerrado de color gris azulado, rodeado de un anillo de hojas verde vivo, está creciendo en el edificio.",
+				"cysts=many&storm=no": "Unos capullos cerrados de color gris azulado, cada uno rodeado de un anillo de hojas verde vivo, están creciendo en el edificio.",
+				"cysts=one&storm=yes": "Una flor abierta enorme está creciendo en el edificio, con pétalos violeta pálido que son azul oscuro en las puntas y tienen manchas rojas y turquesa.",
+				"cysts=many&storm=yes": "Unas flores abiertas enormes están creciendo en el edificio, con pétalos violeta pálido que son azul oscuro en las puntas y tienen manchas rojas y turquesa."
+			}
+		]
+	},
+	"fog": {
+		"text": [
+			{
+				"biome=Bay&season=Drizzle": "Una bruma espesa de verde azulado intenso cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Bay&season=Clearance": "Una bruma espesa de verde azulado claro cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Bay&season=Storm": "Una bruma espesa de azul marino intenso cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Cave&season=Drizzle": "Una bruma espesa de azul acero cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Cave&season=Clearance": "Una bruma espesa de azul grisáceo pálido, casi blanco, cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Cave&season=Storm": "Una bruma espesa de azul intenso cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Coral Forest&season=Drizzle": "Una bruma espesa de azul violáceo, con manchas de azul más claro, cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Coral Forest&season=Clearance": "Una bruma espesa de color morado, cercano al magenta, cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Coral Forest&season=Storm": "Una bruma espesa de azul violeta intenso cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Cursed Royal Woodlands&season=Drizzle": "Una bruma espesa de azul marino intenso cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Cursed Royal Woodlands&season=Clearance": "Una bruma espesa de azul verdoso claro cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Cursed Royal Woodlands&season=Storm": "Una bruma espesa de azul real intenso cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Moorlands&season=Drizzle": "Una bruma espesa de azul cielo pálido cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Moorlands&season=Clearance": "Una bruma espesa de azul muy pálido, blanquecino, cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Moorlands&season=Storm": "Una bruma espesa de azul medio cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Poro Biome&season=Drizzle": "Una bruma espesa de verde mar cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Poro Biome&season=Clearance": "Una bruma espesa de verde azulado vivo cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Poro Biome&season=Storm": "Una bruma espesa de verde azulado oscuro, que se vuelve azul marino en los bordes, cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Royal Woodlands&season=Drizzle": "Una bruma espesa de azul grisáceo cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Royal Woodlands&season=Clearance": "Una bruma espesa de gris pálido con un leve tono lila cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Royal Woodlands&season=Storm": "Una bruma espesa de azul intenso con un leve tono violeta cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Sealed Biome&season=Drizzle": "Una bruma espesa de azul vivo, con franjas más claras, cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Sealed Biome&season=Clearance": "Una bruma espesa de violeta oscuro cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Sealed Biome&season=Storm": "Una bruma espesa de azul marino muy oscuro, casi negro, cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Wasteland&season=Drizzle": "Una bruma espesa de color café arenoso cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Wasteland&season=Clearance": "Una bruma espesa de ocre dorado, cercano al amarillo mostaza, cubre todo el claro, hasta los árboles de su borde.",
+				"biome=Wasteland&season=Storm": "Una bruma espesa de color café oscuro opaco con un ligero tono malva cubre todo el claro, hasta los árboles de su borde.",
+				"biome=The Marshlands&season=Drizzle": "Una red de hebras de azul grisáceo pálido cubre todo el claro, hasta los árboles de su borde. Debajo, el suelo es de un azul oscuro, casi negro, y por los huecos se ve naranja óxido.",
+				"biome=The Marshlands&season=Clearance": "Una red de hebras pálidas cubre todo el claro, hasta los árboles de su borde. Debajo, el suelo es azul índigo, y por los huecos se ve naranja óxido tenue.",
+				"biome=The Marshlands&season=Storm": "Una red de hebras de azul grisáceo pálido cubre todo el claro, hasta los árboles de su borde. Debajo, el suelo es azul marino oscuro, y por los huecos solo se ve un poco de naranja óxido.",
+				"biome=other": "Una bruma espesa cubre todo el claro, hasta los árboles de su borde."
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "Su superficie es lisa, con tenues vetas más oscuras que la cruzan en franjas largas e inclinadas.",
+				"biome=Cursed Royal Woodlands": "Muchas vetas oscuras, casi negras, cruzan su superficie en franjas largas e inclinadas.",
+				"biome=Moorlands": "Su superficie es lisa, con manchas suaves y más oscuras de nubes que la cruzan."
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Cursed Royal Woodlands,Moorlands,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "No se ve nada del suelo que hay debajo."
+			},
+			{
+				"marker=dangerous": "Sobre el centro del claro flota el cráneo pálido, de hueso, de una bestia de hocico largo y angosto y dientes al descubierto, visto de frente. Dos cuernos grandes de color café oscuro salen de su cabeza hacia ambos lados y terminan en espirales apretadas, con pequeñas espinas a lo largo.",
+				"marker=forbidden": "Sobre el centro del claro flota un escudo negro y con púas, con forma de cabeza de lobo de orejas puntiagudas, con un resplandor rojo alrededor del borde. Sobre él hay el cráneo pálido, de hueso, de una bestia que gruñe, con ojos rojos brillantes, una grieta oscura en la frente y las mandíbulas muy abiertas, llenas de colmillos largos.",
+				"marker=none&info=yes": "Sobre el centro del claro flota un pequeño rombo naranja con borde oscuro y una letra i negra."
+			},
+			{
+				"marker=dangerous&info=yes": "Junto a la punta del cuerno derecho hay un pequeño rombo naranja con borde oscuro y una letra i negra.",
+				"marker=forbidden&info=yes": "En la parte superior derecha del escudo hay un pequeño rombo naranja con borde oscuro y una letra i negra."
+			}
+		]
+	},
+	"worldfog": {
+		"text": [
+			"Nubes de tormenta azul oscuro cubren la tierra, en capas densas y arremolinadas de azul marino y gris pizarra.",
+			"Finas líneas de lluvia caen a través de ellas, y unas pocas líneas oscuras y tenues en zigzag las cruzan.",
+			"No se ve nada de la tierra que hay debajo.",
+			{
+				"marker=object": "Un signo de interrogación dorado flota sobre las nubes."
+			}
+		]
+	}
+}

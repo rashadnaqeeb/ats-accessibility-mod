@@ -1,0 +1,113 @@
+{
+	"Bay": {
+		"text": [
+			"Egy mustársárga és olajzöld alföld, kékeszöld és sötétzöld csíkokkal.",
+			"A talaj alacsony és enyhén redőzött, sötétebb kékeszöld gerincekkel és néhány kis, hegyes kékeszöld csúccsal a sárga között.",
+			"Egyes helyeken a kékeszöld egyetlen foltban gyűlik össze a közepe közelében, másokon csíkokban szétszórva fut át a sárgán.",
+			"Sok szakaszt élénkkék folyó szel át, amely vékony ágakra szakad."
+		]
+	},
+	"Cave": {
+		"text": [
+			"Egy csupasz, halványszürke szikla halma.",
+			"A szikla durva, szögletes tömbökre tört, ezüstszürke, a tetejükön fehér fénnyel és halvány kék árnyalattal.",
+			"Mély fekete repedések futnak a tömbök között, és némelyik repedésben egy kevés sötétzöld van.",
+			"Egyes helyeken a tömbök hosszú, redőzött sorokban fekszenek, másokon kerek, sötét mélyedés süllyed a sziklába."
+		]
+	},
+	"Citadel": {
+		"text": [
+			"Egy magas, sötét vulkán, halvány kő erőddel egy kerek teraszon az oldala félmagasságában.",
+			"A tetején lévő kráter izzó narancsvörös lávával van tele, és ugyanilyen piros csíkok futnak le a lejtőkön, fekete, szürke és kékeszöld sziklaredők között.",
+			"Fekete füstoszlop emelkedik a kráterből, narancssárga szikrákkal benne.",
+			"A terasz kiáll a hegyoldalból, és a szélét alacsony, halvány kőfal veszi körül.",
+			"Élénk sárgászöld talaj fekszik közvetlenül alatta.",
+			"A Fellegvár a terasz közepén áll, két magas, egyenes, keskeny toronnyal egymás mellett.",
+			"A tornyok között hegyes kapu van, és a kapu fölött levelekkel ellátott ág piros jelképe.",
+			"Alacsonyabb, négyszögletes épületek állnak a tornyok két oldalán, és kikövezett út vezet ki a kapuból, amely a fal felé szélesedik.",
+			"A vulkán lába körül kisebb dombok vannak csupasz, redőzött sziklából, a szélein zöld vidékkel."
+		]
+	},
+	"Coral Forest": {
+		"text": [
+			"Ibolyaszínű és kék dombok.",
+			"Alacsony, csupasz gerincek borítják a vidék közepét, szürkéskékek, halványabb szélekkel.",
+			"Körülöttük a talaj simán lejt lefelé, színek puha foltjaiban, amelyek egymásba olvadnak.",
+			"Egyes helyek többnyire tompa ibolyaszínűek, mások többnyire erős, mély kékek, és másokon a kettő egyenletesen keveredik.",
+			"A fény homályos."
+		]
+	},
+	"Cursed Royal Woodlands": {
+		"text": [
+			"Egy mélykék dombok tompa barna föld foltjaival.",
+			"A magaslat alacsony, éles gerincek tömege olyan mély kékben, hogy már majdnem ibolyaszínű, a tetejükön halványabb fénnyel.",
+			"Közöttük puha khaki és barnássárga foltok fekszenek.",
+			"Egyes szakaszok szinte teljesen kékek, másokon a barna borítja a talaj nagy részét.",
+			"Vékony kék patakok kanyarognak sok szakaszon át.",
+			"Alig van zöld, és a vidék sötét és komor."
+		]
+	},
+	"Moorlands": {
+		"text": [
+			"Téglavörös vidék palaszürke és szürkés ibolyaszínű gerincekkel.",
+			"A piros talaj alacsony, redőzött lejtőkre van hajtogatva.",
+			"A gerincek csupasz kőből emelkednek ki belőle, némelyik kis, éles csúcsokban, néhány szurdokban sötét kékeszölddel.",
+			"A gerincek alkothatnak egy hosszú hegyláncot, egy szoros csúcscsoportot, vagy több kis csoportot, köztük piros földdel.",
+			"Keskeny, tompa kékes ibolyaszínű patakok kanyarognak át a piros talaj egyes részein."
+		]
+	},
+	"Poro Biome": {
+		"text": [
+			"Olajzöld és sárgászöld vidék, kerek, majdnem fekete foltokkal pettyezve.",
+			"A talaj alacsony és puhának tűnik, khaki, olajzöld és arany színekben.",
+			"Egy része göcsörtös, magas fennsíkká emelkedik, víz nélkül.",
+			"Máshol élénkkék folyó kanyarog át rajta, egy emelkedett part körül görbülve, vagy sok ágra szakadva, amelyek szigetekre vágják a vidéket."
+		]
+	},
+	"Royal Woodlands": {
+		"text": [
+			"Zöld lejtők emelkednek alacsony kékeszöld hegyekig a közepén.",
+			"A szélek simák és füvesek, sok zöld árnyalatban a lime-tól a smaragdig, és a talaj onnan enyhén emelkedik.",
+			"A közepén a szikla csupasz, alacsony, redőzött csúcsokban kékesszürke és kékeszöld színben.",
+			"A csúcsok állhatnak egy csoportban, két szétszórt csoportban, vagy alkothatnak egy hosszú gerincet.",
+			"Egyes helyeken élénkkék patak kanyarog át a zöldön.",
+			"A vidék nyugodtnak látszik."
+		]
+	},
+	"Sealed Biome": {
+		"states": {
+			"veins": [
+				"red",
+				"lavender"
+			]
+		},
+		"text": [
+			"Egy mélykék dombok izzó erek hálója alatt.",
+			"A talaj alacsony, éles gerincek tömege olyan mély kékben, hogy már majdnem ibolyaszínű, köztük tompa barna foltokkal.",
+			{
+				"veins=red": "Élénkpiros fény fut át az egészen vastag, kanyargó erekben, és egyenes piros vonal fut minden szélén.",
+				"veins=lavender": "Élénk levendulaszínű fény fut át az egészen vastag, kanyargó erekben, és egyenes levendulaszínű vonal fut minden szélén."
+			},
+			"Vékony kék patakok látszanak át egyes helyeken.",
+			"A vidék sötét és komor."
+		]
+	},
+	"The Marshlands": {
+		"text": [
+			"Egy halvány kékesszürke dombok, hidegek és ködösek.",
+			"A színek közel maradnak egymáshoz, a palakéktől a halvány szürkéig, enyhe kékeszöld árnyalattal, és fehér fény éri a redőzött tetőket.",
+			"Alacsony, redőzött gerincek borítják a talaj nagy részét.",
+			"Sok helyen élénkkék patakok ágaznak szét rajta, vékony karokra szakadva."
+		]
+	},
+	"Wasteland": {
+		"text": [
+			"Rozsdaszínű vidék hamuszürke szikla közepe körül.",
+			"Az alacsony talaj égett narancssárga, okker és sötét vörösesbarna foltokból áll.",
+			"A közepe felé szürkévé válik, és csupasz, recés dombok állnak ott.",
+			"Egyes szakaszok többnyire szénszürkék, az egyik oldalukon narancssárgával.",
+			"Mások töredezettebbek, a kő zöldes árnyalattal.",
+			"Néhányban egyetlen halvány gerinc emelkedik narancssárga örvények között, mellette élénkkék, elágazó patakkal."
+		]
+	}
+}

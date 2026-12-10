@@ -1,0 +1,163 @@
+{
+	"Bat female": {
+		"text": [
+			"Wysoka, smukła nietoperzyca, która stoi na dwóch nogach, ubrana na ciemnoniebiesko, ze skrzydłami zamiast rąk i drugą parą ramion z mosiądzu.",
+			"Dwoje krótkich, spiczastych uszu sterczy z jej kaptura, który ma bladoniebieską krawędź.",
+			"We wnętrzu kaptura są dwoje czerwonych oczu, spiczasta srebrna blaszka na czole i szara metalowa maska z dwoma długimi kłami, która zakrywa nos i usta.",
+			"Jej ramiona są odsłonięte i właśnie tam zaczynają się skrzydła: długie szare ręce z zakrzywionymi pazurami i ciemnoczerwoną skórą rozpiętą między kośćmi palców.",
+			"Mosiężna płyta jest przypięta wokół jej talii, z okrągłą czerwoną soczewką świecącą pośrodku.",
+			"Mosiężne ramiona są przymocowane do boków tej płyty i mają grube, kanciaste mankiety oraz zakrzywione szczypce zamiast dłoni.",
+			"Jej spodnie są niebieskie, a wysokie czarne buty kończą się pazurami."
+		]
+	},
+	"Bat male": {
+		"text": [
+			"Chudy nietoperz, który stoi na dwóch nogach, z długimi skrzydłami zamiast rąk i drugą parą ramion z mosiądzu.",
+			"Nosi czerwony kaptur, który rozszerza się w krótką pelerynę z matową złotą krawędzią, a dwoje wysokich, wąskich szarych uszu sterczy przez jego wierzch.",
+			"We wnętrzu kaptura jego twarz zakrywa szara metalowa maska z otworami do oddychania i dwoma długimi białymi kłami.",
+			"Skrzydła wychodzą spod peleryny: długie, jasnoszare ręce z łupkowoniebieskimi pazurami i ciemnoczerwoną skórą rozpiętą między kośćmi palców.",
+			"Mosiężna płyta zakrywa przód jego ciała, z okrągłą czerwoną soczewką świecącą pośrodku.",
+			"Mosiężne ramiona są przymocowane do boków tej płyty i mają grube, kanciaste mankiety oraz zakrzywione szczypce zamiast dłoni.",
+			"Jego spodnie są brązowe, a ciemne buty kończą się pazurami."
+		]
+	},
+	"Beaver female": {
+		"text": [
+			"Niska, krępa bobrzyca, która stoi na dwóch nogach, w jaskrawozielonym kapturze.",
+			"Jej okrągła, owłosiona twarz jest złocistopomarańczowa na policzkach i biała wokół oczu i nad ustami.",
+			"Ma brązowe oczy z ciemnymi rzęsami, wąski niebieskoszary nos i małe usta, których kąciki opadają w dół.",
+			"Kaptur rozszerza się w krótką, postrzępioną pelerynę na jej ramionach, a pod nią są zielone rękawy i długie brązowe rękawiczki.",
+			"Nosi pikowany niebieski top, a na brzuchu brązowy skórzany gorset sznurowany z przodu.",
+			"Niżej ma szeroki pas ze srebrną sprzączką, brązowe skórzane spodnie i zabłocone szare buty.",
+			"Długa zielona spódnica zwisa z tyłu pasa, otwarta z przodu, a szeroki, płaski szary ogon z łuskami wystaje spod jej brzegu."
+		]
+	},
+	"Beaver male": {
+		"text": [
+			"Niski, bardzo szeroki stary bóbr, który stoi na dwóch nogach, w długim zielonym płaszczu z głębokim kapturem.",
+			"Jego twarz pokrywa pomarańczowobrązowe futro, z małymi oczami, błyszczącym niebieskoszarym nosem i grymasem niezadowolenia.",
+			"Ma gęste białe wąsy i długą kremową brodę, która kończy się szpicem poniżej piersi.",
+			"Płaszcz wisi rozpięty nad ciemnobrązową koszulą, a brązowy skórzany pas trzyma go w talii.",
+			"Rękawy płaszcza są zszyte grubym ściegiem, a ciężkie skórzane rękawice zakrywają jego dłonie i przedramiona.",
+			"Jego nogi są krótkie i grube, w czarnych spodniach i dużych brązowych butach z okrągłymi noskami.",
+			"Szeroki, płaski szary ogon wystaje spod tyłu płaszcza."
+		]
+	},
+	"Foxes female": {
+		"text": [
+			"Szczupła lisica, która stoi na dwóch nogach, ubrana na zielono, z długimi, zakrzywionymi cierniami wyrastającymi z przedramion i łydek.",
+			"Jej twarz jest u góry pomarańczowa, a u dołu biała, ze skośnymi, świecącymi, bladoniebieskimi oczami i niebieską plamą pod każdym z nich.",
+			"Jej niebieskozielone uszy są długie, sztywne i skierowane do tyłu.",
+			"Jej włosy są z dużych pomarańczowych liści z białymi końcami, ułożonych w warstwy do łopatek.",
+			"Nosi krótki zielony top ze wzorem liści, który zostawia odsłoniętą czerwonobrązową talię, i płytę na prawym ramieniu.",
+			"Poniżej pasa ma brązowe płyty na biodrach i obcisłe zielone getry.",
+			"Jej ręce mają blade, kudłate futro, które ciemnieje do czerni przy dłoniach, a jej bose stopy są czarne.",
+			"Gruby pomarańczowy ogon zwisa za nią do ziemi, z zielonymi grotami strzał pośrodku i białym końcem."
+		]
+	},
+	"Foxes male": {
+		"text": [
+			"Chudy lis, który stoi na dwóch nogach, ubrany w niebieskozieloną i miedzianą zbroję, z długimi, zakrzywionymi cierniami wyrastającymi z przedramion i łydek.",
+			"Jego twarz jest u góry pomarańczowa, a u dołu biała, z niebieskoczarnym nosem i skośnymi, świecącymi, bladoniebieskimi oczami.",
+			"Jego niebieskozielone uszy są długie, sztywne i skierowane do tyłu, a pod nimi z szyi wyrastają dwa zgięte szare rogi.",
+			"Szerokie, spiczaste płyty zakrywają jego ramiona, z niebieskozielonymi piórami zwisającymi spod prawej, a jego niebieskozielony napierśnik ma wzór liści.",
+			"Nosi workowate niebieskozielone i brązowe spodnie, związane przy kolanach.",
+			"Jego ręce mają białe futro, które ciemnieje do czerni przy dłoniach, a jego golenie są rdzawoczerwone, nad bosymi czarnymi stopami.",
+			"Długi pomarańczowy ogon zwisa za nim do ziemi, z niebieskozielonymi grotami strzał pośrodku i białym końcem."
+		]
+	},
+	"Frog female": {
+		"text": [
+			"Silna żaba z szerokimi biodrami, która stoi na dwóch nogach, z ostrym czerwonym rogiem nad każdym okiem, w krótkiej, bladoniebieskiej sukience.",
+			"Jej głowa jest gładka i zielona, z szerokimi, bladymi ustami, których kąciki lekko opadają, i czerwonymi oczami z ciężkimi powiekami i czarnymi obwódkami.",
+			"Rogi są cienkie i wyginają się w górę i na zewnątrz.",
+			"Małe żółte plamki pokrywają jej policzki, a czerwone pasy biegną w dół tyłu głowy.",
+			"Sukienka nie ma rękawów.",
+			"Ma szeroki złoty kołnierz, który z przodu kończy się szpicem, i złoty pas z okrągłą klamrą w kształcie liścia lilii wodnej.",
+			"Złote i brązowe opaski okrążają jej ramiona, nadgarstki i kostki.",
+			"Jej przedramiona są grube i silne, z dużymi niebieskimi dłońmi, a jej muskularne nogi są matowozielone, z długimi, płaskimi, bosymi stopami."
+		]
+	},
+	"Frog male": {
+		"text": [
+			"Ogromna, ciężka żaba, która stoi na dwóch nogach, z rogiem nad każdym okiem, wielkim okrągłym brzuchem i bardzo muskularnymi ramionami.",
+			"Jego głowa jest szeroka i płaska, bez szyi, a szerokie usta opadają nad podwójnym podbródkiem.",
+			"Jego oczy są jaskrawoczerwone, rogi grube i zielone z niebieskoczarnymi końcami, a po każdej stronie głowy jest blady krążek zamiast ucha.",
+			"Jego plecy i ramiona są jaskrawozielone, a klatka piersiowa i brzuch są odsłonięte, blade i gładkie.",
+			"Nosi tylko krótką, plisowaną białą spódniczkę z ciemnoczerwonymi klapkami obszytymi złotem, sznurowane ciemnoczerwone ochraniacze na przedramionach i ciemnoczerwone owijki na goleniach.",
+			"Jego duże dłonie są niebieskie, z grubymi, tępymi palcami.",
+			"Jego bose stopy są niebieskozielone, długie i płaskie, szerokie przy palcach."
+		]
+	},
+	"Harpy female": {
+		"text": [
+			"Wysoka, smukła kobieta z niebieską skórą, pierzastymi ramionami i długimi, cienkimi nogami ptaka, w białym kapturze i płaszczu.",
+			"Kaptur wystaje nad jej czołem w długi szpic, ukształtowany jak dziób, z małym niebieskim grzebieniem na górze i złotą podszewką.",
+			"We wnętrzu kaptura białe włosy otaczają delikatną ludzką twarz z ciemnymi, łukowatymi brwiami, bursztynowymi oczami i małymi, ciemnymi ustami.",
+			"Nosi obcisły fioletowy gorset ze złotym obszyciem i ciemnofioletowe getry ze złotymi opaskami.",
+			"Biały płaszcz jest otwarty z przodu i rozszerza się za nią.",
+			"Białe pióra pokrywają jej ramiona aż do niebieskich dłoni.",
+			"Dłuższe pióra zwisają zza dłoni do poniżej kolan, o końcach w kolorze łupkowoniebieskim.",
+			"Poniżej getrów jej nogi są czarne i bardzo cienkie, z dużymi szaroniebieskimi stopami ptaka."
+		]
+	},
+	"Harpy male": {
+		"text": [
+			"Wysoki, chudy mężczyzna z niebieską skórą, pierzastymi ramionami i nogami ptaka, w białym kapturze i fraku.",
+			"Kaptur wystaje nad jego czołem w długi szpic, ukształtowany jak dziób, z małym niebieskim grzebieniem na górze.",
+			"We wnętrzu kaptura jest chuda ludzka twarz z ciemnymi brwiami, zapadniętymi czerwonobrązowymi oczami i nieuśmiechniętymi ustami, a po każdej stronie zwisa długi kosmyk białych włosów.",
+			"Jasny frak ma ciemne klapy obszyte złotem i jest otwarty nad czerwoną kamizelką.",
+			"Grube białe pióra pokrywają jego ramiona aż do czerwonobrązowych dłoni.",
+			"Dłuższe pióra zwisają zza dłoni do poniżej kolan, białe przechodzące w łupkowoniebieskie.",
+			"Jego niebieskofioletowe spodnie są zebrane poniżej kolana.",
+			"Od tego miejsca w dół jego nogi są czarne i bardzo cienkie, z dużymi niebieskoszarymi stopami ptaka."
+		]
+	},
+	"Human female": {
+		"text": [
+			"Młoda kobieta w długim żółtym płaszczu, z drewnianą skorupą na plecach, prawie tak wysoką jak ona sama.",
+			"Skorupa ma kształt połowy jajka, ze szpicem u góry i wydrążoną stroną zwróconą ku niej.",
+			"Jest zrobiona z wyblakłych desek i skrzyżowanych pasów drewna.",
+			"Jej górna część sięga do przodu nad jej głową, a boki zakrzywiają się wokół niej, więc od tyłu widać tylko brzeg płaszcza i buty.",
+			"Pod żółtym kapturem ciemna grzywka opada na bladą, wąską twarz z brązowymi oczami i spiczastym podbródkiem.",
+			"Ciemna skóra pokrywa dużą część płaszcza: ćwiekowana kamizelka na piersi, gorset ze stalowymi zapinkami, gruby brązowy pas i panele po bokach spódnicy.",
+			"Rękawy kończą się szerokimi mankietami, a brzeg płaszcza jest zabłocony.",
+			"Jej rękawiczki i buty są czarne."
+		]
+	},
+	"Human male": {
+		"text": [
+			"Mocno zbudowany mężczyzna w długim żółtym płaszczu przeciwdeszczowym, z ogromną drewnianą skorupą przymocowaną do pleców.",
+			"Skorupa ma kształt połowy jajka, ze szpicem u góry i wydrążoną stroną zwróconą ku niemu.",
+			"Jej górna część sięga do przodu nad jego głową, boki zakrzywiają się wokół niego, a dół sięga prawie do jego butów.",
+			"Zewnętrzna strona jest zrobiona z wyblakłych desek i skrzyżowanych pasów drewna, więc od tyłu mężczyzna jest prawie całkiem ukryty.",
+			"Pod żółtym kapturem jest blada, chuda, zmęczona twarz, z opuszczonymi brązowymi brwiami, szarym zarostem i ustami, których kąciki opadają.",
+			"Ciemne pasy skorupy biegną nad krótką, zapinaną na guziki peleryną płaszcza.",
+			"Płaszcz ma niedbałe szwy na rękawach, szerokie mankiety, czerwonobrązowy pas i zabłocony brzeg.",
+			"Ma brązowe rękawiczki i szare gumowe buty."
+		]
+	},
+	"Lizard female": {
+		"text": [
+			"Krępa jaszczurka, która stoi na dwóch nogach, w szerokim, płytkim słomkowym kapeluszu ze stalową końcówką.",
+			"Ma gładki jasnobrązowy pysk, bladą dolną szczękę i złote oczy.",
+			"Długie, proste czerwone włosy opadają jej na plecy spod kapelusza.",
+			"Nosi krótką czarną kurtkę obszytą białym futrem, nad jaskrawoczerwonym topem sznurowanym w talii.",
+			"Jej getry są z przodu czerwone, a po bokach ciemne, obszyte takim samym białym futrem.",
+			"Jej dłonie są ciemne, a wysokie ciemne buty mają jasną płytkę na palcach.",
+			"Gruby jasnobrązowy ogon opada za nią łukiem, prawie do ziemi."
+		]
+	},
+	"Lizard male": {
+		"text": [
+			"Przysadzista jaszczurka, która stoi na dwóch nogach, w szerokim słomkowym kapeluszu, ze zgarbionymi plecami i ugiętymi kolanami.",
+			"Kapelusz jest szerokim, płytkim stożkiem ze stalową końcówką i leży tak nisko, że zakrywa jego oczy.",
+			"Pod rondem jest ciężki, tępy pysk, u góry pomarańczowobrązowy, a u dołu kremowy, z długimi, falistymi, zamkniętymi ustami.",
+			"Kudłate czerwonobrązowe futro sterczy wokół jego grubej szyi i zwisa na plecach aż do postrzępionego szpica.",
+			"Nosi ciemną niebieskofioletową tunikę, zawiniętą na piersi i przepasaną brązowym pasem, z postrzępionymi szpicami na ramionach i krótkimi jasnobrązowymi rękawami.",
+			"Szare bandaże owijają jego przedramiona i dłonie.",
+			"Jego workowate spodnie są wsunięte do wysokich czarnych butów.",
+			"Długi, gruby ogon zwisa za nim, owinięty szarymi bandażami od końca do końca."
+		]
+	}
+}

@@ -1,0 +1,2089 @@
+{
+	"07_b": {
+		"text": [
+			"Un trozo hueco de rama o de tronco pequeño, con el extremo abierto hacia el observador, arriba a la derecha.",
+			"La pared del tronco es fina y está agrietada en varios sitios, y el interior es oscuro.",
+			"Unos parches de corteza naranja amarronado, ásperos y redondeados, cubren el exterior."
+		]
+	},
+	"121_b": {
+		"text": [
+			"Un sombrero marrón de fieltro, de ala ancha, ladeado.",
+			"La copa está abollada por arriba y tiene una cinta marrón oscuro alrededor de la base.",
+			"El ala está gastada y es irregular, con una muesca en el borde delantero.",
+			"Un fino resplandor dorado rodea todo el sombrero, y unas motas doradas flotan a su alrededor."
+		]
+	},
+	"126": {
+		"text": [
+			"Una bola lisa y redonda de piedra naranja transparente.",
+			"Dentro se ven facetas ásperas y angulosas, de color rosa pálido cerca de la parte superior y marrón más oscuro hacia la inferior.",
+			"El borde brilla amarillo a la izquierda y rojo a la derecha, sobre un fondo negro."
+		]
+	},
+	"176_b": {
+		"text": [
+			"Un cuenco de madera marrón oscuro, inclinado, lleno de un líquido espeso de color crema.",
+			"Un mango de madera sobresale de él.",
+			"El borde del cuenco está astillado, y el líquido gotea por el borde delantero y forma charcos junto al cuenco."
+		]
+	},
+	"194_b": {
+		"text": [
+			"Un pequeño manojo de hojas secas de color paja, atadas con un cordel claro.",
+			"Las hojas anchas y puntiagudas cuelgan hacia la izquierda, y los tallos cortados sobresalen por encima del nudo."
+		]
+	},
+	"200_b": {
+		"text": [
+			"Un montón empinado de polvo marrón rojizo sobre una hoja cuadrada y amarillenta de papel o de tela.",
+			"Una pequeña cuchara de metal está delante del montón.",
+			"El fondo es negro."
+		]
+	},
+	"8098_b": {
+		"text": [
+			"Un barril grande de madera clara rosada, tumbado de lado sobre un soporte de madera.",
+			"Unas bandas anchas de metal azulado lo rodean.",
+			"El extremo redondo del barril está a la derecha, y el extremo izquierdo queda fuera de la vista."
+		]
+	},
+	"8108_b": {
+		"text": [
+			"Un barril de madera naranja amarronado, en posición vertical.",
+			"Tres bandas anchas de metal gris claro lo rodean: una arriba, una en el centro y una abajo.",
+			"La tapa de madera queda un poco por debajo del borde."
+		]
+	},
+	"8225_b": {
+		"text": [
+			"Un saco gordo de tela azul verdosa, atado por el cuello con una tira de tela marrón.",
+			"Una fila de puntadas marrones sube por su lado derecho.",
+			"Por encima del nudo, la tela suelta se abre.",
+			"El fondo es negro."
+		]
+	},
+	"84_b": {
+		"text": [
+			"Una larva gorda y naranja, con la cabeza abajo a la izquierda y el cuerpo que se estrecha hasta acabar en punta arriba a la derecha.",
+			"El cuerpo está cubierto de placas blindadas que se solapan.",
+			"Tiene un ojo grande, redondo y naranja pálido, y dos pinzas gruesas y curvas en la boca."
+		]
+	},
+	"BagsAndBoxes_10": {
+		"text": [
+			"Una pequeña bolsa marrón sobre un ancho cinturón de cuero marrón que pasa en diagonal por detrás.",
+			"La bolsa tiene una solapa ancha de lados inclinados, un borde inferior recto y un ribete marrón claro, y se cierra con un botón redondo de metal."
+		]
+	},
+	"BagsAndBoxes_100": {
+		"text": [
+			"Un cofre de madera cerrado, con la tapa redondeada.",
+			"Los tablones son de color marrón dorado, y unas tiras de metal claro cubren todos los bordes y pasan por encima de la tapa.",
+			"Una placa cuadrada de metal con un ojo de cerradura está en el frente."
+		]
+	},
+	"BagsAndBoxes_108": {
+		"text": [
+			"La parte superior de un saco lleno de tela blanco grisáceo.",
+			"Varias vueltas de cuerda color crema atan el cuello, y la tela suelta por encima de la cuerda se abre en abanico."
+		]
+	},
+	"BagsAndBoxes_19": {
+		"text": [
+			"Un pequeño bolso de hombro gris verdoso, inclinado hacia la izquierda.",
+			"La ancha solapa delantera se cierra con un botón redondo blanco, y una correa cuelga en forma de lazo a la izquierda.",
+			"El fondo es negro y azul oscuro."
+		]
+	},
+	"BagsAndBoxes_22": {
+		"text": [
+			"Una bolsa cuadrada de cuero naranja amarronado.",
+			"La solapa delantera, en punta, tiene un ancho borde amarillo y un botón redondo amarillo.",
+			"Unas pocas puntadas oscuras remiendan la parte inferior derecha."
+		]
+	},
+	"BagsAndBoxes_26": {
+		"text": [
+			"Una esquina de una caja de madera cerrada, vista desde arriba.",
+			"La tapa está hecha de tablones anchos de color marrón claro, sujetos con clavos de metal grises.",
+			"Los lados son de un marrón más oscuro, y un tablón tiene el extremo astillado."
+		]
+	},
+	"BagsAndBoxes_32": {
+		"text": [
+			"Un saco lleno de tela verde vivo, inclinado hacia la derecha.",
+			"Un cordel fino azul verdoso está enrollado alrededor del cuello.",
+			"Por encima del cordel, la boca del saco cuelga muy abierta y deja ver el interior verde más oscuro."
+		]
+	},
+	"BagsAndBoxes_58": {
+		"text": [
+			"Una bolsa pequeña y rechoncha de tela marrón, en posición vertical.",
+			"Un cordel azul la ata por el cuello, con los dos extremos colgando por delante.",
+			"Por encima del cordel, la tela se ensancha y deja ver un forro verde amarillento pálido.",
+			"El fondo es verde oscuro."
+		]
+	},
+	"BagsAndBoxes_60": {
+		"text": [
+			"Una mochila vieja de cuero naranja amarronado, vista de lado.",
+			"Una ancha correa de hombro cuelga a la izquierda, junto a un gran hueco oscuro de la mochila.",
+			"La solapa de arriba está rasgada en el borde, y un trozo corto de cuerda color crema cuelga por delante.",
+			"El fondo es azul oscuro."
+		]
+	},
+	"BagsAndBoxes_66": {
+		"text": [
+			"Una ancha bolsa de cuero marrón con una gran solapa redondeada sobre el frente.",
+			"Una correa oscura cruza la solapa y se cierra con una hebilla cuadrada de metal.",
+			"Unas pocas puntadas remiendan el borde inferior de la solapa."
+		]
+	},
+	"BagsAndBoxes_75": {
+		"text": [
+			"Un cofre de madera verde vivo, cerrado, visto de frente.",
+			"Un pesado marco de metal verde grisáceo claro cubre las esquinas y cruza por el centro.",
+			"Un gran remache puntiagudo de metal sobresale a cada lado, y una cerradura de seis lados con un ojo de cerradura cuelga en el centro."
+		]
+	},
+	"BagsAndBoxes_76": {
+		"text": [
+			"Un cofre cerrado con la tapa de madera rosa vivo y el frente morado oscuro.",
+			"Un pesado marco de metal azul claro cubre las esquinas y cruza por el centro.",
+			"El marco tiene una gran espiral a cada lado.",
+			"En el centro hay una placa con el ojo de la cerradura, con forma de hojas puntiagudas."
+		]
+	},
+	"BagsAndBoxes_77": {
+		"text": [
+			"Un cofre de madera marrón, cerrado, visto de frente.",
+			"Un pesado marco de metal gris azulado cubre las esquinas y cruza por el centro.",
+			"Un remache redondo de metal está a cada lado, y una cerradura grande y lisa con un ojo de cerradura está en el centro."
+		]
+	},
+	"BagsAndBoxes_98": {
+		"text": [
+			"Una caja baja y cuadrada de tablones rojo rosado, con metal blanco en los bordes.",
+			"Un asa blanca y cuadrada se alza desde el centro de la tapa.",
+			"El fondo es morado oscuro."
+		]
+	},
+	"Barbarian_icons_67_b": {
+		"text": [
+			"Unos gruesos mechones puntiagudos de pelo o de plumas marrones, vistos de cerca.",
+			"Se superponen en capas, de color marrón claro arriba a la derecha y más oscuros hacia abajo a la izquierda, y asoman mechones marrón rojizo oscuro por detrás de los bordes.",
+			"El fondo es negro."
+		]
+	},
+	"Blackberry_01_b": {
+		"text": [
+			"Dos racimos gruesos de bayas redondas y brillantes, uno junto al otro.",
+			"Las bayas son azules y moradas arriba y rosa vivo abajo.",
+			"Unas hojas verde vivo sobresalen por detrás."
+		]
+	},
+	"BlueLootBox_17_b": {
+		"text": [
+			"Un cuchillo pequeño con una hoja de acero estrecha y afilada que apunta hacia arriba a la derecha.",
+			"Cuero marrón rojizo envuelve su grueso mango, que termina en un remate redondo de metal.",
+			"El fondo es verde oscuro."
+		]
+	},
+	"BlueLootBox_32_b": {
+		"text": [
+			"Un saco grande y lleno de tela rosa.",
+			"Un cordel gris claro ata el cuello con un lazo suelto, y el extremo suelto de la tela se dobla hacia la derecha."
+		]
+	},
+	"BlueLootBox_34_b": {
+		"text": [
+			"Una bolsa rechoncha de cuero marrón claro, estrecha por arriba y redonda por abajo.",
+			"Unas puntadas grandes bajan por su lado izquierdo.",
+			"Un cordel claro la ata, y el extremo suelto de la bolsa se dobla hacia la derecha."
+		]
+	},
+	"BlueLootBox_57_b": {
+		"text": [
+			"Un disco pesado y redondo de piedra azul oscuro dentro de un grueso marco plateado.",
+			"Unas finas grietas azul claro cubren toda la piedra.",
+			"Unas pequeñas marcas están grabadas alrededor del marco."
+		]
+	},
+	"BlueLootBox_89_b": {
+		"text": [
+			"Un grueso fajo de papel amarillento, con una esquina apuntando hacia el observador.",
+			"Una letra desvaída cubre la hoja de arriba, y su borde está rasgado.",
+			"Una correa azul con una hebilla plateada cuadrada rodea el fajo."
+		]
+	},
+	"BlueLootBox_90_b": {
+		"text": [
+			"Una hoja de pergamino amarillento con seis líneas de letra marrón dentro de un fino borde dibujado.",
+			"Un sello redondo de cera naranja rojizo está estampado en la esquina inferior derecha, con dos cintas cortas colgando de él.",
+			"Otra hoja está debajo."
+		]
+	},
+	"Brewery_icon": {
+		"text": [
+			"Un pequeño edificio de paredes blancas con un tejado empinado de tejas azules y gruesas vigas curvas de madera a lo largo de los bordes del tejado.",
+			"Un corto tramo de escalones sube hasta su puerta roja.",
+			"A su izquierda hay un depósito redondo de metal, abierto por arriba y lleno de agua azul vivo y brillante.",
+			"Unas gruesas tuberías azules van del depósito hasta el tejado, y unos barriles pequeños están en el suelo, delante."
+		]
+	},
+	"Explorers Lodge_icon": {
+		"text": [
+			"Una casa de madera oscura con un tejado empinado e irregular de tejas rojas y marrones.",
+			"Unos troncos toscos están colocados sobre el tejado, y varios de ellos se cruzan en un punto cerca del centro.",
+			"Unas largas púas claras y curvas sobresalen de la cumbrera y de los dos extremos de la casa.",
+			"Unos escalones cortos de madera suben hasta la parte delantera."
+		]
+	},
+	"ForestIcons_100_b": {
+		"text": [
+			"Una excrecencia irregular de color marrón claro, formada por varias protuberancias redondeadas unidas.",
+			"Cada protuberancia tiene un agujero arriba lleno de baba verde vivo.",
+			"La más grande está arriba a la izquierda, y cuatro más pequeñas están debajo y a su derecha.",
+			"El fondo es verde."
+		]
+	},
+	"ForestIcons_101_b": {
+		"text": [
+			"Un bolso de hombro verde hecho de hojas grandes.",
+			"La solapa delantera, en punta, se cierra con un botón redondo verde claro.",
+			"Unas hojas pequeñas sobresalen a lo largo del borde inferior y donde se sujetan las correas.",
+			"Las correas también son verdes, y las sueltas terminan en anillas de metal."
+		]
+	},
+	"ForestIcons_114_b": {
+		"text": [
+			"Una corona de hojas verdes sobre un fondo negro, con una gran flor blanca delante.",
+			"La flor tiene muchos pétalos estrechos y puntiagudos alrededor de un centro amarillo pálido y naranja.",
+			"Unas pocas flores blancas diminutas crecen a cada lado de la corona."
+		]
+	},
+	"ForestIcons_32_b": {
+		"text": [
+			"Un disco redondo de madera con el dibujo de un árbol.",
+			"El árbol tiene una copa ancha, redondeada y verde vivo, un tronco grueso marrón y raíces que se extienden por abajo.",
+			"La madera de detrás es naranja amarronado, con una banda clara alrededor y un borde marrón más oscuro."
+		]
+	},
+	"ForestIcons_35_b": {
+		"text": [
+			"Una hoja de papel naranja amarronado, arrugada y con los bordes rasgados.",
+			"Un abeto verde oscuro está pintado en el centro, dentro de un anillo verde claro.",
+			"La esquina superior derecha de la hoja está doblada, y una fina línea marrón recorre el borde."
+		]
+	},
+	"ForestIcons_46_b": {
+		"text": [
+			"Tres racimos de bayas naranjas y brillantes, que cuelgan de finos tallos verdes.",
+			"Unas hojas verdes largas y estrechas crecen por encima.",
+			"Detrás hay un tenue resplandor dorado."
+		]
+	},
+	"Grove_icon": {
+		"text": [
+			"Un pequeño edificio de madera con un alto tejado en forma de cúpula.",
+			"La cúpula está hecha de capas desiguales de tejas, claras abajo y naranja oxidado arriba, con bandas de metal azul por encima y plantas verdes en la cima.",
+			"Descansa sobre gruesos troncos rojizos con extremos claros y puntiagudos que sobresalen en las esquinas.",
+			"Unos gruesos tocones de árbol sostienen las esquinas, con las raíces extendidas por el suelo."
+		]
+	},
+	"Herb Garden_icon": {
+		"text": [
+			"Un refugio bajo de madera con un tejado ancho a dos aguas y el frente abierto.",
+			"El tejado está cubierto de tejas marrón claro, con gruesos troncos marrón rojizo a lo largo de la cumbrera y de los bordes y remates de metal azul en las esquinas.",
+			"Una cabeza de animal clara y tallada cuelga bajo el extremo delantero del tronco superior.",
+			"Unos postes oscuros están en las esquinas delanteras.",
+			"Delante, una tela verde con dibujos cuelga sobre un pequeño marco de madera."
+		]
+	},
+	"HuntingIcons_108_b": {
+		"text": [
+			"Una gruesa loncha de carne roja cruda con un borde de grasa blanca.",
+			"Dos huesos redondos cortados se ven en la carne, y unas líneas claras de grasa la atraviesan.",
+			"El fondo es rojo oscuro."
+		]
+	},
+	"Icon_Cornerstone_AlarmBells": {
+		"text": [
+			"Una campana dorada que cuelga de una gruesa cuerda roja y se balancea hacia un lado.",
+			"El badajo redondo asoma por debajo del borde.",
+			"Unos finos anillos rosas se extienden alrededor del badajo para mostrar el sonido, sobre un fondo azul oscuro y morado."
+		]
+	},
+	"Icon_Cornerstone_BedAndBReakfast": {
+		"text": [
+			"Una sartén gris llena de desayuno, vista de cerca.",
+			"Dos huevos fritos con yemas amarillo vivo están uno junto al otro, con tiras de beicon delante.",
+			"Detrás de los huevos hay un montón de patatas doradas en dados con hojas verdes mezcladas."
+		]
+	},
+	"Icon_Cornerstone_BloodPriceContract": {
+		"text": [
+			"Un trozo rasgado de pergamino color crema sobre un fondo rojo oscuro.",
+			"Unas vetas rojo vivo bajan desde sus bordes rasgados.",
+			"El borde superior está enrollado hacia delante y deja ver líneas marrones dibujadas en curvas y triángulos.",
+			"Debajo del rizo, una línea de letras extrañas y angulosas está escrita en rojo oscuro."
+		]
+	},
+	"Icon_Cornerstone_BoneTools": {
+		"text": [
+			"Dos herramientas hechas de hueso marrón, cruzadas una sobre otra sobre un fondo negro.",
+			"La de detrás es gruesa, con un extremo ancho y redondeado y una tela azul oscuro enrollada alrededor del centro.",
+			"La de delante es delgada, y su extremo inferior está vaciado en forma de cucharón estrecho."
+		]
+	},
+	"Icon_Cornerstone_BorrowedTime": {
+		"text": [
+			"Un gran puño azul verdoso en la parte superior de la imagen, con arena dorada brillante que sale por debajo.",
+			"La arena cae en un chorro estrecho sobre un ancho montón naranja, y juntos forman la figura de un reloj de arena.",
+			"Unas rayas doradas y curvas rodean el chorro.",
+			"El fondo es negro y morado."
+		]
+	},
+	"Icon_Cornerstone_BurntToACrisp": {
+		"text": [
+			"Un gran bulto redondo, quemado por completo hasta quedar negro, colocado en el suelo.",
+			"Su superficie está agrietada en largas crestas brillantes.",
+			"Humo blanco sube desde la parte de arriba y se extiende alrededor de la base.",
+			"Hierba verde crece alrededor del parche de tierra marrón sobre el que está."
+		]
+	},
+	"Icon_Cornerstone_Cannibalism": {
+		"text": [
+			"Una vista cercana de parte de un cráneo humano.",
+			"Una gran cuenca oscura del ojo ocupa el centro, con el orificio de la nariz a su izquierda.",
+			"El hueso es marrón amarillento.",
+			"Debajo están los dientes superiores, gastados y borrosos, con una sombra rojo oscuro a su lado."
+		]
+	},
+	"Icon_Cornerstone_CityOfWonders": {
+		"text": [
+			"Una persona gorda, verde y parecida a una rana, mostrada de la barriga hacia arriba y mirando a la derecha.",
+			"Tiene una boca ancha y cerrada, un ojo oscuro con la piel roja alrededor y una gran barriga verde claro.",
+			"Una mano azul verdosa, con dedos gruesos de puntas redondas, está apoyada plana contra su frente, por encima de los ojos.",
+			"La otra mano sostiene un grueso palo de madera."
+		]
+	},
+	"Icon_Cornerstone_CrystalCathode": {
+		"text": [
+			"Un tubo de cristal con una tapa de metal en cada extremo, inclinado y brillando de un azul vivo.",
+			"Un cristal puntiagudo azul claro está fijado dentro de cada tapa, y las dos puntas se miran a través de un hueco.",
+			"Unos pequeños puntos brillantes flotan entre ellas."
+		]
+	},
+	"Icon_Cornerstone_DualCarriage": {
+		"text": [
+			"Dos carros cargados, uno junto al otro, vistos desde abajo, con el más cercano a la izquierda.",
+			"Los carros son de madera marrón con pesados marcos de metal gris azulado.",
+			"Cada uno está cargado hasta arriba de sacos llenos de color crema.",
+			"El fondo es verde oscuro."
+		]
+	},
+	"Icon_Cornerstone_ExplorationExpedition": {
+		"text": [
+			"Un viajero con una capa con capucha amarillo vivo, visto de espaldas, en el lado derecho de la imagen.",
+			"Sostiene en alto un largo bastón de madera con la parte superior en forma de gancho.",
+			"Mira hacia un bosque verde oscuro bajo un cielo gris."
+		]
+	},
+	"Icon_Cornerstone_FesteringWound": {
+		"text": [
+			"Una vista cercana de un grueso pelaje gris morado con una herida abierta.",
+			"La herida está llena de baba brillante amarillo verdosa, que baja entre el pelaje hacia abajo a la derecha.",
+			"Una niebla verde flota en la oscuridad de detrás."
+		]
+	},
+	"Icon_Cornerstone_FieryWrath": {
+		"text": [
+			"Un cráneo humano rodeado de fuego, girado un poco hacia la izquierda.",
+			"El hueso es naranja y rojo, y las cuencas de los ojos son oscuras.",
+			"Una luz blanca brillante sale por entre los dientes.",
+			"Llamas amarillas y naranjas llenan el fondo."
+		]
+	},
+	"Icon_Cornerstone_FirekeepersPrayers": {
+		"text": [
+			"Una persona con una túnica con capucha, vista de espaldas como una silueta negra contra un muro de fuego.",
+			"Levanta en alto la mano izquierda, y una cinta de llamas se enrosca a su alrededor.",
+			"Con la mano derecha sostiene una larga lanza con un gancho debajo de la punta."
+		]
+	},
+	"Icon_Cornerstone_FirgeTripHammer": {
+		"text": [
+			"Una pesada cabeza de martillo de metal gris, fijada a una gruesa viga de madera, que presiona sobre una pieza de metal al rojo vivo.",
+			"El metal caliente descansa sobre una base redonda, y saltan chispas amarillas a ambos lados."
+		]
+	},
+	"Icon_Cornerstone_FlameAmulets": {
+		"text": [
+			"Una piedra ovalada naranja y brillante engarzada en un colgante de metal gris, vista de cerca.",
+			"Un dibujo de formas curvas y puntiagudas está tallado en la piedra, con un pequeño óvalo cerca de la parte superior que parece un ojo.",
+			"Un cordón marrón asoma por detrás del colgante."
+		]
+	},
+	"Icon_Cornerstone_HaulingCart": {
+		"text": [
+			"Un carro de madera sobre pequeñas ruedas de metal, en un camino de tierra.",
+			"Tiene un marco de metal gris azulado, y está cargado hasta arriba de sacos llenos de color crema.",
+			"Una maquinaria de metal llena la parte delantera del marco, con una larga pata puntiaguda de metal que llega hasta el camino.",
+			"Un bosque verde y brumoso está detrás."
+		]
+	},
+	"Icon_Cornerstone_HiddenFromTheQueen": {
+		"text": [
+			"La mitad inferior de una cara azul pálido, vista de cerca, con un dedo puesto sobre los labios.",
+			"Los labios son azul vivo.",
+			"El dedo es azul oscuro, con una uña larga y puntiaguda.",
+			"Unas plumas blancas cubren el lugar donde estarían los ojos."
+		]
+	},
+	"Icon_Cornerstone_ImprovisedTools": {
+		"text": [
+			"Un martillo tosco hecho con una roca gris y un grueso palo de madera.",
+			"La roca cruza la parte superior del palo, con su extremo más grande abajo a la izquierda, y una cuerda marrón une las dos piezas.",
+			"El fondo es verde."
+		]
+	},
+	"Icon_Cornerstone_MarkOfTheSealedOnes": {
+		"text": [
+			"Una gran gema azul vivo con lados planos tallados, sujeta por un aro de garras marrones.",
+			"Dentro de la gema se ven remolinos verdes, y sus bordes brillan en azul claro.",
+			"Una tela morada está enrollada alrededor de partes del aro."
+		]
+	},
+	"Icon_Cornerstone_MistPiercers": {
+		"text": [
+			"Una persona de piel azul oscuro y pelo largo y blanco, mostrada de los hombros hacia arriba.",
+			"Un ancho sombrero verde le oculta la parte superior de la cara.",
+			"Unas nervaduras en relieve bajan por el sombrero, y cada una termina en punta en el borde.",
+			"Bajo el sombrero, una gran lente redonda con borde dorado le cubre un ojo.",
+			"Una bufanda azul oscuro está enrollada alrededor de su cuello, y una niebla azul claro llena el fondo."
+		]
+	},
+	"Icon_Cornerstone_OverzaelousArchitects": {
+		"text": [
+			"Una mano de piel verde que talla un bloque de piedra gris.",
+			"La mano agarra un cincel de metal, y saltan esquirlas blancas de su punta.",
+			"Un mazo de madera está justo encima del cincel, en la parte superior de la imagen.",
+			"La parte superior del bloque tiene un borde tallado, y unas letras angulosas están cinceladas en su lado.",
+			"El brazo lleva una manga azul verdoso oscuro con el borde dorado."
+		]
+	},
+	"Icon_Cornerstone_ProtectedTrade": {
+		"text": [
+			"Alguien con armadura plateada que desenvaina una espada, visto de cerca a la altura de la cintura.",
+			"Sus guanteletes de placas de metal están a ambos lados de la imagen.",
+			"Entre ellos está la guarda azul vivo de la espada, con un trozo corto de hoja visible por encima de la vaina marrón.",
+			"Una tela roja con el borde dorado asoma por detrás."
+		]
+	},
+	"Icon_Cornerstone_QueensGift": {
+		"text": [
+			"Una bola de cristal transparente llena de fuego naranja y rojo que gira en remolinos.",
+			"Entre las llamas hay una forma rojo oscuro, ancha en el medio y puntiaguda en los dos extremos, con forma de ojo.",
+			"Una luz blanca se refleja en el cristal."
+		]
+	},
+	"Icon_Cornerstone_RebelliousSpirit": {
+		"text": [
+			"Tres puños en alto delante de un muro de fuego.",
+			"El del medio es grande y está cerca, y hay uno más pequeño más atrás a cada lado.",
+			"Los puños son marrón rojizo, y llamas y chispas amarillas y naranjas llenan el aire detrás de ellos."
+		]
+	},
+	"Icon_Cornerstone_ShaildasCookbook": {
+		"text": [
+			"La esquina inferior izquierda de un libro grueso y antiguo con tapa de cuero marrón, vista de cerca.",
+			"Una pieza de cuero con un remache redondo de metal protege la esquina.",
+			"Unas letras angulosas están cinceladas a lo largo del borde inferior de la tapa, y capas de cuero más claro están incrustadas en el centro.",
+			"Una cinta azul sobresale de entre las páginas amarillentas."
+		]
+	},
+	"Icon_Cornerstone_SmugglerVisit": {
+		"text": [
+			"La cara de un hombre con un bigote fino y una barba corta, con el ceño fruncido.",
+			"Lleva un ancho sombrero de paja sobre una capucha roja.",
+			"Un monóculo de borde oscuro le cubre un ojo, y una lente redonda de metal con el centro rojo brillante le cubre el otro.",
+			"El fondo es azul."
+		]
+	},
+	"Icon_Cornerstone_SpiritOfCooperation": {
+		"text": [
+			"Una mano cubierta de pelo marrón, que sostiene entre dos dedos una pluma azul claro y brillante.",
+			"Los dedos terminan en garras negras.",
+			"La pluma es ancha y curva, e ilumina un fondo morado oscuro."
+		]
+	},
+	"Icon_Cornerstone_StormwalkerTax": {
+		"text": [
+			"La cara de un castor con una capucha verde vivo, vista muy de cerca.",
+			"El castor tiene gafas redondas de borde negro, una nariz negra, bigotes grises y dos grandes dientes delanteros.",
+			"Un ojo está medio cerrado.",
+			"Unos dedos marrones sostienen un disco brillante naranja rojizo delante del otro ojo."
+		]
+	},
+	"Icon_Cornerstone_StrengthInNumbers": {
+		"text": [
+			"Cinco puños juntos en círculo, cada uno de una persona distinta.",
+			"Uno está envuelto en vendas claras, otro es azul con plumas en la muñeca y otro está cubierto de pelo marrón.",
+			"Los otros dos son uno verde y brillante y uno rosa humano con una manga amarilla."
+		]
+	},
+	"Icon_Cornerstone_SurvivorBonding": {
+		"text": [
+			"Dos brazos fuertes con las manos entrelazadas, con los codos hacia abajo.",
+			"El brazo izquierdo tiene la piel naranja amarronada y escamosa y vendas grises alrededor de la muñeca.",
+			"El brazo derecho es grueso y está cubierto de pelo marrón, con una manga verde rasgada en el hombro.",
+			"El fondo es azul."
+		]
+	},
+	"Icon_Cornerstone_ZhorgsIngredient": {
+		"text": [
+			"La parte superior de un tarro redondo verde con una tapa plana de madera, vista de cerca.",
+			"Una tira de papel color crema está pegada sobre la tapa y baja hasta el tarro para sellarlo.",
+			"Unas letras extrañas rojas y una franja roja están pintadas en la tira.",
+			"Una banda de parches verde claro y agrietados rodea el tarro por debajo."
+		]
+	},
+	"Icon_FirekeeperBonus_Bats": {
+		"text": [
+			"Una alta chimenea de metal marrón de la que sale un espeso humo azul claro.",
+			"Unas bandas de metal en relieve rodean la chimenea.",
+			"El humo se desplaza hacia la derecha y llena la mitad de la imagen, y unas chispas azules y brillantes flotan en un cielo morado oscuro."
+		]
+	},
+	"MiningIcons_112_b": {
+		"text": [
+			"Un grupo de cristales largos y gruesos que apuntan hacia arriba a la derecha.",
+			"Son blancos donde les da la luz y rosa vivo en la sombra.",
+			"Unas pequeñas motas rosas flotan en el fondo morado oscuro."
+		]
+	},
+	"MiningIcons_38_b": {
+		"text": [
+			"Tres pesadas barras de metal o piedra de color verde grisáceo claro, dos una junto a la otra y la tercera encima.",
+			"Tienen los lados inclinados y la parte superior lisa y plana.",
+			"El fondo es verde oscuro."
+		]
+	},
+	"NecromancerIcons_17_b": {
+		"text": [
+			"Un gran diente o cuerno curvo de animal, con la punta afilada hacia abajo a la izquierda.",
+			"Unas líneas en zigzag y un grupo de puntos pequeños están tallados en él.",
+			"Un cordón de cuero naranja amarronado está enrollado alrededor del extremo grueso, con dos extremos sueltos colgando."
+		]
+	},
+	"NecromancerIcons_18_b": {
+		"text": [
+			"Un trozo tosco de piedra transparente naranja dorado, con lados angulosos.",
+			"Una piedra lisa, brillante y blanco plateado está engastada en su parte superior.",
+			"El fondo es negro y marrón, con pequeñas motas naranjas."
+		]
+	},
+	"NecromancerIcons_42_b": {
+		"text": [
+			"Una larga capa de color rosa empolvado, sin nadie dentro.",
+			"Tiene un cuello ancho que se alza alrededor del cuello, y una capa corta sobre los hombros que termina en punta por delante.",
+			"Un fino ribete amarillo recorre todos los bordes.",
+			"Una pequeña anilla amarilla sujeta la capa, y debajo de ella la capa cuelga abierta sobre un forro oscuro."
+		]
+	},
+	"NecromancerIcons_79_b": {
+		"text": [
+			"Un corazón humano rojo vivo y brillante, extraído del cuerpo.",
+			"Unas venas pálidas se ramifican por su parte delantera, y unos tubos cortados sobresalen por arriba y por el lado izquierdo.",
+			"El fondo es negro."
+		]
+	},
+	"Order_Generic 2": {
+		"text": [
+			"Un rollo de pergamino enrollado sobre una mesa, sellado con cera roja.",
+			"Debajo hay una hoja abierta cubierta de escritura.",
+			"Un tintero verde con una pluma blanca está abajo a la derecha, y unas pocas monedas de oro están abajo a la izquierda."
+		]
+	},
+	"Plantation_icon": {
+		"text": [
+			"Un pequeño refugio abierto con un tejado curvo, con la forma de medio barril tumbado de lado.",
+			"El tejado está hecho de tablones rojo vivo con bandas oscuras que lo cruzan, y se apoya sobre postes cortos de madera.",
+			"A su izquierda, una tela con dibujos, de color crema y verde, está tensada sobre un marco de madera.",
+			"Una maceta redonda verde está en el suelo, bajo la parte delantera del tejado."
+		]
+	},
+	"PrehistoricIcon_102_b": {
+		"text": [
+			"Una manzana verde y brillante con un tallo corto marrón y una hoja verde oscuro.",
+			"Un resplandor verde vivo la rodea, y unas motas verdes flotan en el fondo negro."
+		]
+	},
+	"PrehistoricIcon_129_b": {
+		"text": [
+			"Un huevo verde grande, inclinado hacia la derecha.",
+			"Es amarillo verdoso vivo por arriba, con manchas claras, y más oscuro por abajo, con manchas verde oscuro.",
+			"Un resplandor azul lo rodea."
+		]
+	},
+	"SGI_02": {
+		"text": [
+			"Dos personas que se dan la mano, de las que solo se ven las manos y las muñecas.",
+			"Las dos manos tienen la piel clara.",
+			"La persona de la izquierda tiene una manga rosa, y la de la derecha, una manga verde con el borde amarillo.",
+			"El fondo es verde oscuro y marrón."
+		]
+	},
+	"SGI_100": {
+		"text": [
+			"Un guardia con la cara pálida y marcada de arrugas y una barba corta gris, mostrado de la cintura hacia arriba.",
+			"Lleva un casco de acero redondeado y una capucha azul que le cubre el cuello y los hombros.",
+			"Debajo lleva un chaleco de cuero marrón y mangas sueltas de color crema.",
+			"Una mano sostiene un largo palo de madera apoyado contra su hombro."
+		]
+	},
+	"SGI_111": {
+		"text": [
+			"Una espada de acero colocada en diagonal, con la empuñadura abajo a la derecha.",
+			"La empuñadura está envuelta en cuero marrón, y la guarda se curva hacia la hoja por los dos extremos.",
+			"Una tela verde rasgada está debajo."
+		]
+	},
+	"SGI_113": {
+		"text": [
+			"Un sextante de latón, un instrumento para medir ángulos, en posición vertical.",
+			"Su borde inferior es una curva ancha con marcas a lo largo.",
+			"Un brazo largo sube desde la curva hasta un espejo redondo en la parte superior.",
+			"Un pequeño telescopio rojo oscuro está fijado a lo largo del brazo.",
+			"El fondo es negro."
+		]
+	},
+	"SGI_114": {
+		"text": [
+			"Una persona de pie, sola en la calle por la noche, delante de una puerta ancha y abierta.",
+			"Una luz amarillo vivo de la puerta cae sobre el suelo.",
+			"La persona es una silueta oscura de cara a la luz, con una larga sombra que se extiende por detrás."
+		]
+	},
+	"SGI_127_modified": {
+		"text": [
+			"Un caballo de ajedrez tallado en madera o marfil de color crema claro, mirando a la derecha.",
+			"Es la cabeza y el cuello de un caballo sobre una base redonda.",
+			"Está sobre una superficie gris, delante de un fondo oscuro."
+		]
+	},
+	"SGI_129": {
+		"text": [
+			"Un cofre de madera cerrado sobre un suelo arenoso.",
+			"La tapa y el lado izquierdo son marrón claro.",
+			"El frente es rojo oscuro, con una pesada cerradura de metal."
+		]
+	},
+	"SGI_134_modified": {
+		"text": [
+			"Un cometa morado vivo y blanco que cae por un cielo nocturno azul verdoso.",
+			"Baja desde arriba a la derecha, con una larga cola brillante.",
+			"Abetos oscuros cubren las colinas que hay debajo."
+		]
+	},
+	"SGI_145": {
+		"text": [
+			"Una pequeña casa de madera construida sobre un carro.",
+			"Tiene un tejado empinado rojo oscuro, una puerta abierta y una ventana redonda sobre la puerta.",
+			"Unas ruedas de madera están debajo, y dos largos varales para tirar de ella descansan en el suelo, delante.",
+			"Hay nieve en el suelo, y unas torres de piedra gris están detrás."
+		]
+	},
+	"SGI_149": {
+		"text": [
+			"Una torre de vigilancia de madera sobre cuatro postes altos, vista desde abajo.",
+			"En lo alto hay una cabaña redonda con una abertura oscura para mirar hacia fuera.",
+			"Su tejado en forma de cúpula está cubierto de púas cortas, y unos grandes cuernos curvos sobresalen alrededor de su borde.",
+			"Unas colinas secas y rocosas y un cielo azul están detrás."
+		]
+	},
+	"SGI_158": {
+		"text": [
+			"Una bolsa redonda y llena de color marrón claro, colocada sobre hierba verde.",
+			"Una fila de puntadas toscas cierra un desgarro en su lado derecho.",
+			"Un cordón claro la ata, y el extremo suelto de la tela cuelga hacia la derecha."
+		]
+	},
+	"SGI_165": {
+		"text": [
+			"Una gran cara tallada de un anciano, vista de frente.",
+			"Tiene los huecos de los ojos vacíos y negros, cejas gruesas, una nariz larga y arrugas profundas.",
+			"La boca está algo abierta bajo un largo bigote que cae a ambos lados.",
+			"Toda la cara es marrón amarillenta."
+		]
+	},
+	"SGI_25": {
+		"text": [
+			"Un gran edificio blanco con tres cúpulas, bajo un cielo azul vivo.",
+			"La cúpula más grande se alza sobre una torre redonda con una fila de ventanas pequeñas y oscuras alrededor.",
+			"Dos cúpulas más pequeñas están más abajo, delante, una a cada lado."
+		]
+	},
+	"SGI_29": {
+		"text": [
+			"Un cofre de madera cerrado sobre un suelo agrietado y polvoriento.",
+			"Tiene la tapa redondeada, tablones marrón claro y un grueso metal gris en todos los bordes.",
+			"Una cerradura cuadrada de metal con un ojo de cerradura está en el frente."
+		]
+	},
+	"SGI_48_modified": {
+		"text": [
+			"Una familia de cuatro personas de pie sobre una colina, vistas como siluetas negras.",
+			"Un hombre en el centro lleva de la mano a un niño que está a la izquierda.",
+			"A la derecha, una mujer con una falda larga lleva en brazos a un niño pequeño.",
+			"Detrás de ellos, un sol pálido está bajo en un cielo azul verdoso."
+		]
+	},
+	"SGI_56": {
+		"text": [
+			"Una cesta redonda de mimbre con un asa alta, llena de fruta roja y brillante.",
+			"Unas pocas hojas verdes se ven entre la fruta, y una pieza ha caído delante.",
+			"El fondo es verde."
+		]
+	},
+	"SGI_57": {
+		"text": [
+			"Una gran criatura encorvada sobre una roca rojiza, con la cabeza agachada.",
+			"Su cuerpo es marrón oscuro y áspero, cubierto de placas de piedra o de corteza.",
+			"Tiene una cara puntiaguda de color naranja amarronado sin boca visible, dos cuernos altos y erguidos, y gruesas patas delanteras con pies con garras.",
+			"Una luz amarillo pálido llena el cielo detrás de ella."
+		]
+	},
+	"SGI_65": {
+		"text": [
+			"Un gran bloque cuadrado de piedra gris claro con otro bloque más pequeño a su izquierda.",
+			"Un cincel de metal está apoyado contra el frente del bloque grande.",
+			"Un pesado martillo con mango de madera y cabeza de piedra está en el suelo, a su lado."
+		]
+	},
+	"SGI_82": {
+		"text": [
+			"Tres jinetes armados en una ladera al atardecer, vistos como siluetas oscuras.",
+			"El más cercano es el más grande, con un casco puntiagudo y un hacha levantada sobre la cabeza.",
+			"Un segundo jinete está a la izquierda, y un tercero, con un casco con cuernos, está muy atrás a la derecha.",
+			"El cielo es naranja oscuro, con luz amarilla cerca del suelo."
+		]
+	},
+	"SGI_85": {
+		"text": [
+			"Un mapa antiguo y amarillento sobre una mesa, visto desde arriba.",
+			"Hay parches marrones de tierra dibujados en él, bajo una cuadrícula de líneas finas.",
+			"Un compás de metal con dos puntas afiladas está abierto a la izquierda, y una regla de madera está a la derecha."
+		]
+	},
+	"SGI_93": {
+		"text": [
+			"Un castillo oscuro de noche, con luz verde vivo en las ventanas.",
+			"Una torre alta y puntiaguda con una cruz en lo alto está a la derecha, y tejados más bajos con barandillas dentadas están a su izquierda.",
+			"Una luz verde brilla alrededor de la base de los muros, y nubes grises llenan el cielo."
+		]
+	},
+	"SGI_95": {
+		"text": [
+			"Una alta torre de piedra clara bajo un cielo azul claro y nublado.",
+			"La torre es ancha por abajo y se estrecha en escalones hacia arriba.",
+			"Se alza sobre un bloque de roca tosca, y un muro con dos grandes arcos sale de ella hacia la izquierda."
+		]
+	},
+	"SGI_addons_182": {
+		"text": [
+			"La cabeza y el cuello de un caballo marrón rojizo, girados hacia la derecha.",
+			"Tiene la crin naranja claro, una ancha franja blanca por la cara y el hocico rosa.",
+			"Lleva un ronzal hecho de cuerda clara.",
+			"El fondo es negro."
+		]
+	},
+	"ScrollsAndBooks_03": {
+		"text": [
+			"Un libro grueso de un morado vivo con un triángulo plateado en la tapa.",
+			"Unas piezas de metal protegen las esquinas, y la punta rasgada de una página sobresale por abajo.",
+			"El fondo es negro."
+		]
+	},
+	"ScrollsAndBooks_10": {
+		"text": [
+			"Una tarjeta rosa pálido con un pequeño desgarro en el borde inferior.",
+			"Un triángulo que apunta hacia abajo está dibujado en el centro, con un punto dentro y cuatro puntos encima.",
+			"Unas líneas rizadas decoran las esquinas.",
+			"Un resplandor rosa vivo rodea la tarjeta."
+		]
+	},
+	"ScrollsAndBooks_23": {
+		"text": [
+			"Una gruesa pila de papeles color crema, con una esquina apuntando hacia el observador.",
+			"Una letra oscura cubre la hoja de arriba.",
+			"Un sello redondo de cera naranja rojizo está en la hoja de arriba, cerca de la esquina delantera, y una cinta corta cuelga de él por encima del borde."
+		]
+	},
+	"ScrollsAndBooks_26": {
+		"text": [
+			"Un libro verde con una gema amarilla en forma de rombo engastada en el centro de la tapa.",
+			"Unas finas líneas doradas y rizadas decoran la tapa alrededor de la gema.",
+			"Los cantos de las páginas son amarillos, y unas pequeñas motas de luz flotan en el fondo azul oscuro."
+		]
+	},
+	"ScrollsAndBooks_32": {
+		"text": [
+			"Un libro verde y grueso con un marco de metal gris oscuro alrededor de la tapa y piezas doradas en las esquinas.",
+			"Una piedra redonda de color naranja dorado está engastada en el centro de la tapa.",
+			"Las páginas son de color crema, y el fondo es negro."
+		]
+	},
+	"ScrollsAndBooks_45": {
+		"text": [
+			"Las esquinas de dos hojas de papel marrón claro, una sobre otra.",
+			"La hoja de arriba tiene un plano dibujado con líneas marrón oscuro: parte de un gran anillo dividido en secciones, con líneas cortas de notas a su lado.",
+			"Una doble línea recorre el borde."
+		]
+	},
+	"ScrollsAndBooks_48": {
+		"text": [
+			"Un gran rollo de pergamino marrón, desenrollado en parte, visto de cerca.",
+			"El borde enrollado cruza la imagen en diagonal.",
+			"Detrás, la parte abierta está cubierta de una letra oscura y garabateada, y su borde superior está rasgado."
+		]
+	},
+	"ScrollsAndBooks_51": {
+		"text": [
+			"Un libro de cuero marrón con un borde liso grabado en la tapa.",
+			"En el centro hay un símbolo oscuro formado por dos largas formas de hoja erguidas, unidas por líneas curvas a otras dos más cortas debajo.",
+			"Las páginas son blancas, y el fondo es gris oscuro."
+		]
+	},
+	"ScrollsAndBooks_60": {
+		"text": [
+			"La esquina inferior izquierda de una hoja de papel color crema, vista de cerca.",
+			"La esquina se curva hacia arriba.",
+			"Un borde de grandes espirales finas está dibujado a lo largo de la parte inferior, con unas pocas palabras oscuras y garabateadas encima."
+		]
+	},
+	"ScrollsAndBooks_68": {
+		"text": [
+			"Un rollo de pergamino color crema, enrollado y colocado en diagonal.",
+			"Un cordón marrón oscuro está enrollado alrededor del centro, y unas hojas azul verdoso vivo sobresalen por detrás.",
+			"El fondo es azul verdoso oscuro."
+		]
+	},
+	"ScrollsAndBooks_88": {
+		"text": [
+			"Un fajo enrollado de papel marrón claro, apretado por el medio con una cinta rojo vivo.",
+			"Un sello redondo amarillo dorado está fijado encima de la cinta, y los dos extremos de la cinta cuelgan.",
+			"El fondo es gris oscuro."
+		]
+	},
+	"ScrollsAndBooks_94": {
+		"text": [
+			"Un libro gastado de color gris azulado con un hacha dorada en la tapa.",
+			"El hacha tiene dos hojas y está en posición vertical.",
+			"Los bordes de la tapa están agrietados, y una página suelta sobresale por el lado.",
+			"El fondo es morado oscuro."
+		]
+	},
+	"ScrollsAndBooks_98": {
+		"text": [
+			"Un rollo de pergamino desenrollado con los extremos curvados y los bordes rotos.",
+			"Un triángulo con líneas curvas dentro está dibujado en el centro con tenues líneas marrón rojizo, con filas de letra diminuta debajo.",
+			"Un resplandor morado rodea el rollo."
+		]
+	},
+	"ScrollsAndBooks_add_002_b": {
+		"text": [
+			"Un libro grueso de un azul vivo con la tapa irregular y gastada.",
+			"Dos bandas en relieve cruzan la tapa, cada una con cinco remaches redondos plateados.",
+			"Las páginas son de color crema, y un marcapáginas azul claro sobresale por abajo."
+		]
+	},
+	"ScrollsAndBooks_add_008_b": {
+		"text": [
+			"Un libro grueso de un azul vivo con un pájaro oscuro de alas extendidas en la tapa.",
+			"Unas finas grietas claras recorren la tapa alrededor del pájaro.",
+			"Unas piezas color crema protegen dos esquinas.",
+			"Una cinta rosa cuelga de entre las páginas."
+		]
+	},
+	"ScrollsAndBooks_add_009_b": {
+		"text": [
+			"Un rollo de pergamino enrollado, de color gris verdoso claro, colocado en diagonal.",
+			"Una cinta azul vivo lo ata por el medio, sujeta con un sello redondo azul.",
+			"Los dos extremos de la cinta cuelgan sueltos hacia la derecha."
+		]
+	},
+	"SmallFarm_icon": {
+		"text": [
+			"Un pequeño cobertizo de madera con un tejado redondeado de tejas verdes y un frente ancho, abierto y en arco.",
+			"Hay herramientas y barriles dentro y alrededor.",
+			"A su izquierda, un toldo de tela con dibujos, de color crema y verde, sobresale de la pared lateral, con sacos en el suelo debajo.",
+			"Una barandilla baja de madera está más allá."
+		]
+	},
+	"SpellBook01_07": {
+		"text": [
+			"Un cometa azul vivo y blanco en un cielo nocturno azul oscuro.",
+			"Su cabeza brillante está arriba a la izquierda, y su larga cola se curva hacia abajo a la derecha.",
+			"Abetos negros se alzan debajo."
+		]
+	},
+	"SpellBook01_101": {
+		"text": [
+			"Muchas hojas o llamas grandes y puntiagudas que se abren en abanico.",
+			"La mayoría son amarillo marrón, y una cerca del centro es rojo anaranjado vivo.",
+			"Delante hay una forma negra y retorcida con puntas afiladas."
+		]
+	},
+	"SpellBook01_47": {
+		"text": [
+			"Una persona oscura y sombría con orejas puntiagudas y ojos blancos y brillantes, mostrada de la cintura hacia arriba.",
+			"Se inclina hacia la izquierda con los brazos separados de los costados.",
+			"Una segunda figura, más tenue, está detrás de ella.",
+			"El fondo es rosa empolvado y morado."
+		]
+	},
+	"SpellBook01_50": {
+		"text": [
+			"El cráneo de un ave con un pico largo, afilado y curvo, mirando a la izquierda.",
+			"Es gris azulado claro, con una gran cuenca del ojo vacía.",
+			"Los huesos del cuello continúan hacia la derecha.",
+			"Debajo del cráneo hay más huesos largos y curvos, y el fondo es negro."
+		]
+	},
+	"SpellBook01_55": {
+		"text": [
+			"El cráneo de un animal con las mandíbulas muy abiertas, mirando a la izquierda.",
+			"Una luz blanco azulada brilla dentro de la boca y de la cuenca del ojo.",
+			"El hueso es marrón amarillento.",
+			"Una luz azul y blanca sube a su alrededor."
+		]
+	},
+	"SpellBook01_62": {
+		"text": [
+			"Un enorme murciélago que vuela delante de una luna llena, con las alas muy extendidas.",
+			"El cuerpo del murciélago es casi negro, y sus alas son rojo oscuro y moradas.",
+			"Tiene orejas puntiagudas y ojos estrechos y claros.",
+			"La luna es grande y de color crema, y el cielo a su alrededor es morado.",
+			"Unas copas de árboles oscuras y dentadas sobresalen por abajo."
+		]
+	},
+	"SpellBook01_98": {
+		"text": [
+			"Dos anchos chorros curvos de luz azul claro, que fluyen en la oscuridad.",
+			"Se curvan hacia la izquierda y se unen abajo, donde la luz es más brillante.",
+			"Unas pequeñas gotas azules salen disparadas hacia la derecha."
+		]
+	},
+	"SpellBook06_03": {
+		"text": [
+			"Unas raíces o tentáculos oscuros y retorcidos que se alzan delante de un fondo verde brillante.",
+			"El más grande se dobla en forma de gancho en la parte de arriba, con la punta rizada y afilada.",
+			"Otros más finos y pálidos están detrás."
+		]
+	},
+	"SpellBook06_06": {
+		"text": [
+			"Tres bolas azules y brillantes de distintos tamaños, flotando en un cielo azul oscuro.",
+			"La más grande está en el centro, con un resplandor blanco alrededor, y las otras son pequeñas y están más lejos.",
+			"Unos rayos de luz blanca se extienden desde la esquina superior derecha."
+		]
+	},
+	"SpellBook06_114": {
+		"text": [
+			"Un montón de rocas o cristales verdes y brillantes.",
+			"Los de la parte superior están erguidos y brillan más, y los de abajo son más anchos y se oscurecen hacia la base.",
+			"Una niebla gris verdosa flota sobre ellos en la oscuridad."
+		]
+	},
+	"SpellBookPage09_07": {
+		"text": [
+			"Una gran hoja verde vivo que cuelga hacia abajo y brilla en amarillo en la punta.",
+			"Algo ha comido un pequeño agujero redondo cerca de la punta y ha mordido trozos del borde.",
+			"Hojas más pequeñas se ven detrás, y unas motas brillantes flotan en la oscuridad."
+		]
+	},
+	"SpellBookPage09_106": {
+		"text": [
+			"Una bola de luz amarilla y brillante con el centro blanco, que vuela hacia abajo a la izquierda.",
+			"Una ancha estela de luz amarilla sale por detrás y se divide en muchas hebras finas y curvas.",
+			"El fondo es negro."
+		]
+	},
+	"SpellBookPage09_14": {
+		"text": [
+			"Una ramita verde con hojas y con tres pequeños racimos de bayas redondas y blancas.",
+			"Las hojas son largas y puntiagudas, unas verde claro y otras verde oscuro.",
+			"El fondo es negro."
+		]
+	},
+	"SpellBookPage09_16_modified": {
+		"text": [
+			"Una luz azul verdosa que baja desde arriba y se extiende hacia la parte inferior.",
+			"Unas rayas negras y onduladas la cruzan y ocultan partes de ella."
+		]
+	},
+	"SpellBookPage09_22": {
+		"text": [
+			"Tres gotas azules y brillantes que caen hacia abajo a la derecha, una grande y dos pequeñas.",
+			"Cada una es azul vivo, con un dibujo de células redondas en su interior, y deja tras de sí unas hebras finas.",
+			"El fondo es azul oscuro."
+		]
+	},
+	"SpellBookPage09_29": {
+		"text": [
+			"Una pesada piedra marrón claro que cae sobre un charco de líquido rojo vivo.",
+			"La piedra es tosca, ancha por arriba y estrecha por abajo.",
+			"El líquido rojo salpica hacia fuera en todas direcciones desde debajo de ella."
+		]
+	},
+	"SpellBookPage09_35": {
+		"text": [
+			"Una bola brillante de un rosa vivo con una larga cola que sale hacia la derecha, se curva hacia arriba y vuelve a rizarse hacia la izquierda en la parte superior.",
+			"La bola es casi blanca en el centro.",
+			"Un humo rojo morado más oscuro la rodea, y unas gotas redondas se alejan de ella abajo a la derecha."
+		]
+	},
+	"SpellBookPage09_62": {
+		"text": [
+			"Un ciervo fantasmal de brillo azul verdoso, de pie en un campo verde oscuro.",
+			"Tiene astas altas y curvas y ojos blancos.",
+			"Su cuerpo apunta hacia la izquierda, y tiene la cabeza girada hacia el observador.",
+			"Las patas traseras se desvanecen.",
+			"Otros dos ciervos más tenues están muy atrás a la derecha, y pequeñas luces flotan en el aire."
+		]
+	},
+	"SpellBookPage09_64": {
+		"text": [
+			"El esqueleto oscuro de un pez en agua azul verdosa y brillante.",
+			"Su cabeza está abajo a la izquierda, con un ojo claro y brillante.",
+			"Las costillas desnudas y la cola apuntan hacia arriba a la derecha.",
+			"Unas burbujas pálidas flotan a su alrededor."
+		]
+	},
+	"SpellBookPage09_66": {
+		"text": [
+			"Humo azul verdoso y brillante que sale de un montón de bultos marrones y redondeados, abajo a la derecha.",
+			"El humo fluye hacia arriba a la izquierda en anchas hebras onduladas.",
+			"Unos trozos oscuros salen disparados con él.",
+			"El fondo es azul apagado, con un parche de suelo amarillo verdoso en la parte inferior."
+		]
+	},
+	"SpellBookPage09_70": {
+		"text": [
+			"Un bulto redondo de rocas verde claro y brillantes, que cae en vertical.",
+			"Unos chorros de luz verde suben desde su parte superior.",
+			"Unos trozos oscuros de roca saltan hacia arriba a ambos lados."
+		]
+	},
+	"SpellBookPage09_71": {
+		"text": [
+			"Una bola de luz azul vivo que cae hacia abajo a la derecha, con una ancha cola de hebras azules que sale por detrás.",
+			"Unos huecos oscuros y redondeados se ven dentro de la bola, entre líneas de luz blanco azulada.",
+			"El fondo es azul oscuro, con pequeños puntos azules."
+		]
+	},
+	"SpellBookPage09_81_modified": {
+		"text": [
+			"Vapor dorado que sube desde una grieta entre rocas.",
+			"La grieta brilla casi blanca, y el vapor se retuerce hacia arriba en gruesas hebras rizadas.",
+			"Las rocas son dorado claro, el fondo es marrón oscuro y pequeñas chispas flotan en el aire."
+		]
+	},
+	"SpellBookPage09_84": {
+		"text": [
+			"Un fantasma verde pálido con una cara larga que grita.",
+			"Tiene dos ojos negros y ovalados y una boca negra muy larga e inclinada.",
+			"Su cuerpo brillante se aleja hacia la derecha en hebras desiguales.",
+			"El fondo es verde oscuro."
+		]
+	},
+	"SpellBookPage09_93": {
+		"text": [
+			"Una bola redonda de remolinos rosa vivo y morados dentro de un grueso aro dorado.",
+			"Los colores giran en espiral hacia el centro.",
+			"El aro se apoya sobre cortas patas doradas, y el fondo es azul oscuro."
+		]
+	},
+	"SpellBookPage09_97": {
+		"text": [
+			"Un saco gordo y naranja cubierto de puntadas toscas y remiendos, inclinado hacia la izquierda.",
+			"Una cuerda amarilla le ata el cuello.",
+			"A su lado, en el suelo, hay un anillo de piedra gris, una piedra gris plana y redonda y una pequeña roca gris."
+		]
+	},
+	"SpellBookPage09_98": {
+		"text": [
+			"Un pico apoyado contra una pared de roca azul oscuro.",
+			"Su cabeza curva, de dos puntas, es de hueso o piedra amarillo pálido.",
+			"Una gruesa cuerda marrón ata la cabeza a un mango de madera marrón rojizo."
+		]
+	},
+	"SpellBookPage09_add_001": {
+		"text": [
+			"Una piedra brillante de color amarillo dorado con una cara malvada que sonríe.",
+			"Tiene ojos inclinados y furiosos y una boca ancha con dientes dentados.",
+			"La piedra es puntiaguda por arriba y por abajo.",
+			"Tres pequeños trozos de piedra flotan a su alrededor."
+		]
+	},
+	"TradingIcons_02": {
+		"text": [
+			"Un pequeño saco abierto de tela marrón claro, con granos marrón oscuro visibles en el interior.",
+			"El borde superior está doblado hacia fuera y cosido.",
+			"Una gruesa cuerda blanca rodea el saco y se anuda por delante.",
+			"Un resplandor azul verdoso oscuro lo rodea."
+		]
+	},
+	"TradingIcons_112": {
+		"text": [
+			"Montones de monedas de oro.",
+			"El montón más alto está al fondo, con uno más bajo delante.",
+			"A la izquierda hay un montón bajo de tres monedas, con unas pocas sueltas detrás.",
+			"El fondo es gris oscuro y morado."
+		]
+	},
+	"TradingIcons_129_b": {
+		"text": [
+			"Un tenedor de plata con cuatro púas, que apunta hacia arriba a la derecha.",
+			"Su mango es rojo oscuro con un extremo de metal.",
+			"El fondo es gris azulado oscuro."
+		]
+	},
+	"TradingIcons_139_b": {
+		"text": [
+			"Un grueso rollo de cuerda lisa de color amarillo claro, colocado en plano.",
+			"Un extremo suelto sale por el lado derecho y se curva alrededor por delante del rollo.",
+			"El fondo es negro."
+		]
+	},
+	"TradingIcons_52": {
+		"text": [
+			"Una mano con un guantelete de metal dorado, que se cierra en un puño.",
+			"Los dedos están cubiertos de lisas placas doradas, y gruesos anillos dorados rodean la muñeca.",
+			"El fondo es negro."
+		]
+	},
+	"TradingIcons_97": {
+		"text": [
+			"Una gruesa moneda de oro con la cabeza y el cuello de un ciervo, mirando a la izquierda.",
+			"El ciervo tiene grandes astas ramificadas.",
+			"El canto de la moneda es estriado, y su superficie tiene finas grietas.",
+			"Unas motas doradas flotan en el fondo marrón oscuro."
+		]
+	},
+	"TrophyIcons_108_b": {
+		"text": [
+			"Una caja de regalo cuadrada de un verde vivo, atada con una cinta verde amarillenta pálido.",
+			"La cinta cruza la tapa y termina en un gran lazo en la parte superior.",
+			"El fondo es azul verdoso oscuro."
+		]
+	},
+	"TrophyIcons_109_b": {
+		"text": [
+			"Un telescopio corto de latón, con el extremo ancho arriba a la derecha.",
+			"Está formado por tres tubos que se estrechan hacia el ocular.",
+			"La gran lente del extremo ancho es azul oscuro, con un reflejo de un blanco vivo."
+		]
+	},
+	"TrophyIcons_111_b": {
+		"text": [
+			"Una insignia redonda de color naranja amarronado con una daga dorada que la cruza.",
+			"La hoja de la daga es corta, ancha y con muescas, y apunta hacia abajo a la izquierda.",
+			"La insignia tiene un anillo claro justo dentro del borde."
+		]
+	},
+	"TrophyIcons_47_b": {
+		"text": [
+			"Una corona dorada colocada en ángulo, con una gran gema roja y redonda en la parte delantera.",
+			"Unas puntas curvas y afiladas se alzan a lo largo de la mitad delantera, y la parte trasera es una banda lisa y fina.",
+			"La punta más alta está justo encima de la gema."
+		]
+	},
+	"TrophyIcons_75_b": {
+		"text": [
+			"Una sola moneda de oro inclinada para mostrar su cara, sin nada acuñado.",
+			"El metal es liso y brilla en amarillo vivo, y su borde en relieve está algo desportillado.",
+			"El fondo es marrón."
+		]
+	},
+	"TrophyIcons_add_007_b": {
+		"text": [
+			"Un rayo plano de metal dorado, que apunta hacia abajo a la izquierda.",
+			"Es naranja en la parte superior y amarillo vivo hacia la punta.",
+			"El fondo es rojo oscuro."
+		]
+	},
+	"WitchCraftIcons_106_b": {
+		"text": [
+			"Un amuleto redondo de piedra con un gran ojo azul vivo en el centro.",
+			"Unas espirales y crestas están talladas alrededor del ojo, y unas púas curvas de distintos tamaños sobresalen del borde.",
+			"Una anilla en la parte superior sirve para colgarlo.",
+			"El fondo es azul verdoso oscuro."
+		]
+	},
+	"addon_10": {
+		"text": [
+			"Luz naranja y amarilla que se extiende desde la esquina inferior derecha.",
+			"La esquina es casi blanca.",
+			"Unas rayas curvas con forma de llama se extienden hacia arriba a la izquierda y se desvanecen en naranja oscuro, y pequeñas chispas flotan entre ellas.",
+			"El fondo es negro."
+		]
+	},
+	"addon_14": {
+		"text": [
+			"Muchas líneas finas y ramificadas de luz morada pálida.",
+			"Parten de un punto de un blanco vivo en la esquina inferior izquierda y se extienden hacia arriba y hacia la derecha.",
+			"El fondo es morado más oscuro."
+		]
+	},
+	"addon_20": {
+		"text": [
+			"Un monstruo de un morado vivo con una enorme boca abierta.",
+			"Unos dientes desiguales y redondeados, de color rosa pálido y marrón, bordean la boca, y el interior es negro.",
+			"Encima hay dos ojos blancos y redondos que sobresalen.",
+			"La piel de la criatura está cubierta de bultos blandos con forma de dedo."
+		]
+	},
+	"addon_33": {
+		"text": [
+			"Gruesos chorros retorcidos de luz amarillo vivo en la oscuridad.",
+			"Parten de abajo a la izquierda, se doblan de un lado a otro y se extienden hacia arriba a la derecha.",
+			"Pequeñas gotas amarillas y redondas flotan a su alrededor."
+		]
+	},
+	"addon_39": {
+		"text": [
+			"Una gran burbuja de agua azul vivo y brillante.",
+			"Unas olas de un azul más claro se enroscan en su interior, y una luz blanca se refleja arriba a la izquierda.",
+			"Unas gruesas hebras azules cuelgan hasta ella desde arriba, y unas gotas azules la rodean."
+		]
+	},
+	"addons_25_b": {
+		"text": [
+			"Dos gruesas monedas de plata con los bordes toscos e irregulares, una colocada en parte sobre la otra.",
+			"Un dibujo gastado y poco claro está acuñado dentro de un anillo en la de arriba.",
+			"El fondo es negro."
+		]
+	},
+	"am_b_06": {
+		"text": [
+			"Un puñado de pequeñas semillas verde claro sobre una superficie oscura.",
+			"Son redondeadas por un extremo y más estrechas por el otro.",
+			"La mayoría están amontonadas a la izquierda, y unas pocas han rodado hacia la derecha."
+		]
+	},
+	"artifact_01_b": {
+		"text": [
+			"Una pequeña pirámide de piedra gris oscuro, inclinada hacia un lado.",
+			"Unas ranuras profundas la dividen en capas, y en ellas están cinceladas filas de letras angulosas.",
+			"Una luz naranja cae sobre un borde desde atrás."
+		]
+	},
+	"artifact_06_b": {
+		"text": [
+			"Un bulbo redondo de color marrón rojizo con la piel irregular y agrietada.",
+			"Dos muñones cortos y gruesos sobresalen de su parte superior.",
+			"Un tallo fino y rizado con hojas verde vivo crece de entre ellos.",
+			"El fondo es negro."
+		]
+	},
+	"artifact_07_b": {
+		"text": [
+			"Una máscara de madera tallada con dos ojos azules y brillantes.",
+			"Está hecha de tablones marrones toscos, estrecha en la barbilla y ancha arriba.",
+			"Una correa gris cruza la frente, y otra, con forma de V invertida, cruza la cara por debajo de los ojos.",
+			"Unas plumas u hojas azules sobresalen por debajo."
+		]
+	},
+	"artifact_11_b": {
+		"text": [
+			"Una pieza puntiaguda de piedra marrón claro con una bola morada y lisa engastada en el centro.",
+			"Unas finas grietas y pequeños símbolos tallados rodean la bola.",
+			"La piedra está dentro de un anillo de piedra roto, y el fondo es morado oscuro."
+		]
+	},
+	"axe_b_01": {
+		"text": [
+			"Un hacha con una cabeza de acero lisa y pesada y un mango de madera.",
+			"La hoja ancha y curva apunta hacia abajo a la izquierda, y su filo afilado es más claro que el resto.",
+			"Una marca redonda está estampada en el lado de la cabeza."
+		]
+	},
+	"axe_b_04": {
+		"text": [
+			"Un hacha pesada con una hoja ancha, clara y curva que apunta hacia la derecha.",
+			"La parte trasera de su cabeza gris oscuro tiene forma de martillo cuadrado.",
+			"El mango es de madera naranja amarronada con una banda de metal alrededor.",
+			"El fondo es rojo oscuro."
+		]
+	},
+	"b_03_modified": {
+		"text": [
+			"Siete estrellas unidas por líneas rectas rosas que forman una constelación.",
+			"Cuatro de ellas forman una caja torcida a la derecha, y las otras tres forman una línea quebrada que baja hacia abajo a la izquierda.",
+			"Detrás hay un cielo nocturno con nubes de luz marrón, rosa y dorada."
+		]
+	},
+	"b_10": {
+		"text": [
+			"Un rayo de luz azul vivo que alcanza el borde de una gran bola oscura.",
+			"El rayo viene de arriba a la izquierda, y más rayos azules se extienden a su alrededor.",
+			"La bola está abajo a la derecha, con un borde azul brillante y hoyos oscuros y redondos en su interior.",
+			"El fondo es negro."
+		]
+	},
+	"b_13": {
+		"text": [
+			"Cientos de pequeños puntos de luz azules y borrosos.",
+			"Son brillantes y están muy juntos en la esquina superior derecha, donde se funden en blanco.",
+			"Hacia abajo a la izquierda son menos y más oscuros, sobre negro."
+		]
+	},
+	"b_16": {
+		"text": [
+			"Altas llamas de un azul vivo que se alzan de un pequeño montón de burbujas azul vivo.",
+			"Unas finas hebras de luz retorcidas se ven dentro de las llamas.",
+			"Sus partes exteriores azul oscuro están desiguales y tienen agujeros.",
+			"El fondo es negro."
+		]
+	},
+	"b_22": {
+		"text": [
+			"Una criatura negra con tres ojos azules, redondos y brillantes, vista contra un fondo azul oscuro.",
+			"Su cabeza está abajo a la izquierda, y su cuerpo se estrecha hasta una larga cola puntiaguda arriba a la derecha.",
+			"Su contorno brilla en azul y tiene bordes desiguales y puntiagudos."
+		]
+	},
+	"b_25": {
+		"text": [
+			"Un racimo de bayas naranjas, redondas y brillantes en medio de un arbusto.",
+			"Unas hojas puntiagudas de un verde vivo se extienden alrededor de las bayas.",
+			"El fondo es marrón anaranjado oscuro."
+		]
+	},
+	"b_63": {
+		"text": [
+			"Parte de una máquina redonda de metal blanco, vista de lado.",
+			"Su extremo izquierdo es una abertura redonda de la que salen luz azul verdosa vivo y gotas de niebla.",
+			"El lateral está hecho de placas lisas y curvas alrededor de un pomo redondo y oscuro."
+		]
+	},
+	"bag_08_b": {
+		"text": [
+			"Una mochila de cuero marrón, ligeramente inclinada hacia la derecha.",
+			"Una ancha solapa de color marrón claro cubre la parte superior, y una correa con agujeros baja por el centro de la solapa.",
+			"El bolsillo delantero es más oscuro, con puntadas claras a lo largo de los bordes y un botón redondo de metal."
+		]
+	},
+	"beer": {
+		"text": [
+			"Una gran jarra de madera con cerveza y una espesa espuma amarillo pálido que rebosa por el borde.",
+			"La jarra está hecha de tablones anchos de color amarillo marrón con dibujos rizados tallados.",
+			"Unas bandas de metal gris rodean la parte superior y la inferior, y tiene un pesado asa de madera."
+		]
+	},
+	"blue_01": {
+		"text": [
+			"Un símbolo redondo formado por figuras brillantes de color azul verdoso pálido sobre un fondo negro.",
+			"Tres ganchos curvos en forma de garra giran alrededor de un pequeño anillo en el centro.",
+			"Entre ellos hay otros tres anillos pequeños, y un anillo gris torcido y roto se ve tenue por detrás.",
+			"Tres pequeñas puntas curvas están alrededor, por fuera."
+		]
+	},
+	"blue_06": {
+		"text": [
+			"Bandas de viento azul claro que se curvan desde arriba a la izquierda hasta abajo a la izquierda en una amplia curva.",
+			"La banda del medio es la más ancha y es casi blanca.",
+			"Pequeños puntos azules flotan a su alrededor, y un resplandor blanco brilla en la esquina inferior izquierda."
+		]
+	},
+	"blue_06_modified": {
+		"text": [
+			"Bandas de viento amarillo dorado que se curvan desde arriba a la izquierda hasta abajo a la izquierda en una amplia curva.",
+			"La banda del medio es la más ancha y es de color crema pálido.",
+			"Pequeños puntos dorados flotan a su alrededor, y un resplandor blanco brilla en la esquina inferior izquierda."
+		]
+	},
+	"blue_07": {
+		"text": [
+			"Dos grandes cristales azul vivo en la oscuridad, que apuntan el uno hacia el otro.",
+			"Uno llena la parte superior izquierda y el otro está abajo a la derecha.",
+			"Sus bordes son de un azul más claro y están llenos de pequeños agujeros.",
+			"Una pequeña bola de luz blanco azulada brilla en el hueco entre sus puntas."
+		]
+	},
+	"blue_15": {
+		"text": [
+			"Una profunda grieta entre dos muros de hielo azul claro.",
+			"Una luz blanca llena la grieta, que es ancha arriba y se estrecha hasta acabar en punta abajo.",
+			"El hielo es irregular y se oscurece hacia las esquinas inferiores."
+		]
+	},
+	"blue_17": {
+		"text": [
+			"Una gran espiral de bandas azul oscuro y morado pálido, que gira hacia un pequeño centro oscuro.",
+			"Llena toda la imagen, con negro en las esquinas."
+		]
+	},
+	"blue_33": {
+		"text": [
+			"Una colina rocosa de color azul oscuro bajo un cielo azul vivo.",
+			"Una línea de luz blanca recorre la parte superior de la colina.",
+			"Grandes rocas redondeadas cubren la ladera, con parches de tierra marrón rojiza entre ellas."
+		]
+	},
+	"blue_35": {
+		"text": [
+			"Una burbuja azul redonda y transparente con un borde azul vivo.",
+			"Una luz blanca se refleja arriba a la izquierda.",
+			"Una niebla gris y azul verdosa la rodea, sobre un fondo negro."
+		]
+	},
+	"blue_36": {
+		"text": [
+			"Una mano con garras que se extiende hacia abajo desde arriba a la derecha.",
+			"Los dedos son naranjas, escamosos y puntiagudos.",
+			"La muñeca y el brazo son de roca gris, y trozos de ella se desprenden en el aire.",
+			"Detrás hay un cielo azul y colinas verde oscuro."
+		]
+	},
+	"blue_38": {
+		"text": [
+			"Una gruesa ola de agua azul vivo, que se enrosca en círculo.",
+			"Su punta redondeada está a la izquierda, con un brillo blanco.",
+			"En el espacio azul oscuro dentro del rizo flotan unas pocas gotas redondas."
+		]
+	},
+	"book_03_b": {
+		"text": [
+			"Un libro grueso con la tapa agrietada de color crema.",
+			"Un símbolo marrón oscuro formado por unos pocos trazos inclinados está pintado en ella.",
+			"Dos cierres de metal sujetan la tapa al lomo, y un suave resplandor claro rodea el libro."
+		]
+	},
+	"book_05_b": {
+		"text": [
+			"Un libro grueso de un verde vivo, colocado en plano.",
+			"Una ancha banda de papel color crema está enrollada alrededor del centro, con una espiral dibujada.",
+			"Las páginas son gruesas e irregulares.",
+			"Un resplandor azul claro perfila el libro."
+		]
+	},
+	"book_06_b": {
+		"text": [
+			"Un libro grueso y negro con una cara de calavera que grita grabada en la tapa.",
+			"La cara tiene dos cuencas de ojos redondas, un pequeño orificio de nariz y una boca ancha y abierta.",
+			"Un símbolo anguloso está cincelado en el lomo.",
+			"Las páginas amarillentas están desiguales, y una cinta marrón cuelga de entre ellas."
+		]
+	},
+	"book_b_03": {
+		"text": [
+			"Un libro de cuero rojo oscuro con los cantos dorados.",
+			"Una gema morada está engastada en la tapa, dentro de un aro dorado con tres puntas rizadas.",
+			"Unas cortas bandas doradas se curvan alrededor del lomo.",
+			"Un resplandor morado vivo rodea el libro."
+		]
+	},
+	"dd_02_b": {
+		"text": [
+			"La pata cortada de un ave grande, colgada de una pequeña anilla dorada.",
+			"La piel es naranja y arrugada.",
+			"Los dedos están abiertos y curvados, y cada uno termina en una larga garra curva y amarillenta."
+		]
+	},
+	"element(air)_b_01": {
+		"text": [
+			"Una bola redonda de cristal con una tormenta dentro.",
+			"Unas nubes verde oscuro y grises giran en remolino, y un rayo blanco zigzaguea desde la parte superior hasta la inferior.",
+			"El cristal brilla arriba a la izquierda.",
+			"El fondo es verde y morado."
+		]
+	},
+	"ember_b_01": {
+		"text": [
+			"Un trozo brillante de ámbar naranja y amarillo con un insecto oscuro atrapado dentro.",
+			"El insecto tiene alas largas y estrechas y patas finas que cuelgan.",
+			"El ámbar es rojo en los bordes, y el fondo es marrón oscuro."
+		]
+	},
+	"emerald_10": {
+		"text": [
+			"Un círculo negro con un anillo azul verdoso y brillante alrededor.",
+			"El anillo es irregular, y se alarga en puntas curvas a la izquierda y abajo.",
+			"Una red de finas líneas azul verdosas se extiende desde él hacia la oscuridad."
+		]
+	},
+	"emerald_12": {
+		"text": [
+			"Una charca de agua azul oscuro rodeada de hielo y nieve.",
+			"Bloques de hielo blanco están a lo largo del borde cercano, y un muro de hielo se alza en el lado lejano.",
+			"Unas burbujas claras se ven en el centro del agua."
+		]
+	},
+	"en_craft_22": {
+		"text": [
+			"Un tubo de cristal con una tapa de metal marrón en cada extremo, inclinado hacia la derecha.",
+			"Un gran cristal tosco de un verde vivo flota en su interior.",
+			"Llena el tubo de luz verde."
+		]
+	},
+	"en_craft_52": {
+		"text": [
+			"Una garra mecánica hecha de metal gris.",
+			"Tiene tres gruesos dedos en forma de gancho que se cierran unos hacia otros, unidos en una gran bisagra redonda.",
+			"Cables azules y amarillos recorren el brazo por detrás.",
+			"El fondo es negro."
+		]
+	},
+	"en_craft_55": {
+		"text": [
+			"Una lata baja y redonda de metal gris oscuro, cerrada con una tapa.",
+			"Un trozo alargado de papel marrón claro está pegado en la tapa.",
+			"El borde es claro y está desportillado, y hay pequeños agujeros en el lateral.",
+			"El fondo es negro."
+		]
+	},
+	"en_craft_58": {
+		"text": [
+			"Una espátula plana de metal gris con tres largas ranuras que la atraviesan.",
+			"La parte plana ocupa casi toda la imagen, y un trozo corto del mango se ve abajo a la derecha.",
+			"El fondo es negro."
+		]
+	},
+	"en_craft_62": {
+		"text": [
+			"Una fragua redonda de hierro marrón oscuro.",
+			"Un fuego naranja arde dentro, detrás de una abertura cuadrada con gruesas barras de metal.",
+			"Un pequeño dial con una aguja y una chimenea corta de metal están encima."
+		]
+	},
+	"en_craft_73": {
+		"text": [
+			"Una unión entre dos gruesas vigas de madera, vista de cerca.",
+			"Una viga está colocada en plano, y la otra baja recta desde ella.",
+			"Una escuadra de metal gris con dos pernos redondos cubre el punto donde se unen."
+		]
+	},
+	"en_craft_79": {
+		"text": [
+			"La esquina rasgada de una hoja de papel azul vivo cubierta de finas líneas blancas.",
+			"Las líneas forman recuadros con notas garabateadas y parte de un dibujo.",
+			"Una segunda hoja, más oscura, está debajo.",
+			"El fondo es negro."
+		]
+	},
+	"en_craft_86": {
+		"text": [
+			"Parte de una pesada prensa de metal, vista de cerca.",
+			"Una barra lisa, brillante y gris azulada sale de un grueso cilindro de metal marrón y presiona hacia abajo sobre una base de metal marrón.",
+			"Parte de una segunda barra se ve abajo a la derecha.",
+			"El fondo es negro."
+		]
+	},
+	"engeniring_08_b": {
+		"text": [
+			"Dos largas tuberías de metal que corren una junto a la otra hacia la oscuridad.",
+			"Están hechas de tramos cortos unidos por manguitos, con pernos redondos a lo largo.",
+			"Unos trozos de metal dentados y puntiagudos cuelgan de cada tramo.",
+			"Todo es gris y morado."
+		]
+	},
+	"engeniring_57_b": {
+		"text": [
+			"La esquina de un grueso marco de madera clara con finas barras de madera a lo ancho de su abertura.",
+			"Los huecos entre las barras son negros."
+		]
+	},
+	"engeniring_59_b": {
+		"text": [
+			"Un juego de pequeñas herramientas de metal sujetas en presillas sobre un estuche de cuero rosa.",
+			"Hay tres hojas de formas distintas, una con una anilla en el extremo y otra con un mango amarillo.",
+			"Dos herramientas de metal más pequeñas están abajo a la derecha.",
+			"El fondo es negro."
+		]
+	},
+	"essence_02_b": {
+		"text": [
+			"Un cuenco ancho y redondo de piedra marrón amarillenta, con el borde agrietado y desportillado.",
+			"Está lleno de polvo morado vivo y brillante.",
+			"Humo morado sube del polvo, y unas motas doradas flotan en la oscuridad."
+		]
+	},
+	"f_05": {
+		"text": [
+			"Un grupo de finos tentáculos azul claro y brillantes que crecen del extremo de un tallo rocoso.",
+			"Se doblan hacia fuera en todas direcciones.",
+			"El tallo está hecho de bultos grises y marrones y se alza desde abajo a la derecha.",
+			"El fondo es azul verdoso oscuro."
+		]
+	},
+	"ff_03_b": {
+		"text": [
+			"Una correa de cuero marrón en diagonal, con una pesada hebilla de metal gris.",
+			"La hebilla es una placa maciza, en punta por abajo, con una profunda muesca arriba y un remache redondo debajo de la muesca.",
+			"Encima, una pieza de cuero marrón claro está remachada a la correa."
+		]
+	},
+	"fishing_03_b": {
+		"text": [
+			"Un pez entero de color marrón dorado con el cuerpo alto y redondeado, que apunta hacia arriba a la izquierda.",
+			"Tiene una boca pequeña, un ojo redondo amarillo y tenues rayas oscuras en el costado.",
+			"Una larga aleta con espinas recorre su lomo.",
+			"Una luz azul claro lo perfila contra un fondo oscuro."
+		]
+	},
+	"fishing_17_b": {
+		"text": [
+			"Una red de finas cuerdas marrón claro, que se cruzan formando rombos.",
+			"Unos pequeños nudos redondeados sujetan las cuerdas donde se cruzan.",
+			"El fondo es azul verdoso oscuro."
+		]
+	},
+	"fishing_47_b": {
+		"text": [
+			"El esqueleto de una criatura pequeña y extraña, enroscado, con la cabeza abajo a la derecha.",
+			"El cráneo es grande, con un hocico puntiagudo, una cuenca del ojo redonda y un cuerno afilado encima.",
+			"Detrás hay costillas curvas y una larga y fina cola de huesos que termina arriba.",
+			"El fondo es morado oscuro."
+		]
+	},
+	"flask_b_01": {
+		"text": [
+			"Un frasco rojo anaranjado con forma de calabaza, redondo por abajo y estrecho en el medio.",
+			"Un corcho cierra su cuello curvado.",
+			"Una cuerda marrón está atada alrededor de la parte estrecha y cuelga por el lado derecho.",
+			"El fondo es rosa oscuro y marrón."
+		]
+	},
+	"folder_b": {
+		"text": [
+			"Una carpeta plana de cuero marrón oscuro con tiras doradas en la parte superior y en la inferior.",
+			"Un gran cierre dorado se extiende sobre ella desde el lado derecho.",
+			"El cierre tiene puntas curvas en forma de gancho y una anilla con un remache puntiagudo en forma de rombo.",
+			"El fondo es azul oscuro."
+		]
+	},
+	"g_05": {
+		"text": [
+			"Un manojo de espigas doradas de cereal, inclinadas hacia la derecha.",
+			"Las espigas son gruesas e irregulares, sobre finos tallos amarillos.",
+			"Unas hojas largas de color amarillo verdoso se doblan por abajo.",
+			"El fondo es negro."
+		]
+	},
+	"g_10": {
+		"text": [
+			"Muchas hebras verdes y onduladas, que se abren en abanico desde un punto brillante en la esquina inferior derecha.",
+			"Son verde claro cerca de la esquina y se desvanecen en negro hacia arriba.",
+			"Puntos verdes y brillantes flotan entre ellas."
+		]
+	},
+	"gr_04": {
+		"text": [
+			"Una hoja de sierra redonda en el extremo de un brazo de metal.",
+			"La hoja es gris claro y está rayada, con grandes dientes en forma de gancho en todo el contorno.",
+			"El brazo es marrón rojizo y baja desde arriba a la derecha.",
+			"Una luz rojo oscuro se ve en la parte inferior."
+		]
+	},
+	"grains": {
+		"text": [
+			"Un saco lleno de color marrón claro, muy apretado, con las cuatro esquinas sobresaliendo.",
+			"Un círculo blanco con una ramita de tres hojas dentro está impreso en el frente.",
+			"Un lado del saco está cosido con grandes puntadas."
+		]
+	},
+	"green_03": {
+		"text": [
+			"Altos tallos de bambú, mostrados como formas verde oscuro contra una luz amarillo verdosa.",
+			"El tallo más grueso está en el centro, y hojas estrechas y puntiagudas crecen de sus lados.",
+			"Tallos más claros están más atrás, y un arbusto con espinas crece abajo a la izquierda."
+		]
+	},
+	"green_23": {
+		"text": [
+			"Una persona con los dos brazos estirados hacia arriba, vista de espaldas como una silueta verde oscuro.",
+			"Alcanza un chorro de luz verde vivo que baja desde la parte superior de la imagen.",
+			"La luz rodea su cabeza y sus brazos."
+		]
+	},
+	"green_25": {
+		"text": [
+			"Un símbolo brillante de color amarillo verdoso con forma de ojo, dibujado en diagonal.",
+			"El contorno es puntiagudo abajo a la izquierda y termina en una línea rizada arriba a la derecha.",
+			"Dentro hay anillos alrededor de una pupila redonda y brillante.",
+			"Tres puntos pequeños están a la izquierda del ojo, y el fondo es verde más oscuro."
+		]
+	},
+	"green_29": {
+		"text": [
+			"Una seta o vaina de un verde vivo y brillante, sostenida por muchas raíces finas y fibrosas.",
+			"Tiene una parte superior roma y redondeada, cubierta de bultos redondos con forma de burbuja.",
+			"Las raíces cuelgan hacia la derecha y se enredan entre sí.",
+			"Más raíces se ven tenues en el fondo verde oscuro."
+		]
+	},
+	"green_30_modified": {
+		"text": [
+			"Grandes gotas lisas de líquido azul oscuro, que se mueven hacia la izquierda.",
+			"La más grande está en el centro, con una gruesa cola detrás.",
+			"Otras dos se ven a la derecha, en parte fuera de la vista.",
+			"Cada una tiene un pequeño brillo claro."
+		]
+	},
+	"green_32": {
+		"text": [
+			"Gruesas raíces o ramas de color amarillo dorado, que se cruzan unas sobre otras y forman una red.",
+			"Unas finas líneas verde vivo recorren su longitud.",
+			"Los huecos entre ellas son verde oscuro."
+		]
+	},
+	"helmets_13": {
+		"text": [
+			"Un yelmo de acero que cubre toda la cabeza, girado hacia la derecha.",
+			"Tiene la parte superior redondeada y pulida, que baja en una tira estrecha sobre la nariz.",
+			"Unas placas anchas cubren las mejillas.",
+			"El hueco para los ojos y la boca es completamente oscuro."
+		]
+	},
+	"helmets_19": {
+		"text": [
+			"Un yelmo con un ala ancha y curva y una máscara de metal que cubre toda la cara.",
+			"El yelmo es de color crema, con sombras azules.",
+			"La máscara termina en punta en la barbilla, y tiene grupos de agujeros redondos para ver y respirar.",
+			"Unas placas cuadradas de metal protegen el cuello."
+		]
+	},
+	"ice_stone_b": {
+		"text": [
+			"Una gran gema azul vivo con lados planos tallados, ancha por arriba y puntiaguda por abajo.",
+			"Es azul oscuro cerca de la parte superior y azul claro cerca de la punta.",
+			"Unos parches más claros se ven en el centro.",
+			"El fondo es negro y azul oscuro."
+		]
+	},
+	"m_03": {
+		"text": [
+			"Un grupo de setas rojo anaranjado con sombreros anchos y finos y profundas láminas por debajo.",
+			"La más alta está al fondo, inclinada hacia la izquierda.",
+			"Otras delante tienen los sombreros vueltos hacia arriba, como cuencos poco profundos.",
+			"El fondo es marrón dorado."
+		]
+	},
+	"ni_b_05": {
+		"text": [
+			"Una pala que apunta hacia arriba a la derecha.",
+			"Tiene una hoja ancha y redondeada de metal gris claro y un mango de madera naranja amarronada.",
+			"El fondo es verde oscuro."
+		]
+	},
+	"orb_04_b": {
+		"text": [
+			"Una bola de cristal transparente con luz azul verdosa que gira en remolino en su interior.",
+			"La luz forma bandas curvas que giran alrededor de un punto por encima del centro.",
+			"Una tenue niebla azul verdosa y unas pocas chispas rodean la bola en la oscuridad."
+		]
+	},
+	"p_01": {
+		"text": [
+			"Una luz rosa brillante en el centro de un anillo de formas oscuras y puntiagudas.",
+			"Las formas son curvas y estrechas, y apuntan hacia la luz desde todos lados.",
+			"La luz se desvanece de rosa a morado oscuro hacia los bordes."
+		]
+	},
+	"p_07": {
+		"text": [
+			"Cuatro rayas de luz rosa vivo, que caen desde la esquina superior derecha.",
+			"Cada una tiene una punta redondeada, brillante y casi blanca y una larga cola.",
+			"La más grande está en el centro.",
+			"El cielo detrás de ellas es morado intenso."
+		]
+	},
+	"p_17": {
+		"text": [
+			"Una pequeña persona rosa y brillante que corre por un rayo de luz pálida en la oscuridad.",
+			"El rayo viene de un gran disco brillante rosa y morado arriba a la derecha.",
+			"Unas motas rosas flotan alrededor de ambos."
+		]
+	},
+	"p_22": {
+		"text": [
+			"Una sola gota grande de líquido rosa vivo, puntiaguda por arriba y redonda por abajo.",
+			"Tiene un brillo claro en la parte delantera y una fina línea de luz azul por su lado derecho.",
+			"El fondo es morado oscuro."
+		]
+	},
+	"p_24": {
+		"text": [
+			"Un grueso chorro brillante de color rosa y morado que fluye hacia abajo desde la parte superior de la imagen.",
+			"Se divide en varias hebras que se abren por abajo.",
+			"El fondo es morado oscuro con tenues manchas redondas."
+		]
+	},
+	"pick_b_01": {
+		"text": [
+			"Un pico con una cabeza curva de metal gris, puntiaguda por los dos extremos.",
+			"El metal es tosco y está abollado.",
+			"El mango es un trozo de madera tosca y astillada, y su extremo sobresale por la parte superior de la cabeza.",
+			"El fondo es morado oscuro."
+		]
+	},
+	"pirates_04": {
+		"text": [
+			"Un mapa del tesoro antiguo con los bordes rasgados, con una brújula apoyada en una esquina.",
+			"Unos parches verdes de tierra están dibujados en el papel amarillento, y uno está marcado con una gran X rojo oscuro.",
+			"La brújula es redonda y plateada, con una aguja roja y azul."
+		]
+	},
+	"pirates_16": {
+		"text": [
+			"Una pesada cabeza de herramienta de metal sobre un mango de madera marrón amarillento.",
+			"Dos largas púas curvas sobresalen de la cabeza en direcciones opuestas, con otra más corta entre ellas.",
+			"Una punta roma y redonda está en el centro.",
+			"El fondo es verde oscuro."
+		]
+	},
+	"pt_b_07": {
+		"text": [
+			"Una botella cuadrada de color gris azulado, con un cuello corto y un corcho.",
+			"La botella es más ancha por arriba que por abajo, y la luz brilla en sus aristas.",
+			"Está sobre una superficie oscura."
+		]
+	},
+	"pt_b_11": {
+		"text": [
+			"Dos engranajes de metal.",
+			"El de delante es grande y de color marrón cobre, con gruesos dientes cuadrados y una pequeña grieta en el borde inferior.",
+			"Uno más pequeño, de color marrón amarillento, está detrás, arriba a la izquierda."
+		]
+	},
+	"r_12": {
+		"text": [
+			"Un montículo de roca negra y agrietada con lava naranja brillante en las grietas.",
+			"En la parte superior, la lava brilla en amarillo, y una nube de chispas naranjas y rojas sube hacia la oscuridad."
+		]
+	},
+	"r_33": {
+		"text": [
+			"Muchos hilos dorados, finos y curvos, que cruzan la imagen de izquierda a derecha.",
+			"Son amarillo vivo abajo a la derecha y se desvanecen en marrón oscuro hacia arriba.",
+			"Pequeñas motas doradas flotan sobre ellos."
+		]
+	},
+	"r_46": {
+		"text": [
+			"Un suelo cubierto de piedras azules, planas y lisas.",
+			"Las piedras son de distintos tamaños, con huecos oscuros entre ellas.",
+			"La grande de arriba tiene una pequeña grieta en el borde y una tenue espiral en la superficie."
+		]
+	},
+	"rc_b_01": {
+		"text": [
+			"Un fajo de cartas antiguas, atado con un cordel que se cruza en el centro.",
+			"El papel está amarillento, con una letra desvaída de color marrón rojizo.",
+			"Los bordes están rasgados y quemados, y trozos rotos de papel están alrededor del fajo."
+		]
+	},
+	"red_01": {
+		"text": [
+			"Una persona con un yelmo con cuernos y los dos puños en alto, vista como una silueta rojo oscuro.",
+			"Tiene los brazos muy gruesos y el pecho ancho, y su cara queda oculta en la sombra.",
+			"Unos rayos de luz dorada se extienden detrás de ella."
+		]
+	},
+	"red_31": {
+		"text": [
+			"El interior de una enorme boca abierta, visto de frente.",
+			"Unos largos colmillos curvos y amarillentos crecen de encías rojas, arriba y abajo.",
+			"Detrás de ellos hay una gruesa lengua rojo oscuro y brillante, y el resto es negro."
+		]
+	},
+	"runestone_b_05": {
+		"text": [
+			"Una gran piedra de color gris verdoso claro con una espiral tallada.",
+			"La superficie es tosca y está llena de pequeños hoyos.",
+			"La piedra llena casi toda la imagen, sobre un fondo negro."
+		]
+	},
+	"runestone_b_06": {
+		"text": [
+			"Un bloque de piedra azul, ancho por abajo y más estrecho por arriba, con un saliente azul claro en ambos extremos.",
+			"Un gran símbolo anguloso está cincelado en profundidad en el frente, con un agujero redondo a cada lado.",
+			"El bloque está sobre una superficie marrón."
+		]
+	},
+	"scroll_09_b": {
+		"text": [
+			"Un pergamino enrollado de color crema dentro de una funda de cuero marrón oscuro.",
+			"La funda cubre el centro y está cerrada con un cordón claro.",
+			"Los extremos del papel están desiguales.",
+			"Pequeñas motas doradas flotan en el fondo marrón oscuro."
+		]
+	},
+	"scroll_11_b": {
+		"text": [
+			"Una página larga de papel antiguo de color crema, llena de dos columnas de letra negra y pequeña.",
+			"Una firma y un sello de cera rojo oscuro están abajo a la derecha.",
+			"Los bordes de la página están agrietados, y hay una mancha de tinta arriba a la izquierda."
+		]
+	},
+	"sffi_02": {
+		"text": [
+			"Humo o rayos de un azul vivo y brillante que salen disparados del extremo de una tubería de metal gris.",
+			"La tubería está abajo a la izquierda, con el extremo redondo y abierto y ranuras negras en el lateral.",
+			"La luz azul se extiende hacia arriba a la derecha y se divide en hebras ramificadas.",
+			"El fondo es azul oscuro y negro."
+		]
+	},
+	"sffi_04": {
+		"text": [
+			"Una gran bola oscura y brillante con un resplandor rosa vivo arriba a la izquierda.",
+			"Una red de hebras brillantes rosas y moradas la rodea por todos lados y llena el fondo."
+		]
+	},
+	"sickle_b_01": {
+		"text": [
+			"Una hoz con una hoja de acero fina de color azul claro, curvada en un gran semicírculo.",
+			"La hoja se estrecha hasta acabar en una punta afilada.",
+			"El mango, corto y redondeado, es de madera naranja amarronada.",
+			"El fondo es negro."
+		]
+	},
+	"spawn_b_01": {
+		"text": [
+			"Un montón de bulbos redondos y brillantes de color marrón dorado y de distintos tamaños.",
+			"El más grande está arriba a la izquierda, con venas ramificadas en relieve cerca de la base.",
+			"Otros diminutos y trozos rotos están debajo.",
+			"Una luz amarillo verdosa brilla abajo a la derecha."
+		]
+	},
+	"staff_04_b": {
+		"text": [
+			"Una herramienta con una gran hoja en forma de gancho que termina ancha y roma, vista de cerca.",
+			"La hoja es negra, con dibujos rizados y un borde de color dorado pálido.",
+			"El mango es rojo oscuro, y solo se ve su extremo superior.",
+			"El fondo es gris oscuro."
+		]
+	},
+	"storm": {
+		"text": [
+			"Un rayo blanco que cae desde una nube blanca y brillante.",
+			"Los rayos zigzaguean y se dividen al bajar.",
+			"Una luz azul verdosa los rodea, y las esquinas de la imagen son negras."
+		]
+	},
+	"teeth_b_01": {
+		"text": [
+			"Un collar de grandes dientes curvos y amarillentos de animal, sobre un cordón marrón.",
+			"Los dientes son de distintos tamaños, y la mayoría cuelgan con la punta hacia abajo.",
+			"Un diente grueso está doblado en forma de U, con la punta hacia arriba, y está atado con nudos en ambos extremos.",
+			"Un segundo cordón de dientes más pequeños se ve detrás."
+		]
+	},
+	"tin_tube_b": {
+		"text": [
+			"Un embudo de metal gris con una tubería que sale por la parte inferior.",
+			"El embudo tiene un borde grueso y abollado.",
+			"La tubería está hecha de tramos rectos unidos en ángulos agudos, y va hacia la derecha y luego hacia arriba.",
+			"El fondo es negro."
+		]
+	},
+	"tongs_b_01": {
+		"text": [
+			"Unas pesadas tenazas de metal, vistas de cerca.",
+			"Las mandíbulas anchas y curvas se cierran juntas formando un anillo.",
+			"Un perno redondo las une arriba a la derecha, donde empiezan los dos mangos.",
+			"El metal es claro y está gastado, y el fondo es negro y morado oscuro."
+		]
+	},
+	"tool_b_n_01": {
+		"text": [
+			"Un formón para madera colocado en diagonal sobre una superficie azul oscuro.",
+			"Tiene una hoja de acero ancha y plana con el filo inclinado, y un mango corto y redondeado de madera amarilla."
+		]
+	},
+	"violet_07": {
+		"text": [
+			"Un rayo de luz blanca y morada que golpea el suelo desde arriba a la derecha.",
+			"El suelo, abajo a la izquierda, se rompe en trozos negros, con luz blanca en las grietas.",
+			"Algunos de los trozos salen volando por el aire."
+		]
+	},
+	"violet_24": {
+		"text": [
+			"Un grueso chorro de agua azul claro, que cae en vertical por el centro de la imagen.",
+			"Se ensancha donde choca con la parte inferior.",
+			"Grandes gotas caen a ambos lados, y el fondo es oscuro."
+		]
+	},
+	"violet_24_modified": {
+		"text": [
+			"Un grueso chorro de líquido naranja dorado, que cae en vertical por el centro de la imagen.",
+			"Se ensancha donde choca con la parte inferior.",
+			"Grandes gotas caen a ambos lados, y el fondo es oscuro."
+		]
+	},
+	"violet_25": {
+		"text": [
+			"Una gran garra o colmillo curvo y morado, que apunta hacia abajo a la izquierda.",
+			"Su superficie está agrietada.",
+			"Una espesa baba azul gotea de su borde inferior en largas gotas.",
+			"El fondo es negro."
+		]
+	},
+	"violet_27": {
+		"text": [
+			"Una bola de luz rosa vivo con el centro casi blanco, dentro de una red redonda de hebras moradas.",
+			"Las hebras están rotas y son irregulares.",
+			"Unas bandas morado oscuro giran en remolino alrededor de todo."
+		]
+	},
+	"violet_29": {
+		"text": [
+			"Una mano abierta y brillante que se extiende desde abajo a la izquierda, con los dedos muy separados.",
+			"Las puntas de los dedos son largas, redondeadas y casi blancas, y el brazo es rosa vivo.",
+			"El fondo es morado oscuro."
+		]
+	},
+	"wd_b_02": {
+		"text": [
+			"Una rama de árbol marrón y torcida, doblada por el medio.",
+			"Un solo ramito corto crece hacia arriba desde ella, con unas pocas hojas marrón amarillentas en la punta.",
+			"Un trozo fino, afilado y roto sobresale hacia la izquierda.",
+			"El fondo es negro."
+		]
+	},
+	"winch_b": {
+		"text": [
+			"Una manivela de metal sobre un pequeño barril de madera.",
+			"La manivela es una barra gris doblada con un mango de madera rojo, fijada a una placa redonda de metal en el centro de la tapa.",
+			"La tapa es marrón claro y está agrietada en el borde."
+		]
+	},
+	"yellow_09": {
+		"text": [
+			"Una raya de luz amarillo vivo, que serpentea en curvas redondeadas desde arriba a la derecha hasta abajo a la izquierda.",
+			"Unas nubes espesas la rodean, amarillas cerca de la luz y marrón anaranjado oscuro más lejos."
+		]
+	},
+	"yellow_29": {
+		"text": [
+			"Un hacha de guerra con una gran hoja curva de metal gris y una corta púa en la parte trasera de la cabeza.",
+			"El filo de la hoja tiene varias muescas.",
+			"El mango es de madera marrón oscuro, y dos finos cordones cuelgan de él.",
+			"Una luz dorada brilla alrededor del hacha."
+		]
+	},
+	"yellow_47": {
+		"text": [
+			"El cráneo de un enorme dinosaurio carnívoro, mirando a la derecha con las mandíbulas muy abiertas.",
+			"Filas de dientes afilados y curvos bordean las dos mandíbulas.",
+			"El hueso es de color crema, con grandes agujeros detrás del hocico.",
+			"Más huesos se ven en la oscuridad detrás, con luz marrón rojiza debajo."
+		]
+	}
+}

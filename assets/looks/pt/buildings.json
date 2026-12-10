@@ -1,0 +1,2671 @@
+{
+	"Academy": {
+		"text": [
+			"Um castelo pequeno de pedra cinza-azulada, com uma torre alta no meio dos fundos e uma torre mais baixa em cada canto da frente.",
+			"As três torres têm telhados azuis, íngremes e pontiagudos, com telhas arredondadas e uma torre fina de cobre na ponta.",
+			"Uma fileira de espinhos de cobre corre em volta da parte de baixo de cada telhado, com um espinho mais alto, farpado, em cada canto.",
+			"Cada torre da frente tem uma janela pontiaguda de vitral com quase dois andares de altura, vermelho-vivo, com linhas pretas que se ramificam por ela.",
+			"Entre essas torres, largos degraus de pedra sobem de três lados até uma porta dupla estreita, vermelho-escuro, em uma moldura ondulada de cobre.",
+			"Acima da porta há uma escultura cinza-prateada de um morcego, inclinado para a frente, com as asas levantadas e as orelhas compridas para cima.",
+			"Nos fundos, um telhado azul com borda de cobre desce de cada lado da torre alta, acima de um par de pequenas janelas vermelhas."
+		]
+	},
+	"Advanced Rain Catcher": {
+		"text": [
+			"Um galpão comprido de madeira sobre postes curtos e grossos, com telhado plano, e dois tanques grandes e redondos de metal azul na extremidade direita.",
+			"Os tanques têm faixas de latão e quase a altura do galpão.",
+			"Em cima do tanque de trás há um funil largo e aberto, com água azul-vivo dentro.",
+			"Do alto do tanque da frente, um cano grosso se curva até o telhado do galpão.",
+			"O telhado é feito de tábuas, e ao longo da borda de trás há dois reservatórios redondos de água azul-brilhante, cobertos por barras curvas de metal.",
+			"As paredes são de tábuas amarelas, com uma faixa de verde embaixo.",
+			"Na extremidade esquerda da frente, uma escada curta de madeira sobe até um pequeno alpendre e uma porta vermelha, sob um telhado vermelho inclinado.",
+			"À direita do alpendre, dois canos azuis saem da parede e se curvam para baixo até entrar no chão, ao lado de dois barris de água azul e alguns potes verdes.",
+			"Na parede dos fundos há um tubo de vidro azul, um pequeno motor de latão e azul e uma grande roda de válvula vermelha."
+		]
+	},
+	"Alchemist Hut": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma construção baixa, retangular e branca, com telhado roxo e um cano azul muito grosso que desce do alto do telhado até um tanque de metal à direita.",
+			"O telhado sobe suavemente pelos quatro lados até um pequeno topo plano, com uma cúpula de latão brilhante.",
+			{
+				"working=yes": "Vapor branco sai com força ao lado da base da cúpula."
+			},
+			"O cano sai ao lado da cúpula, corre para o lado passando por uma roda de válvula vermelha e se curva reto para baixo, até o tanque.",
+			"O tanque é um barril redondo de metal azul-fosco, deitado de lado, decorado com caras de sapo de latão que têm olhos azul-vivo e bocas largas.",
+			{
+				"working=yes": "Vapor branco sai com força de um cano curvo na extremidade da frente do tanque."
+			},
+			"Tubos azul-escuro unidos com latão correm por toda a borda do telhado.",
+			"As paredes têm um padrão verde-azulado claro na parte de cima e nervuras de latão nos cantos, que se curvam para fora embaixo.",
+			"A porta da frente é um arco pontiagudo estreito, com dois cilindros de vidro com água azul-vivo na parede ao lado.",
+			"Nos fundos há duas janelas estreitas e escuras, com moldura de latão."
+		]
+	},
+	"Altar": {
+		"text": [
+			"Um templo de pedra alto e redondo, em parte em ruínas, com um anel de pilares grossos embaixo, dois andares redondos acima deles e uma cúpula quebrada no topo.",
+			"A pedra é coberta de musgo e verde-azulada, com faixas e bordas de cobre escurecido.",
+			"Os pilares ficam sobre um piso largo e redondo de lajes claras, com linhas curvas de cobre embutidas.",
+			"Eles sustentam o andar de baixo, um anel largo de parede.",
+			"O andar de cima é mais estreito, com algumas janelas pontiagudas emolduradas em cobre, e nervuras curvas de pedra se inclinam em direção a ele a partir do alto da parede de baixo.",
+			"Mais nervuras de pedra se curvam em volta da cúpula e param antes de se encontrar no alto.",
+			"Entre elas, restam apenas pedaços irregulares do tijolo verde-claro da cúpula.",
+			"Nos fundos, uma laje de pedra bege fica em uma abertura da cúpula, mostrando um sol preto com raios ondulados e um centro laranja-brilhante."
+		]
+	},
+	"Apothecary": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma construção branca de extremidades arredondadas e telhado roxo, com um cano azul muito grosso que sai do alto e se curva para baixo até o chão, na frente.",
+			"O telhado sobe em camadas suaves e arredondadas, cada uma menor que a de baixo, até um pequeno topo plano.",
+			"Em volta da parte de baixo do telhado há uma borda larga de latão e turquesa-claro, com pedaços de tubo azul-escuro deitados nela.",
+			"No topo plano, uma cúpula de latão fica sobre uma base redonda azul.",
+			{
+				"working=yes": "Fumaça cinza sobe do alto da cúpula."
+			},
+			"O cano sai ao lado da cúpula e se curva sobre a borda, com uma roda de válvula vermelha na parte que desce junto da parede.",
+			"Nervuras de latão ficam junto das paredes brancas e se curvam para fora embaixo.",
+			"A porta da frente é um arco pontiagudo estreito, com um pano roxo-escuro pendurado acima e uma placa de madeira ao lado.",
+			"Em volta da porta há um barril de água azul-brilhante, potes azuis redondos e um caixote com uma cesta de cogumelos claros em cima.",
+			"Na parede dos fundos, dois cilindros azuis com tampa de latão ficam deitados um sobre o outro, com uma gema azul redonda embaixo deles.",
+			{
+				"working=yes": "Um jato de vapor branco sai com força ao lado da gema, na parede dos fundos."
+			}
+		]
+	},
+	"Artisan": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma oficina de paredes brancas e telhado arredondado, feito em grande parte de vitral.",
+			"O vidro se curva para baixo nos fundos e nas duas laterais, em painéis abaulados com padrões em azul, violeta e verde-limão, presos em uma grade de latão.",
+			"Na frente, o telhado termina em uma parede branca e plana, com um pequeno painel de vidro azul no meio.",
+			"O topo é plano e escuro, e sobre ele ficam uma cúpula de latão e um cilindro de vidro mais alto, cheio de água azul-vivo, com uma tampa pontiaguda de latão.",
+			{
+				"working=yes": "Fumaça cinza sobe da cúpula, e vapor branco sai em jatos na base do cilindro de vidro."
+			},
+			"Tubos azuis correm em volta da borda de baixo do telhado, e nervuras de latão ao longo das paredes se curvam para fora embaixo.",
+			{
+				"storm=no": "Sobre a porta da frente em arco pontiagudo, um toldo roxo está dobrado sobre seus braços articulados de latão, com caixotes empilhados e um barril de água azul-brilhante embaixo dele.",
+				"storm=yes": "Sobre a porta da frente em arco pontiagudo, um toldo roxo está esticado bem para fora sobre seus braços articulados de latão, cobrindo alguns caixotes empilhados e um barril de água."
+			},
+			"Na extremidade direita da parede da frente, um cano desce do telhado até uma caldeira azul grossa, na vertical, com uma gema azul redonda.",
+			{
+				"working=yes": "Vapor branco sai com força ao lado da caldeira."
+			}
+		]
+	},
+	"Bakery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma casa de pedra branca em três partes: um terraço de tábuas à esquerda, uma sala de teto plano no meio e uma parte mais alta com telhado azul íngreme à direita.",
+			"No terraço fica um forno de pão com cúpula, de tijolo cinza-azulado, com brasas vermelhas na abertura e uma chaminé curta de pedra coberta com argila laranja.",
+			"Ao lado do forno, uma porta vermelha dá para a sala do meio.",
+			"Um pequeno lance de degraus de pedra sobe até a frente do terraço, e uma placa de madeira em forma de escudo pende ao lado deles, em um suporte comprido.",
+			"O topo plano da sala do meio está cheio de sacos, caixotes e toras rachadas, e uma chaminé grossa de metal azul fica entre eles.",
+			{
+				"working=yes": "Fumaça cinza sobe da chaminé de metal e da chaminé do forno."
+			},
+			"O telhado íngreme é coberto de ardósias com musgo e se curva para fora embaixo, com vigas grossas e curvas ao longo das duas bordas.",
+			{
+				"working=no": "As paredes de pedra branca têm janelas pontiagudas com vidro cor de âmbar e barras escuras e ramificadas.",
+				"working=yes": "Luz laranja brilha pelas janelas pontiagudas das paredes de pedra branca."
+			},
+			"A casa inteira fica sobre arcos baixos de pedra escura."
+		]
+	},
+	"Bat House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Uma torre alta e estreita de pedra cinza-azulada escura com bordas de cobre, com duas alas mais baixas, uma na frente e outra na lateral.",
+			"O telhado da torre é largo embaixo e sobe de forma íngreme até uma ponta longa e fina.",
+			"Ele é coberto de telhas azul-profundo com extremidades arredondadas, e as bordas de cobre nos quatro cantos se curvam para cima em forma de gancho.",
+			"Espinhos afiados de cobre ficam nos cantos das alas, e as janelas estreitas e pontiagudas são vermelho-vivo.",
+			{
+				"level=0,1": "A ala da frente tem um pequeno telhado azul próprio, com um arco pontiagudo de cobre na frente.",
+				"level=2": "A ala da frente tem um pequeno telhado azul próprio, com espinhos de ferro preto ao longo do alto e um arco pontiagudo de cobre na frente."
+			},
+			"Abaixo desse arco fica a entrada, um par de portas vermelho-escuro em uma moldura de cobre ondulada e pontiaguda.",
+			{
+				"level=2": "Faixas longas, vermelho-vivo, com pontas afiadas, pendem dos dois lados das portas."
+			},
+			{
+				"level=0": "No telhado plano da ala lateral há uma caldeira grossa de cobre deitada.",
+				"level=1,2": "No telhado plano da ala lateral há uma caldeira grossa de cobre deitada, com um cano mais fino que sobe dela até uma tampa pontiaguda."
+			},
+			{
+				"level=0": "No canto entre as duas alas fica uma fornalha redonda e baixa de cobre, com fogo laranja aparecendo pelas fendas e uma tampa escura com desenhos de luas crescentes.",
+				"level=1,2": "No canto entre as duas alas fica uma fornalha redonda de cobre, com fogo laranja aparecendo pelas fendas, e uma chaminé grossa de cobre sobe dela, passando da borda de baixo do telhado da torre, até uma borda em forma de estrela de quatro pontas."
+			}
+		]
+	},
+	"Bath House": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma construção branca de cantos arredondados, com dois andares de altura à esquerda e um andar de altura à direita.",
+			"A parte alta tem um telhado roxo, baixo e inclinado.",
+			"Três coisas ficam nesse telhado: um cilindro de vidro azul-brilhante com tampa pontiaguda de latão, uma pequena cúpula de latão e um cano azul curto, curvado em arco.",
+			"A parte baixa tem um telhado arredondado de vitral, com painéis azuis, violeta e verde-vivo em uma moldura de latão.",
+			{
+				"storm=no": "Acima do telhado de vidro, um toldo de pano roxo pende meio dobrado sobre hastes de latão.",
+				"storm=yes": "Acima do telhado de vidro, um toldo de pano roxo está bem aberto sobre hastes de latão."
+			},
+			"Uma calha de latão, com canos azuis deitados nela, corre em volta do alto de cada andar.",
+			{
+				"storm=no": "Ao longo da frente, ao nível do chão, há uma fileira de portas, com um toldo roxo acima delas, dobrado contra a parede sobre braços curvos de latão.",
+				"storm=yes": "Ao longo da frente, ao nível do chão, há uma fileira de portas, sob um toldo roxo esticado bem para fora sobre braços de latão."
+			},
+			"Canos azuis grossos estão empilhados contra a parede da extremidade esquerda, e dois tubos de vidro azul-brilhante estão fixados na da direita."
+		]
+	},
+	"Bats Shrine": {
+		"text": [
+			"Um castelo pequeno e estreito de pedra cinza-azulada escura, com um andar térreo quadrado e duas torres quadradas em cima, uma muito mais alta que a outra.",
+			"A torre alta fica no canto dos fundos, e a baixa no canto da frente, na diagonal em relação a ela.",
+			"Cada torre tem um telhado íngreme e pontiagudo de escamas azuis, com um espinho longo de cobre na ponta e outro em cada canto.",
+			"A torre alta tem uma janela longa e pontiaguda de vidro vermelho-escuro em cada uma de suas duas paredes externas, e a baixa tem janelas menores, vermelho-vivo, todas emolduradas em cobre.",
+			"De cada lado da torre baixa, um pequeno telhado azul desce até uma torre fina de cobre coberta de espinhos.",
+			"Abaixo desses telhados, as duas paredes da frente do térreo são abertas, cada uma com uma fileira de arcos baixos de pedra.",
+			"Sob a torre baixa, uma gárgula de pedra com chifres e asas de morcego se inclina para fora do canto.",
+			"Faixas vermelhas estreitas pendem abaixo da gárgula e sob as duas torres finas cobertas de espinhos."
+		]
+	},
+	"Beanery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma casa pequena de madeira com telhado verde arredondado e um deque aberto à direita, com dois caldeirões grandes sobre ele.",
+			"Uma faixa larga de pedra verde-clara corre ao longo do alto do telhado, esculpida com círculos finos e losangos.",
+			"Abaixo dela, o telhado é coberto de telhas verde-vivo em forma de folha, e uma franja das mesmas telhas pende sobre as paredes.",
+			"No meio da inclinação da frente, há uma teia de raízes marrons retorcidas com ovais azul-brilhantes encaixados nela.",
+			"Na extremidade esquerda, uma chaminé de metal azul com tampa pontiaguda sobe da parte de trás do telhado.",
+			{
+				"working=yes": "Fumaça cinza sobe da chaminé."
+			},
+			"As paredes são de madeira cinza-azulada entre troncos de árvore tortos, e os troncos da frente têm bolas de vidro azul.",
+			{
+				"working=no": "As janelas pequenas e pontiagudas têm vidro azul estampado com um pouco de laranja.",
+				"working=yes": "Luz turquesa-viva brilha pelas janelas pequenas e pontiagudas."
+			},
+			"A porta da frente é um pequeno arco pontiagudo com barras claras, em um pequeno alpendre próprio.",
+			"Os caldeirões no deque são de metal escuro com tampas, e suas metades de baixo brilham em vermelho-fosco.",
+			"A casa e o deque compartilham uma base de pedra esculpida com trepadeiras entrelaçadas."
+		]
+	},
+	"Beaver House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Uma casa pequena e quadrada de madeira, com um telhado grosso e arredondado e um toco de árvore muito largo em cima.",
+			"O toco é claro, com a borda irregular e os anéis de crescimento à mostra por dentro, e é cercado de pedras grandes com musgo e plantas com folhas.",
+			{
+				"level=1,2": "Feixes de toras cortadas, amarrados com faixas de metal, estão encostados no toco em dois lados."
+			},
+			"Abaixo do toco, o telhado se alarga em camadas irregulares de telhas de madeira, laranja ferrugem em cima e cinza-amarronzado claro embaixo.",
+			{
+				"level=1,2": "Na frente do telhado há uma pequena janela de sótão com o alto arredondado, escura por dentro, sob um arco grosso de madeira."
+			},
+			{
+				"level=0": "Toras enormes e avermelhadas com pontas bem afiadas ficam ao longo das bordas da frente e de trás do telhado, e um pequeno semicírculo com raios curtos está esculpido na da frente.",
+				"level=1,2": "Toras enormes e avermelhadas com pontas bem afiadas, presas com metal azul, ficam ao longo das bordas da frente e de trás do telhado, e um pequeno semicírculo com raios curtos está esculpido na da frente."
+			},
+			"Quatro troncos de árvore inteiros sustentam os cantos da casa, com tocos pontudos de galhos quebrados e raízes que se espalham pelo chão.",
+			"As paredes entre eles são de tábuas cinza-amarronzadas, com tiras de madeira trançadas em ziguezague embaixo.",
+			"A porta da frente é baixa e redonda, feita de tábuas verde-azuladas com uma borda grossa de madeira.",
+			{
+				"level=2": "Acima da porta pende um toldo de pano laranja com espirais amarelas e losangos azuis, e ao lado da porta ficam um barril de água azul-brilhante, um pote de argila e um machado."
+			}
+		]
+	},
+	"Big Shelter": {
+		"states": {
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma casa de madeira de dois andares, simples e desgastada pelo tempo, com uma sacada em um dos lados.",
+			"Na frente, um telhado comprido e inclinado vai do alto da casa quase até a porta, coberto de telhas irregulares em verde-azulado e bege desbotados.",
+			{
+				"livedin=no": "Uma pequena janela com telhado pontiagudo próprio sai da inclinação, e há mais janelas pequenas em volta da casa, todas com vidro cor de âmbar.",
+				"livedin=yes": "Uma pequena janela com telhado pontiagudo próprio sai da inclinação, e há mais janelas pequenas em volta da casa, todas com luz laranja saindo delas."
+			},
+			"Atrás da inclinação, o alto da casa é quase plano e coberto de tábuas, e uma chaminé grossa de metal cinza-azulado com borda larga fica em uma das extremidades.",
+			"As paredes são de tábuas na vertical, cinza-amarronzadas, entre vigas pesadas, com uma porta vermelha quadrada na frente.",
+			"A sacada fica sobre postes grossos, na altura do andar de cima.",
+			"Uma segunda porta vermelha abre para ela, sob um pequeno toldo com padrão em ziguezague, e caixotes e potes verdes ficam guardados embaixo."
+		]
+	},
+	"Biome Black Market": {
+		"text": [
+			"Uma carroça grande de madeira com telhado arredondado, estacionada entre quatro grupos de estacas afiadas.",
+			"O telhado é de tábuas vermelho-vivo, e as laterais abaixo dele são azul-escuro, pintadas com fitas brancas que se torcem uma em volta da outra.",
+			"Um pano verde-azulado cobre o meio do telhado, e uma flâmula verde pontiaguda pende dele em cada lado.",
+			"A carroça tem uma borda baixa de tábuas amareladas e quatro rodas grandes com raios.",
+			"Em uma extremidade, alguns degraus sobem até uma porta redonda de madeira, e um lampião de ferro brilha em laranja em uma viga acima deles.",
+			"Ao lado de um dos lados compridos fica uma gaiola alta de barras de ferro pretas, com a porta aberta e nada dentro.",
+			"As estacas são postes grossos com pontas claras e colares de metal com espinhos, e há um grupo em cada canto da carroça.",
+			"Entre as estacas e a carroça há caixotes, um saco, uma tina de água azul-brilhante e um baú de tesouro fechado."
+		]
+	},
+	"Biome Grass Spawner": {
+		"text": [
+			"Uma moita densa de capim alto e selvagem.",
+			"As folhas são largas, pontiagudas e um pouco curvas, verde-escuro nas raízes e verde-claro nas pontas.",
+			"Elas crescem tão juntas que não aparece terra entre elas, e se inclinam em todas as direções, com as mais altas de pé no meio."
+		]
+	},
+	"Biome Perk Crafter": {
+		"text": [
+			"Uma forja de pedra preta com bordas douradas, em forma de L, com uma ala atravessada nos fundos e outra saindo para a frente, à direita.",
+			"Uma torre grossa de oito lados fica na ala da frente, e uma chama alta, amarela e laranja, sobe da sua abertura no alto.",
+			"Fendas longas e estreitas nos lados da torre brilham em amarelo, e em volta da base da torre o telhado é uma grade preta com fogo aparecendo por ela.",
+			"Na frente dessa ala, degraus sobem até uma entrada larga iluminada com luz laranja.",
+			"Sobre a entrada há uma grande cabeça de dragão, com olhos laranja estreitos, um focinho prateado apontando para baixo e um leque de placas douradas que se abre para trás a partir da testa.",
+			"A ala dos fundos tem um telhado arredondado de telhas pesadas cinza-escuro, com uma fileira de aberturas brilhantes.",
+			"Atrás da torre, uma chaminé vermelho-escuro sobe desse telhado, mais estreita em direção ao alto, com placas douradas em volta do pescoço, e um cano preto grosso corre ao longo do telhado ao lado dela.",
+			"Pequenas janelas com molduras douradas brilham em laranja nas paredes."
+		]
+	},
+	"Biome Poro": {
+		"text": [
+			"Uma criatura enorme e pesada, com o corpo de um urso e um bico curto e escuro, de pé sobre as patas traseiras em um cercado pequeno.",
+			"O pelo liso é branco na cabeça e nos ombros e azul-claro nas pernas, com uma faixa larga amarelo dourado descendo pela barriga.",
+			"A cabeça é redonda, com um pequeno tufo em cima, orelhas pequenas e redondas e um tufo escuro e pontudo pendendo ao lado de cada bochecha.",
+			"Ela tem olhos grandes, escuros e mansos, com um pouco de amarelo entre eles e o bico.",
+			"Os braços são longos e grossos, com garras escuras nas patas, e as pernas são curtas.",
+			"Só os cantos do cercado têm cerca, com travessas baixas entre postes grossos de madeira esculpida.",
+			"Em um canto há um cocho de madeira cheio de folhas verdes grandes e gravetos, e em outro há um cocho de água azul-brilhante e um pote redondo."
+		]
+	},
+	"Blight Post": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma construção de dois andares com telhado vermelho íngreme, uma torre de vigia quadrada que atravessa o telhado e um deque elevado de madeira ao longo de um dos lados.",
+			"As paredes de baixo são de pedra branca, e as de cima são de tábuas amarelas entre vigas pesadas.",
+			"No alto da torre há uma plataforma aberta com grade.",
+			"Na frente, sob a cumeeira do telhado, um escudo redondo de metal escuro pende entre duas flâmulas vermelhas estreitas.",
+			"Abaixo do escudo, degraus largos sobem até um alpendre aberto cheio de frascos azuis redondos com rolhas.",
+			"O deque fica sobre postes, na altura do andar de cima, e muitos outros frascos estão guardados embaixo dele, ao lado de dois tanques azuis altos.",
+			{
+				"working=yes": "Vapor branco sai em jatos na base dos tanques."
+			},
+			"Uma escada rústica vai do chão ao deque, e outra vai do deque ao alto da torre.",
+			{
+				"level=0": "Um caixote de madeira e alguns frascos ficam no deque.",
+				"level=1": "No deque, uma arma pesada com canos longos verde-azulados e uma mangueira está apoiada em um caixote, com alguns frascos em volta.",
+				"level=2": "No deque, uma arma pesada com canos longos verde-azulados e uma mangueira está apoiada em um caixote, ao lado de um grande baú de madeira com faixas de ferro."
+			},
+			"Do lado oposto da construção, um cano azul grosso com colares de latão e uma roda de válvula vermelha corre ao longo da parede.",
+			{
+				"working=no": "Abaixo do cano há duas janelas estreitas e pontiagudas de vidro cor de âmbar.",
+				"working=yes": "Abaixo do cano, luz laranja sai de duas janelas estreitas e pontiagudas."
+			}
+		]
+	},
+	"Brewery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma casa pequena de pedra branca com telhado azul íngreme, e um caldeirão enorme à esquerda, com a borda quase na altura do alto das paredes.",
+			"O caldeirão é de metal escuro, brilha em vermelho-fosco embaixo e está cheio de um líquido azul-vivo que borbulha.",
+			{
+				"working=yes": "Um vapor fino sobe do líquido do caldeirão."
+			},
+			"Sob o caldeirão há uma fornalha redonda de ferro, com luz vermelha aparecendo pelas grades e um cano azul que sai da parte de trás dela e entra no chão.",
+			{
+				"working=yes": "Vapor branco sai com força do cano atrás da fornalha."
+			},
+			"Um cano azul mais grosso sai da parte de trás do telhado e se curva até a parte de trás do caldeirão, com uma roda de válvula vermelha perto da extremidade.",
+			"O telhado é coberto de ardósias com musgo e se curva para fora embaixo, com vigas grossas e curvas ao longo das duas bordas.",
+			"Acima do alto do telhado há uma tora enorme e escavada, baixa na extremidade do caldeirão e curvada para cima na outra, onde um poste de madeira a sustenta.",
+			"Na frente, degraus de pedra com laterais lisas e curvas sobem até uma porta vermelha, e três barris e um pote verde ficam à esquerda deles.",
+			{
+				"working=no": "Nas paredes dos fundos e da direita há janelas pontiagudas com vidro cor de âmbar.",
+				"working=yes": "Luz laranja brilha pelas janelas pontiagudas das paredes dos fundos e da direita."
+			}
+		]
+	},
+	"Brick Oven": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma casa baixa e retangular de pedra, com telhado plano de tábuas, e uma torre curta ligada aos fundos dela, com um grande forno de tijolos com cúpula em cima.",
+			"O forno é construído com tijolos cinza-azulados, e uma chaminé alta de pedra, com uma tampa grossa de argila laranja, sobe do alto da cúpula.",
+			{
+				"working=yes": "Uma fumaça cinza e fina sobe da tampa de argila."
+			},
+			"A torre sob o forno é de pedra branca e madeira, com muitos lados planos e uma roda de válvula vermelha nos fundos.",
+			"Um cano azul grosso sai da frente do forno, passa sobre o telhado da casa e se curva para baixo atravessando as tábuas, com outra roda de válvula vermelha em cima dele.",
+			"A casa tem paredes de pedra branca e postes grossos de madeira.",
+			"Na frente há uma porta vermelha, sob um pequeno toldo de pano em creme, amarelo e verde.",
+			{
+				"working=no": "A frente e os fundos têm, cada um, uma janela alta e pontiaguda com vidro cor de âmbar e barras escuras e curvas.",
+				"working=yes": "Luz laranja sai de uma janela alta e pontiaguda na frente e de outra nos fundos."
+			}
+		]
+	},
+	"Brickyard": {
+		"text": [
+			"Um pátio quadrado de pedra com uma grade baixa de pedra em volta, um portão na frente e uma pequena cabana de telhado íngreme no canto direito dos fundos.",
+			"O portão é feito de dois pilares, pintados de azul embaixo, que sustentam um comprido cocho de pedra cheio de água azul-brilhante.",
+			"A cabana tem paredes de pedra escura e uma passagem em arco aberta, voltada para o portão.",
+			"Acima da passagem, uma cabeça de sapo esculpida em pedra verde-clara olha para fora da frente do telhado, com pálpebras pesadas e a boca larga aberta.",
+			"Atrás do sapo, o telhado é coberto de telhas azul-profundo com musgo verde-amarelo crescendo sobre elas, e um canal estreito de água azul corre ao longo do alto.",
+			"Um toldo de pano laranja e azul-celeste, com desenhos de espirais, se estende sobre o pátio a partir do lado esquerdo da cabana.",
+			"Nas pedras esverdeadas do piso do pátio há um bloco enorme de pedra cinza com uma picareta deitada em cima, e alguns blocos escuros e lisos sobre tábuas de madeira."
+		]
+	},
+	"Brineworks": {
+		"text": [
+			"Uma construção pequena de pedra cinza-azulada escura, com telhado azul íngreme e uma fileira de pilares na frente aberta.",
+			"O telhado é coberto de telhas grandes azul-profundo com pontas arredondadas, e uma cerca de ferro preto com barras pontiagudas corre ao longo do alto.",
+			"Uma borda grossa de cobre sobe por cada extremidade do telhado até uma ponta.",
+			"Na parte baixa da frente do telhado há um pequeno triângulo de pedra emoldurado em cobre, entre dois espinhos finos de cobre.",
+			"Abaixo dele, degraus de pedra escura sobem até os pilares, que têm bases de cobre.",
+			"Atrás dos pilares há sacos empilhados, um pote, um frasco com rolha e um barril alto de água azul-brilhante.",
+			"As duas extremidades da construção também são abertas, cada uma com uma cortina vermelha presa em laço no alto, e uma pá está encostada em um canto da frente.",
+			"A parede dos fundos é de pedra maciça, e dois canos azuis grossos saem dela e se curvam para baixo até o chão, cada um com uma roda de válvula vermelha."
+		]
+	},
+	"Butcher": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Um salão de madeira em forma de L, com telhados vermelhos íngremes, decorado com cabeças de serpente e presas esculpidas.",
+			"Uma ala vai da frente aos fundos, à direita, e a outra sai para a esquerda dela.",
+			"Os dois telhados são cobertos de escamas pontiagudas vermelhas e cinza cor de cinza, com verde-amarelo aparecendo entre elas.",
+			"Em cada extremidade do telhado da ala direita, tábuas esculpidas se cruzam na cumeeira e terminam em duas cabeças de serpente com as mandíbulas abertas.",
+			"Ao longo do alto do telhado da ala esquerda há duas vigas de madeira que se curvam para cima nas extremidades externas.",
+			"Presas longas e claras saem de baixo do telhado, ao longo do lado direito e dos fundos.",
+			"Os postes dos cantos são todos esculpidos e cobertos de pequenos espinhos brancos, e as paredes entre eles são de tábuas marrons e manchas de reboco branco.",
+			"Uma rampa larga de tábuas sobe até a extremidade da frente aberta da ala direita, sob um arco preto e curvo.",
+			"A ala esquerda tem uma porta vermelha baixa, com uma placa de madeira pendurada perto dela.",
+			{
+				"working=no": "Uma chaminé grossa de metal azul sobe nos fundos.",
+				"working=yes": "Uma chaminé grossa de metal azul sobe nos fundos, com fumaça cinza e fina saindo dela."
+			}
+		]
+	},
+	"Cannery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma construção de pedra comprida e baixa, com telhado azul, e uma torre na extremidade esquerda com uma cabeça gigante de sapo esculpida, acima de um pequeno reservatório no telhado.",
+			"O sapo é de pedra clara, colocado sob um arco redondo no alto da torre, com olhos pesados e meio fechados e a boca larga aberta.",
+			"Dois enormes chifres curvos de pedra sobem do arco, um de cada lado.",
+			"Abaixo da cabeça, musgo verde-escuro pende até o reservatório, que é de água clara e azul-brilhante, com uma grade baixa de pedra em volta.",
+			"O telhado comprido ao lado da torre é coberto de telhas arredondadas azul-vivo, com musgo verde-amarelo ao longo das bordas de baixo.",
+			"Uma faixa de ladrilhos quadrados azul-profundo corre em volta de toda a construção, sob o telhado e o reservatório.",
+			"Abaixo da faixa, a frente é aberta entre pilares quadrados de pedra, com cortinas laranja penduradas dentro.",
+			"Barris, caixotes, frascos e grandes urnas de pedra ficam sobre o piso de pedras claras.",
+			{
+				"working=no": "Na extremidade direita, uma bacia de pedra com água azul-profundo fica embaixo de uma bica seca.",
+				"working=yes": "Na extremidade direita, uma cortina de água azul cai de uma bica em uma bacia de pedra."
+			},
+			{
+				"working=no": "Nos fundos, um cano azul com uma roda de válvula vermelha se curva para baixo, saindo de um nicho em arco.",
+				"working=yes": "Nos fundos, um cano azul com uma roda de válvula vermelha se curva para baixo, saindo de um nicho em arco, com uma leve nuvem de vapor ao lado."
+			}
+		]
+	},
+	"Carpenter": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma casa de toras com um telhado alto e arredondado, e um segundo telhado, mais baixo, que se estende para fora do lado direito dela sobre um deque de tábuas.",
+			"A casa fica sobre quatro troncos de árvore inteiros, um em cada canto, com tocos curtos e pontudos de galhos e raízes espalhadas pelo chão.",
+			"Toras enormes marrom-alaranjadas ficam atravessadas no alto dos troncos, com as pontas claras cortadas em ponta.",
+			"O telhado principal fica sobre essas toras, coberto de camadas de telhas rústicas de madeira, laranja ferrugem em cima e claras embaixo, com tiras curvas de metal escuro por cima.",
+			{
+				"working=no": "No ponto mais alto há um buraco quadrado, de onde sai uma grande roda com pás de metal azul e espetos afiados de madeira, parada.",
+				"working=yes": "No ponto mais alto há um buraco quadrado, de onde sai uma grande roda com pás de metal azul e espetos afiados de madeira, girando sem parar, com água azul-clara escorrendo sobre ela."
+			},
+			"Na frente, entre dois dos troncos, há uma pequena porta verde e redonda, em um aro grosso de madeira.",
+			"O telhado lateral é uma curva lisa e oca de telhas bege, e um cano azul grosso com uma roda de válvula vermelha sai dele e volta a entrar.",
+			{
+				"working=yes": "Vapor branco sai em jatos do cano, ao lado da roda de válvula."
+			},
+			{
+				"working=no": "Sob o telhado lateral, rodas de metal azul com ripas de madeira ficam deitadas acima do deque, paradas.",
+				"working=yes": "Sob o telhado lateral, rodas de metal azul com ripas de madeira ficam deitadas acima do deque, girando."
+			},
+			"Pedras grandes escuras, com musgo, e samambaias estão amontoadas na outra extremidade do deque."
+		]
+	},
+	"Cellar": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma casa pequena e baixa de madeira sob um único telhado arredondado, que se curva até o chão na frente e nos fundos.",
+			"O telhado é feito de pranchas grossas de madeira com bordas ásperas, marrom-alaranjadas no meio e claras em direção às extremidades.",
+			"Duas faixas largas de metal verde-acinzentado passam sobre o meio dele.",
+			"No meio da frente, um pequeno alpendre sai pelo telhado, emoldurada por um arco de blocos rústicos cor de creme.",
+			"Dentro do alpendre há uma porta redonda de tábuas verdes, com musgo embaixo e um aro grosso de madeira marrom em volta.",
+			"As extremidades esquerda e direita da casa são paredes planas de tábuas amarelas, cada uma com uma pequena janela redonda com barras.",
+			"Perto da extremidade direita do telhado fica uma chaminé grossa de metal azul, com tampa escura e pontiaguda.",
+			{
+				"working=yes": "Fumaça cinza-clara sai de baixo da tampa da chaminé."
+			},
+			"Nos fundos, um cano azul grosso sai do telhado e volta a entrar em linha reta, com uma roda de válvula vermelha no meio.",
+			{
+				"working=yes": "Um jato de vapor branco sai com força em uma das extremidades do cano."
+			}
+		]
+	},
+	"Clan Hall": {
+		"text": [
+			"Um salão grande e quadrado de madeira, com telhado plano, e uma casa menor em cima dele, perto dos fundos.",
+			"O resto do telhado plano é um terraço de tábuas com uma grade baixa.",
+			"A casa pequena tem um telhado alto e íngreme de telhas pontiagudas sobrepostas, vermelhas e roxo acinzentado.",
+			"O alto desse telhado afunda no meio, e as vigas ao longo das bordas se curvam para fora nas pontas.",
+			"O salão embaixo tem paredes de reboco branco e tábuas vermelhas, emolduradas em madeira azul quase preta sobre uma base de pedra escura, e seus postes de canto são cravejados de pequenos espinhos brancos.",
+			"Cada parede lateral tem uma janela escura em forma de gota.",
+			"Na frente, escadas curtas de madeira sobem dos dois lados até um alpendre elevado e uma porta vermelha.",
+			"Ao longo da borda externa do alpendre ficam dois postes pretos grossos, unidos no alto por um painel vermelho curvo.",
+			"Uma faixa vermelha comprida, pintada com desenhos pontiagudos brancos, pende de cada poste."
+		]
+	},
+	"Clay Pit Workshop": {
+		"text": [
+			"Uma pequena cabana de pedra com um telhado azul alto e íngreme, e à esquerda dela um poço aberto de argila úmida marrom-avermelhada, com uma grade baixa de pedra em volta.",
+			"A cabana e a grade ficam sobre pilares curtos, com a mesma argila vermelha embaixo.",
+			"O telhado é mais alto que a sala embaixo, e em cada extremidade duas vigas grossas de pedra se inclinam uma contra a outra e formam uma ponta.",
+			"As telhas são azul-vivo no alto, com cada vez mais musgo verde-amarelo sobre elas em direção à base, e uma faixa estreita de água azul corre ao longo da cumeeira.",
+			"A sala tem paredes de pedra cinza, com arcos largos na frente e nos fundos.",
+			"No piso de pedra verde-clara há barris cheios de água azul, grandes potes verdes e caixotes empilhados.",
+			"Um caminho de pedra com postes de topo quadrado corre ao longo da frente da cabana e do poço.",
+			"Sobre o poço, uma tira de pano creme, amarelo e verde pende entre varas de madeira curvas que saem do lado da cabana."
+		]
+	},
+	"Clothier": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma casa pequena em roxo, branco e dourado, com telhado íngreme, frente arredondada e panos de cores vivas pendurados do lado de fora, à esquerda.",
+			"O telhado é roxo, e ao longo do alto dele há um cilindro grosso de latão, cruzado por outro mais curto, com gemas azuis nas extremidades.",
+			"O meio da parede da frente se curva para fora em um semicírculo, com uma porta estreita e pontiaguda nele e uma cúpula de vitral azul, violeta e verde-limão em cima.",
+			"As paredes são brancas com uma faixa verde-azulada clara, e tubos azul-escuro correm em volta delas, logo abaixo do telhado.",
+			{
+				"storm=no": "No lado esquerdo, um toldo roxo está dobrado junto da parede sobre braços curvos de latão, acima de uma pilha de sacos, caixotes e um barril, com um rolo de pano violeta em cima.",
+				"storm=yes": "No lado esquerdo, um toldo roxo se estende bem para fora sobre braços articulados de latão, acima de uma pilha de sacos, caixotes e um barril, com um rolo de pano violeta em cima."
+			},
+			"Em volta da pilha, tiras de pano roxo e azul pendem de cordas amarradas entre postes de madeira.",
+			"Nos fundos há duas janelas estreitas e escuras, e uma chaminé alta de metal azul com tampa pontiaguda sobe da parte de trás do telhado.",
+			{
+				"working=yes": "Fumaça cinza-clara sobe da chaminé."
+			}
+		]
+	},
+	"Cobbler": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma casa de madeira com telhado verde arredondado e uma estrutura de galhos retorcidos, com uma ala principal comprida e uma ala mais curta que sai na frente.",
+			"Uma faixa larga de pedra verde-clara, esculpida com círculos e losangos, corre ao longo do alto do telhado de cada ala, e telhas verde-vivo em forma de folha cobrem as laterais.",
+			"No alto, onde as duas alas se encontram, fica um grande cristal azul pontiagudo em forma de gota.",
+			"Galhos nodosos correm ao longo de todas as bordas dos telhados e se curvam para cima nos cantos, e os dois mais altos, nas duas extremidades da ala principal, seguram bolas azul-brilhantes.",
+			"Uma chaminé fina de metal azul com tampa preta e pontiaguda sobe da parte de trás do telhado.",
+			{
+				"working=yes": "Fumaça cinza-clara sai de baixo da tampa da chaminé."
+			},
+			"As paredes são de madeira verde-acinzentada clara entre troncos retorcidos, sobre uma base de pedra esculpida com trepadeiras sinuosas.",
+			{
+				"working=no": "As laterais e os fundos têm janelas pontiagudas de vidro azul estampado.",
+				"working=yes": "Luz turquesa-viva sai das janelas pontiagudas ao longo das laterais e dos fundos."
+			},
+			"A porta da frente é um pequeno arco pontiagudo com barras claras, na extremidade da ala mais curta, com uma flâmula verde comprida de cada lado.",
+			"No canto entre as alas há um pequeno deque de tábuas com um pano verde-vivo esticado sobre ele, onde um pano laranja pende acima de sacos, caixotes e potes."
+		]
+	},
+	"Cookhouse": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma casa comprida e baixa de pedra branca e madeira, com a metade esquerda sob um telhado azul íngreme e a metade direita plana em cima.",
+			"O telhado íngreme é coberto de ardósias com musgo e se curva para fora embaixo, com vigas grossas e curvas ao longo das duas bordas.",
+			"Na extremidade esquerda dele fica uma chaminé alta de metal azul com tampa escura e pontiaguda.",
+			"A metade plana é coberta de tábuas e tem uma borda de madeira elevada, com sacos e caixotes empilhados em volta de uma segunda chaminé, de topo largo.",
+			{
+				"working=yes": "Fumaça cinza sobe das duas chaminés."
+			},
+			"Na frente, sob o telhado íngreme, degraus de pedra com laterais lisas e curvas sobem até uma porta vermelha.",
+			"À esquerda dos degraus há um barril de água azul-brilhante e um pote azul cheio de talos secos cor de palha, sob uma placa de madeira pendurada.",
+			{
+				"working=no": "As janelas pontiagudas nas paredes têm vidro cor de âmbar e barras escuras e ramificadas.",
+				"working=yes": "Luz laranja brilha pelas janelas pontiagudas das paredes."
+			},
+			"Contra a parede da extremidade direita, um pequeno telhado de tábuas verde-vivo cobre mais barris, potes e sacos, atrás de uma cerca simples de ripas.",
+			"A casa inteira fica sobre arcos baixos de pedra escura."
+		]
+	},
+	"Cooperage": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma oficina branca com um telhado roxo íngreme no meio e uma faixa mais baixa e curva de vitral em cada lado dele.",
+			"Bem no alto há um cilindro comprido de latão, com uma gema azul redonda em cada extremidade.",
+			"As inclinações roxas descem de forma íngreme a partir do cilindro, e abaixo delas as duas faixas de vidro se abaulam para fora, em azul, violeta e verde-limão.",
+			"Tubos azuis correm em volta de toda a borda de baixo do telhado.",
+			"O reboco branco das paredes se desgastou até os tijolos em alguns pontos, e os cantos têm pilares roxos e dourados.",
+			"A porta da frente é um arco pontiagudo estreito, e janelas estreitas e escuras, emolduradas em latão, ficam nas paredes dos fundos e da esquerda.",
+			"No lado esquerdo, uma chaminé alta de metal azul com tampa pontiaguda sobe da borda do telhado.",
+			{
+				"working=yes": "Fumaça cinza-clara sai de baixo da tampa da chaminé."
+			},
+			{
+				"working=no": "Contra a parede direita há um grupo de grandes rodas de metal azul com dentes de madeira, algumas na vertical e uma deitada, todas paradas, ao lado de um cano azul curvo.",
+				"working=yes": "Contra a parede direita há um grupo de grandes rodas de metal azul com dentes de madeira, algumas na vertical e uma deitada, todas girando, ao lado de um cano azul curvo."
+			}
+		]
+	},
+	"Crude Workstation": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Um galpão baixo de madeira, de construção tosca, com telhado plano de tábuas e a frente aberta.",
+			"Duas vigas grossas e escuras, levemente curvas, correm ao longo das bordas da frente e de trás do telhado.",
+			{
+				"working=no": "Na extremidade direita do telhado há uma abertura, de onde sai a metade de cima de uma grande roda de madeira com ripas largas, parada.",
+				"working=yes": "Na extremidade direita do telhado há uma abertura, de onde sai a metade de cima de uma grande roda de madeira com ripas largas, girando sem parar, com água azul-clara espirrando sobre ela."
+			},
+			"As paredes são de tábuas amarelas com painéis verdes perto do chão, e postes grossos de canto ficam sobre blocos de pedra cinza.",
+			"Sobre a frente aberta pende um toldo de pano creme e amarelo, com uma listra verde-vivo no meio.",
+			"Na frente do toldo há uma mesa de madeira de tampo grosso, com um martelo de madeira e uma pequena tina sobre ela.",
+			"Potes verdes redondos com uma faixa azul ficam sob o toldo e em volta do canto direito, ao lado de caixotes empilhados e dois barris grandes."
+		]
+	},
+	"Distillery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Um salão de madeira com telhados verdes arredondados e duas alas: uma ala principal, com paredes, que vai da frente aos fundos, e uma ala lateral, à direita, que fica aberta sobre postes, acima de grandes tanques de metal.",
+			"Uma faixa de pedra verde-clara, esculpida com círculos e folhas, corre ao longo do alto de cada telhado, acima de telhas verdes em forma de folha.",
+			"Uma cúpula de latão brilhante fica onde os dois telhados se encontram, e galhos tortos se curvam para cima a partir dos cantos dos telhados.",
+			"Uma chaminé de metal azul com tampa preta e pontiaguda sobe do lado esquerdo do telhado principal.",
+			{
+				"working=yes": "Fumaça cinza sobe da chaminé."
+			},
+			"As paredes da ala principal são de madeira clara com veios em espiral, entre troncos de árvore nodosos.",
+			{
+				"working=no": "As pequenas janelas pontiagudas têm vidro azul e violeta estampado.",
+				"working=yes": "Luz turquesa-viva brilha pelas pequenas janelas pontiagudas."
+			},
+			"Talos tortos com botões azul-vivo ficam dos dois lados da porta da frente, estreita e pontiaguda.",
+			"No alto da parede dos fundos há um grande painel de vidro violeta e azul, com barras escuras que se ramificam em direção ao topo.",
+			"Na extremidade da ala lateral, uma cabeça de raposa esculpida olha para fora de baixo do telhado, com nariz afilado e orelhas compridas.",
+			"Sob essa ala há um tanque de metal deitado de lado, decorado com caras de sapo de latão com olhos azuis, e ao lado dele fica uma caldeira azul grossa, na vertical, com uma roda de válvula vermelha.",
+			{
+				"working=yes": "Vapor branco sai com força de um cano curvo na extremidade de trás do tanque."
+			}
+		]
+	},
+	"Druid": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma casa pequena de madeira com telhado verde arredondado, e uma grande viga curva que sobe de cada extremidade do telhado.",
+			"As duas vigas se curvam para fora e para cima, e depois de volta uma em direção à outra nas pontas.",
+			"Uma faixa de pedra clara esculpida corre ao longo do alto do telhado, acima de telhas verde-vivo em forma de folha.",
+			"Em cada extremidade da casa, a parede sob o telhado é uma teia escura de raízes com ovais azul-brilhantes encaixados nela, um grande e os outros pequenos.",
+			"Cachos de pétalas finas, azul-celeste, pendem abaixo dessas teias.",
+			"As paredes de baixo são de madeira clara entre troncos de árvore retorcidos, e um talo torto com um botão azul enrolado se encosta em cada canto da frente.",
+			{
+				"working=no": "Janelas pontiagudas de vidro azul e violeta ficam nas paredes da frente e dos fundos.",
+				"working=yes": "Luz turquesa-viva sai das janelas pontiagudas nas paredes da frente e dos fundos."
+			},
+			"Acima da janela da frente, à esquerda, uma pequena empena pontiaguda sai do telhado, preenchida com outra teia de ovais azuis.",
+			"À direita dessa janela, degraus de pedra com laterais lisas e curvas sobem, sob o telhado, até uma porta escura e esculpida, com uma cesta de cogumelos claros ao lado deles."
+		]
+	},
+	"Farmfield": {
+		"states": {
+			"crop": [
+				"none",
+				"planted",
+				"ready"
+			],
+			"plant": [
+				"Swamp Wheat",
+				"Berries",
+				"Crystal Tree",
+				"Flax",
+				"Herbs",
+				"Maggots",
+				"Roots",
+				"Moss Broccoli",
+				"Mushrooms",
+				"Resin Tree",
+				"Salt Plant"
+			],
+			"plowed": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Um pequeno quadrado de terra marrom-avermelhada em sulcos irregulares, com bordas esfareladas e algumas pedrinhas claras.",
+			{
+				"crop=none": "Não há nada crescendo no campo.",
+				"crop=planted&plant=Swamp Wheat": "Quatro mudas baixas crescem no campo, com folhas serrilhadas de um amarelo palha claro.",
+				"crop=ready&plant=Swamp Wheat": "Tufos grossos de folhas marrons, altas e serrilhadas, enchem o campo, com espigas finas e douradas se erguendo acima delas.",
+				"crop=planted&plant=Berries": "Quatro mudas baixas crescem no campo, com folhas serrilhadas amarelo-esverdeadas nas bordas e azul-esverdeadas no meio.",
+				"crop=ready&plant=Berries": "Um arbusto verde, redondo e felpudo cresce no meio do campo, com cachos de frutos vermelhos e brilhantes por toda a sua extensão.",
+				"crop=planted&plant=Crystal Tree": "Quatro plantas baixas crescem no campo, cada uma com folhas verde-acinzentadas em volta de um cacho de cristais azul-vivo.",
+				"crop=ready&plant=Crystal Tree": "Uma árvore pequena e retorcida cresce no campo, com um tronco marrom nas raízes e azul-claro acima, cristais azuis pontiagudos por todos os galhos e algumas folhas rasgadas, azul-claro.",
+				"crop=planted&plant=Flax": "Quatro mudas baixas crescem no campo, com folhas lisas azul-esverdeadas e bordas brancas.",
+				"crop=ready&plant=Flax": "Hastes verdes e altas ficam bem juntas no campo, com muitas flores azuis e macias no alto, cada uma com cinco pétalas.",
+				"crop=planted&plant=Herbs": "Quatro mudas baixas, com folhas largas, lisas e de um verde simples, cobrem quase todo o campo.",
+				"crop=ready&plant=Herbs": "Caules verdes e grossos se erguem do campo e se curvam no alto, e de cada um pende uma flor violeta grande, em forma de sino.",
+				"crop=planted&plant=Maggots": "Cascas curvas e ocas ficam espalhadas pelo campo, com anéis cor de creme e marrons, cada uma afinando até uma ponta.",
+				"crop=ready&plant=Maggots": "Larvas gordas e claras ficam enroladas no campo, com corpos anelados e lustrosos, cor de creme numa extremidade e cinza na outra.",
+				"crop=planted&plant=Roots": "Quatro mudas baixas crescem no campo, com folhas verdes e rasgadas perto do chão e lâminas longas e finas que se arqueiam acima delas.",
+				"crop=ready&plant=Roots": "Raízes grossas e amarelo-claro saem da terra do campo, retorcidas umas nas outras, com pontas longas, finas e encaracoladas.",
+				"crop=planted&plant=Moss Broccoli": "Quatro mudas baixas crescem no campo, com folhas azul-esverdeadas escuras no meio e amarelo-esverdeadas nas bordas.",
+				"crop=ready&plant=Moss Broccoli": "Um monte grande de bolas verdes e enrugadas cresce no campo, com folhas redondas e planas abertas embaixo.",
+				"crop=planted&plant=Mushrooms": "Muitos cogumelos minúsculos cobrem o campo, com talos cor de creme e chapéus pintados de marrom-escuro e laranja.",
+				"crop=ready&plant=Mushrooms": "Um grupo de cogumelos grossos fica no campo, com talos cor de creme e com nervuras e chapéus largos pintados de marrom-escuro e laranja.",
+				"crop=planted&plant=Resin Tree": "Quatro plantas baixas crescem no campo, com folhas azul-esverdeadas de bordas brancas, e alguns galhinhos marrons, secos e bifurcados se erguem atrás delas.",
+				"crop=ready&plant=Resin Tree": "Um pequeno abeto em forma de cone fica no campo, com os galhos verdes em camadas irregulares.",
+				"crop=planted&plant=Salt Plant": "Quatro plantinhas rígidas crescem no campo, com folhas pontiagudas cinza-escuro no meio e brancas nas bordas.",
+				"crop=ready&plant=Salt Plant": "Tufos densos de espigas brancas, de aspecto de giz e com pontas arredondadas, crescem no campo."
+			},
+			{
+				"plowed=yes": "Pequenas estrelas douradas de quatro pontas brilham acima da terra."
+			}
+		]
+	},
+	"Feast Hall": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Um salão comprido e baixo, branco, com cantos arredondados, aberto para o céu no meio e coberto em parte por um grande toldo roxo.",
+			"O toldo é um semicírculo de tecido que se abre para a frente a partir de uma coluna azul nos fundos, sobre longas nervuras pontiagudas de latão.",
+			"Sob ele, um piso de tábuas de madeira aparece pela abertura do telhado.",
+			"Em volta dessa abertura, o telhado é de tábuas roxas nas duas extremidades, e há uma fileira arredondada de vitrais na frente e nos fundos, em azul, violeta e verde-vivo.",
+			"Uma calha larga de latão, com canos azuis deitados dentro, corre em volta da parte de baixo do telhado, acima de paredes brancas e lisas com uma faixa verde-azulada no alto.",
+			{
+				"storm=no": "Na parede da frente há cinco portas abertas em fileira, com um toldo roxo acima delas, dobrado contra a parede sobre braços curvos de latão.",
+				"storm=yes": "Na parede da frente há cinco portas abertas em fileira, sob um toldo roxo esticado para longe sobre braços de latão."
+			},
+			"Um cipreste verde e pontiagudo, num vaso de pedra, fica em cada extremidade da frente, e cada parede lateral tem um grande painel de vitral."
+		]
+	},
+	"Field Kitchen": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma pequena cabana de madeira com telhado verde e a frente aberta, com um caldeirão grande à direita e uma chaminé alta no canto dos fundos à esquerda.",
+			"O telhado é plano, feito de tábuas verde-vivo, com tiras de ferro preto ao longo das bordas da frente e dos fundos.",
+			"A frente é emoldurada por dois postes grossos e curvos que se inclinam para fora na parte de baixo, com um pano verde-escuro pendurado entre eles.",
+			"No piso de tábuas, lá dentro, há um banco tosco feito de um tronco rachado e algumas panelas de metal.",
+			"As outras paredes são de tábuas amarelas com painéis verdes perto do chão.",
+			"O caldeirão é de metal escuro, com tampa, e brilha em vermelho-fosco embaixo, e fica sobre uma fornalha redonda de ferro com luz vermelha aparecendo pelas grades.",
+			"A chaminé é uma coluna de metal azul, muito mais alta que a cabana, com uma tampa escura e pontiaguda.",
+			{
+				"working=yes": "Fumaça cinza-clara sai de baixo da tampa da chaminé."
+			},
+			"Um cano azul com uma roda de válvula vermelha corre pelo chão atrás da cabana até a base da chaminé."
+		]
+	},
+	"Finesmith": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma oficina de pedra em vários níveis, com uma sala alta à esquerda sob um telhado curvo, um deque baixo na frente à direita e um terraço mais alto atrás do deque.",
+			"Degraus de pedra levam ao deque, onde algumas caixas ficam perto de uma porta vermelha.",
+			"A porta dá para o andar térreo, que tem paredes de pedra branca emolduradas por vigas grossas de madeira, e o terraço é o telhado plano dele.",
+			"No terraço há um forno abovedado de tijolos cheio de brasas em brasa e duas tinas de água azul.",
+			{
+				"working=no": "Um martelo pesado com cabeça quadrada de metal fica parado, pendurado sobre uma bigorna preta no terraço, num braço ligado a um grande volante redondo.",
+				"working=yes": "Um martelo pesado com cabeça quadrada de metal bate para cima e para baixo sobre uma bigorna preta no terraço, movido por um grande volante redondo."
+			},
+			"O volante está montado na lateral da sala alta, que tem um telhado vermelho no meio e branco-acinzentado nas bordas, com uma chaminé curta no alto.",
+			{
+				"working=yes": "Fumaça cinza fina sai da chaminé do forno e da chaminé curta da sala alta."
+			},
+			{
+				"working=no": "Grandes rodas azuis com pás curtas de madeira ficam paradas na frente da sala alta, atrás dela e sob a borda do terraço.",
+				"working=yes": "Grandes rodas azuis com pás curtas de madeira giram na frente da sala alta, atrás dela e sob a borda do terraço."
+			},
+			{
+				"working=no": "Perto do chão, um cano azul grosso com uma roda de válvula vermelha sai da parede da frente e volta a entrar nela, fazendo uma curva.",
+				"working=yes": "Perto do chão, um cano azul grosso com uma roda de válvula vermelha sai da parede da frente e volta a entrar nela, fazendo uma curva, soltando vapor branco."
+			},
+			"Janelas pontiagudas com vidro âmbar ficam nas laterais e nos fundos."
+		]
+	},
+	"Fishing Hut": {
+		"text": [
+			"Uma carroça coberta, com um telhado arredondado de escamas brilhantes de peixe, um toldo ao longo de um lado e peixes pendurados em volta.",
+			"As escamas são grandes, azuis e turquesa, e se sobrepõem entre nervuras arqueadas de madeira.",
+			"O toldo é feito das mesmas escamas, esticado até dois postes altos, com a borda rasgada.",
+			"Peixes amarelos e azuis estão pendurados em fileira numa corda sob o toldo, e abaixo deles há um barril cheio de mais peixes, algumas caixas e um pequeno pote.",
+			"Em um dos postes, um peixe enorme está pendurado pela mandíbula aberta, quase da altura da carroça, com o dorso laranja-vivo e a barriga branca.",
+			"Abaixo da cauda dele, um peixe menor está deitado numa mesa baixa de madeira.",
+			"Uma âncora, uma vara de pescar e arpões compridos estão pendurados nessa extremidade da carroça.",
+			"Outra fileira de peixes está pendurada ao longo do lado oposto, acima das rodas de raios."
+		]
+	},
+	"Flame Altar": {
+		"text": [
+			"Um templo redondo e aberto, de pedra clara e esverdeada, com um grande fogo queimando no meio.",
+			"A base dele é um conjunto de degraus circulares largos, com um anel de colunas grossas e lisas em cima.",
+			"Um anel pesado de pedra, em degraus do mesmo modo, fica sobre as colunas.",
+			"As colunas são verde-acinzentadas, com veios roxos.",
+			"No meio do piso entre elas há um fosso redondo e raso, com laterais douradas e fundo escuro, decorado com linhas curvas de cobre.",
+			"Uma bacia redonda de pedra fica no fosso, e chamas altas, amarelas e laranja, saem dela, com faíscas e um pouco de fumaça preta.",
+			"Não há telhado sobre o fogo, só uma abertura redonda e larga no anel de pedra, forrada de dourado-fosco e com um guarda-corpo baixo de pedra em volta da borda.",
+			"A luz laranja do fogo brilha para fora, entre as colunas."
+		]
+	},
+	"Flawless Brewery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma pequena casa de pedra branca com um telhado azul inclinado, e um caldeirão enorme à esquerda, com a borda quase na altura do topo das paredes.",
+			"O caldeirão é de metal escuro, brilha em vermelho-fosco embaixo e está cheio de um líquido azul-vivo e borbulhante.",
+			{
+				"working=yes": "Vapor fino sai do líquido no caldeirão."
+			},
+			"Sob o caldeirão há uma fornalha redonda de ferro, com luz vermelha aparecendo pelas grades e um cano azul que sai da parte de trás dela e entra no chão.",
+			{
+				"working=yes": "Vapor branco jorra do cano atrás da fornalha."
+			},
+			"Um cano azul mais grosso sai da parte de trás do telhado e se curva até os fundos do caldeirão, com uma roda de válvula vermelha perto da extremidade.",
+			"O telhado é coberto de lajes de ardósia com musgo e se curva para fora na parte de baixo, com vigas grossas e curvas ao longo das duas bordas.",
+			"Acima do alto do telhado fica um tronco enorme e oco, baixo na extremidade do caldeirão e curvado para cima na outra, onde um poste de madeira o sustenta.",
+			"Na frente, degraus de pedra com laterais lisas e curvas levam a uma porta vermelha, e três barris e um pote verde ficam à esquerda deles.",
+			{
+				"working=no": "Nas paredes dos fundos e da direita há janelas pontiagudas com vidro âmbar.",
+				"working=yes": "Luz laranja brilha das janelas pontiagudas nas paredes dos fundos e da direita."
+			},
+			"Fios finos e fracos de luz azul sobem no ar em volta da casa, e minúsculas faíscas azuis flutuam entre eles."
+		]
+	},
+	"Flawless Cellar": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma casa pequena e baixa de madeira, sob um único telhado arredondado que desce curvo até o chão na frente e nos fundos.",
+			"O telhado é feito de placas grossas de madeira com bordas ásperas, marrom-alaranjadas no meio e claras perto das extremidades.",
+			"Duas faixas largas de metal verde-acinzentado passam por cima do meio dele.",
+			"No meio da frente, um pequeno alpendre sai pelo telhado, emoldurada por um arco de blocos ásperos cor de creme.",
+			"Dentro do alpendre há uma porta redonda de tábuas verdes, com musgo embaixo e um anel grosso de madeira marrom em volta.",
+			"As extremidades esquerda e direita da casa são paredes planas de tábuas amarelas, cada uma com uma pequena janela redonda gradeada.",
+			"Perto da extremidade direita do telhado fica uma chaminé grossa de metal azul com uma tampa escura e pontiaguda.",
+			{
+				"working=yes": "Fumaça cinza-clara sai de baixo da tampa da chaminé."
+			},
+			"Nos fundos, um cano azul grosso sai do telhado e volta a entrar nele em linha reta, com uma roda de válvula vermelha no meio.",
+			{
+				"working=yes": "Um jato de vapor branco sai por uma das extremidades do cano."
+			},
+			"Fios altos e fracos de luz azul sobem no ar em volta da casa, e faíscas azul-vivas flutuam entre eles."
+		]
+	},
+	"Flawless Cooperage": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma oficina quadrada com paredes baixas e brancas e um telhado grande em três faixas: um pico roxo inclinado no meio e uma faixa arredondada de vitral em cada lado.",
+			"Um tubo grosso de latão fica ao longo do alto do pico, com um botão redondo de vidro azul em cada ponta.",
+			"O vidro dos lados desce em curva entre nervuras de latão, num desenho de azul, violeta e verde-limão.",
+			"Na parte de baixo do telhado, um cano azul com argolas de latão dá a volta em todo o prédio.",
+			"Uma chaminé azul alta com tampa pontiaguda fica no canto dos fundos à esquerda do telhado.",
+			{
+				"working=yes": "Fumaça cinza-clara sai de baixo da tampa da chaminé."
+			},
+			"As paredes de baixo são de reboco gasto, com uma borda verde-azulada desbotada no alto.",
+			"No meio da frente há uma porta estreita com o alto pontiagudo.",
+			{
+				"working=no": "Contra a parede da direita, rodas pesadas com dentes ficam paradas entre uma pilha de caixotes e um cano azul torto.",
+				"working=yes": "Contra a parede da direita, rodas pesadas com dentes giram entre uma pilha de caixotes e um cano azul torto."
+			},
+			"Fios fracos de luz azul flutuam em volta do prédio, e minúsculas faíscas azul-vivas flutuam perto do chão."
+		]
+	},
+	"Flawless Druid": {
+		"text": [
+			"Uma casinha de pedra clara entalhada, com troncos de árvore tortos como postes de canto e um telhado verde, alto e arredondado.",
+			"A viga de madeira ao longo do alto do telhado passa além das duas extremidades, e cada extremidade se curva para cima num gancho comprido.",
+			"Logo abaixo da viga, o telhado é de pedra clara entalhada com videiras, e abaixo disso é coberto de telhas grandes, verde-vivo, em forma de folhas.",
+			"Um telhado menor e pontiagudo fica voltado para a frente, na metade esquerda da frente.",
+			"Madeira escura e nodosa preenche o espaço sob esse telhado e sob as duas extremidades do telhado principal, com pedras azuis lisas e ovais encaixadas nela.",
+			"Folhas azuis grandes e transparentes, com nervuras finas, pendem abaixo de cada extremidade do telhado principal.",
+			"As janelas são pontiagudas no alto, com vidro azul e prateado.",
+			"Na metade direita da frente, degraus de pedra branca levam, sob o telhado, a uma porta escura.",
+			"Uma pedra turquesa entalhada com uma espiral está fixada em cada poste de canto da frente.",
+			"Fios fracos de luz azul flutuam em volta do prédio, e minúsculas faíscas azul-vivas flutuam perto do chão."
+		]
+	},
+	"Flawless Leatherworks": {
+		"text": [
+			"Uma cabana de madeira em forma de letra L, com telhados vermelhos inclinados.",
+			"A parte comprida é o salão principal, que fica atravessado nos fundos, e a parte curta vem para a frente, à esquerda, e tem a entrada.",
+			"O alto do telhado do salão desce no meio, e nas duas extremidades dele as tábuas das bordas se cruzam e terminam em cabeças de serpente entalhadas.",
+			"Vigas grossas de madeira correm ao longo do alto do telhado menor, sobre a entrada, e se curvam para cima.",
+			"Os dois telhados são cobertos de telhas pontiagudas e sobrepostas, vermelho-vivo perto do alto e rosa acinzentado mais embaixo, com amarelo-esverdeado entre elas.",
+			"As paredes são de reboco branco em cima e de tábuas vermelhas embaixo, e os postes de canto são envolvidos por pedra escura e pesada.",
+			"Na frente da parte da entrada há uma porta vermelha, larga e baixa, sob uma viga pesada de madeira, e uma placa em forma de escudo pende acima dela.",
+			"À direita da entrada, o salão não tem paredes, só postes.",
+			"Sob o telhado ali, couros vermelhos pendem de cordas entre varas, ao lado de caixotes, sacos, um pote azul e um barril de água azul-viva.",
+			"Fios fracos de luz azul flutuam em volta do prédio, e minúsculas faíscas azul-vivas flutuam perto do chão."
+		]
+	},
+	"Flawless Rain Mill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma torre alta e estreita com três rodas d'água de madeira, uma acima da outra, no lado direito, e uma ala baixa com telhado plano no lado esquerdo.",
+			"No alto da torre, uma calha de madeira comprida e curva desce inclinada da esquerda para a direita e termina logo acima da roda mais alta.",
+			"A roda de cima é mais alta que uma porta, a de baixo dela é menor, e a mais baixa tem mais ou menos o tamanho de um barril.",
+			{
+				"working=no": "Nenhuma das rodas está se movendo.",
+				"working=yes": "As três rodas estão girando, e água azul-clara corre sobre elas."
+			},
+			"O andar de cima da torre é de tábuas marrons, e os andares de baixo são de blocos de pedra branca entre vigas grossas de madeira.",
+			{
+				"working=no": "As poucas janelas são pequenas e pontiagudas no alto, com vidro âmbar.",
+				"working=yes": "As poucas janelas são pequenas e pontiagudas no alto, e luz laranja-viva sai delas."
+			},
+			"Na frente da torre, degraus de pedra levam a uma porta vermelha, sob um toldo amarelo e verde.",
+			"O telhado da ala é um terraço com grade, onde uma pilha de sacos fica sob um segundo toldo.",
+			"Uma escada torta está apoiada na frente da ala, com caixotes e um barril aberto de água azul-viva embaixo.",
+			"O prédio inteiro fica sobre arcos baixos de pedra.",
+			"Fios fracos de luz azul flutuam em volta do prédio, e minúsculas faíscas azul-vivas flutuam perto do chão."
+		]
+	},
+	"Flawless Smelter": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Um prédio pequeno de dois andares, de pedra cinza-escura e áspera, com um telhado azul inclinado e uma chaminé enorme de cobre no canto da frente à direita.",
+			"A chaminé é mais alta que o prédio e feita de placas de cobre sobrepostas, com uma boca dourada em forma de estrela no alto e um anel de fendas em volta da base, brilhando em vermelho por dentro.",
+			"À esquerda da chaminé há um alpendre baixo, com uma porta estreita vermelho-escuro num batente dourado ondulado.",
+			"O salão principal se eleva atrás do alpendre, sob um telhado de telhas azul-escuro.",
+			"Um acabamento largo de cobre emoldura o telhado na frente e nos fundos, pontiagudo no alto, com grandes ganchos saindo dos lados, e finas torres de cobre ficam nos cantos.",
+			"Uma caldeira redonda de cobre sai da frente do salão, acima do alpendre, com uma saída de ar pontiaguda na ponta.",
+			{
+				"working=yes": "Fumaça cinza sai da chaminé enorme, da saída de ar da caldeira e de uma segunda saída de ar no lado direito do telhado."
+			},
+			"As janelas do salão são pequenas e pontiagudas no alto, com vidro vermelho-vivo.",
+			"Ao longo do lado direito do salão, atrás da chaminé, há um terraço elevado com grades douradas curvas, onde o fogo aparece pelas fendas de um pequeno fogão abobadado.",
+			{
+				"working=yes": "Vapor branco sai do alto do fogão."
+			},
+			"Fios fracos de luz azul flutuam em volta do prédio, e minúsculas faíscas azul-vivas flutuam perto do chão."
+		]
+	},
+	"Forager's Camp": {
+		"text": [
+			"Uma carroça de madeira com um telhado arredondado de tecido verde-vivo, com um toldo e uma área de trabalho de um lado e caixas de plantas do outro.",
+			"O tecido fica sobre arcos de madeira e é marcado com losangos amarelos.",
+			"O toldo são duas tiras compridas do mesmo tecido, esticadas até um par de postes altos, e a extremidade de cada tira está enrolada e amarrada.",
+			"No chão, embaixo, ficam uma mesa baixa com uma foice em cima, um banco, uma pá, um vaso azul de capim seco e uma caixa de raízes retorcidas.",
+			"Do outro lado, duas fileiras de caixas estão presas à carroça, cheias de plantas folhosas azul-esverdeadas e de hastes marrons secas.",
+			"Numa das extremidades da carroça, uma rampa de tábuas desce até o chão, sob uma cobertura verde menor com tiras estreitas de tecido penduradas.",
+			"Uma cerca baixa corre ao longo do lado das caixas de plantas e em volta da outra extremidade."
+		]
+	},
+	"Forum": {
+		"text": [
+			"Um prédio de pedra em forma de ferradura, aberto na frente, com uma fonte alta e redonda no pátio dentro da curva.",
+			"O telhado do prédio é azul-escuro vivo, com manchas de musgo amarelo-esverdeado, e um canal de água azul-viva corre por toda a borda dele.",
+			"Uma fileira curva de arcos de pedra clara fica ao longo do alto do telhado.",
+			"A fonte é uma bacia redonda de pedra com um guarda-corpo baixo, sustentada na altura da borda do telhado por um anel de pilares, que são pintados de azul em parte.",
+			"Água azul-clara gira na bacia, e há uma segunda poça abaixo dela, entre os pilares.",
+			"O chão na frente aberta é pavimentado com pedra clara, com um cipreste fino e pontiagudo num vaso de cada lado.",
+			"Em cada extremidade da ferradura, alguns degraus levam a um arco coberto de musgo verde pendurado.",
+			"Nos fundos, a parede curva é de pedra marrom, com uma fileira de arcos fechados com parede."
+		]
+	},
+	"Fox House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Uma casinha pequena e quadrada com um telhado arredondado coberto de folhas verdes grandes.",
+			"O telhado tem duas metades que se encontram em ângulo reto, uma descendo sobre a parede da frente e outra sobre a parede lateral.",
+			"As folhas se sobrepõem em fileiras, o alto do telhado é de pedra clara e prateada, e vigas marrom-acobreadas se arqueiam sobre as bordas.",
+			{
+				"level=0": "Na parte lateral do telhado há uma abertura nas folhas, com um emaranhado de raízes e ovais de vidro azul entre elas.",
+				"level=1": "Na parte lateral do telhado há uma abertura nas folhas, com um emaranhado de raízes e ovais de vidro azul entre elas, e na parte da frente do telhado há uma janela de sótão pontiaguda com barras claras e ramificadas.",
+				"level=2": "Duas janelas de sótão pontiagudas saem do telhado, uma na parte da frente, com barras claras e ramificadas, e outra mais alta na parte lateral, com vitral azul e violeta."
+			},
+			"Os postes de canto da casinha são troncos de árvore retorcidos, sobre uma base de pedra verde-acinzentada entalhada com videiras trançadas e ovais azuis.",
+			"Entre os postes, as paredes são verde-azuladas suaves, pintadas com linhas em espiral.",
+			"A porta estreita da frente é cinza-violeta, sob uma cobertura pontiaguda, com um pequeno vidro em forma de losango.",
+			"As outras duas paredes, nas extremidades do telhado, têm vitral azul e violeta, com duas janelas pontiagudas embaixo e um grande desenho curvo em cima.",
+			{
+				"level=1": "No canto entre a parede da frente e a parede lateral, um botão de flor azul-vivo cresce numa haste, com pétalas azul-claro embaixo dele.",
+				"level=2": "Pétalas enormes, azul-claro, se abrem sob as duas janelas de sótão, e botões de flor azul-vivo crescem no canto entre elas."
+			}
+		]
+	},
+	"Frog House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2",
+				"3",
+				"4"
+			]
+		},
+		"text": [
+			"Uma casa quadrada de pedra com uma piscina no telhado plano e um pequeno pavilhão sobre um canto da piscina.",
+			"A piscina ocupa quase todo o terraço, com água azul-clara e viva e um corrimão de madeira vermelho-ferrugem em volta.",
+			{
+				"level=3,4": "Dois ciprestes finos e pontiagudos ficam na borda da piscina."
+			},
+			"O pavilhão fica sobre pilares de pedra, e o telhado inclinado dele é coberto de telhas azul-escuro com musgo amarelo-esverdeado crescendo sobre elas.",
+			{
+				"level=0,1,2,3": "Um poste quadrado de pedra fica em cada extremidade do alto do telhado do pavilhão.",
+				"level=4": "Um poste de pedra fica em cada extremidade do alto do telhado do pavilhão, segurando uma bacia redonda de água azul."
+			},
+			{
+				"level=0": "A frente do telhado do pavilhão, sob o pico, é de pedra clara e lisa.",
+				"level=1": "Uma grande cabeça de sapo de pedra preenche a frente do telhado do pavilhão, sob o pico, com olhos saltados e uma boca larga.",
+				"level=2,3,4": "Uma grande cabeça de sapo de pedra preenche a frente do telhado do pavilhão, sob o pico, com olhos saltados, e uma lâmina de água azul cai da boca larga dela dentro da piscina."
+			},
+			"Abaixo da piscina, uma faixa de azulejos esmaltados azul-escuro corre em volta da casa, e sob ela há pilares grossos cinza e arcos de pedra marrom.",
+			{
+				"level=0": "A entrada é um arco na frente, com musgo verde pendurado nele, sob uma cobertura de pedra lisa e curva.",
+				"level=1,2,3,4": "A entrada é um arco na frente, com musgo verde pendurado nele, sob uma cobertura triangular de pedra."
+			},
+			{
+				"level=0,1,2,3": "Ao lado da entrada, um canto do andar térreo é um alpendre aberto, pavimentado com pedra clara.",
+				"level=4": "Ao lado da entrada, um canto do andar térreo é um alpendre aberto, pavimentado com pedra clara, com uma bacia de água e grandes urnas de pedra dentro."
+			},
+			{
+				"level=2,3,4": "Na esquina depois da entrada, uma pequena cachoeira desce pela parede até uma bacia de pedra."
+			}
+		]
+	},
+	"Furnace": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma casa pequena com um telhado vermelho alto e um forno redondo de tijolos encostado no lado direito.",
+			"O alto do telhado desce no meio, e as tábuas das bordas se cruzam em cada extremidade e terminam em cabeças de serpente entalhadas.",
+			"As telhas são pontiagudas e sobrepostas, vermelhas e rosa acinzentado, com amarelo-esverdeado entre elas.",
+			"Um cano azul curto com uma roda de válvula vermelha sai da frente do telhado e volta a entrar nele, fazendo uma curva, e uma chaminé azul alta com tampa pontiaguda se ergue nos fundos.",
+			{
+				"working=yes": "Vapor branco sai da extremidade de baixo do cano, e fumaça cinza sai de baixo da tampa da chaminé."
+			},
+			"Sob o telhado, a parede da frente é de reboco branco entre vigas marrons, com uma porta vermelha e baixa, num batente pesado de madeira, embaixo.",
+			"Os postes de canto são envolvidos por pedra escura e áspera.",
+			"O forno é uma cúpula de tijolos azuis, com uma chaminé estreita de tijolos que tem o topo de latão.",
+			{
+				"working=yes": "Fumaça cinza sai da chaminé do forno."
+			},
+			"Brasas em brasa aparecem pelas barras da frente do forno e lançam um brilho laranja na borda de pedra em volta dele.",
+			"Atrás do forno, um telhado lateral baixo, com as mesmas telhas vermelhas, cobre toras e caixotes."
+		]
+	},
+	"Granary": {
+		"text": [
+			"Um celeiro pequeno e sólido, erguido sobre uma base de pedra, com um telhado alto de ardósia e um alpendre aberto na metade esquerda da frente.",
+			"O telhado desce inclinado para a frente e para os fundos e se curva para fora na parte de baixo.",
+			"Três vigas grossas de madeira seguem a curva do telhado, uma em cada extremidade e uma no meio, com lajes de ardósia azul-acinzentadas e lascadas e um pouco de musgo entre elas.",
+			"As paredes não têm janelas e são feitas de tábuas marrom-douradas, com uma faixa de painéis verdes perto do chão.",
+			"Degraus de pedra branca com laterais curvas levam ao alpendre entre dois postes.",
+			"No alpendre há três potes grandes de argila verdes, um caixote e alguns barris.",
+			"A base de pedra tem uma fileira de arcos baixos."
+		]
+	},
+	"Greenhouse Workshop": {
+		"text": [
+			"Um prédio comprido de vitral, com um telhado arredondado que é plano no alto.",
+			"Ao longo do alto plano corre uma faixa de tábuas roxas, entre dois canos azuis grossos que terminam em botões redondos de vidro azul.",
+			"Dos dois lados da faixa, o telhado desce em curva em painéis de vidro emoldurados em latão, com um desenho de turquesa, violeta e verde-limão.",
+			"As paredes laterais abaixo são de vitral azul-escuro com um desenho de folhas rosa, acima de uma base baixa e branca.",
+			"A frente e os fundos são iguais, cada um uma parede branca e verde-azulada com três arcos abertos, pontiagudos no alto e emoldurados em latão escurecido.",
+			"Acima dos arcos corre um cano azul pela parede, e sobre o cano há uma janela baixa e pontiaguda de folhas de vidro azul, verde e violeta.",
+			"Pelos arcos dá para ver que o chão é de terra avermelhada e nua, arada em sulcos."
+		]
+	},
+	"Grill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Um prédio pequeno de pedra escura em duas partes: uma sala fechada à esquerda e uma sala mais baixa, de lados abertos, à direita.",
+			"As duas partes têm telhados inclinados com telhas azuis, com borda de cobre, e uma cerca de ferro preto com grades pontiagudas corre ao longo do alto de cada uma.",
+			"Três chaminés de fogão, de metal, com tampas pontiagudas de cobre, saem da sala fechada, uma da frente do telhado, uma dos fundos e uma da parede esquerda.",
+			{
+				"working=yes": "Fumaça cinza sai das três chaminés de fogão."
+			},
+			"Na parede da frente da sala fechada há uma porta estreita vermelho-escuro e uma janela vermelho-vivo, as duas pontiagudas no alto.",
+			"A sala aberta tem pilares de pedra nos cantos, e dois grandes fogões de cobre ficam lá dentro, com fogo aparecendo pelas fendas nos lados deles."
+		]
+	},
+	"Grove": {
+		"text": [
+			"Uma pequena cabana quadrada de madeira com um telhado alto em forma de cúpula, sustentado nos cantos por quatro troncos grossos de árvore.",
+			"A cúpula é feita de camadas grossas e irregulares de telhas de madeira, claras embaixo e laranja enferrujado mais acima, com musgo entre elas.",
+			"Faixas planas de metal azul-acinzentado descem em curva sobre ela, e uma planta verde e folhosa cresce bem no alto.",
+			"A cúpula se apoia num quadrado de toras pesadas avermelhadas com pontas pontiagudas, e pequenas plantas folhosas crescem onde as toras se cruzam.",
+			"Os troncos sob os cantos têm tocos espetados de galhos quebrados, e as raízes deles se espalham pelo chão.",
+			"As paredes entre os troncos são baixas, com tábuas claras no alto e tiras de madeira trançadas em zigue-zague embaixo.",
+			"Na frente há uma porta larga e aberta, com um machado encostado ao lado, e lá dentro há um barril de madeira, um pote verde e uma pilha de sacos."
+		]
+	},
+	"Guild House": {
+		"text": [
+			"Uma casa grande de toras e casca de árvore, com uma casa principal alta à direita, uma ala mais baixa à esquerda e três tocos enormes de árvore no telhado principal.",
+			"O maior toco fica em pé nos fundos, com a borda clara e irregular, e uma pequena torre redonda de madeira com telhado pontiagudo se ergue dele.",
+			"Os outros dois tocos se inclinam para fora na frente, mostrando os anéis, com pedras cobertas de musgo entre eles.",
+			"Abaixo dos tocos, o telhado se abaúla para fora em camadas ásperas, laranja no alto e bege embaixo.",
+			"A ala mais baixa tem o alto plano, que é um terraço de tábuas com grade e dois bancos.",
+			"Na altura do terraço, toras grossas avermelhadas correm em volta de toda a casa, e as extremidades claras delas são entalhadas em cabeças de castor com narizes grandes, dentes da frente grandes e caras de bravo.",
+			"Sob as toras, um tronco de árvore com espinhos e raízes abertas fica em cada canto, e há pequenas janelas redondas nas paredes.",
+			"Na frente da ala mais baixa há uma porta redonda azul-esverdeada, sob um toldo bege com uma listra verde e azul, com um barril de água azul-viva à esquerda e uma pilha de caixotes à direita."
+		]
+	},
+	"Hallowed Herb Garden": {
+		"text": [
+			"Um galpão de madeira baixo e largo, com um telhado de leve inclinação e a frente aberta.",
+			"Uma tora muito grossa, com casca laranja áspera, corre ao longo do alto do telhado, da frente para os fundos, e as pontas afiadas dela saem além das paredes.",
+			"Em cada lado da tora, uma superfície inclinada de telhas bege gastas, com manchas de musgo, desce até uma borda pesada de metal azul-acinzentado.",
+			"A cabeça entalhada de um lobo pende sob a extremidade da frente da tora, com olhos claros e inclinados, orelhas longas e pontiagudas e barba espessa.",
+			"Abaixo da cabeça, cortinas verde-vivo estão presas em laços ao longo da frente aberta.",
+			"Em um lado da abertura, dois postes seguram um toldo verde com um losango amarelo, acima de um pequeno banco de madeira com uma foice em cima.",
+			"Dentro do galpão há barris, um vaso azul de ervas folhosas, um saco marrom e uma pilha de sacos brancos.",
+			"As outras três paredes são de tábuas laranja entre postes escuros, decoradas com crescentes de metal escuro.",
+			"Fios finos e tênues de luz azul-clara sobem em volta do galpão, e faíscas azul-vivas flutuam no ar."
+		]
+	},
+	"Hallowed SmallFarm": {
+		"text": [
+			"Uma cabana de madeira muito pequena, com um telhado alto e arredondado e um pequeno quintal cercado ao longo de um lado.",
+			"O alto do telhado é coberto de telhas verde-vivo, e as bordas inferiores inclinadas dele são de pedra cinza-clara, presas por tiras finas de ferro.",
+			"As paredes são de tábuas amarelo-alaranjadas, com uma fileira de painéis verdes perto do chão.",
+			"Na extremidade da frente, um arco grosso de madeira escura cerca uma porta aberta, e lá dentro há um barril e dois caixotes empilhados.",
+			"Uma placa de madeira com a parte de baixo pontiaguda pende de uma viga pesada acima do arco.",
+			"Um pote verde fica de um lado da porta, e do outro há uma pequena tina de legumes redondos e claros.",
+			"O quintal é fechado por uma barra entre dois postes grossos e coberto em parte por um toldo de tecido com zigue-zagues amarelos e cinza e uma listra verde e azul.",
+			"Sob o toldo e em volta dele há um barril grande, outro pote verde, um jarro marrom e sacos brancos.",
+			"Em volta de toda a cabana, plumas altas e finas de luz azul ondulam no ar, e faíscas azul-vivas flutuam entre elas."
+		]
+	},
+	"Harpy House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"choice": [
+				"0",
+				"1"
+			]
+		},
+		"text": [
+			"Uma casa pequena com paredes brancas, um telhado roxo alto e inclinado e meia cúpula de vitral numa das extremidades.",
+			"A cúpula fica sobre a extremidade arredondada da casa, e a extremidade oposta é plana.",
+			"O vidro dela é azul, violeta e verde-limão, entre nervuras curvas de latão.",
+			"O telhado é feito de tábuas roxas, e um cilindro grosso de latão fica ao longo do alto dele, com vidro azul nas pontas e presilhas pontiagudas de latão penduradas nele.",
+			{
+				"level=1,2": "Nervuras curvas de latão dividem as águas do telhado, e um tubo alto de vidro azul fica encostado na extremidade plana, oposta à cúpula."
+			},
+			"Uma calha larga de latão corre em volta de toda a casa, abaixo do telhado, verde de velhice por dentro e em parte cheia de canos azuis.",
+			"As paredes abaixo são brancas, com uma faixa verde-azulada desbotada no alto, e painéis longos azul-escuro e de latão decoram os cantos.",
+			"Na frente há uma porta pontiaguda emoldurada em latão, e as outras paredes têm janelas finas e pontiagudas.",
+			{
+				"level=1": "Ao lado da porta há um banco baixo de madeira, um pote verde, um pedaço solto de cano azul e um caixote com um pequeno pote em cima.",
+				"level=2&choice=0": "Um toldo azul-violeta pende sobre a porta, estampado com botões de flor claros.",
+				"level=2&choice=1": "Um toldo roxo pende sobre a porta em braços articulados de latão, meio dobrado, com a borda da frente caída."
+			},
+			{
+				"level=2": "Ao lado da porta há um pote verde, um pedaço solto de cano azul, um caixote, um barril de água azul-viva e um banco baixo com um rolo de pano roxo em cima, e mais pano roxo pende na extremidade plana e na parede dos fundos."
+			}
+		]
+	},
+	"Harvester Camp": {
+		"text": [
+			"Uma carroça aberta sob um dossel largo de tecido laranja, sustentado por quatro postes altos de madeira.",
+			"O tecido tem estampa de espirais amarelas e losangos azuis e vermelhos, com listras irregulares de azul celeste nas bordas.",
+			"Uma tira comprida dele se arqueia sobre a carroça da frente para os fundos, e duas outras a cruzam de um lado ao outro, caindo entre os postes.",
+			"A carroça é uma plataforma com laterais baixas de tábuas e rodas grandes de raios.",
+			"Na frente fica um arco grosso de madeira com duas fitas estreitas laranja penduradas nele, e uma rampa larga de tábuas sobe através dele.",
+			"Na plataforma há um pote verde, um caixote e alguns sacos.",
+			"No chão em volta da carroça há uma caixa de juncos, um barril, uma pilha de caixotes, mais sacos e uma foice encostada numa roda."
+		]
+	},
+	"Herb Garden": {
+		"text": [
+			"Um galpão de madeira baixo e largo, com um telhado de leve inclinação e a frente aberta.",
+			"Uma tora muito grossa, com casca laranja áspera, corre ao longo do alto do telhado, da frente para os fundos, e as pontas afiadas dela saem além das paredes.",
+			"Em cada lado da tora, uma superfície inclinada de telhas bege gastas, com manchas de musgo, desce até uma borda pesada de metal azul-acinzentado.",
+			"A cabeça entalhada de um lobo pende sob a extremidade da frente da tora, com olhos claros e inclinados, orelhas longas e pontiagudas e barba espessa.",
+			"Abaixo da cabeça, cortinas verde-vivo estão presas em laços ao longo da frente aberta.",
+			"Em um lado da abertura, dois postes seguram um toldo verde com um losango amarelo, acima de um pequeno banco de madeira com uma foice em cima.",
+			"Dentro do galpão há barris, um vaso azul de ervas folhosas, um saco marrom e uma pilha de sacos brancos.",
+			"As outras três paredes são de tábuas laranja entre postes escuros, decoradas com crescentes de metal escuro."
+		]
+	},
+	"Herbalist's Camp": {
+		"text": [
+			"Uma carroça de madeira com um telhado arredondado de tecido roxo-escuro que se estende de um lado como um toldo.",
+			"O tecido fica sobre nervuras arqueadas de madeira, e quadrados azul-violeta estão costurados nele, cada um com o contorno claro de um botão de flor entre duas folhas.",
+			"O toldo pende entre dois postes altos, com algumas cordas vazias esticadas abaixo dele.",
+			"No chão, sob o toldo, há caixotes, potes de argila, uma pá e uma caixa de madeira com cogumelos laranja grossos.",
+			"Logo depois de um dos postes, um grande vaso azul-acinzentado com flores brancas e uma foice ficam numa mesa baixa.",
+			"Nessa extremidade da carroça, uma rampa de tábuas desce até o chão.",
+			"Ao longo do lado oposto, mais cogumelos laranja enchem uma fileira de caixas acima das rodas de raios."
+		]
+	},
+	"Holy Market": {
+		"text": [
+			"Um pátio de mercado pequeno e quadrado, com uma cerca baixa de madeira em volta e uma banca em cada canto.",
+			"A entrada fica na frente, entre dois postes cinza, com uma placa comprida, escura e em branco no alto.",
+			"Duas das bancas são barracas de madeira com telhados arredondados vermelhos, estruturas de madeira cinza e paredes de tábuas amarelas com painéis verdes ao longo da parte de baixo.",
+			"A barraca menor fica no canto da frente à esquerda, com um pequeno toldo de tecido sobre um banco entalhado no lado direito dela.",
+			"A barraca maior fica no canto dos fundos à direita, com uma aba vermelha de madeira mantida aberta no lado voltado para o pátio, e uma placa em forma de escudo pendurada num poste.",
+			"As outras duas bancas são mesas, cada uma com sombra de um pano bege sobre quatro postes, com zigue-zagues dourados e uma listra verde e azul.",
+			"Na mesa da frente à direita há um machado, um martelo e uma tigela de madeira, com caixotes empilhados ao lado.",
+			"Na mesa dos fundos à esquerda há presas brancas e curvas, ossos pequenos e uma tigela de madeira cheia, com barris e potes verdes ao lado.",
+			"Um brilho azul enevoado preenche o meio do pátio, e fios altos de luz azul sobem dele."
+		]
+	},
+	"Holy Temple": {
+		"text": [
+			"Uma igreja pequena de pedra branca e madeira marrom, com um telhado inclinado e uma torre redonda que se ergue do telhado perto da frente.",
+			"A torre tem janelas estreitas de âmbar, um telhado pontiagudo de ardósia azul-acinzentada e longas bandeiras vermelhas com desenhos brancos nos lados.",
+			"O telhado principal é de ardósia azul-acinzentada com um pouco de musgo, e cada lado desce em dois degraus que se curvam para fora na parte de baixo.",
+			"Nas extremidades da frente e dos fundos do telhado, vigas grossas de madeira seguem essas curvas e se viram para cima nas pontas.",
+			"As paredes são de grandes blocos de pedra branca entre vigas escuras, sobre uma base larga de tijolo cinza.",
+			"Janelas altas e pontiagudas de vidro âmbar em molduras douradas ficam nas paredes, três de cada lado, uma nos fundos e uma na frente.",
+			"Abaixo da janela da frente, degraus de pedra levam a um arco largo e baixo, sem porta e com um piso de tábuas lá dentro.",
+			"Uma rampa lisa e estreita de pedra branca desce pelo meio dos degraus.",
+			"Algumas faíscas azuis pequenas flutuam em volta da parte de baixo das paredes."
+		]
+	},
+	"Homestead": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma casa de fazenda alta e estreita, de três andares, com um alpendre na frente, um alpendre de depósito num lado e uma grande roda de moinho montada no alto da parede, acima do alpendre de depósito.",
+			"As paredes são de pedra branca entre vigas marrons.",
+			"A casa e os dois alpendres têm cada um um telhado de ardósia azul-acinzentada, inclinado no alto e curvo para fora embaixo, com vigas grossas de madeira ao longo das bordas.",
+			"Uma viga longa e curva corre ao longo do ponto mais alto da casa e se ergue muito numa das extremidades.",
+			{
+				"working=no": "A roda do moinho é de madeira, com ripas largas em volta da borda, e não está girando.",
+				"working=yes": "A roda do moinho é de madeira, com ripas largas em volta da borda, e gira com água azul-clara correndo sobre ela."
+			},
+			{
+				"working=no": "Janelas pequenas e pontiagudas com vidro âmbar ficam nas paredes brancas.",
+				"working=yes": "Janelas pequenas e pontiagudas ficam nas paredes brancas, e luz laranja sai delas."
+			},
+			"Degraus largos de tábuas levam ao alpendre da frente, e entre os dois alpendres há uma porta vermelha e baixa.",
+			"Caixotes, sacos, um barril e uma foice grande ficam guardados no alpendre de depósito."
+		]
+	},
+	"Human House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma casinha pequena e quadrada de pedra, de um andar, com um telhado inclinado que se curva para fora na parte de baixo.",
+			"O telhado é coberto de lajes de ardósia azul-acinzentadas com um pouco de musgo entre elas.",
+			"Vigas grossas de madeira seguem a curva do telhado ao longo das bordas da frente e dos fundos.",
+			{
+				"level=2": "Uma chaminé azul e redonda, com tampa pontiaguda de metal, fica num lado do telhado."
+			},
+			"As paredes são de grandes blocos de pedra clara entre vigas marrons, sobre uma base de arcos baixos de pedra.",
+			"A parede da frente tem uma janela à esquerda e uma porta vermelha à direita, com alguns degraus de pedra até a porta.",
+			{
+				"livedin=no": "As janelas, nas quatro paredes, são pontiagudas no alto, com vidro âmbar e barras pretas curvas.",
+				"livedin=yes": "As janelas, nas quatro paredes, são pontiagudas no alto, com barras pretas curvas, e luz laranja sai delas."
+			},
+			{
+				"level=1": "Três suportes de madeira com ponteiras de metal azul saem da parede da frente, acima da janela e da porta.",
+				"level=2": "Um toldo bege com uma listra verde e azul pende sobre a janela da frente, e uma lanterna brilha em laranja num suporte ao lado da porta."
+			},
+			{
+				"level=1": "No chão, sob a janela da frente, ficam um caixote de madeira, um pote verde grande e um banco vazio.",
+				"level=2": "No chão, sob o toldo, ficam um caixote de madeira, um pote verde grande e um banco com uma foice e um pequeno pote azul em cima."
+			}
+		]
+	},
+	"Hydrant": {
+		"text": [
+			"Um tanque pequeno e redondo de metal azul, erguido do chão por quatro postes grossos de madeira.",
+			"O tanque tem uma tampa lisa e abobadada e faixas de latão em volta do alto e da base, e uma grande roda de válvula vermelha sai do lado esquerdo dele.",
+			"Na frente, um bico curto se curva para baixo.",
+			"Do lado direito, um cano mais grosso desce em curva até o chão, com uma roda de válvula vermelha menor nele.",
+			"Um frasco azul e redondo, com uma rolha no gargalo, fica no chão na frente desse cano."
+		]
+	},
+	"Kiln": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma oficina pequena com um telhado vermelho inclinado sobre duas metades, uma sala fechada à esquerda e uma sala aberta de fornalha à direita.",
+			"O alto do telhado desce no meio, e as tábuas das bordas se cruzam em cada extremidade e terminam em cabeças de serpente entalhadas.",
+			"As telhas são pontiagudas e sobrepostas, vermelhas e rosa acinzentado, com amarelo-esverdeado entre elas.",
+			"Um cano azul grosso sai da frente do telhado, atravessa o telhado e volta a entrar nele, fazendo uma curva.",
+			"Duas chaminés azuis altas se erguem acima do telhado, uma nos fundos, com tampa pontiaguda, e outra na extremidade da direita, que é aberta no alto.",
+			{
+				"working=yes": "Fumaça cinza sai das duas chaminés."
+			},
+			"A sala fechada tem paredes de reboco branco e tábuas vermelhas sobre uma base de pedra, com uma porta vermelha e baixa na frente, num batente grosso de madeira.",
+			"A sala aberta não tem paredes, só postes envolvidos por pedra escura e áspera.",
+			{
+				"working=no": "Dois fogões redondos de ferro ficam entre os postes, sobre um piso de metal azul, um atrás do outro, com fendas vermelhas nos lados e sem chamas em cima.",
+				"working=yes": "Dois fogões redondos de ferro ficam entre os postes, sobre um piso de metal azul, um atrás do outro, com chamas altas e laranja queimando em cima deles."
+			}
+		]
+	},
+	"Leatherworks": {
+		"text": [
+			"Uma cabana de madeira em forma de letra L, com telhados vermelhos inclinados.",
+			"A parte comprida é o salão principal, que fica atravessado nos fundos, e a parte curta vem para a frente, à esquerda, e tem a entrada.",
+			"O alto do telhado do salão desce no meio, e nas duas extremidades dele as tábuas das bordas se cruzam e terminam em cabeças de serpente entalhadas.",
+			"Vigas grossas de madeira correm ao longo do alto do telhado menor, sobre a entrada, e se curvam para cima.",
+			"Os dois telhados são cobertos de telhas pontiagudas e sobrepostas, vermelho-vivo perto do alto e rosa acinzentado mais embaixo, com amarelo-esverdeado entre elas.",
+			"As paredes são de reboco branco em cima e de tábuas vermelhas embaixo, e os postes de canto são envolvidos por pedra escura e pesada.",
+			"Na frente da parte da entrada há uma porta vermelha, larga e baixa, sob uma viga pesada de madeira, e uma placa em forma de escudo pende acima dela.",
+			"À direita da entrada, o salão não tem paredes, só postes.",
+			"Sob o telhado ali, couros vermelhos pendem de cordas entre varas, ao lado de caixotes, sacos, um pote azul e um barril de água azul-viva."
+		]
+	},
+	"Lizard House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Uma casa pequena e quadrada de madeira, mais alta que larga, com um telhado inclinado e cabeças de serpente entalhadas nas duas extremidades do telhado.",
+			"O alto do telhado desce no meio e se curva para cima na frente e nos fundos, onde as tábuas das bordas se encontram e terminam num par de cabeças de serpente, viradas para lados opostos, com a boca aberta.",
+			"O telhado é coberto de telhas sobrepostas e pontiagudas, vermelhas e roxo acinzentado, com amarelo-esverdeado aparecendo entre elas.",
+			{
+				"level=0": "Uma viga lisa e reta corre pelo meio de cada água do telhado.",
+				"level=1,2": "Uma viga entalhada corre pelo meio de cada água do telhado e se enrola para fora no alto e embaixo."
+			},
+			{
+				"level=1,2": "Logo abaixo do telhado, uma fileira de presas brancas, compridas e curvas sai de cada parede."
+			},
+			"As paredes são de reboco branco no alto, de tábuas vermelhas no meio e de pedra escura embaixo, entre postes de canto azul-enegrecidos cravejados de pequenos espetos brancos.",
+			{
+				"level=2": "Longas bandeiras vermelhas pintadas com desenhos brancos pontiagudos pendem nos cantos, e pano vermelho está estendido sobre as paredes laterais."
+			},
+			{
+				"level=0,1": "No meio da parede da frente há uma pequena porta vermelha com faixas de ferro preto, sob uma tábua grossa.",
+				"level=2": "No meio da parede da frente há uma pequena porta vermelha com faixas de ferro preto, sob uma tábua grossa e um toldo vermelho."
+			},
+			"Acima da porta há duas janelas escuras em forma de gota, lado a lado.",
+			{
+				"level=0,1": "Acima das janelas, sob o pico do telhado, há um triângulo de reboco branco com uma viga de madeira na vertical.",
+				"level=2": "Acima das janelas, sob o pico do telhado, pende o grande crânio de uma fera, verde-claro, com o focinho apontando para baixo."
+			},
+			{
+				"level=0": "A parede dos fundos tem mais duas janelas em forma de gota e nenhuma porta.",
+				"level=1,2": "A parede dos fundos tem mais duas janelas em forma de gota, uma maior acima delas, e nenhuma porta."
+			}
+		]
+	},
+	"Lumbermill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma pequena serraria, aberta na frente e nos fundos, com uma grande roda d'água que se ergue através do alto.",
+			"Os dois lados compridos são paredes de toras empilhadas, e um arco grosso e redondo de madeira fica sobre cada extremidade aberta.",
+			"Não há telhado entre os arcos, e a metade de cima da roda se ergue por essa abertura.",
+			{
+				"working=no": "A roda tem pás de metal azul, com uma fileira de espetos de madeira ao longo de cada borda, e não está girando.",
+				"working=yes": "A roda tem pás de metal azul, com uma fileira de espetos de madeira ao longo de cada borda, e gira devagar, com água azul-clara correndo sobre ela."
+			},
+			"O eixo dela é uma tora entalhada que atravessa todo o prédio e se apoia num tronco alto e bifurcado de árvore fora de cada parede.",
+			{
+				"working=no": "Dentro do arco da frente, uma grande serra circular com dentes longos e irregulares de aço fica em pé entre duas vigas escuras no chão, e não está girando.",
+				"working=yes": "Dentro do arco da frente, uma grande serra circular com dentes longos e irregulares de aço gira em pé entre duas vigas escuras no chão, enquanto uma tora desliza por elas em direção a ela."
+			},
+			"No chão, na frente, há três toras grossas à esquerda e algumas tábuas cortadas à direita.",
+			"Uma viga corre ao longo do alto de cada parede e sai além das duas extremidades, e cada uma das quatro extremidades é entalhada na cabeça de um castor de cara fechada, com dentes da frente compridos.",
+			"Os postes de canto sob as cabeças são tocos ásperos de árvore, com as raízes espalhadas pelo chão."
+		]
+	},
+	"Main Storage (not-buildable)": {
+		"text": [
+			"Um armazém grande e comprido de madeira, com um telhado arredondado, erguido do chão sobre postes curtos e grossos.",
+			"O telhado é feito de tábuas, vermelhas no alto e branco-acinzentadas mais embaixo, com tiras de ferro atravessadas.",
+			"Uma pequena sala com seu próprio telhado vermelho e arredondado fica em cima, no meio.",
+			"Na frente, uma rampa larga sobe até uma plataforma aberta.",
+			"De cada lado da rampa há um alpendre com um pequeno telhado arredondado e uma grade baixa.",
+			"Um toldo listrado de tecido cor de creme, amarelo e verde pende sobre a plataforma, entre os dois alpendres.",
+			"Caixotes, barris, sacos, potes verdes de argila e blocos de pedra cinza estão empilhados na plataforma e nos alpendres.",
+			"As paredes das extremidades são de tábuas amarelas, cada uma com uma roda escura de raios montada nela, e a parede dos fundos é de tábuas amarelas com painéis verdes ao longo da parte de baixo."
+		]
+	},
+	"Makeshift Post": {
+		"text": [
+			"Uma pequena banca de madeira, aberta na frente, com um telhado vermelho baixo e arredondado.",
+			"O meio do telhado é de tábuas vermelho-vivo, as bordas de baixo são de tábuas claras e gastas, e tiras curtas de ferro azul prendem as duas partes.",
+			"Os outros três lados são paredes de tábuas marrom-alaranjadas, com painéis verdes ao longo da parte de baixo.",
+			"Uma mesa tosca fica na frente aberta, com uma pequena tina de madeira em cima, e atrás dela há caixotes, um barril e um pote verde de argila.",
+			"Um pedaço curto de cerca sai ao lado do poste esquerdo.",
+			"No lado direito da banca, um telhado vermelho menor e inclinado cobre mais caixotes, um segundo barril e outro pote verde com uma faixa azul."
+		]
+	},
+	"Manufactory": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma oficina de dois andares com paredes brancas, telhados roxos e canos de latão e azuis ao longo de todas as bordas.",
+			"O andar térreo é largo, e o andar de cima é um bloco menor nos fundos dele, sob um telhado roxo baixo e abobadado com tiras de latão.",
+			{
+				"working=no": "Metade de uma grande roda dentada se ergue por uma fenda no alto da cúpula, e não está girando.",
+				"working=yes": "Metade de uma grande roda dentada se ergue por uma fenda no alto da cúpula, girando devagar, com água azul-clara respingando dela."
+			},
+			"Na frente do andar de cima, um telhado roxo inclinado cobre a parte da frente do andar térreo, acima da porta, e um tubo grosso de latão com uma extremidade de vidro azul fica ao longo do alto dele.",
+			"À esquerda do andar de cima, o andar térreo tem um telhado longo e curvo de vitral azul e verde.",
+			"As janelas nas paredes são estreitas e pontiagudas no alto, emolduradas em latão.",
+			{
+				"storm=no": "No canto da frente à esquerda, barris estão empilhados numa pequena plataforma de madeira, e um toldo roxo sobre hastes de latão pende meio dobrado acima deles.",
+				"storm=yes": "No canto da frente à esquerda, barris estão empilhados numa pequena plataforma de madeira, e um toldo roxo largo está aberto sobre hastes de latão acima deles."
+			}
+		]
+	},
+	"Market": {
+		"text": [
+			"Um pátio de mercado pequeno e quadrado, com uma cerca baixa de madeira em volta e uma banca em cada canto.",
+			"A entrada fica na frente, entre dois postes cinza, com uma placa comprida, escura e em branco no alto.",
+			"Duas das bancas são barracas de madeira com telhados arredondados vermelhos, estruturas de madeira cinza e paredes de tábuas amarelas com painéis verdes ao longo da parte de baixo.",
+			"A barraca menor fica no canto da frente à esquerda, com um pequeno toldo de tecido sobre um banco entalhado no lado direito dela.",
+			"A barraca maior fica no canto dos fundos à direita, com uma aba vermelha de madeira mantida aberta no lado voltado para o pátio, e uma placa em forma de escudo pendurada num poste.",
+			"As outras duas bancas são mesas, cada uma com sombra de um pano bege sobre quatro postes, com zigue-zagues dourados e uma listra verde e azul.",
+			"Na mesa da frente à direita há um machado, um martelo e uma tigela de madeira, com caixotes empilhados ao lado.",
+			"Na mesa dos fundos à esquerda há presas brancas e curvas, ossos pequenos e uma tigela de madeira cheia, com barris e potes verdes ao lado."
+		]
+	},
+	"Mine": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma pequena cabana de toras com uma broca enorme dentro e uma fileira de três grandes rodas de metal à esquerda dela.",
+			"A cabana tem um telhado vermelho arredondado com bordas de madeira clara e tiras de metal azul.",
+			"O meio da parede da frente é aberto, e a broca fica pendurada ali, apontando para baixo, para um buraco de terra quebrada.",
+			"A broca é um cone grosso de metal cinza-azulado com lâminas retorcidas.",
+			"À direita da abertura, um cano azul grosso com anéis de latão sai do telhado e desce em curva até o chão, na frente, com uma roda de válvula vermelha perto da extremidade.",
+			"As três rodas ficam uma atrás da outra, da frente para os fundos.",
+			{
+				"working=no": "As duas primeiras são rodas dentadas de latão e metal azul, uma menor e uma maior, cada uma parada entre dois postes entalhados de madeira.",
+				"working=yes": "As duas primeiras são rodas dentadas de latão e metal azul, uma menor e uma maior, cada uma girando entre dois postes entalhados de madeira."
+			},
+			"A terceira roda, nos fundos, é a mais larga, com lâminas planas de metal entre dois aros grossos de latão, e a metade de baixo dela está afundada numa base escura de metal.",
+			{
+				"working=yes": "Vapor branco sobe entre a roda mais larga e a cabana."
+			},
+			"No chão, entre as rodas e a abertura da cabana, há dois caixotes, um barril de água azul-viva, uma pá e uma picareta."
+		]
+	},
+	"Monastery": {
+		"text": [
+			"Uma casa de dois andares de madeira marrom e pedra branca, com uma torre grossa e redonda no lado direito, perto dos fundos.",
+			"A torre é um pouco mais alta que a casa e tem um telhado pontiagudo de ardósia azul-acinzentada com uma borda de madeira.",
+			"As paredes dela são de tábuas no alto e de pedra branca embaixo, com duas faixas de blocos ásperos de pedra em volta.",
+			"O telhado principal é da mesma ardósia azul-acinzentada, inclinado e com um pouco de musgo, com lados que se curvam para fora na parte de baixo.",
+			"Nas extremidades da frente e dos fundos do telhado, ripas de madeira seguem a curva e se erguem além do alto.",
+			"Uma longa bandeira vermelha com desenhos brancos pontiagudos pende sob o pico do telhado em cada ponta.",
+			"Há janelas estreitas e pontiagudas de vidro âmbar no andar de cima.",
+			"No nível do chão, na parede da frente, há uma porta vermelha, larga e baixa.",
+			"Um banco entalhado com um pequeno pote azul em cima fica na frente da torre, e um barril e um caixote ficam atrás dele."
+		]
+	},
+	"Pantry": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma casa de dois andares de pedra verde-acinzentada clara, com um telhado azul inclinado.",
+			"O canto da frente à direita é aberto nos dois andares, com uma sacada em cima e um alpendre embaixo.",
+			"As telhas do telhado são azul-vivo, com musgo amarelo-esverdeado grosso crescendo sobre as de baixo.",
+			"Na frente e nos fundos, vigas pesadas de pedra emolduram uma ponta pontiaguda do telhado.",
+			"Uma chaminé de metal azul com tampa pontiaguda fica nos fundos do telhado.",
+			{
+				"working=yes": "Fumaça cinza-clara sai de baixo da tampa da chaminé."
+			},
+			"A sacada tem um corrimão de madeira marrom-avermelhado, e barris e potes de argila ficam guardados ali, sob um pano laranja com estampa em espiral.",
+			"Entre os andares, uma calha de pedra cheia de água azul-viva corre em volta de toda a casa.",
+			"O alpendre de baixo tem piso pavimentado, com sacos, um pote azul e caixotes em cima, e à esquerda dele há um arco escuro com musgo verde rasgado pendurado nele.",
+			"As janelas são simples aberturas, arredondadas no alto e pretas por dentro."
+		]
+	},
+	"Path": {
+		"text": [
+			"Um pequeno quadrado plano de terra marrom nua, com manchas mais claras de lama seca no meio.",
+			"Pedrinhas brancas e cinza ficam ao longo das bordas dele.",
+			"Onde vários quadrados se encontram, eles se unem numa só trilha de terra com pedrinhas dos dois lados."
+		]
+	},
+	"Paved Road": {
+		"text": [
+			"Um quadrado de pavimento azul-acinzentado claro, com cantos arredondados, assentado rente ao chão.",
+			"Blocos lisos, levemente arroxeados, formam uma borda larga em volta dele.",
+			"Dentro da borda há pedras de calçamento quadradas e gastas, encaixadas bem juntas e mais escuras perto das bordas."
+		]
+	},
+	"Plantation": {
+		"text": [
+			"Um pequeno galpão de fazenda com um telhado arredondado vermelho-vivo e um toldo de tecido esticado a partir de um lado.",
+			"O telhado é feito de tábuas vermelhas, com faixas pretas que o cruzam em curva de um lado ao outro.",
+			"Em cada extremidade, sob a curva do telhado, um enfeite de metal escuro de folhas enroladas está fixado na madeira.",
+			"As paredes abaixo são de tábuas amarelo-amarronzadas, com uma faixa de painéis verdes perto do chão.",
+			"A extremidade da frente é aberta entre dois postes escuros, com caixotes de um lado e potes verdes do outro.",
+			"O toldo vai da parede lateral até dois postes, e o tecido dele é cor de creme com zigue-zagues amarelos e cinza e uma borda verde e azul.",
+			"Depois dos postes, uma extremidade lisa e marrom do tecido pende até o chão.",
+			"Sob o toldo há barris, sacos brancos e outro pote verde."
+		]
+	},
+	"Port": {
+		"text": [
+			"Um cais de madeira com duas cabanas de telhado vermelho lado a lado nos fundos e um píer estreito que se estende do lado esquerdo da frente.",
+			"A cabana da direita é alta e estreita, com um telhado inclinado de telhas, paredes de tábuas amarelas e uma estrutura de madeira clara.",
+			"A frente dela é aberta, com cortinas vermelhas, dois arpões encostados ao lado da abertura e uma lanterna de ferro com brilho laranja pendurada acima.",
+			"Dois bancos entalhados ficam ao longo da parede esquerda dela, virados para a outra cabana.",
+			"A cabana da esquerda é mais baixa, com um telhado arredondado preso por duas faixas escuras de metal, e um toldo vermelho remendado sobre postes na frente.",
+			"Na frente do toldo há uma tina de peixes azuis e amarelos e um baú com faixas de metal.",
+			"Na borda direita do cais, na frente da cabana alta, um grande peixe laranja em forma de tubarão pende pela mandíbula de um poste, com uma âncora azul-acinzentada ao lado.",
+			"O cais e o píer ficam sobre pilares redondos de pedra com tampas escuras e abobadadas, e correntes pesadas pendem dos dois pilares na extremidade do píer."
+		]
+	},
+	"Press": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Um prédio baixo e largo de pedra, com um telhado azul inclinado sobre a parte esquerda e duas máquinas de cobre sobre o telhado plano da parte direita.",
+			"O telhado inclinado tem telhas azul-vivo, meio cobertas de musgo amarelo-esverdeado, e em cada extremidade um par de vigas de pedra se encontra sob um bloco quadrado.",
+			"As máquinas no telhado plano são arredondadas e abobadadas, e ficam dentro de uma parede baixa e branca.",
+			"Um canal de pedra com água azul-viva corre em volta de todo o prédio, no alto das paredes.",
+			"As paredes são de pedra marrom e dourada entre pilares verde-acinzentados, com pequenas janelas pretas arredondadas no alto.",
+			"O canto da frente à esquerda é um alpendre aberto com piso pavimentado claro e cortinas laranja presas para o lado, e potes de argila ficam lá dentro.",
+			"Na extremidade direita da parede da frente e no meio da parede dos fundos há uma pilha de três cilindros azuis grossos com extremidades de cobre e um botão redondo de vidro azul.",
+			{
+				"working=yes": "Vapor branco sai ao lado dos botões de vidro."
+			}
+		]
+	},
+	"Primitive Fishing Hut": {
+		"text": [
+			"Uma pequena carroça sobre rodas de raios, com os lados abertos e um telhado arredondado de escamas brilhantes de peixe.",
+			"As escamas são grandes, azuis e turquesa, e se sobrepõem entre nervuras arqueadas de madeira, com vãos ao longo das bordas irregulares de baixo.",
+			"Pelos lados abertos dá para ver potes verdes, sacos remendados e caixotes no piso de tábuas da carroça.",
+			"Ao longo de um lado, cinco peixes gordos com barriga amarela pendem de uma corda frouxa, acima das rodas.",
+			"No chão, abaixo deles, há um barril de água azul-viva com mais peixes saindo dele e dois caixotes com uma lâmina em gancho e um pequeno pote em cima.",
+			"Ao lado dos caixotes, um peixe grande está deitado numa mesa baixa de madeira.",
+			"Na extremidade da carroça mais próxima da mesa, uma âncora pesada de ferro pende de um gancho, ao lado de um arpão comprido e farpado."
+		]
+	},
+	"Primitive Forager's Camp": {
+		"text": [
+			"Uma pequena carroça de madeira com um telhado curto e arredondado de tecido verde e lados abertos.",
+			"O telhado é uma única faixa de tecido verde-vivo, esticada sobre quatro arcos de madeira e pintada com losangos amarelos.",
+			"Uma viga grossa e quadrada corre ao longo do alto e sai além das duas extremidades.",
+			"A carroça tem paredes baixas de tábuas, e por cima delas dá para ver lá dentro um barril, alguns caixotes e um vaso azul de hastes secas.",
+			"Numa das extremidades, uma rampa de tábuas desce até o chão.",
+			"No chão, ao longo de um lado, há dois sacos empilhados com uma foice em cima, um banco baixo com uma pá em cima e um segundo vaso de hastes secas ao lado de um minúsculo vaso vazio.",
+			"Uma cerca baixa de varas corre ao longo do lado oposto e através da extremidade afastada da rampa."
+		]
+	},
+	"Primitive Herbalist's Camp": {
+		"text": [
+			"Uma pequena carroça de madeira com os lados abertos e um telhado arredondado de tecido roxo-vivo.",
+			"O tecido está esticado sobre quatro arcos, e partes da borda inferior estão enroladas e amarradas nas duas extremidades.",
+			"Uma viga grossa corre ao longo da parte de cima e se projeta para fora na frente e atrás.",
+			"A carroça tem paredes baixas de tábuas escuras, e por cima delas se veem, lá dentro, potes verdes, um saco claro, caixotes e uma caixa de cogumelos grossos cor de laranja.",
+			"Em uma das extremidades da carroça, uma rampa de tábuas e tiras de metal desce até o chão.",
+			"No chão, ao lado das rodas de raios, há um vaso redondo azul-acinzentado com pequenas flores brancas.",
+			"Ao lado do vaso, uma foice está deitada sobre dois caixotes, e uma pá está apoiada em um banco baixo de madeira."
+		]
+	},
+	"Primitive Trapper's Camp": {
+		"text": [
+			"Uma carroça pesada de madeira, construída como jaula de animais, aberta na frente e fechada com barras de ferro atrás.",
+			"A estrutura da carroça é de toras grossas laranja-claro, com metal azul-acinzentado nas juntas, e as quatro rodas são de metal maciço.",
+			"Barras de ferro se curvam sobre o meio do telhado e descem pelos dois lados.",
+			"Na frente dessas barras e atrás delas, tiras de couro vermelho com uma rede de rachaduras claras cobrem o telhado e pendem em pontas rasgadas.",
+			"Logo dentro da frente aberta, dois ossos brancos grandes estão cruzados sobre o piso de tábuas, e há caixotes empilhados no fundo.",
+			"No chão, ao lado da carroça, há pequenas jaulas de ferro vazias, um machado grande, uma armadilha de aço com dentes serrilhados e uma tina pequena com alguns ovos verde-claros dentro."
+		]
+	},
+	"Provisioner": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma oficina de madeira com um telhado largo e arredondado, fechada à esquerda e aberta à direita.",
+			"O telhado é vermelho-vivo e de tábuas brancas gastas, presas por correias de ferro azul, e a faixa do meio fica um pouco mais alta que as laterais.",
+			"Uma chaminé de metal azul com tampa pontuda sai dessa faixa.",
+			{
+				"working=yes": "Fumaça cinza-clara sai por baixo da tampa da chaminé."
+			},
+			"Sob o telhado há uma estrutura de toras grossas cinza-claras, que divide a frente em três partes.",
+			"A parte da esquerda tem paredes de tábuas marrom-douradas, com uma janela redonda de ripas no alto e uma porta vermelha larga embaixo, sob um toldo de tecido amarelo e verde.",
+			"A parte do meio tem embaixo uma parede de tábuas e painéis verdes, e em cima um sótão aberto, onde barris estão empilhados ao lado da base da chaminé.",
+			{
+				"working=no": "A parte da direita é aberta do chão ao telhado, e nela há caixotes, potes verdes de argila, uma bigorna enorme de ferro e um par de rodas dentadas grandes, que não estão girando.",
+				"working=yes": "A parte da direita é aberta do chão ao telhado, e nela há caixotes, potes verdes de argila, uma bigorna enorme de ferro e um par de rodas dentadas grandes, que estão girando."
+			}
+		]
+	},
+	"Purged Bat House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Uma torre estreita de pedra azul-acinzentada escura, com duas construções mais baixas unidas a ela, uma na frente, onde fica a porta, e outra no lado esquerdo.",
+			"O telhado da torre é alto e pontudo, com lados que se curvam para dentro, e é coberto de telhas azuis grandes e arredondadas.",
+			"Cumeeiras de cobre descem pelos cantos desse telhado e terminam em ganchos virados para cima.",
+			"Faixas de cobre dão a volta nas paredes, e espinhos finos de cobre ficam nos cantos das duas construções baixas.",
+			"Todas as janelas são pequenas, pontudas e vermelho-vivo.",
+			"Na construção da frente, um par estreito de portas vermelho-escuras fica em uma moldura pontuda de cobre com bordas onduladas.",
+			{
+				"level=2": "Um estandarte vermelho comprido com ponta pontuda pende de cada lado das portas."
+			},
+			"Acima das portas, a construção da frente tem um pequeno telhado azul e íngreme.",
+			{
+				"level=2": "Espinhos de ferro preto correm ao longo do alto do pequeno telhado azul."
+			},
+			{
+				"level=0": "No canto entre as duas construções baixas fica uma fornalha redonda de cobre com uma tampa escura, e o fogo aparece pelas fendas da lateral dela.",
+				"level=1,2": "No canto entre as duas construções baixas fica uma fornalha redonda de cobre, com o fogo aparecendo pelas fendas da lateral e uma chaminé grossa de cobre que sobe até a metade do telhado da torre."
+			},
+			{
+				"level=0": "Um tanque redondo de cobre está deitado de lado no topo plano da construção da esquerda.",
+				"level=1,2": "Um tanque redondo de cobre está deitado de lado no topo plano da construção da esquerda, e um cano pequeno com tampa pontuda sai dele para cima."
+			},
+			"Fios tênues de luz azul sobem em volta da torre, e pequenas faíscas azul-vivo flutuam perto do chão."
+		]
+	},
+	"Purged Beaver House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Uma cabana baixa e quadrada de troncos e casca de árvore, com um telhado grosso e arredondado e um toco de árvore enorme em cima.",
+			"O toco é claro, com a borda irregular e os anéis à mostra por dentro, e há folhas, grama e pedras azul-acinzentadas cobertas de musgo na base dele.",
+			{
+				"level=1,2": "Feixes de troncos cortados estão apoiados nos lados esquerdo e direito do toco."
+			},
+			"Abaixo do toco, o telhado se projeta para fora em camadas de telhas rústicas, laranja em cima e bege embaixo.",
+			{
+				"level=1,2": "Na frente do telhado há uma pequena abertura escura com o topo redondo, sob um arco largo de madeira."
+			},
+			{
+				"level=0": "Quatro troncos grossos avermelhados contornam a base do telhado, e os da frente e de trás se projetam além dos cantos, com as pontas cortadas em bico.",
+				"level=1,2": "Quatro troncos grossos avermelhados com faixas de metal azul contornam a base do telhado, e os da frente e de trás se projetam além dos cantos, com as pontas cortadas em bico."
+			},
+			"Os troncos se apoiam em um tronco de árvore em cada canto, com tocos curtos e pontudos de galhos e raízes que se espalham pelo chão.",
+			"Entre os troncos, as paredes são de tábuas cinza em cima e de tiras de madeira trançadas embaixo, com uma pequena janela redonda em cada parede lateral.",
+			"Uma porta redonda azul-esverdeada, com moldura grossa de madeira, fica na parte baixa da parede da frente.",
+			{
+				"level=2": "Sobre a porta pende um toldo laranja com desenhos de espirais douradas e losangos azuis, e no chão há um machado e um pote de argila à esquerda da porta e um barril de água azul-vivo à direita."
+			},
+			"Fios tênues de luz azul sobem em volta da cabana, e pequenas faíscas azul-vivo flutuam perto do chão."
+		]
+	},
+	"Purged Fox House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Uma casa pequena e quadrada com dois telhados arredondados que se encontram em ângulo reto.",
+			"Cada telhado tem uma faixa larga de pedra clara entalhada ao longo do alto e folhas verdes sobrepostas nas laterais.",
+			"Vigas curvas de madeira marrom-avermelhada correm ao longo das bordas dos telhados.",
+			"As paredes são azul-esverdeadas, entalhadas com linhas em espiral, entre postes grossos e retorcidos de madeira marrom nos cantos.",
+			"Uma faixa de pedra verde-acinzentada, entalhada com curvas entrelaçadas, dá a volta na base da casa.",
+			"No meio da parede da frente há uma porta estreita cinza-violeta com um vidro em forma de losango, em uma moldura escura e pontuda com lados curvos.",
+			{
+				"level=1": "Acima da porta, uma janela pontuda com barras claras e bifurcadas fica no telhado.",
+				"level=2": "Acima da porta, uma janela pontuda com barras claras e bifurcadas fica no telhado, e grandes pétalas azul-claras pendem abaixo dela."
+			},
+			{
+				"level=0,1": "No lado direito do telhado há uma falha nas folhas, preenchida com raízes escuras e pedaços de vidro azul.",
+				"level=2": "No lado direito do telhado há uma janela alta e pontuda de vidro azul e violeta, com grandes pétalas azul-claras abaixo dela."
+			},
+			{
+				"level=1": "No canto da frente à direita, um botão de flor azul cresce no poste.",
+				"level=2": "No canto da frente à direita, dois botões de flor azuis crescem no poste."
+			},
+			"A parede da esquerda e a parede de trás têm, cada uma, duas janelas pontudas de vidro azul e violeta, com uma grande janela em forma de flor acima delas.",
+			"Fios tênues de luz azul sobem em volta da casa, e pequenas faíscas azul-vivo flutuam perto do chão."
+		]
+	},
+	"Purged Frog House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2",
+				"3",
+				"4"
+			]
+		},
+		"text": [
+			"Uma construção pequena e quadrada de pedra cinza, com uma piscina aberta de água azul-vivo no topo plano.",
+			"Um guarda-corpo de madeira marrom-avermelhada cerca a piscina, e um canal estreito de água corre em volta, por fora do guarda-corpo.",
+			{
+				"level=3,4": "Dois ciprestes esguios e pontudos crescem logo dentro do guarda-corpo, à direita."
+			},
+			"Sobre o canto de trás à esquerda da piscina, um telhado azul íngreme se apoia em pilares, com musgo verde-amarelado na metade de baixo.",
+			{
+				"level=0,1,2,3": "Um poste quadrado de pedra se ergue em cada extremidade do alto do telhado azul.",
+				"level=4": "Em cada extremidade do alto do telhado azul, um poste de pedra sustenta uma tigela redonda de água."
+			},
+			{
+				"level=0": "A frente do telhado azul é um triângulo de pedra lisa.",
+				"level=1": "Na frente do telhado azul há uma grande cabeça de sapo entalhada em pedra, com pálpebras pesadas e um sorriso largo.",
+				"level=2,3,4": "Na frente do telhado azul há uma grande cabeça de sapo entalhada em pedra, com pálpebras pesadas e uma boca larga, e um jato de água azul cai da boca na piscina."
+			},
+			"Abaixo da piscina, uma faixa larga de quadrados azul-escuros esmaltados dá a volta na construção, acima de pilares grossos cinza com arcos de pedra marrom entre eles.",
+			{
+				"level=0": "À esquerda da parede da frente há uma entrada coberta de musgo verde esfarrapado, sob um meio anel de pedra lisa.",
+				"level=1,2,3,4": "À esquerda da parede da frente há uma entrada coberta de musgo verde esfarrapado, sob uma cobertura pontuda de pedra."
+			},
+			{
+				"level=0,1,2,3": "O canto da frente à direita é um alpendre aberto e vazio, com piso de lajes de pedra clara.",
+				"level=4": "O canto da frente à direita é um alpendre aberto com piso de lajes de pedra clara, onde uma bacia de pedra e urnas largas estão cheias de água."
+			},
+			{
+				"level=2,3,4": "No lado esquerdo da construção, a água cai da parede em uma bacia de pedra."
+			},
+			"Fios tênues de luz azul sobem em volta da construção, e pequenas faíscas azul-vivo flutuam perto do chão."
+		]
+	},
+	"Purged Harpy House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"choice": [
+				"0",
+				"1"
+			]
+		},
+		"text": [
+			"Uma casa pequena e branca, reta na extremidade esquerda e arredondada na direita, com um telhado alto e íngreme de tábuas roxo-vivo.",
+			"Um tubo grosso de latão com pontas de vidro azul está deitado ao longo do alto do telhado, e três placas pontudas de latão pendem abaixo dele em cada vertente.",
+			{
+				"level=1,2": "Nervuras finas de latão descem sobre as tábuas roxas, e um cilindro vertical de vidro azul está encostado na extremidade reta do telhado."
+			},
+			"O telhado roxo termina antes da extremidade arredondada, que é coberta por meia cúpula de vitral azul, violeta e verde-vivo.",
+			"Uma calha larga de latão dá a volta em toda a construção, na base dos telhados, com canos azul-brilhantes deitados nela.",
+			"Abaixo da calha, as paredes brancas têm uma faixa azul-esverdeada no alto, e painéis altos de latão e azul-escuro ficam nos cantos, sobre blocos quadrados marrons.",
+			"Na parede da frente há uma entrada estreita e pontuda.",
+			{
+				"level=2&choice=0": "Um toldo azul-violeta com contornos claros de botões de flor pende sobre a entrada.",
+				"level=2&choice=1": "Um toldo roxo pende sobre a entrada, parcialmente dobrado sobre braços articulados de latão."
+			},
+			{
+				"level=1": "Um banco, um pote verde, um pedaço de cano azul e um caixote com um pote pequeno em cima ficam ao longo da parede da frente.",
+				"level=2": "Ao longo da parede da frente ficam um banco com um rolo de tecido roxo em cima, um pote verde, um pedaço de cano azul, um caixote com um pote pequeno em cima e um barril de água azul-vivo."
+			},
+			{
+				"level=2": "Tecido roxo está pendurado na parede da ponta reta, e dois estandartes roxos compridos e pontudos pendem na parede de trás."
+			},
+			"Fios tênues de luz azul sobem em volta da casa, e pequenas faíscas azul-vivo flutuam perto do chão."
+		]
+	},
+	"Purged Human House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma casinha pequena e quadrada de pedra, de um andar, com um telhado íngreme que se curva para fora na base.",
+			"O telhado é coberto de ardósias azul-acinzentadas com um pouco de musgo entre elas.",
+			"Vigas grossas de madeira seguem a curva do telhado nas bordas da frente e de trás.",
+			{
+				"level=2": "Uma chaminé azul redonda com tampa pontuda de metal fica em um lado do telhado."
+			},
+			"As paredes são de grandes blocos de pedra clara entre vigas marrons, sobre uma base de arcos baixos de pedra.",
+			"A parede da frente tem uma janela à esquerda e uma porta vermelha à direita, com alguns degraus de pedra até a porta.",
+			{
+				"livedin=no": "As janelas, nas quatro paredes, são pontudas no alto, com vidro âmbar e barras pretas curvas.",
+				"livedin=yes": "As janelas, nas quatro paredes, são pontudas no alto, com barras pretas curvas, e luz laranja sai delas."
+			},
+			{
+				"level=1": "Três suportes de madeira com ponta de metal azul se projetam da parede da frente, acima da janela e da porta.",
+				"level=2": "Um toldo bege com uma listra verde e azul pende sobre a janela da frente, e uma lanterna brilha em laranja em um suporte ao lado da porta."
+			},
+			{
+				"level=1": "No chão, sob a janela da frente, ficam um caixote de madeira, um pote verde grande e um banco vazio.",
+				"level=2": "No chão, sob o toldo, ficam um caixote de madeira, um pote verde grande e um banco com uma foice e um pote azul pequeno em cima."
+			},
+			"Fios tênues de luz azul sobem em volta da casa, e pequenas faíscas azul-vivo flutuam perto do chão."
+		]
+	},
+	"Purged Lizard House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Uma casa pequena e quadrada de madeira, mais alta que larga, com um telhado íngreme e cabeças de serpente entalhadas nas duas extremidades do telhado.",
+			"O alto do telhado afunda no meio e se curva para cima na frente e atrás, onde as tábuas das bordas se encontram e terminam em um par de cabeças de serpente, viradas em sentidos opostos e com a boca aberta.",
+			"O telhado é coberto de telhas pontudas sobrepostas, vermelhas e roxo-acinzentadas, com verde-amarelado aparecendo entre elas.",
+			{
+				"level=0": "Uma viga lisa e reta desce pelo meio de cada vertente.",
+				"level=1,2": "Uma viga entalhada desce pelo meio de cada vertente e se enrola para fora no alto e na base."
+			},
+			{
+				"level=1,2": "Logo abaixo do telhado, uma fileira de presas brancas, longas e curvas se projeta de cada parede."
+			},
+			"As paredes são de reboco branco no alto, tábuas vermelhas no meio e pedra escura embaixo, entre postes de canto azul-pretos cravejados de pequenos espinhos brancos.",
+			{
+				"level=2": "Estandartes vermelhos compridos, pintados com desenhos pontudos brancos, pendem nos cantos, e tecido vermelho está estendido sobre as paredes laterais."
+			},
+			{
+				"level=0,1": "No meio da parede da frente há uma pequena porta vermelha com faixas de ferro preto, sob uma tábua grossa.",
+				"level=2": "No meio da parede da frente há uma pequena porta vermelha com faixas de ferro preto, sob uma tábua grossa e um toldo vermelho."
+			},
+			"Acima da porta há duas janelas escuras em forma de gota, lado a lado.",
+			{
+				"level=0,1": "Acima das janelas, sob o pico do telhado, há um triângulo de reboco branco com uma viga vertical.",
+				"level=2": "Acima das janelas, sob o pico do telhado, pende o grande crânio de uma fera, verde-claro, com o focinho apontando para baixo."
+			},
+			{
+				"level=0": "A parede de trás tem mais duas janelas em forma de gota e nenhuma porta.",
+				"level=1,2": "A parede de trás tem mais duas janelas em forma de gota, uma maior acima delas, e nenhuma porta."
+			},
+			"Fios tênues de luz azul sobem em volta da casa, e pequenas faíscas azul-vivo flutuam perto do chão."
+		]
+	},
+	"Rain Catcher": {
+		"text": [
+			"Uma pequena máquina de água em duas partes: uma cabana aberta de madeira na frente, e um tambor grosso de metal atrás dela, com um funil azul enorme em cima.",
+			"O funil é aberto para o céu, com a borda lascada e água azul-vivo brilhando dentro.",
+			"O tambor está deitado de lado, e um cano azul grosso com anéis de latão se curva até o chão em cada extremidade dele.",
+			"À esquerda da cabana, um cano mais alto sai do chão e se curva sobre o telhado da cabana.",
+			"A cabana tem um telhado plano de tábuas, postes inclinados e paredes laterais de tábuas amarelas e verdes.",
+			"Dentro dela há dois barris e vários potes verdes redondos, e outros dois barris, cheios de água azul, ficam à direita dela.",
+			"Na parte de trás do tambor há um rosto de latão com sobrancelhas enroladas, olhos azuis redondos e um sorriso azul muito largo."
+		]
+	},
+	"Rain Mill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma torre alta e estreita com três rodas de água de madeira, uma acima da outra, no lado direito, e uma ala baixa com telhado plano no lado esquerdo.",
+			"No alto da torre, uma calha comprida e curva de madeira desce da esquerda para a direita e termina logo acima da roda mais alta.",
+			"A roda de cima é mais alta que uma porta, a de baixo dela é menor, e a mais baixa tem o tamanho de um barril.",
+			{
+				"working=no": "Nenhuma das rodas está se movendo.",
+				"working=yes": "As três rodas estão girando, e água azul-clara escorre sobre elas."
+			},
+			"O andar de cima da torre é de tábuas marrons, e os andares de baixo são de blocos de pedra branca entre vigas grossas.",
+			{
+				"working=no": "As poucas janelas são pequenas e pontudas no alto, com vidro âmbar.",
+				"working=yes": "As poucas janelas são pequenas e pontudas no alto, e luz laranja-viva sai delas."
+			},
+			"Na frente da torre, degraus de pedra levam a uma porta vermelha, sob um toldo amarelo e verde.",
+			"O telhado da ala é um terraço com um guarda-corpo, onde uma pilha de sacos fica sob um segundo toldo.",
+			"Uma escada torta está encostada na frente da ala, com caixotes e um barril aberto de água azul-vivo na base.",
+			"A construção inteira se apoia em arcos baixos de pedra."
+		]
+	},
+	"Rainpunk Foundry": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Um galpão de madeira com rodas dentadas enormes saindo do topo aberto, e uma caldeira azul grande no chão, à esquerda, ligada a ele por um cano grosso.",
+			{
+				"working=no": "As rodas são de metal azul com dentes de madeira, colocadas bem juntas uma atrás da outra, e não estão girando.",
+				"working=yes": "As rodas são de metal azul com dentes de madeira, colocadas bem juntas uma atrás da outra, e giram devagar."
+			},
+			"As paredes do galpão são de tábuas marrom-douradas com uma faixa verde embaixo, emolduradas em ferro escuro, e o galpão se apoia em postes curtos e grossos.",
+			"Na frente, alguns degraus de madeira levam a um deque e a uma porta vermelha, com um cano azul curvo acima dela.",
+			"Na parede da direita há uma chaminé azul, aberta no alto.",
+			{
+				"working=yes": "Fumaça cinza sobe da chaminé."
+			},
+			"A caldeira tem forma de barril e está deitada de lado, com fendas vermelho-brilhantes na frente azul arredondada.",
+			{
+				"working=yes": "Vapor branco sai em jatos acima das fendas vermelhas da caldeira."
+			},
+			"Em volta do meio da caldeira há uma faixa larga de ouro com o rosto de um sapo de cada lado, e os olhos e a boca larga e sorridente são azul-vivo.",
+			"Atrás da caldeira fica um tanque azul alto, com um funil em cima que contém um pouco de água azul-vivo.",
+			{
+				"working=yes": "Fios de vapor sobem do funil."
+			}
+		]
+	},
+	"Ranch": {
+		"text": [
+			"Um cercado quadrado com uma cerca simples de travessas, um pequeno abrigo com telhado no canto de trás à direita e três animais grandes e estranhos deitados no chão.",
+			"Os animais têm corpos lisos e pesados, como os de um peixe-boi, com duas nadadeiras largas na frente e uma cauda achatada e bifurcada.",
+			"A pele deles é turquesa-brilhante, com dobras em forma de anel perto do pescoço.",
+			"Eles não têm rosto, só um focinho cego cor de ferrugem que termina em uma boca redonda com dentes pequenos.",
+			"Um animal estica o pescoço até um cocho de madeira vazio junto à cerca de trás, um está deitado perto do portão e um está deitado sob o abrigo.",
+			"O abrigo é um telhado pequeno e íngreme sobre quatro postes envoltos em pedra escura.",
+			"As telhas dele são vermelhas e rosa, e as tábuas das bordas se cruzam nas duas extremidades e terminam em cabeças de serpente entalhadas.",
+			"O portão fica no meio da frente, e as travessas dele são mais claras que o resto da cerca."
+		]
+	},
+	"Reinforced Road": {
+		"text": [
+			"Um pequeno trecho redondo de pavimento, assentado rente ao chão.",
+			"Uma pedra redonda azul-esverdeada fica no meio, com dois anéis de lajes curvas bem encaixadas em volta dela e algumas peças mais ásperas e mais acinzentadas na parte de fora.",
+			"Veios de cobre laranja-vivo atravessam as lajes e correm ao longo das bordas delas."
+		]
+	},
+	"Scribe": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma cabana pequena e baixa construída com troncos enormes, com uma cabeça de castor saindo em cada canto da frente do telhado.",
+			"As cabeças são as extremidades claras e entalhadas de dois troncos grossos marrom-alaranjados que correm ao longo dos lados, e têm sobrancelhas franzidas, narizes grandes e redondos e dentes da frente compridos.",
+			"Entre elas, a frente do telhado é uma só vertente íngreme de telhas claras e cobertas de musgo, em uma moldura de troncos mais finos.",
+			"A parte de trás do telhado é arredondada e feita de tábuas marrons, e uma chaminé de metal azul com tampa pontuda sai dela.",
+			{
+				"working=yes": "Fumaça cinza-clara sobe por baixo da tampa da chaminé."
+			},
+			"Tocos de árvore espinhosos, com raízes que se espalham, sustentam os quatro cantos.",
+			"No meio da frente há uma porta baixa e redonda de tábuas azul-esverdeadas, sob uma cobertura de toras curtas e serradas, colocadas lado a lado.",
+			"Junto ao lado direito da cabana, um tecido laranja e azul está esticado entre varas, sobre um baú de madeira, caixotes e alguns sacos."
+		]
+	},
+	"Seal High Diff": {
+		"text": [
+			"Um poço redondo enorme com um olho vermelho gigante dentro, olhando para cima.",
+			"Uma muralha de pilares de pedra e garras curvas cinza cerca o poço, e quatro estátuas altas encapuzadas ficam do lado de fora da muralha.",
+			"O olho preenche o poço de um lado ao outro, vermelho-escuro e úmido, com uma íris laranja-brilhante e uma pupila preta que é redonda nas duas extremidades e estreita no meio.",
+			"Dois aros de bronze revestem a borda do poço, com espinhos curtos e ondulados que apontam para dentro, sobre o olho.",
+			"Na borda estão os pedaços quebrados de uma tampa redonda, preta com zigue-zagues dourados e gemas vermelhas, com turquesa-vivo ao longo das bordas quebradas.",
+			"Os pilares em volta deles têm seis lados, são azul-acinzentados e de alturas desiguais, e as garras se erguem entre eles, mais altas que os pilares.",
+			"As estátuas estão todas voltadas para o poço, com longas túnicas escuras embaixo e dourado-claro nos ombros.",
+			"Os capuzes delas são pretos e vazios por dentro.",
+			"Atrás de cada cabeça há um grande aro dourado, aberto em cima, com longas penas douradas na borda externa."
+		]
+	},
+	"Sealed Biome Shrine": {
+		"text": [
+			"Uma torre redonda e grossa, com um telhado azul largo em volta perto do alto e um grande fogo queimando acima do telhado, dentro de um anel de vigas de madeira.",
+			"As vigas se curvam para cima e para fora e se cruzam umas com as outras, com vãos entre elas.",
+			"Chamas laranja e amarelas sobem bem acima das extremidades das vigas, saindo de um piso de pedra verde-clara.",
+			"O telhado desce inclinado e para fora em todos os lados, coberto de ardósias azuis com musgo, com tábuas curvas que descem por ele e se viram para cima nas extremidades.",
+			"Sob o telhado há uma faixa de tábuas marrons e suportes, com uma saliência larga de madeira abaixo dela.",
+			"Da saliência para baixo, as paredes são de pedra branca, emolduradas por postes de madeira escura, aros e escoras inclinadas, sobre uma base grossa de pedra cinza.",
+			"Na frente, degraus de pedra com lados lisos e curvos levam a uma porta vermelha e baixa, com uma viga grossa em arco sobre ela.",
+			"Nos outros lados, logo acima da base, há pequenas janelas pontudas com luz laranja-viva saindo delas."
+		]
+	},
+	"Shelter": {
+		"states": {
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma casa de madeira um pouco torta em forma de L, com uma torre quadrada de dois andares no canto e duas alas baixas, uma na frente e outra à direita.",
+			"As paredes são de tábuas marrom-acinzentadas desgastadas.",
+			"A torre tem um topo plano de tábuas, emoldurado por quatro vigas grossas.",
+			"Logo abaixo dessas vigas, um telhado se curva para baixo sobre cada ala, íngreme no alto e mais plano embaixo.",
+			"As telhas são grossas e irregulares, azul-esverdeadas gastas até o amarelo-palha, com bordas inferiores esfarrapadas.",
+			{
+				"livedin=no": "Uma pequena janela com uma cobertura arqueada de madeira se projeta do telhado de cada ala, e há mais janelas pequenas nas paredes, todas com vidros amarelos.",
+				"livedin=yes": "Uma pequena janela com uma cobertura arqueada de madeira se projeta do telhado de cada ala, e há mais janelas pequenas nas paredes, todas brilhando com luz amarela."
+			},
+			"Na extremidade da ala da frente há uma porta vermelha larga e baixa, com duas faixas escuras de metal atravessadas.",
+			"Os postes de canto das alas se apoiam em blocos lisos de pedra cinza."
+		]
+	},
+	"Small Hearth": {
+		"states": {
+			"hub": [
+				"0",
+				"1",
+				"2",
+				"3"
+			],
+			"fire": [
+				"lit",
+				"out",
+				"corrupted"
+			],
+			"sacrifice": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma estátua enorme de pedra de uma fera, metade tartaruga e metade dragão, inclinada sobre uma pedra de lareira redonda.",
+			"Ela é de rocha azul-esverdeada, várias vezes mais alta que um aldeão.",
+			"A fera tem um casco alto e abobadado, entalhado com nós e espirais e um olho de cada lado.",
+			"Uma cabeça de dragão com chifres, em um pescoço grosso, se estende de baixo da frente do casco, sobre a pedra de lareira, com presas curvas e pequenos olhos laranja.",
+			"Um semicírculo de pedras rústicas em pé sustenta a fera, curvando-se em volta da pedra de lareira e deixando a frente aberta.",
+			"De cada lado da cabeça, uma pata dianteira larga e achatada, com espirais laranja desbotadas, se apoia nessas pedras.",
+			{
+				"hub=0": "Sob a cabeça da fera, a pedra de lareira está sobre terra nua.",
+				"hub=1,2,3": "Sob a cabeça da fera, a pedra de lareira está assentada em um piso redondo de pedra azul e laranja, com um anel largo dourado em volta dela."
+			},
+			{
+				"fire=lit": "A pedra de lareira brilha em branco-dourado, chamas laranja sobem dela em direção ao queixo do dragão, e fumaça fina flutua em volta dos chifres do dragão.",
+				"fire=out": "Não há fogo queimando na pedra de lareira, que está fria e azul-acinzentada, com anéis entalhados.",
+				"fire=corrupted": "Fogo azul-vivo queima na pedra de lareira, e tentáculos pretos se enrolam para cima, saindo da fumaça escura em volta dela."
+			},
+			{
+				"hub=1,2,3": "Quatro pilares azuis esguios ficam ao longo da frente aberta, os dois de fora altos e os dois de dentro baixos, cada um coroado por um crescente dourado."
+			},
+			{
+				"hub=2,3": "Arbustos verdes e folhosos com grandes flores vermelhas cobrem as pedras em pé dos dois lados, e samambaias crescem atrás do casco."
+			},
+			{
+				"hub=3": "Atrás do casco ficam dois pedestais robustos entalhados com espirais, cada um sustentando um prato largo dourado com três tigelas douradas pequenas dentro, e pequenas pedras entalhadas ficam em volta no piso."
+			},
+			{
+				"sacrifice=yes": "Um grande anel fino de fogo laranja paira no ar em volta da fera."
+			}
+		]
+	},
+	"SmallFarm": {
+		"text": [
+			"Uma cabana de madeira muito pequena, com um telhado alto e arredondado e um pequeno quintal cercado ao longo de um lado.",
+			"O alto do telhado é coberto de telhas verde-vivo, e as bordas inferiores íngremes são de pedra cinza-clara, presas por tiras finas de ferro.",
+			"As paredes são de tábuas amarelo-alaranjadas, com uma fileira de painéis verdes perto do chão.",
+			"Na extremidade da frente, um arco grosso de madeira escura cerca uma entrada aberta, e dentro há um barril e dois caixotes empilhados.",
+			"Uma placa de madeira com a parte de baixo pontuda pende de uma viga pesada acima do arco.",
+			"Um pote verde fica de um lado da entrada, e do outro há uma pequena tina de legumes redondos e claros.",
+			"O quintal é fechado por uma travessa entre dois postes grossos, e é parcialmente coberto por um toldo de tecido com zigue-zagues amarelos e cinza e uma listra verde e azul.",
+			"Sob o toldo e em volta dele há um barril grande, outro pote verde, um jarro marrom e sacos brancos."
+		]
+	},
+	"Smelter": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma construção pequena de dois andares, de pedra cinza-escura rústica, com um telhado azul íngreme e uma chaminé enorme de cobre no canto da frente à direita.",
+			"A chaminé é mais alta que a construção e feita de placas de cobre sobrepostas, com uma boca dourada em forma de estrela no alto e um anel de fendas em volta da base, brilhando em vermelho por dentro.",
+			"À esquerda da chaminé há um alpendre baixo, com uma porta estreita vermelho-escura em uma moldura dourada ondulada.",
+			"O salão principal se ergue atrás do alpendre, sob um telhado de telhas azul-escuras.",
+			"Um acabamento largo de cobre emoldura o telhado na frente e atrás, pontudo no alto, com ganchos grandes se projetando dos lados, e pináculos finos de cobre ficam nos cantos.",
+			"Uma caldeira redonda de cobre se projeta da frente do salão, acima do alpendre, com uma saída de ar pontuda na ponta.",
+			{
+				"working=yes": "Fumaça cinza sobe da chaminé enorme, da saída de ar da caldeira e de uma segunda saída de ar no lado direito do telhado."
+			},
+			"As janelas do salão são pequenas e pontudas no alto, com vidro vermelho-vivo.",
+			"Ao longo do lado direito do salão, atrás da chaminé, há um terraço elevado com guarda-corpos dourados e curvos, onde o fogo aparece pelas fendas de um pequeno fogão abobadado.",
+			{
+				"working=yes": "Vapor branco sai em jatos do alto do fogão."
+			}
+		]
+	},
+	"Smithy": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma forja de pedra escura com um telhado azul íngreme e uma entrada larga e aberta na frente, e um martelo gigante em pé no lado direito.",
+			"O telhado principal tem telhas azul-escuras e tem dois níveis, uma parte baixa sobre a entrada e uma parte mais alta atrás dela, cada uma com uma cerca de ferro preto de travessas pontudas ao longo do alto.",
+			"Um acabamento largo de cobre emoldura a frente de cada parte, com uma ponta alta no alto, e ganchos grandes se projetam dos lados da parte mais alta.",
+			"Dois pináculos finos de cobre ficam nos cantos da frente, e uma chaminé de metal azul com tampa pontuda sai do lado esquerdo do telhado.",
+			{
+				"working=yes": "Fumaça cinza-clara sai por baixo da tampa da chaminé."
+			},
+			"Na entrada, sob uma janela vermelha em forma de losango, degraus largos e escuros sobem entre pilares de pedra até um salão aberto.",
+			{
+				"working=no": "No lado direito do salão, sob um telhado azul mais baixo apoiado em postes, o martelo gigante está erguido sobre uma bigorna grande, parado, com fendas em brasa na cabeça.",
+				"working=yes": "No lado direito do salão, sob um telhado azul mais baixo apoiado em postes, o martelo gigante desce sobre uma bigorna grande, com fendas em brasa na cabeça."
+			},
+			{
+				"working=no": "Duas rodas dentadas preenchem as aberturas da parede dos fundos, sob um cano azul grosso com uma válvula vermelha.",
+				"working=yes": "Duas rodas dentadas, molhadas de água azul-clara, giram nas aberturas da parede dos fundos, sob um cano azul grosso com uma válvula vermelha, e vapor branco sai em jatos ao lado delas."
+			}
+		]
+	},
+	"Smokehouse": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma casinha pequena com um telhado vermelho íngreme sobre uma base de pedra escura, com duas chaminés azuis grossas acima e um cano azul que desce curvando do telhado até um fogão de ferro na frente.",
+			"O alto do telhado afunda no meio, e as tábuas das bordas se cruzam em cada extremidade e terminam em cabeças de serpente entalhadas.",
+			"As telhas são pontudas e sobrepostas, vermelhas e rosa-acinzentadas, com verde-amarelado entre elas.",
+			"Uma chaminé sai da parte de trás do telhado e tem uma tampa pontuda de metal, e a outra sai da extremidade direita e é aberta no alto.",
+			{
+				"working=yes": "Fumaça cinza sobe das duas chaminés."
+			},
+			"O cano da frente desce passando por uma roda de válvula vermelha até o fogão, que é baixo e redondo, com fogo brilhando em vermelho atrás de pequenas grades.",
+			"À esquerda do fogão, degraus de pedra clara com lados curvos levam a uma porta vermelha.",
+			"As paredes são de tábuas estreitas vermelhas e marrons, abaixo de uma faixa de reboco branco.",
+			"No lado esquerdo da casinha há um pequeno quintal cercado, com troncos, barris e potes verdes, parcialmente coberto por um toldo amarelo e verde."
+		]
+	},
+	"Stamping Mill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma torre estreita de pedra clara coberta de musgo, com uma cabeça de sapo gigante no alto, e uma roda de água e dois martelos enormes no lado esquerdo.",
+			"A cabeça do sapo é entalhada em pedra verde-acinzentada e olha para a frente, com olhos de pálpebras pesadas e uma boca larga entreaberta.",
+			"Ela fica em um arco redondo, na extremidade da frente de um telhado arredondado de telhas azul-vivo.",
+			"Logo abaixo do telhado, uma calha cheia de água azul-vivo dá a volta na torre.",
+			{
+				"working=no": "A roda de água é de madeira e está parada na metade da altura da torre, abaixo de uma bica de pedra seca no telhado.",
+				"working=yes": "A roda de água é de madeira e gira na metade da altura da torre, enquanto um jato de água cai sobre ela de uma bica de pedra no telhado."
+			},
+			{
+				"working=no": "Abaixo da roda, os dois martelos, com cabeças de ferro azul, estão parados lado a lado em uma plataforma escura, presos a tambores grossos com faixas douradas.",
+				"working=yes": "Abaixo da roda, os dois martelos, com cabeças de ferro azul, batem para cima e para baixo em uma plataforma escura, movidos por tambores grossos com faixas douradas."
+			},
+			"À direita dos martelos, degraus de pedra com corrimãos inclinados levam a uma passagem em arco na torre, com musgo verde esfarrapado pendurado nela.",
+			"Um cano azul com uma válvula vermelha desce pela parte de trás da torre.",
+			{
+				"working=yes": "Vapor branco sai em jatos do cano."
+			}
+		]
+	},
+	"Stonecutter's Camp": {
+		"text": [
+			"Uma carroça comprida e pesada com um telhado arredondado de lona azul-vivo, que se estende de um lado como um toldo.",
+			"A lona está sobre cinco arcos de madeira, com uma viga grossa ao longo do alto.",
+			"O toldo se estende até dois postes altos e pende entre eles com a borda esfarrapada.",
+			"A carroça tem paredes baixas de tábuas com bordas de metal escuro, e caixotes e grandes blocos de rocha bruta estão sobre o piso dela.",
+			"As rodas são discos maciços de madeira com aros grossos de metal.",
+			"Sob o toldo, um bloco de rocha marrom-avermelhado e verde-acinzentado está sobre algumas tábuas, com uma picareta apoiada nele.",
+			"Uma pá está apoiada em uma roda, e junto à outra há uma pequena caixa de madeira com um pedaço de pedra escura dentro."
+		]
+	},
+	"Storage (buildable)": {
+		"text": [
+			"Um pequeno galpão de madeira com os lados abertos e um grande telhado arredondado, elevado do chão sobre quatro postes curtos e grossos.",
+			"O telhado ocupa cerca de metade da altura do galpão.",
+			"Ele é feito de tábuas, vermelho-vivo no alto, depois cinza-esbranquiçadas, depois marrom-escuras embaixo, com tiras pretas de ferro atravessadas.",
+			"Vigas grossas e claras seguem a curva do telhado nas duas extremidades, e o espaço sob a curva é preenchido com tábuas amarelas.",
+			"Abaixo do telhado não há paredes, apenas um poste em cada canto e algumas travessas em volta do piso de tábuas.",
+			"Barris, caixotes, potes verdes altos, sacos, um monte de pedras cinza, pedras quadradas azul-acinzentadas e uma caixa aberta de pedras ficam sobre o piso.",
+			"Na frente, uma rampa curta de tábuas desce até o chão."
+		]
+	},
+	"Supplier": {
+		"text": [
+			"Um armazém de dois andares, de pedra embaixo e madeira em cima, com um terraço de tábuas em volta da frente e do lado direito do andar de cima.",
+			"O andar de cima tem um telhado vermelho-vivo e íngreme e paredes de tábuas marrom-douradas e painéis verdes.",
+			"Na frente dele, uma porta vermelha sob um pequeno telhado vermelho próprio se abre para o terraço, que tem um guarda-corpo de madeira.",
+			"No lado direito do terraço, um tecido amarelo e verde está esticado em postes acima de sacos, um barril e potes verdes de argila.",
+			"O andar de baixo é de pedra branca entre vigas claras, com janelas de vidro âmbar e laranja, pontudas no alto.",
+			"No meio da frente dele, alguns degraus de pedra levam a uma porta vermelho-escura sob uma viga curva de madeira.",
+			"À direita dessa porta, sob o terraço, há um depósito aberto com caixotes, potes e barris grandes, e uma rampa de tábuas sobe até ele.",
+			"Uma lanterna brilhando em laranja pende ao lado da rampa, de um suporte curvo de madeira, e a construção inteira se apoia em arcos baixos de pedra."
+		]
+	},
+	"Tavern": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma casa de pedra alta e estreita, de dois andares, com um alpendre coberto no lado direito.",
+			"O telhado da casa é íngreme, azul-acinzentado e com um pouco de musgo, e as vertentes da frente e de trás se curvam para fora na base.",
+			"Vigas grossas de madeira correm ao longo das bordas esquerda e direita do telhado e se projetam acima do alto.",
+			"Uma chaminé azul redonda com um anel de latão e uma tampa pontuda de metal fica na vertente de trás.",
+			{
+				"working=yes": "Fumaça cinza-clara sai por baixo da tampa da chaminé."
+			},
+			"As paredes são de pedra branca em uma estrutura de madeira marrom, sobre uma base de arcos baixos de pedra.",
+			{
+				"working=no": "As janelas dos dois andares são pontudas no alto, com vidro âmbar e barras pretas curvas.",
+				"working=yes": "As janelas dos dois andares são pontudas no alto, e luz laranja sai delas."
+			},
+			"Alguns degraus de pedra levam à porta da frente vermelha, e um pote pequeno está sobre um caixote à esquerda deles.",
+			"O telhado do alpendre desce curvo do lado da casa até dois postes, e uma placa de madeira em branco pende do canto da frente dele.",
+			"Sob o telhado do alpendre há uma segunda porta vermelha e uma mesa de tábuas com bancos.",
+			"Um pote verde e dois barris grandes de água azul-vivo ficam logo na frente do alpendre."
+		]
+	},
+	"Tea Doctor": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma casa de um andar em forma de L, com um grande caldeirão no telhado.",
+			"A parte comprida da casa fica atravessada nos fundos, e uma ala curta avança para a frente a partir da extremidade esquerda dela.",
+			"As duas partes têm telhados arredondados, com pedra clara entalhada ao longo do alto, folhas verdes sobrepostas nas laterais e vigas curvas de madeira marrom-avermelhada ao longo das bordas.",
+			"O caldeirão fica no meio do telhado comprido, azul-acinzentado e cheio de líquido roxo-brilhante.",
+			"Uma chaminé fina sobe atrás dele, e um cano grosso vai da lateral do caldeirão ao longo do telhado e desce pela parede dos fundos.",
+			{
+				"working=yes": "Vapor azul-esverdeado sobe do caldeirão, fumaça cinza sai da chaminé e um jato de vapor branco sai do cano nos fundos."
+			},
+			{
+				"working=no": "As paredes são azul-esverdeadas, com pequenas janelas pontudas de vidro azul e violeta.",
+				"working=yes": "As paredes são azul-esverdeadas, com pequenas janelas pontudas que brilham com luz azul-viva."
+			},
+			"Na parede da frente da ala curta há a cabeça entalhada de uma raposa com dois chifres longos, e os postes de canto de cada lado dela são coroados por botões de flor azuis.",
+			"A entrada fica na parte comprida, à direita da ala, sob um toldo de grandes pétalas azul-claras.",
+			"Entre a entrada e a ala, um segundo caldeirão de líquido roxo, com um bico na lateral, está sobre um pequeno fogão de ferro.",
+			{
+				"working=yes": "Vapor azul-esverdeado sobe do segundo caldeirão."
+			}
+		]
+	},
+	"Tea House": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma casinha pequena com um telhado em cúpula de folhas verdes grandes, e um caldeirão do lado de fora, à direita.",
+			"As folhas são verde-vivo e pontudas, se sobrepõem em fileiras, e as mais baixas se projetam sobre as paredes.",
+			"Vigas marrom-cobre se curvam sobre a cúpula a partir dos quatro cantos e se cruzam no alto, acima de uma tampa de pedra clara entalhada.",
+			"Uma chaminé de metal azul com tampa pontuda sai do lado esquerdo da cúpula.",
+			{
+				"working=yes": "Fumaça cinza sobe da chaminé."
+			},
+			"Troncos de árvore retorcidos sustentam o telhado, e entre eles há paredes azul-esverdeadas pintadas com espirais, sobre uma base de pedra entalhada com trepadeiras entrelaçadas.",
+			{
+				"working=no": "As janelas baixas são pontudas no alto, com vitrais azuis e violeta.",
+				"working=yes": "As janelas baixas são pontudas no alto, e luz azul-clara viva sai delas."
+			},
+			"No lado direito da frente há uma porta estreita e pontuda com fendas escuras, sob um pequeno telhado próprio de folhas.",
+			"Na quina depois da porta há um grande tanque de metal azul com uma roda de válvula vermelha.",
+			"Atrás do tanque, sobre uma plataforma de pedra, fica o caldeirão, que é redondo, de ferro e cheio de líquido roxo-vivo.",
+			{
+				"working=yes": "Vapor fino sobe do caldeirão."
+			}
+		]
+	},
+	"Temple": {
+		"text": [
+			"Uma pequena igreja de pedra branca e madeira marrom, com um telhado íngreme e uma torre redonda que se ergue do telhado perto da frente.",
+			"A torre tem janelas estreitas âmbar, um telhado pontudo de ardósia azul-acinzentada e longos estandartes vermelhos com desenhos brancos nos lados.",
+			"O telhado principal é de ardósia azul-acinzentada com um pouco de musgo, e cada lado desce em dois degraus que se curvam para fora na base.",
+			"Nas extremidades da frente e de trás do telhado, vigas grossas de madeira seguem essas curvas e se viram para cima nas pontas.",
+			"As paredes são de grandes blocos de pedra branca entre madeiras escuras, sobre uma base larga de tijolo cinza.",
+			"Janelas altas e pontudas de vidro âmbar em molduras douradas ficam nas paredes, três em cada lado, uma nos fundos e uma na frente.",
+			"Abaixo da janela da frente, degraus de pedra levam a uma passagem em arco larga e baixa, sem porta e com piso de tábuas por dentro.",
+			"Uma rampa lisa e estreita de pedra branca corre pelo meio dos degraus."
+		]
+	},
+	"Temporary Engineering Station": {
+		"text": [
+			"Uma pequena forja sobre um deque de madeira, com uma pequena cabana na metade da esquerda e uma fornalha abobadada de tijolos ao ar livre na metade da direita.",
+			"O deque é elevado do chão sobre postes curtos e grossos de metal azul-acinzentado.",
+			"A cabana tem um telhado baixo e arredondado de tábuas, vermelho-vivo ao longo do meio e gasto até o cinza-claro nas laterais.",
+			"As paredes da esquerda e dos fundos são de tábuas amarelas sobre uma faixa verde, e o lado voltado para a fornalha é aberto.",
+			"Na frente da cabana, três degraus de madeira levam a uma entrada aberta, e uma lanterna brilhando em âmbar pende no canto esquerdo.",
+			"Dentro há caixotes, potes redondos e um barril de água azul-vivo.",
+			"A fornalha é uma cúpula de tijolos azul-acinzentados, com brasas brilhando em vermelho atrás da grelha e uma chaminé de tijolos com topo de cobre.",
+			"Uma bigorna preta fica na frente da fornalha.",
+			"Sob o deque há um tanque azul comprido, com uma válvula redonda vermelha nos fundos."
+		]
+	},
+	"Temporary Hearth (buildable)": {
+		"states": {
+			"hub": [
+				"0",
+				"1",
+				"2",
+				"3"
+			],
+			"fire": [
+				"lit",
+				"out"
+			]
+		},
+		"text": [
+			"Um pequeno abrigo de pedra com telhado em cúpula, aberto na frente, construído em volta de um fogo.",
+			"O telhado se apoia em postes grossos e rústicos de pedra azul-esverdeada, dispostos em semicírculo atrás e nos lados do fogo, com vãos entre eles.",
+			"Pedras longas e pesadas estão deitadas sobre o alto dos postes, e a cúpula se apoia nelas.",
+			"Duas cabeças de dragão estão entalhadas na parte de trás da cúpula, viradas em sentidos opostos, com as mandíbulas abertas e os dentes à mostra.",
+			{
+				"hub=0": "No meio do abrigo, uma pedra de lareira baixa e redonda, entalhada com linhas curvas, está sobre a terra nua.",
+				"hub=1,2,3": "No meio do abrigo, uma pedra de lareira baixa e redonda, entalhada com linhas curvas, está assentada em um piso largo de pedra azul e laranja, com um anel largo dourado em volta dela."
+			},
+			{
+				"fire=lit": "Chamas laranja sobem da pedra de lareira.",
+				"fire=out": "Não há fogo queimando na pedra de lareira, que está fria e azul-acinzentada."
+			},
+			{
+				"hub=1,2,3": "Quatro pilares azuis esguios ficam ao longo da frente aberta, os dois de fora altos e os dois de dentro baixos, cada um coroado por um crescente dourado."
+			},
+			{
+				"hub=2,3": "Arbustos verdes e folhosos com grandes flores vermelhas cobrem os postes dos dois lados, e uma fileira de samambaias cresce ao longo dos fundos."
+			},
+			{
+				"hub=3": "Atrás do abrigo ficam dois pedestais robustos entalhados com espirais, cada um sustentando um prato largo dourado com três tigelas douradas pequenas dentro, e pequenas pedras entalhadas ficam em volta no piso."
+			}
+		]
+	},
+	"Tinctury": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma pequena cabana com um telhado arredondado que desce até o chão dos dois lados, elevada sobre postes curtos de metal, com quatro canos azuis grossos saindo dela.",
+			"O telhado é de tábuas vermelho-vivo em cima e de tábuas brancas gastas mais embaixo.",
+			"A frente é uma parede plana de tábuas marrom-douradas sob um arco grosso de madeira.",
+			"No meio dela há uma porta vermelha, com um pequeno alpendre e três degraus de madeira.",
+			"À esquerda da porta, o primeiro cano sai do alto do telhado, se curva sobre a borda e desce até o chão, passando por uma roda de válvula vermelha.",
+			{
+				"working=yes": "Vapor branco sai em jatos ao lado do cano com a válvula."
+			},
+			"À direita da porta, um cano mais curto sai da parede e se curva para baixo.",
+			"No lado esquerdo do telhado, um terceiro cano se ergue na vertical.",
+			{
+				"working=yes": "Fumaça cinza sobe do cano vertical."
+			},
+			"No lado direito do telhado, o quarto cano se projeta e se curva, com a boca larga apontando para o chão.",
+			"Potes verdes, caixotes e barris ficam no chão em volta da cabana, e dois dos barris estão cheios de água azul-vivo."
+		]
+	},
+	"Tinkerer": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma casa pequena de pedra escura com um telhado azul íngreme, rodas dentadas na parede da frente e um martelo mecânico gigante em pé junto ao lado direito.",
+			"O telhado é de telhas azul-escuras entre três nervuras curvas de cobre, com uma cerca de ferro preto de travessas pontudas ao longo do alto.",
+			"Espinhos curtos de cobre ficam ao longo da borda inferior do telhado em todos os lados, e uma chaminé de metal azul com tampa pontuda sai nos fundos.",
+			{
+				"working=yes": "Fumaça cinza-clara sai por baixo da tampa da chaminé."
+			},
+			"Na parede da frente, de blocos pesados cinza-azulados, há uma porta estreita vermelho-escura em uma moldura de cobre ondulada e pontuda.",
+			{
+				"working=no": "À direita da porta há duas rodas dentadas de metal azul e latão, uma grande e uma pequena, encaixadas uma na outra e paradas.",
+				"working=yes": "À direita da porta, duas rodas dentadas de metal azul e latão, uma grande e uma pequena, giram juntas na parede."
+			},
+			{
+				"working=no": "O martelo está montado sobre uma base de tijolos, entre dois discos grossos de latão, e a cabeça enorme dele está erguida, parada, sobre uma bigorna enorme.",
+				"working=yes": "O martelo está montado sobre uma base de tijolos, entre dois discos grossos de latão, e a cabeça enorme dele desce sobre uma bigorna enorme."
+			},
+			"Fendas em brasa brilham nos lados da cabeça do martelo.",
+			"Na parede da esquerda da casa há duas janelas pontudas, vermelhas por dentro, e um cano azul grosso atravessa a parede dos fundos.",
+			{
+				"working=yes": "Vapor branco sai em jatos do cano."
+			}
+		]
+	},
+	"Toolshop": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma oficina de pedra escura com um telhado azul íngreme, e um terraço plano de pedra à direita, com uma chaminé enorme de cobre se erguendo através dele.",
+			"O telhado é coberto de telhas azul-escuras, e as bordas inferiores são cortadas em curvas largas com pontas afiadas entre elas.",
+			"Acabamentos curvos de cobre emolduram o telhado nas duas pontas, uma cerca de ferro preto de travessas pontudas corre ao longo do alto, e um cano fino de cobre, com tampa pontuda, sai dos fundos.",
+			"Sob a borda da frente do telhado, degraus baixos levam a uma porta vermelho-escura em uma moldura ondulada de cobre, com uma janela pontuda vermelho-vivo à esquerda dela.",
+			"O terraço tem um guarda-corpo de ferro, e barris de água azul-vivo ficam sobre ele em volta da chaminé.",
+			"A chaminé fica mais estreita em direção ao alto e tem uma boca dourada em forma de estrela.",
+			{
+				"working=yes": "Fumaça cinza sobe da chaminé e do cano de cobre."
+			},
+			"Sob o terraço, a construção é aberta entre pilares grossos de pedra, e ali se vê a fornalha na base da chaminé, com fogo brilhando em laranja pelas fendas, e uma bigorna na frente dela."
+		]
+	},
+	"Trading Post": {
+		"text": [
+			"Um pequeno mercado de beira de estrada, com uma carroça pintada e uma barraca de madeira lado a lado.",
+			"A carroça é uma cabine de topo redondo sobre quatro rodas grandes de raios, com três degraus até uma porta arqueada de madeira na extremidade da frente.",
+			"O telhado dela é vermelho, e os lados azul-escuros são pintados com fitas brancas em laço.",
+			"Um tecido verde com o meio turquesa está estendido sobre o alto da carroça e pende dos dois lados.",
+			"A barraca é uma pequena cabana de tábuas amarelas com um telhado arredondado, verde no alto e cinza-esbranquiçado mais embaixo.",
+			"O lado voltado para a carroça é aberto acima de um balcão, com sacos e um caixote sobre ele.",
+			"Um poste grosso se ergue através do telhado da barraca, com um braço de madeira que sustenta uma placa em forma de escudo sobre o balcão.",
+			"Uma cerca baixa de travessas sai das duas extremidades da barraca, com barris, caixotes e potes verdes ao longo dela.",
+			"Na extremidade da frente da cerca há uma placa indicadora torta, com uma seta pontuda de metal no alto e uma lanterna brilhando em laranja abaixo dela."
+		]
+	},
+	"Trapper's Camp": {
+		"text": [
+			"Uma carroça pesada construída como jaula de animais, de madeira e ferro, com um grande crânio de animal na frente e espinhos nas rodas.",
+			"O crânio está montado acima das barras da frente, e é verde-esbranquiçado, com um bico em gancho, órbitas fundas e dentes longos e curvos pendendo abaixo.",
+			"Atrás dele, tiras de couro vermelho com uma rede de rachaduras claras cobrem o telhado, entre barras curvas de ferro, e uma pequena jaula redonda fica na extremidade de trás.",
+			"Barras verticais de ferro fecham as duas extremidades da carroça, e através delas se veem caixotes, ossos brancos grandes e uma tina com um ovo claro.",
+			"As rodas são de metal azul-acinzentado, maiores atrás, com espinhos afiados em toda a volta dos aros.",
+			"Uma corrente grossa com espinhos pende baixa atravessada na frente.",
+			"Em um lado, uma longa tira de couro vermelho se estende do telhado, sobre um poste torto, até o chão.",
+			"No espaço sob ela há uma pilha de jaulas de ferro, um machado e armadilhas de aço com dentes serrilhados."
+		]
+	},
+	"Water Extractor": {
+		"states": {
+			"water": [
+				"Drizzle Water",
+				"Clearance Water",
+				"Storm Water"
+			]
+		},
+		"text": [
+			"Uma máquina alta e redonda de metal azul, latão e vidro, larga embaixo, com uma coluna estreita que se ergue do meio.",
+			"Ela se apoia em um anel grosso e amassado de latão.",
+			"A parte mais baixa é uma faixa de placas azuis rebitadas, e acima dela há uma cúpula larga de vidro com nervuras de latão.",
+			"A coluna se ergue do alto da cúpula, com um bulbo redondo de vidro a meia altura, dentro de barras de latão, e uma chaminé azul no alto que se alarga em direção à borda.",
+			"Três globos menores de vidro com tampas de latão ficam em volta da cúpula, ligados à coluna por canos azuis curvos.",
+			{
+				"water=Drizzle Water": "Um líquido verde-limão vivo com espirais amarelas preenche o bulbo, a cúpula e os globos.",
+				"water=Clearance Water": "Um líquido laranja-âmbar com espirais amarelo-dourado preenche o bulbo, a cúpula e os globos.",
+				"water=Storm Water": "Um líquido azul-vivo com espirais mais claras preenche o bulbo, a cúpula e os globos."
+			},
+			"Na frente, uma coifa larga de latão se projeta das placas azuis, com dois canos curtos em cima que apontam para cima e para fora.",
+			"Um bico marrom grosso sai de baixo da coifa e desce inclinado até o chão."
+		]
+	},
+	"Weaver": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma casa de madeira em duas partes, uma alta à direita e uma baixa à esquerda, com telhados vermelho-vivo sobre as duas.",
+			"Uma viga de ferro azul-acinzentada corre ao longo de cada lado do telhado mais alto, perto da borda inferior.",
+			"A parte alta tem dois andares e nenhuma parede na frente, de modo que os dois andares ficam à vista.",
+			"No andar de cima há um sótão com piso de tábuas e um guarda-corpo, onde uma placa de madeira em forma de escudo pende de uma viga sob o pico do telhado.",
+			"No andar de baixo há sacos brancos, potes verdes de argila e caixotes.",
+			"A parte baixa tem uma porta vermelha larga, e na frente dela fica um único poste, com cordas finas e frouxas esticadas dele até a casa.",
+			"As paredes são de tábuas marrom-douradas acima de painéis verdes, todas emolduradas em madeira escura.",
+			{
+				"working=no": "Nos lados e nos fundos há pequenas janelas com vidros amarelos, cada uma sob um pequeno telhado próprio de madeira.",
+				"working=yes": "Nos lados e nos fundos há pequenas janelas, cada uma sob um pequeno telhado próprio de madeira, e luz laranja sai delas."
+			}
+		]
+	},
+	"Woodcutters Camp": {
+		"text": [
+			"Uma carroça de madeira com um telhado alto e arredondado de tábuas vermelhas, aberta na frente e carregada de toras por dentro e por fora.",
+			"Ela se apoia em quatro rodas maciças de madeira com aros de ferro, e aros grossos de ferro azul-acinzentado se curvam sobre o telhado.",
+			"Troncos inteiros de bétula, com as pontas grosseiramente aguçadas, estão amarrados por fora, um ao longo do alto e outros ao longo dos lados.",
+			"A frente é um arco alto de ferro, com um feixe de lenha rachada amarrado em cada lado dele.",
+			"Dois machados muito grandes estão cruzados no alto do arco, e uma lanterna brilha em laranja abaixo deles.",
+			"Uma rampa curta de tábuas sobe através do arco até uma pilha de toras grossas que quase enche a carroça.",
+			"No chão, ao lado da carroça, há dois caixotes, um monte de toras escuras e um toco de árvore com um machado cravado no alto."
+		]
+	},
+	"Workshop": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Uma construção baixa e pesada de toras, em forma da letra L, com duas rodas de água e um cano grosso saindo do telhado.",
+			"A parte comprida do L avança para a frente à esquerda, e a parte curta se estende para a direita nos fundos.",
+			{
+				"working=no": "A roda maior está meio afundada no telhado da parte comprida, com pás de metal azul e dentes pontudos de madeira, e não está girando.",
+				"working=yes": "A roda maior está meio afundada no telhado da parte comprida, com pás de metal azul e dentes pontudos de madeira, e gira com água azul-clara escorrendo sobre ela."
+			},
+			"De cada lado da roda, um rosto severo de nariz comprido está entalhado na madeira clara do centro dela.",
+			"Atrás dessa roda, o cano azul sai do telhado e se curva de volta para dentro dele, e a roda menor fica no telhado da parte curta.",
+			{
+				"working=yes": "Água azul-clara espirra sobre a roda menor."
+			},
+			"Em volta das rodas, o telhado é arredondado e coberto de camadas esfarrapadas de casca de árvore, com musgo e cor de ferrugem no alto e mais claro embaixo.",
+			"Toras enormes avermelhadas ficam ao longo da borda inferior dele, com as pontas cortadas em bicos rombudos.",
+			"As paredes são de toras empilhadas entre tocos de árvore espinhosos, com uma porta baixa e redonda de tábuas azul-esverdeadas na frente da parte comprida.",
+			{
+				"working=no": "A parte curta é aberta por baixo, e uma lâmina de serra enorme e serrilhada fica pendurada ali, parada, sobre duas vigas compridas e escuras no chão.",
+				"working=yes": "A parte curta é aberta por baixo, e uma lâmina de serra enorme e serrilhada gira ali, sobre duas vigas compridas e escuras no chão."
+			}
+		]
+	}
+}

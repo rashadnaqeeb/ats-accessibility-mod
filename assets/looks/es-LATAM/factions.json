@@ -1,0 +1,20 @@
+{
+	"BlueFaction": {
+		"text": [
+			"Una llama tallada en piedra pálida con vetas, sobre un fondo de color azul vivo.",
+			"Su borde inferior está cortado en una línea irregular, y rayos en zigzag corren debajo de ella y por el costado."
+		]
+	},
+	"GreenFaction": {
+		"text": [
+			"Una llama tallada en piedra pálida con vetas, sobre un fondo de color verde vivo.",
+			"Su centro está recortado con la forma de una planta con espinas, y espinas curvas y tallos se enroscan a su alrededor."
+		]
+	},
+	"OrangeFaction": {
+		"text": [
+			"Una llama tallada en piedra pálida con vetas, sobre un fondo de color naranja oscuro.",
+			"Tres aberturas angostas y afiladas se recortan en ella desde abajo, la del medio mucho más alta, y la punta de una pirámide de piedra está debajo."
+		]
+	}
+}

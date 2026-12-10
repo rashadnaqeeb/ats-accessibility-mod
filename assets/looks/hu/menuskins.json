@@ -1,0 +1,235 @@
+{
+	"Ashen Skin": {
+		"text": [
+			"Széles kilátás magasról egy félig romos erdőre, a tisztáson a jobb felső sarokban egy kis településsel.",
+			"A fák olajsárga, lecsüngő leveleikből álló kúpok, és köztük hatalmas, halvány, letört fatönkök állnak.",
+			"A facsoportok között szürkészöld köd kavarog az erdő széles hézagai fölött, és forró piros fényfoltok izzanak át rajta.",
+			"A tisztás közepén egy nagy kékeszöld kőszobor áll, egy félig teknős, félig sárkány fenevadé, amely egy élénk tűz fölé hajol.",
+			"Öt zöld békaember áll a tűz körül.",
+			"A szobor mögött, bal oldalon egy fekete kőből épült kovácsműhely áll élénk narancssárga díszítéssel.",
+			"A tornyából tűz lövell ki, az ajtaja fölött pedig egy aranyszínű sárkányfej lóg.",
+			"A szobor jobb oldalán egy hosszú fa raktár áll lekerekített piros tetővel.",
+			"Hátul, a sziklák között egy tó van izzó zöld vízzel.",
+			"A fény poros barna, és kevés eső esik."
+		]
+	},
+	"Bay Skin": {
+		"text": [
+			"Széles kilátás magasról egy sűrű zöld dzsungelre egy sötétkék tenger szélén.",
+			"A dzsungel óriási hínárból és óriási kancsóvirágokból áll, amelyeknek nyitott piros szájuk és csíkos arany és zöld fedelük van.",
+			"Sötét kékeszöld köd tölti ki a dzsungel széles hézagait.",
+			"A jobb felső sarokban, egy füves tisztáson egy kis település áll.",
+			"A tisztáson egy kékeszöld kőszobor, egy félig teknős, félig sárkány fenevadé, egy élénk tűz fölé hajol, és öt zöld békaember áll a tűz körül.",
+			"A szobor mögött egy tó van izzó zöld vízzel.",
+			"A szobor jobb oldalán egy hosszú fa raktár áll lekerekített piros tetővel.",
+			"A raktár alatt két piros tetős faház áll egy fa mólón, amely egy homokos tengerparton át a vízbe nyúlik.",
+			"A móló mellett egy óriási sárgásbarna rovar áll a sekély tengerben nagyon hosszú, vékony lábakkal, és a lábai körül hullámgyűrűk látszanak.",
+			"A hátán egy kicsi, kék csuklyás lovas ül, mindkét oldalán egy-egy hordóval.",
+			"A kilátás sarkai sötétek."
+		]
+	},
+	"Calm Settlement Skin": {
+		"text": [
+			"Széles kilátás magasról egy sötétzöld erdőre, a tisztáson a jobb felső sarokban egy kis faluval.",
+			"Kerek koronájú fák és hegyes fenyők nőnek sűrűn egymás mellett, és kékesszürke köd száll a közöttük lévő nagy hézagok fölött.",
+			"A falu közepén egy kékeszöld kőszobor, egy félig teknős, félig sárkány fenevadé, egy élénk tűz fölé hajol.",
+			"Mögötte három épület áll fehér kőfalakkal és barna fa gerendákkal.",
+			"A bal oldali egy alacsony ház kék tetővel és két kéménnyel.",
+			"A középső egy keskeny malom fa emelettel és az oldalán fa kerekekkel.",
+			"A jobb oldali a legnagyobb, egy templom meredek kék tetővel, egy kis kerek toronnyal és magas, izzó narancssárga ablakokkal.",
+			"A templom előtt egy hirdetőtábla áll piros zászlókkal.",
+			"Elöl egy hosszú raktár áll lekerekített piros tetővel.",
+			"Szalmakalapos, szalmaköpenyes és zöld csuklyás falusiak állnak az épületek között, és egyikük egy vödör fölé hajol egy kis, izzó kék tó mellett.",
+			"Enyhe eső esik."
+		]
+	},
+	"Cat Skin": {
+		"text": [
+			"Széles kilátás magasról egy erdőre, amely gigantikus piros és halványszürke virágokból áll, a tisztáson a jobb felső sarokban egy kis településsel.",
+			"Mindegyik virág akkora, mint egy fa koronája, és élénkkék köd száll a közöttük lévő nagy hézagok fölött.",
+			"A tisztás közepén egy kékeszöld kőszobor, egy félig teknős, félig sárkány fenevadé, egy élénk tűz fölé hajol.",
+			"Nyolc aranybarna, félig macska, félig cápa állat van a település körül.",
+			"Macskatestük és macskalábuk van, a hátukon uszony, és cápafarkuk.",
+			"Közülük hat a szobor előtt gyűlt össze, két sárga ruhás és szalmaköpenyes ember körül.",
+			"Egy a szobor mögötti izzó kék tó szélén áll, egy pedig a bal oldalon egy nagy fekete fazék mellett, amely forró parázs fölött lóg.",
+			"A jobb oldalon egy hosszú raktár áll lekerekített piros tetővel.",
+			"A fazék közelében egy halászkunyhó áll kék halpikkelyekből készült tetővel, a jobb szélen pedig egy kis szekér egy narancssárga ponyvatető alatt.",
+			"A talaj sötétkék és barna."
+		]
+	},
+	"Cave Skin": {
+		"text": [
+			"Széles kilátás magasról egy sötétkék sziklaerdőre, a tisztáson a jobb felső sarokban egy kis településsel.",
+			"A fákon a levelek helyén hegyes, mohos sziklatömbök vannak, így az erdő apró, szögletes hegyek soraihoz hasonlít.",
+			"Mélykék köd tölti ki a közöttük lévő nagy hézagokat.",
+			"A tisztás közepén egy nagy kékeszöld kőszobor áll egy teknősszerű fenevadról, hátulról nézve.",
+			"Magas, boltozatos páncélja csomókkal és spirálokkal van kifaragva, mellette pedig két kő talapzat áll arany tálakkal.",
+			"Mögötte, bal oldalon egy hosszú raktár áll lekerekített piros tetővel, mellette pedig egy fedett szekér lámpással, egy fém ketreccel és sorokban álló kihegyezett cölöpökkel.",
+			"A jobb oldalon két sötét kőből épült épület áll mélykék tetővel, amelyet görbe, hegyes réz szegélyez.",
+			"Az egyiknek hatalmas, kerek rézkéménye van, magasabb, mint a teteje.",
+			"Három piros csuklyás denevérember sárgaréz mellvérttel, sárgaréz karokkal és halvány szárnyakkal van a tisztáson, elöl pedig egy kupac narancssárga agyag fekszik."
+		]
+	},
+	"Coral Forest Skin": {
+		"text": [
+			"Széles kilátás magasról egy nagyon színes erdőre, amely korallokból és hatalmas levelekből áll, a tisztáson a jobb felső sarokban egy kis településsel.",
+			"Élénkrózsaszín korallok, élénkzöld és ibolyaszínű levelek, és villás ágú halványlila korallok nőnek sűrűn egymás mellett.",
+			"Élénkkék és lila köd száll a közöttük lévő nagy hézagok fölött.",
+			"A tisztás hátsó részén, jobb oldalon egy kékeszöld kőszobor, egy félig teknős, félig sárkány fenevadé, egy élénk tűz fölé hajol.",
+			"A bal oldalon egy hosszú raktár áll lekerekített piros tetővel, egy izzó zöld vizű tó mellett.",
+			"Elöl egy nagy barna faház áll több szárnnyal, széles, lapos tetővel és sok kis, izzó sárga ablakkal.",
+			"A jobb szélen egy halászkunyhó áll kék halpikkelyekből készült tetővel, alatta lógó halakkal.",
+			"Több falusi áll körülöttük, egyikük zöld csuklyában egy nagy fa láda és néhány rekesz mellett.",
+			"A kilátás szélei rózsaszín és ibolyaszínű ködbe halványulnak."
+		]
+	},
+	"Cursed Royal Woodlands Skin": {
+		"text": [
+			"Széles kilátás magasról egy éjszakai, halott erdőre, a jobb felső sarokban egy sötét tisztással.",
+			"A fákon nincsenek levelek, csak csupasz, csavarodott törzsek és éles, ívelt tüskék.",
+			"Vastag kék köd, halvány, füstös mintákkal, tölti ki a közöttük lévő nagy hézagokat.",
+			"A tisztáson egy hatalmas kőszobor áll egy csuklyás alakról, akinek nem látszik az arca.",
+			"Vastag csápok kunkorodnak ki a hátából.",
+			"Előtte egy vastag kő talapzat ívelt karokra ágazik, amelyek egy nagy kő tálat tartanak.",
+			"A tálban fehér, rózsaszín és kék fényből álló golyó ég.",
+			"Egy piros, izzó, csuklyás szellem előrehajolva áll a szobor előtt, egy piros fénytócsában.",
+			"A falusiak félkörben állnak a szellem körül, a legtöbbjük felemelt karral.",
+			"Balra egy letört fém ketrec áll, amelynek az ajtaját letépték, és mellette két falusi és néhány csont fekszik a földön.",
+			"A kettő közül az egyik sárgán izzik, és egy fejsze fekszik mellettük.",
+			"Elöl, jobb oldalon hat sír van fehér lapokkal és sötét sírkövekkel.",
+			"A sírok mögött további három ketrec áll.",
+			"Házak nincsenek."
+		]
+	},
+	"Default Skin": {
+		"text": [
+			"Széles kilátás magasról egy sötétzöld erdőre, a jobb felső sarokban egy kis tisztással.",
+			"Kerek koronájú fák és hegyes fenyők nőnek sűrűn egymás mellett, és kékesszürke köd száll a közöttük lévő nagy hézagok fölött.",
+			"A tisztáson egy kékeszöld kőszobor, egy félig teknős, félig sárkány fenevadé, egy élénk tűz fölé hajol.",
+			"Mögötte egy tó van izzó zöld vízzel, magas szürke sziklák között.",
+			"A szobor jobb oldalán egy hosszú fa raktár áll lekerekített piros tetővel.",
+			"Más épület nincs.",
+			"Néhány falusi dolgozik a tisztás körül.",
+			"Egy szalmaköpenyes ember nagy, foltos gombákat szed a bal oldalon.",
+			"Elöl egy szalmakalapos gyík áll magas kék virágok között, egy másik gyík pedig egy halszálkákkal teli, halványzöld kőkupacot ás.",
+			"Egy második ember középen áll, mindkét karját felemelve.",
+			"Egy régi út kockakövei látszanak ki a fűből.",
+			"A fény homályos, és enyhe eső esik."
+		]
+	},
+	"Default Skin All DLC": {
+		"text": [
+			"Széles kilátás magasról egy sötétzöld erdőre, a tisztáson a jobb felső sarokban egy kis faluval.",
+			"Kerek koronájú fák és hegyes fenyők nőnek sűrűn egymás mellett, és kékesszürke köd száll a közöttük lévő nagy hézagok fölött.",
+			"A tisztás szélén épületek állnak.",
+			"Hátul, bal oldalon egy hosszú raktár áll lekerekített piros tetővel.",
+			"Mellette egy sötét kőből épült műhely áll mélykék tetővel, amelyet görbe, hegyes réz szegélyez.",
+			"Jobbra egy kékeszöld kőszobor, egy félig teknős, félig sárkány fenevadé, egy élénk tűz fölé hajol.",
+			"A szobor alatt egy alacsony épület áll kék cserepekkel, a tetején egy kis medencével, és a medence fölött egy kifaragott kő állatfejjel.",
+			"Utána egy vörösesbarna fából épült, kerek tetős kunyhó következik hordókkal maga mellett, és egy kis gazdasági fészer zöld tetővel.",
+			"A közepét egy négyzet alakú, magas, aranyszínű gabonamező tölti ki.",
+			"Hét falusi áll a tisztáson, mindegyik fajból egy: egy ember, egy hód, egy gyík, egy hárpia, egy róka, egy béka és egy denevér.",
+			"Enyhe eső esik."
+		]
+	},
+	"Industrial Settlement Skin": {
+		"text": [
+			"Széles kilátás magasról egy sötét erdőre alkonyatkor, a tisztáson a jobb felső sarokban egy műhelyekből álló kis várossal.",
+			"Kerek koronájú fák és hegyes fenyők nőnek sűrűn egymás mellett, és mélykék köd száll a közöttük lévő nagy hézagok fölött.",
+			"A város közepén egy nagy kékeszöld kőszobor áll egy teknősszerű fenevadról, hátulról nézve, magas, kifaragott páncéllal.",
+			"Mögötte, bal oldalon egy hosszú raktár áll lekerekített piros tetővel és egy fehér kőből épült épület piros tetővel.",
+			"A jobb oldalon egy nehéz rönkökből épült műhely és egy kis gyár áll, a tetején egy sor fém kerékkel.",
+			"Vastag kék csövek kötik össze a kettőt, és egy arany arcú fém tartály fekszik a gyár előtt.",
+			"Három hatalmas lila virág, amelyeknek a közepén szemfogak vannak, szárukon pedig kék fény izzik, nő az épületeken, kettő a raktáron és egy a gyáron.",
+			"Két kerek kalapos gyík tűzsugarakkal égeti a virágok közül kettőt.",
+			"Enyhe eső esik."
+		]
+	},
+	"Marshlands Skin": {
+		"text": [
+			"Széles kilátás magasról egy óriási kék gombákból álló erdőre, a jobb felső sarokban egy tisztással.",
+			"A gombák akkorák, mint a fák, és tele vannak kerek, fekete lyukakkal.",
+			"Sok gombán hatalmas bogarak ülnek hosszú borostyánszínű szárnyakkal, és közöttük magas tüskéjű szürke csigaházak állnak.",
+			"Az erdő nagy hézagai feketék, vékony kék szálakból álló hálóval egy tompa narancssárga izzás fölött.",
+			"A tisztás közepén egy gigantikus, halott, bálnaszerű lény fekszik.",
+			"Halványkék, fehér szeme van, nyitott, éles fogakkal teli szája, és hosszú, vékony tüskék a hátán.",
+			"Az oldala fehér szálakká rothadt, amelyek a földhöz tapadnak.",
+			"Egy ember és egy gyík áll a szájánál, aprók mellette.",
+			"Három kis fa szekér, szövettetővel, egy kék, egy piros és egy lila, áll a lény körül.",
+			"A bal oldalon narancssárga gombák nőnek, a jobb oldalon pedig egy gyík egy nagy, döglött piócán dolgozik.",
+			"A talaj halvány és kékeszöld, aranyszínű zuzmófoltokkal."
+		]
+	},
+	"Paradise Skin": {
+		"text": [
+			"Széles kilátás magasról egy magas zöld fenyőkből álló erdőre, a tisztáson a jobb felső sarokban egy nyüzsgő faluval.",
+			"Kékesszürke köd száll a bal oldali és az elülső nagy hézagok fölött.",
+			"A falu világos és melegen megvilágított, az épületei szorosan egymás mellett állnak.",
+			"Hátul egy hosszú raktár áll lekerekített piros tetővel, mellette egy magas, aranyszínű gabonamező.",
+			"A mező jobb oldalán egy kékeszöld kőszobor, egy félig teknős, félig sárkány fenevadé, egy nagy sárga tűz fölé hajol.",
+			"Középen egy piac van két piros tetős bódéval és szövet napellenzőkkel, mellette pedig egy hirdetőtábla piros zászlókkal.",
+			"A piac körül áll egy hosszú ház lila és arany tetővel és ólomüveg ablakokkal, egy kerek rönkház a tetején egy fatönkkel, és egy fehér ház kék tetővel.",
+			"Elöl egy kút áll élénkpiros tetővel.",
+			"Emberek, gyíkok, hárpiák, egy hód és egy róka állnak a falu körül, és egy kék, ember alakú fém gép áll a gabona mellett.",
+			"A kút közelében egy félig macska, félig cápa állat néz szembe egy kis kék csuklyás kacsacsőrű emlőssel."
+		]
+	},
+	"Poro Skin": {
+		"text": [
+			"Széles kilátás magasról egy élénkzöld bambuszerdőre, a tisztáson a jobb felső sarokban egy kis gazdasággal.",
+			"A bambusznak lecsüngő, tollas levelei vannak, és kékeszöld köd száll az erdő nagy hézagai fölött.",
+			"A tisztás hátsó részén, bal oldalon egy kékeszöld kőszobor, egy félig teknős, félig sárkány fenevadé, egy élénk tűz fölé hajol.",
+			"A jobb oldalán izzó kék vizű hordók és egy hosszú fa raktár állnak lekerekített piros tetővel.",
+			"Elöl egy négyzet alakú aranyszínű gabonamező és egy kis gazdasági fészer van zöld tetővel.",
+			"A jobb oldalon egy hatalmas, szőrös állat áll felegyenesedve rövid hátsó lábain, egy karámban, amelynek alacsony fa kerítése csak a sarkokban van.",
+			"Olyan magas, mint a raktár, világoskék, medvetestű, aranysárga hasú, kis fülű, nagy sötét szemű és rövid, sötét csőrű.",
+			"Egy szalmaköpenyes ember áll az állat előtt, és egy fa vályú élénkkék vízzel az állat mellett van.",
+			"Három piros csuklyás, halvány szárnyú denevérember van a tisztáson."
+		]
+	},
+	"Salt Mining Skin": {
+		"text": [
+			"Széles kilátás magasról egy nagyon színes erdőre, amely korallokból és hatalmas levelekből áll, a tisztáson a jobb felső sarokban egy bányatáborral.",
+			"Élénkrózsaszín korallok, élénkzöld és ibolyaszínű levelek, és villás ágú halványlila korallok nőnek sűrűn egymás mellett.",
+			"Mélykék és lila köd száll a közöttük lévő nagy hézagok fölött.",
+			"A tábor közepén egy nagy kékeszöld kőszobor áll egy teknősszerű fenevadról, hátulról nézve, magas, kifaragott páncéllal, mellette pedig két arany tál van talapzaton.",
+			"Hátul, bal oldalon egy hosszú raktár áll lekerekített piros tetővel.",
+			"Két bánya van, az egyik a szobor mögött, a másik a jobb oldalán.",
+			"Mindegyik egy kis rönk fészer piros tetővel, nagy fém fogaskerekekhez és kék csövekhez kapcsolva, mellette egy bányakocsival.",
+			"A bányák között egy nehéz rönkökből épült kovácsműhely áll, a tetején két üreges fatönkkel.",
+			"Halványszürke kőkupacok fekszenek elöl.",
+			"Egy magas kék, ember alakú fém gép áll a bal oldalon, két zöld csuklyás hód közelében.",
+			"A jobb oldalon egy sárga ruhás ember csákányt lendít egy kőkupac mellett."
+		]
+	},
+	"Scarlet Orchard Skin": {
+		"text": [
+			"Széles kilátás magasról egy erdőre, amely gigantikus piros és halványszürke virágokból áll, a jobb felső sarokban egy tisztással.",
+			"Mindegyik virág akkora, mint egy fa koronája, és élénkkék köd száll a közöttük lévő nagy hézagok fölött.",
+			"A tisztás közepén egy óriási skorpió csontváza fekszik félig eltemetve egy fekete kőhalomban.",
+			"Egy gyík, egy hód és egy ember áll körülötte, és ásnak.",
+			"Mögötte, bal oldalon egy kis fehér kőház áll kék tetővel, amely középen lefelé hajlik.",
+			"A bejárata fölött egy nagy állatkoponya lóg, és a lépcső mellett egy lámpás ég.",
+			"A jobb oldalon egy piros tetős szekér áll rönkökkel megrakva, az elejére erősített fejszékkel.",
+			"A bal oldalon egy sárga ruhás ember piros bogyókat szed kerek zöld bokrokról.",
+			"Elöl egy halszálkákkal teli, zöld kőkupac van.",
+			"A talaj sötétkék és barna, és enyhe eső esik."
+		]
+	},
+	"Sealed Forest Skin": {
+		"text": [
+			"Széles kilátás magasról egy éjszakai erdőre, olyan sötétre, hogy nagy része majdnem fekete.",
+			"A fák kékesfekete színűek és nyálkásak.",
+			"Némelyiknek arca van nagy, halvány szemekkel és tátva maradt szájjal, mások pedig hosszú tüskékkel teli nyitott állkapcsok.",
+			"Tüskés, sötétpiros virágok nőnek közöttük, és sötétkék köd tölti ki az erdő nagy hézagait.",
+			"A jobb felső sarokban egy tisztáson egy hatalmas kerek verem van.",
+			"Kék, hatszögletű kőoszlopok és hosszú, ívelt kék karmok állnak a pereme körül, és egy narancsbarna, horgas hegyű fémgyűrű fekszik benne.",
+			"A verem mélyén valami piros látszik törött kék fémdarabok között.",
+			"Négy magas, csuklyás, fekete köpenyes alak szobra áll a verem körül, mindegyiknek a feje mögött egy nagy gyűrű van aranyszínű tüskékből.",
+			"Öt falusi fekszik holtan a földön elöl.",
+			"A jobb oldalon egy homályos tó van izzó zöld vízzel.",
+			"Az aranyszínű tüskék a kilátás legfényesebb dolgai.",
+			"Házak nincsenek, és tűz sincs."
+		]
+	}
+}

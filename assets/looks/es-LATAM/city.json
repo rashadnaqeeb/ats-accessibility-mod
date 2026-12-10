@@ -1,0 +1,73 @@
+{
+	"BrassForge": {
+		"text": [
+			"Una torre cuadrada y enorme de ladrillo claro, la Forja de Latón, está sobre el montículo bajo de roca a la derecha de la Ciudadela.",
+			"Repisas de piedra rodean la torre, tuberías azules gruesas con collares de latón están fijadas a sus lados, y dos chimeneas cortas con remates de latón están en el techo.",
+			"Un pequeño salón con armazón de madera y techo azul está construido contra su lado izquierdo, con una hilera de grandes ruedas dentadas detrás."
+		]
+	},
+	"Cathedral": {
+		"text": [
+			"En lo alto de la altura rocosa de la derecha está el Monasterio de la Llama Vigilante, una iglesia de piedra blanca con dos torres cuadradas y agujas altas y afiladas de azul claro.",
+			"Una luz dorada brilla desde la puerta en arco y el par de ventanas apuntadas entre las torres, y la larga sala oscura detrás de ellas se pierde en la niebla azul."
+		]
+	},
+	"Citadel": {
+		"text": [
+			"En la base, la Ciudadela es ancha y blanca, con paredes gruesas e inclinadas a ambos lados de una puerta alta en arco, y con herrajes oscuros y rizados sobre la puerta.",
+			"Desde allí la torre se estrecha en escalones, bordeada por hileras de arcos altos, hasta las dos mitades delgadas de la parte superior.",
+			"Sus bordes interiores brillan en naranja, y sobre un panel oscuro entre ellas brilla un emblema naranja de una ramita con hojas."
+		]
+	},
+	"First Dawn Headquaters": {
+		"text": [
+			"En la cima misma del alto peñasco de la izquierda, muy por encima de la llanura, está el Cuartel General del Primer Amanecer.",
+			"Es un salón alto con armazón de madera, con paredes de ladrillo blanco, un techo azul curvo y dos torretas redondas de madera con techos azules puntiagudos, y tres grandes ruedas de madera con radios están fijadas a su costado."
+		]
+	},
+	"Home": {
+		"text": [
+			"Sobre la hierba en primer plano, justo a la izquierda del centro, está tu hogar, una pequeña casa de madera.",
+			"Su techo de tejas azules con musgo baja desde una cumbre alta y afilada hasta el suelo por ambos lados, y su frente marrón anaranjado tiene dos pequeñas entradas apuntadas y una ventana angosta sobre ellas.",
+			"Junto a ella hay una roca grande tallada con la cabeza de un anciano de ceño fruncido con bigote y barba largos."
+		]
+	},
+	"Market": {
+		"text": [
+			"Cientos de casas con armazón de madera y torres redondas y bajas con techos naranja rojizo vivo, el pueblo alrededor de la Plaza Tenue, están muy juntas en la llanura al pie de la Ciudadela.",
+			"Ventanas diminutas brillan en amarillo en las paredes, y la niebla azul se desplaza por las calles."
+		]
+	},
+	"Obsidian Archives": {
+		"text": [
+			"Un gran edificio de piedra gris con varias alas, el Archivo de Obsidiana, está sobre la hierba al pie de la ladera izquierda.",
+			"Sus techos azules con musgo terminan en picos curvos con bordes dorados, y debajo de ellos brilla luz ámbar en hileras de ventanas apuntadas.",
+			"Las puertas en arco son rojas, y una hiedra verde espesa cubre el extremo derecho del edificio."
+		]
+	},
+	"PioneersGate": {
+		"text": [
+			"En el borde del bosque, en el primer plano de la derecha, está la Puerta de los Pioneros, una casa alta con armazón de madera, paredes blancas y techos azules empinados con musgo que se curvan hacia afuera en la parte inferior.",
+			"Un cobertizo largo y abierto con carretas cubiertas en su interior está construido contra su costado, y otra carreta con una cubierta rojo vivo está junto a los escalones del frente."
+		]
+	},
+	"Vanguard Spire": {
+		"text": [
+			"Muy lejos a la izquierda de la Ciudadela, en lo alto del estrecho espolón de roca oscura, está la Aguja de la Vanguardia.",
+			"Es una torre delgada y redonda de gris azulado oscuro, con costillas verticales y anillos de pequeños ganchos hasta arriba, y en la cima un círculo de grandes garras se curva hacia adentro alrededor de un espacio vacío."
+		]
+	},
+	"whole view": {
+		"text": [
+			"Un valle amplio y brumoso visto desde arriba, con una enorme torre blanca en el centro y un volcán aún más grande detrás.",
+			"A la izquierda el cielo es azul claro y crema, con un poco de dorado en las nubes, y hacia la derecha se oscurece hasta convertirse en una tormenta azul profundo.",
+			"El volcán llena el fondo a la derecha del centro, con vetas de lava naranja brillante en sus laderas gris verdoso y su cima oculta en la tormenta.",
+			"La torre blanca a sus pies es la Ciudadela, que está dividida en dos en la parte superior.",
+			"Una luz naranja brillante arde en la división, y un rayo de fuego naranja sale disparado en línea recta desde ella hacia las nubes.",
+			"A la izquierda de la Ciudadela, un estrecho espolón de roca oscura está frente a colinas bajas y brumosas, y a la derecha hay un montículo bajo de roca desnuda.",
+			"Una llanura plana se extiende frente a la torre, y más cerca de ti un cinturón de bosque oscuro cruza el valle, con niebla entre los árboles.",
+			"En el primer plano de la izquierda, una ladera verde salpicada de rocas sube hasta un alto peñasco, cuya cima plana se inclina sobre un precipicio, y un camino claro serpentea hasta allí.",
+			"A la derecha, una segunda altura rocosa está del bosque, con niebla espesa que se desprende de ella."
+		]
+	}
+}

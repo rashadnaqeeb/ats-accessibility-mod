@@ -1,0 +1,1180 @@
+{
+	"Haunted Ruined Bat House": {
+		"text": [
+			"Egy keskeny, sötét kőből épült torony, előtte egy alacsonyabb bejárati épületrész, a bal oldalán pedig egy alacsony épületrész lapos, kikövezett tetővel.",
+			"A toronynak magas, hegyes teteje van mélykék pikkelyekből, a szélein rézcsíkok futnak le, amelyek a sarkoknál kampókká görbülnek felfelé.",
+			"A bejárati épületrészen egy pár csukott, sötétpiros ajtó áll hullámos rézkeretben, a tetején pedig vékony rézhegyek vannak.",
+			"A két épületrész közötti sarokban egy kerek réz kohó áll, a nyílásain narancssárga fény látszik ki.",
+			"A falak alig sérültek, és a néhány kis csúcsíves ablak élénkpiros.",
+			"Vékony kék ködfoszlányok kanyarognak a falak alján, és kék fény fekszik a földön az ajtók előtt."
+		]
+	},
+	"Haunted Ruined Beaver House": {
+		"text": [
+			"Egy négyzet alapú gerendaház, amelyből alig maradt más, mint egy vastag tető négy fatörzsön.",
+			"Négy hatalmas, vöröses rönk fekszik négyzetben a törzsek tetején, a végük kiáll a sarkoknál, és éles hegyesre van faragva.",
+			"A tető ezeken a rönköken nyugszik, lekerekített oldalait rongyos zsindely borítja, alul szürkésbarna, fölötte rozsdanarancs színű.",
+			"A mohás tetején egy széles, világos színű fatönk fekszik felborulva, úgy, hogy az évgyűrűi előre néznek, körülötte páfrányok és kék sziklatömbök vannak.",
+			"A tető alatt rövid, letört ágak állnak ki a törzsekből.",
+			"Az eleje tágra nyitva áll, és csak néhány szürke deszkából és fonott fából készült fal áll az oldalán és a hátulján.",
+			"Bent kék fény borítja a csupasz földet, és kék pontok lebegnek felfelé.",
+			"A ház mögött egy vékony kék fénysáv emelkedik egyenesen felfelé."
+		]
+	},
+	"Haunted Ruined Brewery": {
+		"text": [
+			"Egy kis fehér kőház meredek pala tetővel, a bal oldalán pedig egy alacsony, kerek vas kohó áll a földön.",
+			"A tető előre és hátra lejt, mohás kék palák vannak rajta vastag, ívelt gerendák között.",
+			"Az elülső fal közepén ferde kőlépcső vezet fel egy piros ajtóhoz.",
+			"A lépcső és a kohó között egy hordó és egy zöld fazék hever az oldalán.",
+			"A kohó teteje lapos, és a rostélyaiban piros rudak vannak.",
+			"Fölötte magasan egy vastag kék cső ível ki a tető hátsó részéből, és a levegőben végződik.",
+			"Közvetlenül a kohó mögött egy hatalmas, kivájt gerenda lejt a ház oldalától a földig.",
+			"A tető mögött élénkkék köd magas oszlopa emelkedik, a lépcső alatt pedig egy kék fénysáv fekszik a füvön."
+		]
+	},
+	"Haunted Ruined Cellar": {
+		"text": [
+			"Egy alacsony fakunyhó, amely az oldalán fekvő hordó alakú, félig a földbe süllyedt, és az egyik hosszú oldalának közepén kerek ajtó van.",
+			"Az ívelt tető és a falak nyers fából vannak, középen narancsbarnák, a végek felé világosak és rongyosak, a tetején pedig két kékeszöld fémszalag fut át.",
+			"A kunyhó oldalra csúszott arról a rozsdás fémkeretről, amelyen állt, így a jobb végén túlnyúlik a kereten.",
+			"Az ajtó mohazöld, egy kis tornácban áll, amelyen krémszínű kövekből épült, megdőlt boltív van.",
+			"Hátul egy vastag kék cső kettétört, és mindkét darab kiáll a falból, a hosszabbikon egy piros szelepkerékkel.",
+			"Kék szikrák lebegnek az ajtó előtt, és magas, hullámos kék fényszalagok emelkednek a kunyhó mögött."
+		]
+	},
+	"Haunted Ruined Cooperage": {
+		"text": [
+			"Egy négyzet alapú, egyszintes műhely fehér falakkal és lila tetővel.",
+			"A tető közepén elölről hátra meredek lila gerinc fut, mindkét oldalán íves, kék, ibolyaszínű és limezöld színesüveg-táblák vannak.",
+			"Vastag kék csövek futnak körbe a tető szélén, és alattuk a vakolat rozsdafoltos.",
+			"Az elülső fal közepén egy keskeny, csúcsíves, ajtó nélküli bejárat van, egy kis, rézsútosan lógó sárgaréz előtető alatt.",
+			"A jobb oldalon, ahol a fal egy darabja hiányzik, nagy fogaskerekek dőlnek egy kupacban egy megdőlt ládával.",
+			"Hátul a fal fele hiányzik, és csupasz padlódeszkák látszanak.",
+			"Egy hosszú kék fénysáv fut ki a bejáratból a földre, és két széles, homályos kék fénynyaláb emelkedik a tető mögött."
+		]
+	},
+	"Haunted Ruined Druid": {
+		"text": [
+			"Egy kis ház lekerekített tetővel, és két vastag, ívelt fagerenda, amelyek a gerinc végeiből emelkednek, és felfelé kunkorodnak.",
+			"A tető teteje világos, faragott kő, az oldalain pedig élénkzöld, levél alakú zsindely fut le.",
+			"A tető ívének alatt mindkét végén sötét, bütykös fa van, fényes kék ovális díszekkel.",
+			"Görbe fatörzsek tartják a tető szélét végig körben.",
+			"A közöttük lévő falak faragottak és szürkészöldek, és hátul a két kék üvegablak egyike ferdén lóg.",
+			"A jobb első sarok nyitott tornác, ahol megdőlt kőlépcső vezet fel egy sötét, keskeny ajtóhoz.",
+			"A lépcső alján egy üres dézsa fekszik.",
+			"Halványkék fény lebeg a lépcső fölött, és néhány kék szikra lebeg a falak körül."
+		]
+	},
+	"Haunted Ruined Fox House": {
+		"text": [
+			"Egy kis, négyzet alapú ház magas, lekerekített zöld tetővel, kékeszöld falakkal és nehéz kő alappal.",
+			"A tetőnek két íves része van, amelyek derékszögben találkoznak, a tetején világos, faragott kő, az oldalain pedig élénkzöld, levél alakú zsindely fut le.",
+			"Minden sarkon egy megcsavarodott fatörzs áll, és a közöttük lévő falak kunkorodó vonalakkal vannak kifaragva.",
+			"Elöl a keskeny, csúcsíves ajtó kijött a helyéről, és a falnak dől, ugyanígy a bal oldalon egy kék üvegablak is.",
+			"A jobb oldalon nagy kék szirmok lógnak a tető széléről, világos erekkel, egy élénk türkizkék fényű ablak fölött.",
+			"Kék köd fekszik a földön az ablak alatt, és egy kis kék fényfoszlány emelkedik a tető mögött."
+		]
+	},
+	"Haunted Ruined Frog House": {
+		"text": [
+			"Egy négyzet alapú kőház, a lapos tetején egy üres medencével, a medence bal hátsó sarkában pedig egy kis kő pavilonnal.",
+			"A pavilonnak saját meredek kék teteje van, a zsindelyen vastag sárgászöld moha.",
+			"A körülötte lévő medence feneke élénkkék, falai alacsonyak, világos kövekből, és egy keskeny, élénkkék csatorna fut a falak külső oldalán körbe.",
+			"A medence alatt repedezett, sötétkék négyzetekből álló sáv fut körbe a ház körül.",
+			"A földszint kő, vastag szürke oszlopok között, amelyek közül néhány megdőlt.",
+			"Az elülső rész bal fele boltíves bejárat, amelyben rongyos zöld hínár lóg, a jobb fele pedig nyitott tornác, zöldes kővel kirakva.",
+			"Vékony, halványkék ködfoszlányok csavarodnak a ház körül, és kék szikrák lebegnek az oszlopok között."
+		]
+	},
+	"Haunted Ruined Guild House": {
+		"text": [
+			"Egy nagy gerendaház magas, kétszintes főépülettel, a bal oldalán pedig egy alacsonyabb szárny van, a tetején teraszszal.",
+			"A főépületnek vastag, lekerekített teteje van rongyos narancssárga és szürke zsindelyből.",
+			"A mohás tetején egy kerek fatorony áll hegyes süveggel, két felborult fatönk mellett.",
+			"Az emelet hatalmas, vöröses rönkökön nyugszik, amelyek végét mogorva hódok fejévé faragták nagy metszőfogakkal.",
+			"Alatta a földszintnek nincs elülső fala, és mélykék fény tölti ki a teret.",
+			"Az alacsonyabb szárnyon lévő terasz deszkából készült, törött korláttal és felborult paddal.",
+			"A terasz alatt egy csíkos napellenző összeomlott egy kerek ajtó előtt, leesett ládák és egy élénkkék vizet tartalmazó hordó között.",
+			"Két kék fénysugár emelkedik a terasz mögött."
+		]
+	},
+	"Haunted Ruined Harpy House": {
+		"text": [
+			"Egy kis ház fehér falakkal és magas lila tetővel, a bal végén négyzetes, a jobb végén lekerekített.",
+			"A tető előre és hátra lejt, két íves sárgaréz szél között.",
+			"Mellette, a ház lekerekített végének tetején egy színes üvegből készült félkupola áll kék, ibolyaszínű és lime-zöld színben.",
+			"Egy rozsdás sárgaréz ereszcsatorna fut végig körben, és alatta a vakolat rozsdafoltos.",
+			"Elöl egy keskeny, csúcsíves, ajtó nélküli bejárat van.",
+			"A bejárattól jobbra egy lila lepeldarab lóg meghajlott fémrudakról, további rudak pedig a földön fekszenek alatta.",
+			"Kék fény tölti ki a bejáratot.",
+			"Kék köd kavarog a ház lekerekített vége körül, a másik vége mögött pedig egy vékony kék fénysugár emelkedik egyenesen felfelé."
+		]
+	},
+	"Haunted Ruined Herb Garden": {
+		"text": [
+			"Egy alacsony, széles faépítésű menedék, amelynek egész teteje vastag oszlopokon áll, és alig vannak falai.",
+			"Egy hatalmas, durva narancssárga kérgű rönk alkotja a tető gerincét, és kopott, mohás zsindely lejt le róla mindkét oldalon.",
+			"Elöl, a tető csúcsa alatt egy faragott fa állatfej lóg ferdén, hosszú fülekkel és mogorva, farkasszerű arccal.",
+			"A fejtől balra egy zöld napellenző, rajta sárga rombusszal, lecsúszott, és a föld felé lejt, egy kis fapad fölött.",
+			"A pad körül egy üres kék fazék, fehér zsákok, egy kiesett rúd és egy ívelt sarló fekszik.",
+			"Hátul és oldalt néhány narancssárga deszkából készült fal maradt meg.",
+			"Kék köd borítja az egész padlót, és kiszivárog az oszlopok között, egyetlen vékony kék fényvonal pedig magasan a tető fölé emelkedik."
+		]
+	},
+	"Haunted Ruined Human House": {
+		"text": [
+			"Egy kis fehér kőház meredek pala tetővel, amelynek két oldala alul kifelé ível.",
+			"A palák kékesszürkék és mohásak, az elülső és hátsó szélen vastag, ívelt gerendák vannak, a lejtőkön pedig vékonyabb, ívelt rudak hevernek szabadon.",
+			"Elöl, jobbra ferde kőlépcső vezet fel egy piros ajtóhoz.",
+			"Az ajtó mellett a tetőről leesett rúd dől a háznak.",
+			"Az ajtótól balra egy mintás napellenző lóg rézsútosan egy ablak előtt, egy láda és egy megdőlt zöld tégely fölött.",
+			"A bal oldali saroknál egy asztal van a falnak döntve.",
+			"Az ablakok felül csúcsívesek, és a borostyánszínű üvegeik épek.",
+			"Halvány kék köd fekszik a lépcső körül, és két élénkkék oszlop emelkedik egymás mellett a tető mögött."
+		]
+	},
+	"Haunted Ruined Leatherworks": {
+		"text": [
+			"Egy fagerendás ház piros deszkákkal és fehér vakolattal, meredek piros tetővel, amely a jobb végén csupasz gerendákig le van tépve.",
+			"Faragott kígyófejek kunkorodnak fel a hosszú gerinc mindkét végén.",
+			"A tetőt rombusz alakú pikkelyek borítják, pirosak és szürkésrózsaszínek, köztük mohazölddel.",
+			"Egy kisebb tető nyúlik ki előre a bejárat fölött, két ívelt fagerendával, amelyek a törött gerincéből emelkednek.",
+			"Alatta a deszkák leváltak, a vakolat repedezett, az alacsony piros ajtó oldalra dől, előtte a földön egy kis kék fény van.",
+			"A csupasz gerendák alatt nincsenek falak, csak laza kötelek a rudak között és két leesett láda.",
+			"Kék köd tölti ki ezt a nyitott teret, és belőle egy magas kék fényoszlop emelkedik a gerendákon át az égbe."
+		]
+	},
+	"Haunted Ruined Lizard House": {
+		"text": [
+			"Egy kis, négyzet alapú ház sötét fagerendákból, meredek piros tetővel, amelynek gerendái ferdék és elmozdultak.",
+			"Elöl és hátul a tető szélső deszkái a csúcsnál keresztezik egymást, és egy pár faragott, nyitott szájú kígyófejben végződnek.",
+			"A köztük lévő gerinc gerenda középen megrepedt, és laza gerendák állnak ki a piros és szürkéslila pikkelyekből álló lejtőkből.",
+			"A tető alatt kékesfekete gerendákból álló vastag keret fut körbe a falak tetején, az egyik oldalra dőlve, hosszú, ívelt fehér agyarak állnak ki belőle.",
+			"A sarokoszlopokat apró fehér tüskék borítják, és a köztük lévő falak repedezett fehér vakolatból és leváló piros deszkákból vannak.",
+			"Elöl két fekete, könnycsepp alakú ablak van, hátul még kettő, de ajtó nincs.",
+			"Egy kis, élénkkék fény világít a földön elöl."
+		]
+	},
+	"Haunted Ruined Market": {
+		"text": [
+			"Egy gyűrű alakban álló, szétvert piaci bódésor egy apró udvar körül, amely tele van szétszórt árukkal.",
+			"A bódék közül kettő fabódé, kopott szürke fakerettel, sárga deszkákkal és zöld táblákkal.",
+			"A nagyobbik bódénak, hátul, lekerekített élénkpiros teteje van, de a falai egy része hiányzik.",
+			"A kisebbiknek, elöl, nincs teteje, és a két végén lévő keretek csupasz íveket alkotnak.",
+			"A többi bódé csak mintás, barnássárga ponyva, amely a rudak között lóg, az egyik egy oldalára borult asztal fölött.",
+			"Egy alacsony kerítés darabjai állnak közöttük, a kisebb bódé mellett pedig egy kapu van, tetején vastag, sötét deszkával, amely az egyik végén lecsúszott.",
+			"Ládák, hordók, zöld tégelyek és egy fehér zsák hevernek szerteszét.",
+			"Az udvar közepén hullámos kék fényoszlopok emelkednek a tetők fölé magasan."
+		]
+	},
+	"Haunted Ruined Rainmill": {
+		"text": [
+			"Egy magas, négyzet alapú malomtorony, a jobb oldalán magasan egy nagy fa vízikerékkel, a bal oldalán pedig egy alacsony kő szárnnyal.",
+			"A torony alul világos kő, fölül repedezett barna deszkákból van, a teteje lapos.",
+			"A vízikerék kissé ferdén lóg, alatta a földön pedig egy második, kisebb kerék dől két vastag cölöpnek, mélykék ködben.",
+			"Az alacsony szárny tetején deszka terasz van, ahol egy hosszú, kivájt gerenda dől a toronynak.",
+			"Egy csíkos napellenző leomlott a szárny előtt, egy zsák és két láda mögött.",
+			"A torony alján kőlépcső vezet fel egy piros ajtóhoz, és előttük egy élénkkék fénysáv fekszik át a füvön.",
+			"Az ablakok felül csúcsívesek, borostyánszínű üvegekkel."
+		]
+	},
+	"Haunted Ruined SmallFarm": {
+		"text": [
+			"Egy apró fakunyhó lekerekített tetővel, a bal oldalán pedig egy kis, rendetlen udvar.",
+			"A tető teteje élénkzöld zsindellyel van fedve, meredek alsó szélei pedig világos kőből vannak, vasszalagokkal rögzítve.",
+			"Az eleje sárgásnarancs deszkákból álló, íves fal nyitott bejárattal, és fölötte egy vastag, világos gerenda áll ki ferdén.",
+			"Türkizkék fény tölti ki a belsejét, ahol egy hordó fekszik az oldalán egy barna zsák mellett.",
+			"Az udvaron egy mintás napellenző dőlt a kunyhó falának, egy hordó, egy üres dézsa és fehér zsákok között.",
+			"Az udvar szélén az egyik kerítésoszlop kifelé dől, és a léc lecsúszott.",
+			"Kék ködfoszlányok emelkednek a kerítésből, és magas kék fénysávok emelkednek a tető mögött."
+		]
+	},
+	"Haunted Ruined Smelter": {
+		"text": [
+			"Egy keskeny épület sötét kőből és rézhegyekkel, elöl alacsony bejárati épületrésszel.",
+			"A főépületnek meredek tetője van mélykék pikkelyekből, és a réz élek elöl és hátul nagy, éles kampókban állnak ki oldalt.",
+			"Magasan az elülső részen egy vastag réz kazán előrebillent, és a vége a bejárati épületrész kis kék tetején nyugszik.",
+			"A tető alatt egy pár keskeny, sötétpiros ajtó van becsukva, hullámos arany keretben, előttük a földön kék fénnyel.",
+			"Az ajtóktól jobbra egy magas, behorpadt réz kémény emelkedik a földből és dől, mögötte kék köddel.",
+			"A kémény mögött egy alacsony oldalszárny van kikövezett tetővel, ahol egy réz tartály és egy leesett hegy fekszik.",
+			"Az ablakok felül csúcsívesek és élénkpirosek."
+		]
+	},
+	"Haunted Ruined Temple": {
+		"text": [
+			"Egy kis templom fehér kőből és fából, egy keskeny toronnyal, amely az egyik oldalra dől.",
+			"A torony elöl, közel a tetőn át emelkedik ki, kék pala hegyes süveggel, alatta a deszkákban hézagokkal.",
+			"A főtető mohás kékesszürke pala két szinten, egyik a másik fölött, mindkettő alul kifelé ível vastag barna gerendák között.",
+			"Magas, csúcsíves ablakok arany keretekkel és borostyánszínű üvegekkel sorakoznak mindkét oldalon, mindegyik ép.",
+			"Az elülső fal közepén nagy rés van, rajta keresztben gerendákkal, bent pedig halványkék fénysugarak dőlnek le a csupasz padlódeszkákra és egy szakadt piros zászlóra.",
+			"A résig vezető kőlépcső törött és elcsavarodott, és kék fény fekszik rajta.",
+			"Kék foszlányok lebegnek a tető jobb oldala mentén."
+		]
+	},
+	"Ruined Academy": {
+		"text": [
+			"Egy kis kastély kékesfekete kőből, három négyzetes toronnyal, kettővel elöl és egy magasabbal mögöttük.",
+			"A magas toronynak meredek, hegyes teteje van mélykék pikkelyekből.",
+			"A jobb első toronynak is hegyes kék teteje van, a bal első torony teteje pedig lapos.",
+			"Mindhárom torony sarkaiból magas, tövissel borított rézhegyek emelkednek, és néhány közülük dől.",
+			"Mindkét első toronyban magas, keskeny, élénkpiros üvegű ablak van, felül csúcsíves.",
+			"A két első torony között széles kőlépcső vezet fel egy pár sötétpiros ajtóhoz, hullámos arany keretben.",
+			"Az egyik rézhegy a lépcsőre esett, és a lépcső tetején egy szürke denevérszobor ül félig kitárt szárnyakkal, az egyik oldalra dőlve."
+		]
+	},
+	"Ruined Advanced Rain Catcher": {
+		"text": [
+			"Egy alacsony, doboz alakú faépület rövid fémoszlopokon, törött csövekkel és tartályokkal a jobb vége körül.",
+			"A falak sárga deszkákból és zöld táblákból vannak, rozsdás kékesfekete gerendákból álló keretben.",
+			"A lapos tetőben egy kerek medence van élénkkék vízzel, fémrudak alatt.",
+			"Az épület mellett egy kék fémtartály, amely kicsit magasabb a tetőnél, hátradől; a tetején lévő széles tölcsérben víz van.",
+			"Egy második tartály feldőlt mellette, egy vízzel teli hordó és egy felborult zöld tégely közelében.",
+			"Egy vastag kék cső ível ki a tetőből, és a levegőben végződik, további kettő pedig lefelé hajlik az elülső falból.",
+			"A piros bejárati ajtó egy apró tornácra nyílik, amelynek korlátja nagyrészt hiányzik, fa lépcsői összetörtek."
+		]
+	},
+	"Ruined Alchemist": {
+		"text": [
+			"Egy alacsony, téglalap alapú műhely törött fehér falakkal és alacsony lila tetővel, a jobb oldalán a földön pedig egy nagy kék kazán fekszik.",
+			"A tető közepén lapos, ott egy réz kupola áll egy vastag kék cső mellett, amely jobbra kinyúlik, és a levegőben végződik.",
+			"Az elülső falban egy keskeny, csúcsíves, ajtó nélküli bejárat van, tőle jobbra pedig két nagy kék tartály fekszik.",
+			"Az oldalsó és a hátsó falból egész táblák hiányoznak, így látszanak a csupasz padlódeszkák bent.",
+			"A kazán egy nagy dob rövid vas támasztékokon, a végén letört csővel.",
+			"A közepén körbefutó arany szalag mindkét oldalon széles, békaszerű arccá van formálva, élénkkék szemekkel és nyitott szájjal."
+		]
+	},
+	"Ruined Apothecary": {
+		"text": [
+			"Egy alacsony fehér épület lekerekített sarkokkal és lila tetővel, és egy vastag kék cső, amely letört a tetejéről, és darabokban lent van.",
+			"A tető széles, lekerekített lépcsőkben emelkedik egy kis lapos tetőig, ahol egy megdőlt réz kupola ül.",
+			"A kupola mellett a cső első szakasza felfelé és át hajlik, majd megáll.",
+			"Egy második darab a tető jobb szélén nyugszik, egy harmadik pedig, piros szelepkerékkel, ferdén áll a földön alatta.",
+			"Egy széles sárgaréz ereszcsatorna, részben zöld az öregségtől, fut körbe a tetőn.",
+			"Az elülső csúcsíves bejárat fölött egy laza lila ruhadarab lóg.",
+			"A földön egy fa üzletfelirat, egy felborult láda és egy üres kék fazék fekszik."
+		]
+	},
+	"Ruined Artisan": {
+		"text": [
+			"Egy hosszú, alacsony műhely fehér falakkal és íves, színes üvegből készült tetővel, elöl egyenes, hátul lekerekített.",
+			"Az üveg a tető hátsó részén és mindkét végén körbefut íves kék, ibolyaszínű és lime-zöld táblákban, és egyik sem hiányzik.",
+			"A tető közepe lapos, kopott deszka, rajta egy dőlő réz kupola.",
+			"Kék csövek futnak körbe a tető szélén.",
+			"Elöl egy keskeny, csúcsíves, ajtó nélküli bejárat van.",
+			"Tőle jobbra egy rövid lila lepelcsík lóg két sárgaréz rúd között.",
+			"A földön elöl egy láda, egy kék henger sárgaréz kupakokkal és egy nagy, sötétkék dob fekszik, amely az egyik oldalra dől."
+		]
+	},
+	"Ruined Bakery": {
+		"text": [
+			"Egy fehér kőház, a bal végén alacsony deszka teraszszal, a terasz hátsó részén pedig egy kerek téglakemencével.",
+			"A kemence kékesszürke kupola rövid kéménnyel, és a nyílásában piros parázs izzik.",
+			"Ferde kőlépcső vezet fel a teraszra elölről, rajta egy leesett üzletfelirattal.",
+			"A teraszról egy piros ajtó vezet a házba.",
+			"A ház ajtó feletti részének lapos deszkatetője van, amelyen egy vastag kék kéménycső feldőlt, nyitott vége előre néz.",
+			"A ház többi részének meredek teteje van mohás kék palákból, nagy ívelt gerendák között.",
+			"Az ablakok felül csúcsívesek, és a borostyánszínű üvegeik épek."
+		]
+	},
+	"Ruined Bat House": {
+		"text": [
+			"Egy keskeny, sötét kőből épült torony, előtte egy alacsonyabb bejárati épületrész, a bal oldalán pedig egy alacsony épületrész lapos, kikövezett tetővel.",
+			"A toronynak magas, hegyes teteje van mélykék pikkelyekből, a szélein rézcsíkok futnak le, amelyek a sarkoknál kampókká görbülnek felfelé.",
+			"A bejárati épületrészen egy pár csukott, sötétpiros ajtó áll hullámos rézkeretben, a tetején pedig vékony rézhegyek vannak.",
+			"A két épületrész közötti sarokban egy kerek réz kohó áll, a nyílásain narancssárga fény látszik ki.",
+			"A falak alig sérültek, és a néhány kis csúcsíves ablak élénkpiros."
+		]
+	},
+	"Ruined Bath House": {
+		"text": [
+			"Egy nagy épület fehér falakkal és lekerekített sarkokkal, a bal végén kétszintes, a jobb végén egyszintes, és mindenütt rozsdafoltos.",
+			"A magas végének lila teteje van, a tetején egy dőlő réz kupolával és egy lapos réz sapkával.",
+			"Az alacsony végének lekerekített teteje van színes üvegből, kék, ibolyaszínű és lime-zöld, sárgaréz rácsban.",
+			"Egy legyező alakú lila lepel az üvegre esett, a bordái túlnyúlnak a tető szélén.",
+			"A földszint elülső oldalán csúcsíves, ajtó nélküli bejáratok sora van, egy megcsavarodott lila napellenző csík alatt, amely néhány sárgaréz rúdon áll.",
+			"A bal oldalon sárgaréz kupakos kék tartályok halma van."
+		]
+	},
+	"Ruined Beanery": {
+		"text": [
+			"Egy kis ház lekerekített tetővel és faragott kékeszöld falakkal, a jobb végén pedig egy nyitott főzőteraszszal.",
+			"A tető teteje világos, faragott kő, az oldalain élénkzöld, levél alakú zsindely fut le, az elülső lejtőn pedig összegabalyodott gyökerek között fényes kék ovális díszek vannak.",
+			"A tető alsó szélén zöld levelekből álló rojt lóg az elülső és a hátsó fal fölé.",
+			"Az apró bejárati ajtó, amelyben fekete rudak vannak, az egyik oldalra dől.",
+			"A teraszon egy nagy, kerek, sötét fém üst áll tele élénkkék vízzel, a fedele nekidöntve.",
+			"Az üst mellett egy üres vas állvány van, a terasz fölött pedig egy törött kék cső áll ki a ház végfalából."
+		]
+	},
+	"Ruined Beaver House": {
+		"text": [
+			"Egy négyzet alapú gerendaház, amelyből alig maradt más, mint egy vastag tető négy fatörzsön.",
+			"Négy hatalmas, vöröses rönk fekszik négyzetben a törzsek tetején, a végük kiáll a sarkoknál, és éles hegyesre van faragva.",
+			"A tető ezeken a rönköken nyugszik, lekerekített oldalait rongyos zsindely borítja, alul szürkésbarna, fölötte rozsdanarancs színű.",
+			"A mohás tetején egy széles, világos színű fatönk fekszik felborulva, úgy, hogy az évgyűrűi előre néznek, körülötte páfrányok és kék sziklatömbök vannak.",
+			"A tető alatt rövid, letört ágak állnak ki a törzsekből.",
+			"Az eleje tágra nyitva áll, és csak néhány szürke deszkából és fonott fából készült fal áll az oldalán és a hátulján."
+		]
+	},
+	"Ruined Big Shelter": {
+		"text": [
+			"Egy kétszintes faház, széles tetővel, amely elöl alacsonyan lejt le, a jobb oldalán pedig egy megereszkedett erkéllyel.",
+			"Az elülső tetőt egyenetlen kékeszöld és barnássárga zsindely borítja, és belőle kiáll egy kis ablak sárga üvegekkel és saját kis tetővel.",
+			"Mögötte a ház teteje lapos, repedezett deszkákkal kirakva, vastag, ívelt gerendák között.",
+			"A falak szürkésbarna deszkák, megvetemedett fakeretekben.",
+			"Az elülső tető alatt a bal fele nyitott tornác ferde oszlopokon, a jobb felén pedig négyzetes piros ajtó van.",
+			"Az erkély dőlő oszlopokon áll, és rajta egy mintás napellenző összeomlott némi törött fával az emeleti ajtó előtt.",
+			"Alatta egy felborult zöld tégely és egy láda fekszik."
+		]
+	},
+	"Ruined Brewery": {
+		"text": [
+			"Egy kis fehér kőház meredek pala tetővel, a bal oldalán pedig egy alacsony, kerek vas kohó áll a földön.",
+			"A tető előre és hátra lejt, mohás kék palák vannak rajta vastag, ívelt gerendák között.",
+			"Az elülső fal közepén ferde kőlépcső vezet fel egy piros ajtóhoz.",
+			"A lépcső és a kohó között egy hordó és egy zöld fazék hever az oldalán.",
+			"A kohó teteje lapos, és a rostélyaiban piros rudak vannak.",
+			"Fölötte magasan egy vastag kék cső ível ki a tető hátsó részéből, és a levegőben végződik.",
+			"Közvetlenül a kohó mögött egy hatalmas, kivájt gerenda lejt a ház oldalától a földig."
+		]
+	},
+	"Ruined Brick Oven": {
+		"text": [
+			"Egy alacsony kőház lapos deszkatetővel, amelynek hátsó jobb sarkához egy rövid, kerek torony csatlakozik, a tetején egy nagy téglakemencével.",
+			"A torony nem magasabb a háznál, és fehér kőből épült barna oszlopok között.",
+			"A kemence kékesszürke téglákból álló kupola, magas kő kéménnyel, amelyet narancssárga agyag sapka zár le.",
+			"A nyílása a ház teteje felé néz, és egy kerek fémlemez zárja, előtte a párkányon pirosan izzó fény van.",
+			"A ház tetején egy vastag kék cső, piros szelepkerékkel, a deszkákból emelkedik ki, jobbra hajlik, és a levegőben végződik.",
+			"A piros bejárati ajtó fölött egy csíkos vászon napellenző az egyik oldalra csúszott.",
+			"Az ajtótól jobbra egy csúcsíves ablak van borostyánszínű üvegekkel."
+		]
+	},
+	"Ruined Brickyard": {
+		"text": [
+			"Egy négyzet alakú, zöldes kővel kikövezett udvar, a hátsó jobb sarkában egy kis kőkunyhóval, a földön pedig szerszámok hevernek szétszórva.",
+			"A kunyhónak sötét kőfalai és meredek, élénkkék teteje van, alul vastag sárgászöld mohával.",
+			"A tető csúcsa alatt egy nagy, kőből faragott békafej van, kissé ferdén, félig csukott szemekkel és tágra nyitott szájjal.",
+			"A kunyhó bal oldalán egy szakadt narancssárga napellenző darab lóg.",
+			"A kunyhó előtt két dőlő oszlop, alsó felükön kékek, egy hosszú kő vályút tart élénkkék vízzel.",
+			"Szürke kőtömbök, egy csákány, egy ásó és egy felborult pad fekszenek az udvaron szerteszét.",
+			"Egy alacsony, törött kő korlát fut körbe hátul."
+		]
+	},
+	"Ruined Brineworks": {
+		"text": [
+			"Egy kis, nyitott csarnok sötét kőből, vastag oszlopokkal egy magas, meredek kék tető alatt.",
+			"A tetőt nagy, mélykék pikkelyek borítják, és a rézélek mindkét végén magas hegyes csúcsban végződnek.",
+			"Az eleje és mindkét vége nyitott az oszlopok között, a hátulja pedig tömör fal.",
+			"Bent fehér zsákok, egy láda, egy felborult kék fazék és egy nagy, dugós palack fekszik deszkapadlón.",
+			"A bal végén egy piros függöny lóg.",
+			"Széles lépcső fut az elülső oldal mentén.",
+			"Rajta egy ásó és az épület egy leesett darabja fekszik, egy kis, rézzel szegett, csúcsíves kő boltív, mindkét oldalán egy vékony hegyes tüskével."
+		]
+	},
+	"Ruined Butcher": {
+		"text": [
+			"Egy L alakú fagerendás épület, két szárnnyal meredek piros tetők alatt, a falainak nagyjából fele hiányzik.",
+			"A tetőket piros és szürkés pikkelyek borítják, és a sarokoszlopokat apró fehér tüskék borítják.",
+			"A jobb oldali szárny előre néz, és a gerince mindkét végén egy pár faragott, nyitott szájú kígyófej van.",
+			"Az elülső vége alatt deszka rámpa vezet fel befelé, egy megereszkedett fekete és piros boltív alatt.",
+			"A másik szárny balra nyúlik, és a gerincgerendája kettétört.",
+			"A szárnyak közötti sarokban egy alacsony piros ajtó van, előtte egy tuskó körül egy fejsze, egy fatábla és egy láda hever szétszórva.",
+			"Hosszú, ívelt fehér agyarak állnak ki a tető alatt a jobb oldalon és hátul."
+		]
+	},
+	"Ruined Cannery": {
+		"text": [
+			"Egy hosszú kőépület alacsony kék tetővel, a bal végén a tetején pedig egy kis toronnyal.",
+			"A toronynak lekerekített, kék zsindelyes teteje van két vastag kő boltív között, és alatta a boltívben sötétzöld moha lóg.",
+			"Ez előtt a boltív előtt, ugyanazon a szinten, egy kis, üres medence van kő korláttal körülvéve, és a korláton kívül egy keskeny türkizkék vizű csatorna fut.",
+			"Egy nagy, ívelt törött kődarab fekszik a medencében, az egyik vége a korlát fölé nyúlik.",
+			"A tető többi része élénkkék, alul mohával.",
+			"Lent a földszint elöl nyitott, nehéz kő oszlopok között, amelyek közül néhány dől.",
+			"Leesett hordók, ládák és palackok fekszenek ott.",
+			"Az épület jobb végén egy kő medence van kék vízzel tele."
+		]
+	},
+	"Ruined Carpenter": {
+		"text": [
+			"Egy gerendaépület vastag fatörzseken, bal oldalon magas, lekerekített főtetővel, jobbra pedig egy alacsonyabb, lefelé lejtő tetővel.",
+			"A főtetőt rongyos zsindely borítja, felül rozsdanarancs, alul szürkésbarna, a tetején kék fémmel keretezett téglalap alakú nyílással.",
+			"Az alacsonyabb tetőn egy nagy fakerék fekszik, a pereme körül éles tüskékkel és kék fém lapátokkal.",
+			"Mellette törött kék cső darabok hevernek.",
+			"A főtető alatt az elülső oldalon egy kerek zöld ajtó van vastag fa gyűrűben, de hátul egyáltalán nincs fal.",
+			"Az alacsonyabb tető alatt két lécekkel ellátott lapos fémkerék és egy láda van deszkapadlón.",
+			"Mohás sziklatömbök halma fekszik a külső széle alatt."
+		]
+	},
+	"Ruined Cellar": {
+		"text": [
+			"Egy alacsony fakunyhó lekerekített tetővel, amely egészen a földig ível, az egyik hosszú oldalának közepén pedig egy kis boltíves tornác van.",
+			"A tető vastag, rongyos fadarabokból áll, középen narancsbarna, a végek felé világos.",
+			"Két széles kékeszöld fémszalag fut át rajta elölről hátra.",
+			"A kunyhó két vége sárga deszkákból álló lapos fal.",
+			"A tornácot krémszínű kövek szegélyezik, a kerek zöld ajtaja zárva van, alul mohával.",
+			"Hátul két törött kék cső áll ki a fából, egymás felé hajolva, köztük hézaggal.",
+			"Az egyik leér a földig, és a végén piros szelepkerék van."
+		]
+	},
+	"Ruined Clan Hall": {
+		"text": [
+			"Egy dobozszerű fa csarnok lapos tetővel, a tetején egy kisebb házzal, és az egyik végén egy törött kapuval.",
+			"A falak vörösesbarna deszkák és fehér vakolat kékesfekete gerendák között, és kis fehér tüskék szegélyezik a sarokoszlopokat.",
+			"A lapos tető deszka terasz törött korláttal, és a kis ház a felét kitölti.",
+			"Annak a háznak meredek teteje van piros és szürkéslila zsindellyel, és faragott kígyófejek vannak a gerinc mindkét végén.",
+			"A kapu felőli végén egy rövid deszka feljáró vezet a csarnok piros ajtajához.",
+			"Előtte két vastag fekete oszlop dől különböző szögben, és egy ívelt piros tábla lóg oldalt lefelé közöttük.",
+			"Egy hosszú piros zászló lóg az egyik oszlopról, egy másik pedig a földön fekszik."
+		]
+	},
+	"Ruined Clay Pit": {
+		"text": [
+			"Egy kis, négyzet alapú kő pavilon magas, meredek tetővel, egy sekély, piros iszapos verem mellett.",
+			"A tetőn élénkkék zsindely van, alul sárgászöld mohával, mindkét végén pedig vastag kő gerendákból álló háromszög.",
+			"Alatta oszlopok és széles szürke boltívek veszik körül a halványzöld kőlapokkal kirakott padlót.",
+			"A padlón egy láda áll egy nagy, az oldalán fekvő zöld fazék mellett.",
+			"A veremnek alacsony kő korlátja van körben.",
+			"Az iszapban egy másik láda áll megdőlve az egyik sarkán, egy második zöld fazék közelében.",
+			"Fölöttük egy krémszínű, sárga és zöld szövetcsík lejt ki a pavilonból görbe fa rudakon."
+		]
+	},
+	"Ruined Cobbler": {
+		"text": [
+			"Egy ház szürkészöld falakkal, lekerekített zöld tetőkkel és fatörzsekkel mint sarokoszlopokkal, két rövid szárnyból áll, amelyek L alakban találkoznak.",
+			"Nagyon kevés a sérülése.",
+			"Mindkét tető tetején világos, faragott kő van, az oldalain pedig élénkzöld, levél alakú zsindely fut le.",
+			"Ott, ahol találkoznak, egy hegyes kék kristály áll.",
+			"Bütykös ágak szegélyezik a tetőket, és a sarkokon felkunkorodnak, az egyiken egy fényes kék golyó van.",
+			"Az ablakok felül csúcsívesek, mindegyikben kék üveg van.",
+			"Az elülső ajtó keskeny és csúcsíves, vastag függőleges rudakkal, és tőle jobbra egy hosszú zöld zászlócska lóg.",
+			"A szárnyak közötti sarokban egy fém tégely fekszik az oldalán egy láda és egy zsák mellett."
+		]
+	},
+	"Ruined Cookhouse": {
+		"text": [
+			"Egy hosszú, alacsony ház fehér kőből és fából, a bal kétharmada fölött meredek tetővel, a többi részén pedig lapos deszka teraszszal.",
+			"A tető kék pala, kevés mohával, és a jobb szélén az ívelt fa rudak lazán lógnak a palákon át.",
+			"A hátsó lejtőn egy magas kék kémény hegyes sapkával laposan fekszik.",
+			"Egy második kémény darabjai a teraszon hevernek, ládák között.",
+			"Az elülső fal közepén fehér kőlépcső vezet fel egy piros ajtóhoz, előtte a földön egy leesett felirattal.",
+			"Egy hordó fekszik az oldalán a bal oldali ablak alatt.",
+			"A ház jobb végének támaszkodva egy kis zöld deszkatető lejt le oszlopokon, két zöld tégely és egy zsák fölött."
+		]
+	},
+	"Ruined Cooperage": {
+		"text": [
+			"Egy négyzet alapú műhely fehér falakkal, a közepén magas, meredek lila tetővel, mindkét oldalán pedig egy-egy lekerekített színes üvegcsíkkal.",
+			"A lila tető kopott, de ép, sárgaréz élekkel, az üveg pedig kék, ibolyaszínű és lime-zöld.",
+			"Kék csövek futnak körbe a falak tetején egy sárgaréz ereszcsatornában.",
+			"Az ereszcsatorna fölött, egy hátsó sarokban egy kék fém kémény csonkja áll.",
+			"A csúcsíves elülső bejáratnak nincs ajtaja, és a fölötte lévő sárgaréz védőtető ferdén lóg.",
+			"Hátul a fal fele hiányzik, és a széles lyukon át csupasz deszkapadló látszik.",
+			"A jobb fal kívül nagy fogaskerekek hevernek egy kupacban egy feldőlt ládával, egy törött kék cső alatt."
+		]
+	},
+	"Ruined Crude Workstation (no reward)": {
+		"text": [
+			"Egy alacsony, tető nélküli fa bódé, három deszkafallal egy nehéz gerendakeretben, elöl nyitott.",
+			"A gerendák felül üres négyzetet alkotnak, repedezettek és kissé elhajlottak, és rövid, vastag oszlopokon nyugszanak, amelyek alatt kő tömbök vannak.",
+			"A falak narancssárga deszkák, alul egy zöld csíkkal.",
+			"A bódé közepén egy nagy, küllős fakerék dől laza deszkák között.",
+			"Egy napellenző fekszik ferdén elöl, egy krémszínű vászondarab fa rudakon, sárga cikkcakkokkal és zöld és kék sávokkal festve.",
+			"Körülötte egy kalapács és egy kis dézsa van, a bódé jobb oldalán pedig egy láda, egy zöld tégely és egy az oldalán fekvő hordó."
+		]
+	},
+	"Ruined Distillery": {
+		"text": [
+			"Egy épület két lekerekített zöld tetővel, amelyek L alakban találkoznak, az egyik egy falakkal körülvett ház, a másik egy nyitott menedék fölött van oszlopokon.",
+			"Mindkét tető tetején világos, faragott kő van, alatta pedig levél alakú zöld zsindely, és ahol találkoznak, egy kis sárgaréz kupola áll.",
+			"A háznak szürkészöld falai vannak, sarokoszlopként fatörzsekkel.",
+			"Az elülső ajtaja keskeny és csúcsíves, vastag függőleges rudakkal, és előtte a földön egy hosszú szár fekszik élénkkék bimbóval.",
+			"A ház és a menedék közötti szögben egy nagy kerek kék kazán áll piros szelepkerékkel.",
+			"A kazán mögött, a menedék alatt egy fém tartály fekszik az oldalán, a végén egy sárgaréz békaarccal, amely mosolyog, kék szemekkel.",
+			"A békaarc mellett egy faragott fa rókafej fekszik a földön, hegyes orra felfelé néz."
+		]
+	},
+	"Ruined Druid": {
+		"text": [
+			"Egy kis ház lekerekített tetővel, és a gerinc mindkét végéből egy nagy, ívelt fa kürt emelkedik.",
+			"A tető teteje világos, faragott kő, alatta pedig élénkzöld, levél alakú zsindely van.",
+			"A tető íve alatt mindkét végfal teteje sötét gyökerekből álló háló, köztük sima kék ovális díszekkel.",
+			"Alatta nagy, átlátszó kék levelek lógnak.",
+			"Megcsavarodott fatörzsek tartják a tető szélét.",
+			"Az elülső rész jobb fele nyitott tornác, a hátulján sötét ajtóval.",
+			"Az ajtóhoz vezető fehér kőlépcső szétesett, és a tornác sarkánál lévő fatörzs kifelé dől.",
+			"A lépcső lábánál egy üres kosár és egy hosszú, görbe szár fekszik kék bimbóval.",
+			"Hátul két csúcsíves kék üvegablak van, egyikük ferdén lóg."
+		]
+	},
+	"Ruined Farm": {
+		"text": [
+			"Egy magas, keskeny ház fehér kőből és barna gerendákból, a jobb oldalának dőlve egy hatalmas fakerékkel.",
+			"A kerék egy malom vízikereke, lécekből álló széles dob, a végein küllőkkel, és egy alacsony oldaltető törött gerendáin nyugszik.",
+			"A ház felső teteje meredek kék pala kevés mohával, alul kifelé ível vastag, ívelt gerendák között.",
+			"Egy hosszú, ívelt fa ereszcsatorna lóg le a tető jobb végéről, magasan a kerék fölött.",
+			"Lejjebb egy második pala tető lejt előre egy nyitott elülső tornác fölött.",
+			"A tornác deszkalépcsői ferdén fekszenek, zsákok és egy feldőlt kék fazék között."
+		]
+	},
+	"Ruined Feast Hall (no reward)": {
+		"text": [
+			"Egy hosszú, alacsony csarnok fehér falakkal és lekerekített sarkokkal, a tetejének közepén nagy nyílással.",
+			"A tetőből a két végén lila deszkák maradtak, elöl és hátul pedig lekerekített színes üvegcsíkok, kékek, ibolyaszínűek és zöldek.",
+			"A nyílás hátulján egy vastag kék és sárgaréz oszlop áll, tetején egy hatalmas esernyő vázával.",
+			"Hosszú, ízelt sárgaréz karjai szétterülnek a csarnok fölött és a falakon túl, és két lila ponyva lóg közöttük.",
+			"Az elülső falban keskeny, csúcsíves sárgaréz bejáratok sora van, mind ajtó nélkül.",
+			"A földön a bal első sarokban egy kis, hegyes ciprusfa fekszik az oldalán egy fehér cserépben."
+		]
+	},
+	"Ruined Field Kitchen (no reward)": {
+		"text": [
+			"Egy nagyon kicsi, elöl nyitott főzőkunyhó, a kéménye és a tűzhelye kint fekszik.",
+			"Lapos, kissé megdőlt teteje van élénkzöld deszkákból, karcosak és vassal pántoltak, négy vastag barna oszlopon.",
+			"A padló csupasz deszka, rajta némi világos fa és egy láda, az egyetlen fal pedig narancssárga deszkákból áll hátul.",
+			"A fal külső oldalának egy szürke fém kémény dől, hajlott, hegyes fekete sapkával.",
+			"A kémény alja közelében egy törött kék csődarab piros szelepkerékkel, egy kerek vas fazékfedő és a tűzhely fekszik az oldalán.",
+			"A kunyhó előtt egy hordó és egy fém fazék fekszik a földön."
+		]
+	},
+	"Ruined Finesmith": {
+		"text": [
+			"Egy alacsony, széles fehér kő műhely lapos deszka terasszal a tetején, és a terasz bal végén egy kis szoba áll.",
+			"A szobának enyhén ívelt teteje van, középen élénkpiros, a szélein kopott fehér.",
+			"A mellette lévő teraszon egy fekete üllő és egy nagy kék kalapács fekszik az oldalán.",
+			"Lent a műhely eleje nyitott tornác, hátulján piros ajtóval, és az ajtó előtt egy nagy, lapátokkal szegélyezett kék kerék fekszik laposan.",
+			"A tornáctól balra egy kis, tető nélküli kő öböl van, és egy második kerék fekszik megdőlve benne.",
+			"A tornác előtt a földön egy vastag kék csődarab piros szelepkerékkel és a lépcső törött fehér darabjai hevernek."
+		]
+	},
+	"Ruined Fishing Hut": {
+		"text": [
+			"Egy faszekér lekerekített tetővel, a ponyvája nagyrészt eltűnt, így az íves bordák csupaszok.",
+			"A bordák között megmaradt foltok nagy, kerek kék és türkizkék halpikkelyekből vannak.",
+			"Az egész szekér az egyik vége felé lejt, ahol a kerekek kifelé dőlnek.",
+			"A magas végén egy vas kampó áll ki a tetejéből, rajta egy nehéz, sötét vas súly lóg.",
+			"A szekér egyik oldala mentén két magas, dőlő rúd áll, köztük egy megereszkedett kötéllel.",
+			"A kötélről két hal lóg, türkizkékek sárga hassal, egy harmadik pedig magában fekszik a földön.",
+			"A rudak alján egy láda, egy feldőlt fazék, egy ásó, egy szigony, egy kis felborult pad és egy nagy kampó fa nyéllel van."
+		]
+	},
+	"Ruined Fishing Hut Primitive (no reward)": {
+		"text": [
+			"Egy faszekér lekerekített tetővel, az egyik végén lebillenve, a ponyvája nagyrészt eltűnt, és körülötte halak hevernek.",
+			"Aranyszínű fából készült íves bordák, sötét vassal összefogva, tartanak egy hosszú gerendát a tetején.",
+			"Néhány borda között tetőfoltok lógnak nagy, kerek, fényes türkizkék halpikkelyekből.",
+			"Alattuk a szekér deszka oldalai alacsonyak, hullámos felső széllel, és a küllős kerekek furcsa szögben dőlnek.",
+			"Két kövér hal, sárga és türkizkék piros szemekkel, lóg egy zsinegről az egyik oldalon.",
+			"További halak fekszenek a földön, egy szigonnyal, aminek szakáll van, egy kis horgonnyal, egy ívelt vas kampóval fa nyélen és egy ládával."
+		]
+	},
+	"Ruined Foragers Camp": {
+		"text": [
+			"Egy faszekér lekerekített tetővel, a vászna nagyrészt eltűnt, így az íves bordák csupaszok.",
+			"Néhány élénkzöld vászondarab maradt a tetején, mindegyik sárga rombusszal festve.",
+			"A tető tetején végigfutó vastag gerenda messze kinyúlik az egyik végén, mellette egy kis zöld lepellel, alatta pedig egy deszka rámpa dől a szekérnek.",
+			"A másik végén egy kerék fekszik laposan a földön.",
+			"A kerék fölött egy vászoncsík feszül a tetőtől egy magas rúdig, és napellenzőt alkot.",
+			"Egy második rúd nem tart semmit, és a szekér oldalának dől ferdén.",
+			"A rudak körül egy üres doboz, egy pad, egy nagy kék fazék, egy sarló és egy ásó fekszik."
+		]
+	},
+	"Ruined Foragers Camp Primitive (no reward)": {
+		"text": [
+			"Egy faszekér lekerekített tetővel, a vászna nagyrészt eltűnt, így az íves bordák csupaszok.",
+			"A bordák aranyszínű fagerendák, sötét vassal összefogva, egy hosszú, a tetején végigfutó gerenda alatt.",
+			"A gerendáról néhány rövid, élénkzöld vászondarab lóg, mindegyik sárga rombusszal festve.",
+			"A deszka oldalak alacsonyak, hullámos felső széllel, és bent egy hordó és néhány láda áll.",
+			"Az egyik küllős kerék laposan fekszik a földön a szekér mellett.",
+			"Az egyik végén kopott deszkákból álló rámpa lejt le a földre.",
+			"Mellette egy sarló, egy zsák, egy megdőlt láda és egy kerek fém fazék fekszik.",
+			"Egy alacsony fakerítés fut a szekér túlsó oldala mentén."
+		]
+	},
+	"Ruined Forum": {
+		"text": [
+			"Egy patkó alakú kőépület, az udvarában egy magas, kerek szökőkúttal.",
+			"A tető mélykék és lépcsőzetesen emelkedik, sárgászöld moha csíkozza, és a szélén élénkkék vizű csatorna fut körbe.",
+			"A tető tetején kis, világos kő boltívek sora áll, amely ugyanazt az ívet követi.",
+			"A patkó mindkét végén rövid lépcső vezet fel egy vastag zöld mohával kitöltött boltíves bejárathoz.",
+			"Az udvarban oszlopok gyűrűje, alsó felükön kékre festve, tartja a szökőkút kerek kő medencéjét olyan magasan, mint a tető.",
+			"A medence száraz, mélykék feneke van, és az oszlopok lábánál lévő tó is.",
+			"A szökőkút előtt egy karcsú, hegyes ciprusfa fekszik a földön a cserepében, egy másik pedig a cserepében áll az épület mögött."
+		]
+	},
+	"Ruined Fox House": {
+		"text": [
+			"Egy kis, majdnem négyzet alapú ház két magas, lekerekített tetővel, amelyek derékszögben találkoznak.",
+			"Nagyon kevés a sérülése.",
+			"Mindkét tető tetején világos, faragott kő van, az oldalain pedig nagy, levél alakú zöld zsindely fut le, ívelt rézbarna gerendák között.",
+			"A falak kékeszöldek, minden sarkon egy megcsavarodott fatörzzsel.",
+			"A keskeny, ibolyaszürke ajtó kijött a keretéből, és az elülső fal közepének dől.",
+			"A bal oldalon és hátul egy tető lekerekített vége kék és ibolyaszínű színes üveget tart virág mintában.",
+			"A jobb oldalon hatalmas, halványkék szirmok csokra lóg le a tető széléről, és félig eltakar egy élénk türkizkék fényű ablakot."
+		]
+	},
+	"Ruined Frog House (no reward)": {
+		"text": [
+			"Egy négyzet alapú, kétszintes kőház lapos, nyitott tetővel, és az egyik sarkán egy kis, tetővel fedett szoba áll.",
+			"Annak a szobának meredek teteje van rövid oszlopokon, mélykék zsindellyel, amelyet félig sárgászöld moha borít, és a gerinc mindkét végén egy négyzetes kő tömb áll.",
+			"A tető többi része nyitott terasz élénkkék kővel kirakva.",
+			"Világos kő szegély fut körbe a teraszon, és kívül egy keskeny, élénk türkizkék vizű csatorna van.",
+			"Alatta kék négyzetekből álló sáv fut körbe a ház körül.",
+			"A földszinten vastag oszlopok és egy boltíves bejárat van, amelyben rongyos zöld moha lóg.",
+			"A bejárattól jobbra a földszint egyik sarkának egyáltalán nincsenek falai, csak csupasz kikövezett padló és egyetlen ferde oszlop."
+		]
+	},
+	"Ruined Furnace": {
+		"text": [
+			"Egy kis ház meredek piros tetővel, amelyből törött kék csövek állnak ki.",
+			"A zsindely hegyes, piros és szürkésrózsaszín, és faragott kígyófejek emelkednek a gerinc mindkét végén.",
+			"Az elülső lejtőn egy faragott gerenda lóg ferdén egy piros szelepkerekes csőcsonk mellett.",
+			"A hátsó lejtőn egy hegyes sapkás kék kémény fekszik laposan.",
+			"Az elülső fal fehér vakolat és barna gerendák, alacsony piros ajtóval, kékesfekete kő vastag sarokoszlopok között.",
+			"A bal oldalon egy kerek kék tartály van a falba építve, fölötte egy meghajlott csőcsonkkal, és a hiányzó csődarab a földön fekszik.",
+			"A jobb oldalon ugyanolyan piros zsindelyes alacsony tető lejt le két rövid oszlopra, egy rönkhalom és egy láda fölött."
+		]
+	},
+	"Ruined Granary": {
+		"text": [
+			"Egy fa csűr kő alapon, a bal felén tetővel, a jobb felén pedig csak csupasz gerendákkal.",
+			"A tető kékesszürke pala kevés mohával, felül meredek, alul kifelé ível, hatalmas ívelt gerendák között.",
+			"Jobbra ugyanolyan gerendák állnak, köztük semmivel.",
+			"A tető alatt a csűr elöl és hátul nyitott, és egy hordó és néhány foltozott zsák fekszik a deszkapadlón.",
+			"A jobb felének aranybarna deszkákból álló falai vannak, a padló közelében zöld táblákkal, de a végfala hiányzik.",
+			"Elöl a fehér kőlépcső darabokra tört, mellette egy megdőlt láda és egy nagy zöld tégely van."
+		]
+	},
+	"Ruined Greenhouse": {
+		"text": [
+			"Egy hosszú üvegház lekerekített tetővel, az üvegének nagy része eltűnt, és a bordái csupaszok.",
+			"Két vastag kék cső fut a tető tetején, köztük egy lila deszkákból álló csíkkal.",
+			"A csövek alatti íves oldalakon néhány színes üvegtábla maradt, kék, ibolyaszínű és lime-zöld.",
+			"Az elülső fal fehér és kékeszöld, három csúcsíves sárgaréz bejárattal, ajtók nélkül.",
+			"Az oldalfalak alig többek oszlopsoroknál.",
+			"A hátulja tágra nyitva áll, kivéve egy legyező alakú színes üvegablakot magasan a tető alatt.",
+			"Az üvegtető egy egész táblája a földön fekszik bent, épen."
+		]
+	},
+	"Ruined Grill": {
+		"text": [
+			"Egy kis, sötét kőépület két részből: balra egy zárt szoba, jobbra egy alacsonyabb, oldalt nyitott szoba.",
+			"Mindkét résznek meredek, kék zsindelyes teteje van, szaggatott, kampós szélű réz gerendák között.",
+			"A magasabb tető tetején hegyes rudakból álló fekete vaskerítés fut.",
+			"Két hegyes sapkás réz kályhacső eltört: az egyik a magasabb tető elülső lejtőjén fekszik, a másik pedig ferdén kiáll hátul.",
+			"A zárt szoba elülső falában egy keskeny, sötétpiros ajtó van hullámos rézkeretben, és egy élénkpiros ablak, mindkettő felül csúcsíves.",
+			"A nyitott szobában, kő oszlopok között egy nagy, kerek réz kályha fekszik az oldalán, és a nyílásain narancssárga fény látszik ki."
+		]
+	},
+	"Ruined Grove": {
+		"text": [
+			"Egy kis, kupolás kunyhó fából és kéregből, négy vastag fatönkön áll, minden sarkon eggyel.",
+			"A kupola rongyos kéregrétegekből áll, alul világos, fölötte rozsdanarancs, a tetején mohával és egy zöld leveles bokorral.",
+			"Egy négyzet alakú, hatalmas vöröses rönkökből álló kereten nyugszik, a sarkoknál további növényekkel.",
+			"A keret alatti tönkökön rövid, hegyes ágcsonkok vannak, és a gyökereik szétterülnek a földön.",
+			"Köztük alacsony deszkafalak állnak, széles résekkel.",
+			"Bent egy hordó fekszik az oldalán egy zöld fazék mellett, és fehér zsákok hevernek a csupasz földön."
+		]
+	},
+	"Ruined Guild House": {
+		"text": [
+			"Egy nagy, kétszintes vadászház rönkökből és kéregből, vastag, lekerekített tetővel, a bal oldalán pedig deszka teraszszal.",
+			"A tető rongyos kéregrétegekből áll, rozsdanarancs és barnássárga, a lapos tetejét fű és mohás sziklatömbök borítják.",
+			"Köztük üreges fatönkök állnak szaggatott peremmel, és a legmagasabbikból egy apró, hegyes sapkás kerek torony emelkedik.",
+			"A két emelet között hatalmas, vöröses rönkök futnak körbe a házon, és a végüket mogorva hódfejekké faragták.",
+			"A terasz egy szintben van ezekkel a rönkökkel, és törött korlátja és egy a végére állított padja van.",
+			"A terasz alatt egy csíkos napellenző lóg le egy kerek kékeszöld ajtó előtt, egy élénkkék vizű hordó és két láda mögött."
+		]
+	},
+	"Ruined Harpy House": {
+		"text": [
+			"Egy kis ház fehér falakkal és magas lila tetővel, a bal végén négyzetes, a jobb végén lekerekített.",
+			"A tető kopott lila deszkákból áll, sárgaréz élekkel.",
+			"A lekerekített vég előtt megáll, amelyet egy alacsonyabb, színes üvegből készült félkupola fed, épen, kék, ibolyaszínű és lime-zöld színben.",
+			"Egy széles sárgaréz ereszcsatorna fut végig körben a falak tetején, részeiben kék csövekkel, és a bal első sarkon szétrepedt.",
+			"Az alatta lévő falakat rozsdacsíkok szabdalják.",
+			"Elöl középen egy csúcsíves sárgaréz, ajtó nélküli bejárat van, tőle jobbra pedig egy gyűrött lila napellenző lóg meghajlott sárgaréz karok között.",
+			"Egy másik ilyen kar a földön fekszik elöl, egy rövid, ívelt kék csődarab mellett."
+		]
+	},
+	"Ruined Harvester Camp": {
+		"text": [
+			"Egy lapos, nyitott szekér, mindkét végén magas fa boltívvel, egy élénk narancssárga lepel maradványai alatt.",
+			"Négy magas rúd dől a szekér körül, mindkét oldalon kettő, és meghajlott rudak nyúlnak át a tetején az egyik oldaltól a másikig.",
+			"Balra két narancssárga vászoncsík fekszik a rudakon, sárga spirálokkal és szaggatott égkék szegéllyel.",
+			"Jobbra a rudak csupaszok, kivéve egy szakadt, hegyes vászondarabot.",
+			"A darab alatt az első kerék laposan fekszik a földön, és a mögötte lévő nagy kerék eldől a szekeretól.",
+			"Az elülső boltív alatti deszka rámpa az egyik oldalra elcsavarodott.",
+			"Ládák, zsákok és egy zöld tégely hevernek szétszórva a szekér padlóján."
+		]
+	},
+	"Ruined Herb Garden": {
+		"text": [
+			"Egy széles fa fészer nehéz, lejtős tetővel vastag oszlopokon, elöl nyitott, és a falainak fele hiányzik.",
+			"Egy hatalmas, narancssárga kérgű rönk fut a tető tetején, és mindkét oldali lejtő barnássárga zsindely, a résekben mohával.",
+			"A rönk elülső vége alatt egy róka faragott feje lóg két hosszú, hegyes szarvval, az egyik oldalra dőlve és mogorván.",
+			"A fejtől balra egy élénkzöld napellenző, rajta sárga rombusszal, majdnem a földig lóg egy kis felborult pad fölött.",
+			"Elöl egy fa rúd fekszik, rajta keresztben egy sarló.",
+			"A fészerben egy üres kék fazék, egy hordó és néhány fehér zsák van."
+		]
+	},
+	"Ruined Herbalist Camp": {
+		"text": [
+			"Egy faszekér lekerekített tetővel, a vászna nagyrészt eltűnt, íves bordák és néhány élénklila vászondarab maradt.",
+			"A közepén egy ibolyakék csík fekszik, mindkét oldalán egy virágbimbó halvány körvonalával.",
+			"A közelebbi oldalon a csík vége egy görbe rúdhoz van kötve két magas, dőlő rúd között, és napellenzőt alkot.",
+			"A szekér mindkét végén egy deszka rámpa áll félig felemelve.",
+			"A rudak melletti földön egy üres fadoboz fekszik az oldalán, egy kis kék fazék, egy agyagváza, egy ásó, egy sarló és egy felborult pad között.",
+			"A szekér túlsó oldalán két sekély, üres fadoboz van, az egyik ferdén lóg."
+		]
+	},
+	"Ruined Herbalist Camp primitive (no reward)": {
+		"text": [
+			"Egy törött szekér aranyszínű fából, lekerekített tetővel, az egyik vége a földbe süllyedt, és a lila vásznának nagy része eltűnt.",
+			"Íves bordák állnak a szekér mentén, sötét vassal összefogva, és a tetejükön néhány élénklila vászondarab maradt.",
+			"Mindkét oldalon ugyanabból a vászonból egy hosszú tekercs van felkötve a darabok alatt.",
+			"A magas végén a kerekek furcsa szögben dőlnek.",
+			"Az alacsony végén egy deszka rámpa lejt le a földre, mellette egy kiesett kerék fekszik, a peremének egy darabja letört.",
+			"A szekér körül egy sarló, egy kerek fém fazék, egy láda és egy foltozott zsák fekszik."
+		]
+	},
+	"Ruined Human House": {
+		"text": [
+			"Egy kis ház világos kőből és barna gerendákból, meredek tetővel, amely alul kifelé ível.",
+			"A tetőt kékesszürke palák borítják kevés mohával, és egy sem hiányzik.",
+			"Vastag, ívelt gerendák szegélyezik a tetőt elöl és hátul, és laza fa rudak fekszenek ferdén rajtuk.",
+			"Az egyik rúd a ház elejének dől, a piros ajtótól jobbra, és magasabb az ajtónál.",
+			"Az ajtóhoz vezető kőlépcső repedezett és egyenetlen.",
+			"Az ajtótól balra egy barnássárga, zöld és kék vászon napellenző lóg rézsútosan egy borostyánszínű ablak előtt.",
+			"Alatta egy láda és egy zöld tégely van, a sarok mögött pedig egy fapad dől a falnak."
+		]
+	},
+	"Ruined Kiln": {
+		"text": [
+			"Egy kis ház meredek piros tetővel, a bal fele falakkal körülvéve, a jobb fele nyitott.",
+			"A zsindely hegyes, piros és szürkésrózsaszín, a gerinc középen megereszkedett, és faragott kígyófejek emelkednek a két végén.",
+			"Az elülső lejtőn két kék csőcsonk hajlik egymás felé, köztük hézaggal.",
+			"A hátsó lejtőn egy vastag kék kémény dől az egyik oldalra, a nyitott vége a gerinc fölött látszik.",
+			"A bal fél alatt fehér vakolatból és vörösesbarna deszkákból álló falak vannak, alacsony piros ajtóval vastag fakeretben.",
+			"A tető jobb fele sötét kő vastag oszlopokon áll.",
+			"A köztük lévő földön egy másik kéménydarab, egy leesett gerenda és egy alacsony, kerek vas kályha fekszik, a tetején villás kiszögellésekkel."
+		]
+	},
+	"Ruined Leatherworks": {
+		"text": [
+			"Egy gerendás vadászház meredek piros tetővel, a bal oldalán falakkal, a jobb oldalán csak csupasz gerendákkal.",
+			"A zsindely hegyes, élénkpiros és szürkésrózsaszín, köztük mohazölddel, és faragott kígyófejek emelkednek a gerinc mindkét végén.",
+			"A jobb vég fölött egyáltalán nincs zsindely, csak a gerinc és a szarufák.",
+			"Balra egy kisebb tető nyúlik előre a bejárat fölött, és a tetején végigfutó vastag gerenda középen eltörött.",
+			"Alatta piros deszkákból és fehér vakolatból álló falak vannak, és egy alacsony piros ajtó, amely ferdén lóg a keretében.",
+			"Jobbra, a csupasz szarufák alatt kötelek lógnak vékony rudak között, semmivel rajtuk, és két láda fekszik leesett rudak között."
+		]
+	},
+	"Ruined Lizard House": {
+		"text": [
+			"Egy kis, négyzet alapú fa csarnok meredek tetővel, az egész épület az egyik oldalra dől.",
+			"A tetőn piros és szürkéslila zsindely van, és kissé eltolódva ül, így az egyik sarokoszlop magasabbra ér, mint a széle.",
+			"A gerinc középen megrepedt, és mindkét végén egy pár faragott, nyitott szájú kígyófej van, kifelé nézve.",
+			"Közvetlenül a tető alatt hosszú, ívelt elefántcsont agyarak állnak ki mind a négy falból.",
+			"A falak világos vakolatból és lepergő piros deszkákból vannak sötét kövön, apró fehér tüskékkel szegélyezett nehéz sarokoszlopok között.",
+			"Mindkét végfalon két fekete, könnycsepp alakú ablak van egymás mellett.",
+			"Egyik falban sincs ajtó."
+		]
+	},
+	"Ruined Lumbermill": {
+		"text": [
+			"Egy kis fűrészmalom, rövid alagút alakú, a tetején lévő résben egy nagy vízikerék fekszik megdőlve.",
+			"A hosszú oldalak egymásra rakott rönkökből álló falak, és mindkét vége nyitott, mindegyik egy vastag, kerek fa boltív alatt.",
+			"A kerék a boltívek között fekszik, a peremén kék fém lapátokkal és hosszú fa tüskékkel.",
+			"A tengelye, egy vastag faragott rönk, meredeken kiáll a tetőből balra.",
+			"Minden fal kívül egy világos, villás fatörzs áll, és a villában semmi sem nyugszik.",
+			"Az elülső boltívben egy hatalmas körfűrész fekszik a földön szaggatott acélfogakkal, egy rönk és két sötét rámpa mögött.",
+			"A sarokoszlopok fatönkök, és mindegyik tetején egy mogorva hód faragott feje van."
+		]
+	},
+	"Ruined Makeshift Post (no reward)": {
+		"text": [
+			"Egy egyszerű fészer enyhén ívelt tetővel, három oldalán nyitott, és az oszlopain dől.",
+			"A tetőn felül karcos piros deszkák, a szélein kopott fehérek vannak, és sötét vasszalagok futnak át rajtuk.",
+			"Ferde, repedezett oszlopok tartják elöl, hátul pedig egyetlen narancssárga deszkákból álló fal van.",
+			"Az elülső oszlopok között egy nagy, világos fapanel, örvénylő erezettel, ferdén fekszik.",
+			"A jobb végén egy laza piros deszkadarab van felállítva.",
+			"Mindenütt ládák, egy zöld tégely, egy kis dézsa, egy hordó és törött fadarabok vannak."
+		]
+	},
+	"Ruined Manufatory": {
+		"text": [
+			"Egy kétszintes műhely fehér falakkal, lila tetőkkel, és sárgaréz és kék csövekkel minden élén.",
+			"A felső tető alacsony, a lila deszkák közepén egy hosszú, üres résszel.",
+			"Egy nagy fogaskerék fekszik megdőlve annak a tetőnek a bal első sarkán.",
+			"A kerék alatt, a bal oldal mentén egy alacsony, lekerekített, kék és zöld színes üvegből készült tető van, épen.",
+			"Elöl egy kisebb lila tető lejt le egy csúcsíves, ajtó nélküli bejárat fölé, és az ereszcsatornája az egyik végén megereszkedik.",
+			"Egy feldőlt láda fekszik a bejárat mellett, két hordó és egy másik láda pedig a bal oldali sarokban."
+		]
+	},
+	"Ruined Market": {
+		"text": [
+			"Négy kicsi, szétvert bódé egy szemetes udvar körül.",
+			"A legnagyobb egy fabódé lekerekített piros tetővel, az egyik végén nyitott, a pultja fölött egy piros lap lóg ferdén.",
+			"Az udvar túloldalán egy kisebb bódé áll sárga deszkákból és zöld táblákból, tető nélkül, csak két csupasz ívvel.",
+			"A másik két bódé a bódék között egymással szemben áll, és csak krémszínű, arany és zöld vásznak, amelyek a rudak között lógnak.",
+			"Az egyik vászon alatt egy asztal áll egyenesen, a másik alatt az asztal az oldalán fekszik.",
+			"Az udvar bejáratánál egy vastag, sötét deszka fekszik ferdén két görbe oszlopon.",
+			"Hordók, ládák és zöld tégelyek hevernek az udvaron, és egy pajzs alakú tábla fekszik a közepén."
+		]
+	},
+	"Ruined Mine (no reward)": {
+		"text": [
+			"Egy széles fa emelvény sötét vas szegéllyel, laposan a földön, hátul egy kis fészerrel, elöl pedig hatalmas fogaskerekekkel.",
+			"A fészernek enyhén ívelt teteje van karcos piros és fehér deszkákból, vassal pántolva, a hátsó fala pedig egymásra rakott rönkökből áll.",
+			"A teteje alatt egy kerek, sötét fém nyílásfedél van a deszkákba illesztve, örvénylő mintákkal borítva.",
+			"Kövér kék csövek sárgaréz gallérokkal hajlanak ki a tetőből, a fészer oldalából és az emelvény padlójából, néhány piros szelepkerékkel.",
+			"Az emelvénytől balra két hatalmas, sárgaréz lemezzel borított kerék áll egymás mellett, egy vastag, sötét dob köti össze őket.",
+			"Az elöl lévő fogaskerekek sárgaréz és kék fémből vannak.",
+			"Az egyik laposan fekszik a deszkákon, a másik a földön dől a bal sarokban."
+		]
+	},
+	"Ruined Monastery": {
+		"text": [
+			"Egy magas, kétszintes ház fagerendákból és világos kőből, a jobb oldalán egy kerek toronnyal.",
+			"A torony olyan magas, mint a ház falai, és kékesszürke pala kúp alakú teteje elhajlik a háztól.",
+			"A ház nagy teteje meredek, alul kifelé ível, kevés mohával és lyukak nélkül.",
+			"A szélei mentén az ívelt fa rudak lazák, és furcsa szögben fekszenek.",
+			"Az emeleten keskeny, csúcsíves, borostyánszínű üvegablakok vannak, mind épek.",
+			"Alattuk, elöl középen egy széles piros ajtó zárva van.",
+			"A torony lábánál egy felborult pad fekszik egy piros zászlón, amelyen szaggatott fehér jelek vannak."
+		]
+	},
+	"Ruined Pantry": {
+		"text": [
+			"Egy kétszintes ház szürkészöld kőből, mohával benőve, a jobb első sarkán megereszkedett erkéllyel.",
+			"Az erkély egy nyitott tornác fölött lóg, és az alatta lévő vastag pillér eltört és elmozdult.",
+			"Az erkélyen egy hordó fekszik az oldalán egy vörösesbarna korlát mögött, a lenti tornácon pedig egy foltozott zsák és egy megdőlt láda van.",
+			"A tornáctól balra egy sötét boltíves bejárat van, amelyben rongyos moha lóg.",
+			"Egy élénkkék vízzel teli kő ereszcsatorna fut végig a házon a két emelet között.",
+			"A fölötte lévő ablakok feketék és üresek.",
+			"A meredek tető élénkkék, az alsó szélén sárgászöld mohával, és egy hegyes sapkás kék kémény dől ki belőle hátul."
+		]
+	},
+	"Ruined Plantation": {
+		"text": [
+			"Egy kis gazdasági fészer lekerekített piros tetővel, mindkét végén nyitott, és kissé dől az oszlopain.",
+			"A piros festék lepattogzik.",
+			"Az oldalfalak sárgásbarna deszkák egy zöld táblákból álló csík fölött.",
+			"A bal faltól egy krémszínű, sárga és zöld vászon napellenző nyúlik ki két rúdig, sima barna széle majdnem a földig lóg.",
+			"Fehér zsákok, egy nyitott barna zsák, zöld fazekak és egy megdőlt láda fekszik a fészerben, előtte és a vászon alatt.",
+			"Köztük egy vastag, fekete, ívelt gerenda van.",
+			"A jobb első sarkon egy törött kerítés rövid darabja lóg egy görbe oszlopon."
+		]
+	},
+	"Ruined Press": {
+		"text": [
+			"Egy alacsony kőépület, a bal részén meredek tetővel, a jobb részén lapos tetővel.",
+			"A meredek tető élénkkék, félig benőtte a sárgászöld moha, és ferdén ül a falakon.",
+			"Alatta élénkkék vizű csatorna fut körbe az egész épület tetején.",
+			"Két nagy kék tartály áll a jobb végén, az oszlopok között látszanak.",
+			"A kerek sárgaréz fedelük látszik a lapos tetőben, és közöttük egy sárgaréz kupola fekszik az oldalán.",
+			"Az elülső falon a tartályok mellett három vastag kék és sárgaréz henger lóg egymás fölött, a legalsó ferdén.",
+			"A bal első sarok nyitott tornác, ahol egy agyagtégely és egy kék palack fekszik narancssárga függönyök közelében."
+		]
+	},
+	"Ruined Provisioner": {
+		"text": [
+			"Egy fa műhely három részből: balra egy alacsony, középen egy magasabb, jobbra pedig egy csupasz keret.",
+			"A bal és a középső résznek ívelt teteje van élénkpiros és kopott fehér deszkákból, és a középsőből egy hegyes sapkás kék kémény emelkedik.",
+			"Közvetlenül a középső tető alatt egy nyitott padlás van, ahol két hordó fekszik az oldalán.",
+			"A jobb oldali keret vastag szürke gerendákból áll, és az egyik ívelt bordája félúton letört.",
+			"Benne a deszkapadlón egy hatalmas vas üllő fekszik az oldalán ládák, egy zöld tégely és egy nagy fogaskerék között.",
+			"Az elülső rész bal végén egy sárga, zöld és kék vászon napellenző lóg ferdén a piros ajtó előtt."
+		]
+	},
+	"Ruined Rain Catcher (no reward)": {
+		"text": [
+			"Egy fa állvány nagy, magas asztal alakú, mögötte egy fém tartály, amelyen mosolygó békaarc van.",
+			"Az állvány vastag, világos keret egy deszka tető körül, négy nehéz oszlopon, amelyek közül kettő ferde és repedezett.",
+			"Egy kövér kék cső sárgaréz gallérokkal emelkedik át a tetején, átível a szélén, és a levegőben végződik.",
+			"A tartály egy nagy henger, amely az oldalán fekszik vas támasztékokon, kékesszürke és rozsdás.",
+			"A békaarc sárgaréz, és kitölti a tartály közepét, fénylő kék szemekkel és hatalmas, nyitott mosollyal.",
+			"Az állvány alatt és körül laza csőívek, két zöld tégely és hordók vannak, az egyik élénkkék vízzel tele."
+		]
+	},
+	"Ruined Rainmill": {
+		"text": [
+			"Egy karcsú, négyzet alapú torony fehér kőből és barna gerendákból, a bal oldalán alacsony, lapos tetejű szárnnyal, a jobb oldalán magasan egy hatalmas fa vízikerékkel.",
+			"A kerék fa lécekből álló dob, a végein küllőkkel, és kissé ferdén lóg.",
+			"Egy kisebb a földön fekszik alatta, két dőlő oszlop közé szorulva.",
+			"A torony teteje lapos és csupasz.",
+			"Egy hosszú, ívelt fa ereszcsatorna dől a torony bal oldalának, az alsó vége a szárny tetején van.",
+			"Az ereszcsatorna alatt egy sárga, zöld és kék vászon napellenző fekszik összezúzva a toronynak dőlve.",
+			"Egy második napellenző a földön fekszik a szárny előtt, ládák között, a torony piros ajtajához vezető kőlépcső mellett."
+		]
+	},
+	"Ruined Ranch": {
+		"text": [
+			"Egy szétvert állatkarám, egy négyzet alacsony fakerítésből, a jobb hátsó sarkában egy kis nyitott menedékkel.",
+			"A menedék alig több egy meredek tetőnél, amely élesen az egyik oldalra dől.",
+			"A zsindelye hegyes, piros és szürkéslila, a barna gerendái pedig faragott kígyófejekben végződnek a gerinc mindkét végén.",
+			"Három rövid kékesfekete oszlop tartja furcsa szögekben, a negyedik pedig a földön fekszik elöl.",
+			"A kerítés darabokban van: az egész elülső oldal laposan fekszik, a bal és a jobb oldali rudak lelógnak, az egyik végük a földön, és egyetlen oszlop dől a jobb első sarkon.",
+			"A bal hátsó sarokban egy üres fa vályú áll ferdén."
+		]
+	},
+	"Ruined Scribe": {
+		"text": [
+			"Egy kis gerendaház meredek tetővel, és szétterülő gyökerű egész fatörzsek mint sarokoszlopok.",
+			"A tető elülső lejtője kis barnássárga zsindely, köztük zöld mohával, a hátsó lejtő pedig csupasz deszka.",
+			"Egy vastag vörösesbarna rönk fut le a tető mindkét oldalszélén, és elöl ezek a rönkök világos, faragott hódfejekben végződnek, nagy kerek orral, hosszú metszőfogakkal és szigorú szemekkel.",
+			"A fejek alatt egy alacsony, kerek, kékeszöld ajtó van, és fölötte egy kötegelt rönkökből álló kis lepel lóg ferdén.",
+			"A ház jobb oldalának dőlve egy összeomlott menedék áll fa rudakból.",
+			"Egy narancssárga vászondarab megereszkedik két rúdról, mások pedig ferdén fekszenek egy zárt láda, egy párna és egy láda fölött."
+		]
+	},
+	"Ruined Sewer": {
+		"text": [
+			"Egy kis épület fehér falakkal, meredek lila tetővel és lekerekített elülső résszel, ép, kivéve a hiányzó ajtaját.",
+			"Egy vastag sárgaréz cső fekszik a tető gerince mentén, és egy rövidebb keresztezi, a végükbe kék üveg van illesztve.",
+			"Elöl középen a fal félkörben kihajlik egy alacsony, kék és zöld színes üvegből készült kupola alatt.",
+			"A kupola alatt egy keskeny, csúcsíves sárgaréz bejárat van, ajtó nélkül.",
+			"Hátul egy magas kék ablak lóg megdőlve a falban.",
+			"A bal oldali udvaron dőlő rudak vannak, köztük laza kötéllel, egymásra rakott ládák, egy feldőlt hordó és egy zsák.",
+			"Köztük ívelt sárgaréz kampók állnak, bennük egy lila vászoncsík akadt."
+		]
+	},
+	"Ruined Shelter": {
+		"text": [
+			"Egy magas, ferde fagerendás ház L alakban, két rövid szárnnyal, amelyek a sarkon egy négyzetes tömbhöz kapcsolódnak.",
+			"A tömb teteje lapos, régi deszkákból álló négyzet vastag, megereszkedett gerendák között.",
+			"Onnan egy meredek tető lejt le mindkét szárny fölött, és alul kifelé ível.",
+			"A fa zsindely rongyos, kékeszöld, a festék a szélein barnássárgára kopott, és minden lejtőből kiáll egy kis ablak élénksárga üvegekkel.",
+			"A falak szürkésbarna deszkák, mindenütt repedezettek és sebhelyesek.",
+			"Az elülső szárnynak piros ajtaja van sötét vaspántokkal.",
+			"Az oldalsó szárnynak nincs végfala, és nyitva áll a kőtömbökön álló két sarokoszlop között."
+		]
+	},
+	"Ruined SmallFarm": {
+		"text": [
+			"Egy kis faszín magas, lekerekített tetővel és nyitott bejárattal elöl, a bal oldala mentén mezőgazdasági áruk fekszenek.",
+			"A tető élénkzöld deszkákból van, a szélein kicsorbult, és alattuk mindkét oldalon világos fából álló sáv fut sötét vaspántokkal.",
+			"Egy szürke gerenda áll ki ferdén a bejárat fölött.",
+			"Bent egy hordó fekszik az oldalán egy agyagfazék mellett.",
+			"A bal fal mentén egy mintás barnássárga és zöld vászon napellenző lejt le a földig.",
+			"Alsó széle körül két fa oszlop van egy leesett léccel, fehér zsákok, egy hordó, egy feldőlt tégely és egy kis dézsa."
+		]
+	},
+	"Ruined Smelter": {
+		"text": [
+			"Egy magas, keskeny csarnok sötét kőből meredek kék tetővel, és egy hatalmas réz kémény áll a jobb első sarkán.",
+			"A tetőt mélykék zsindely borítja, szaggatott, kampós szélű réz gerendák között.",
+			"Magasan elöl, a tető csúcsa alatt egy hordó alakú sárgaréz tartály kerek vége áll ki a falból.",
+			"A tartály alatt egy kis rongyos kék tető fed egy keskeny, sötétpiros ajtót.",
+			"A kémény szegecselt rézből van, alul szélesebb, a tetején négyzetes peremmel, és kissé dől.",
+			"Mögötte egy alacsony szárny van lapos pala tetővel, ahol egy hosszú réz hegy fekszik az oldalán.",
+			"Hátul két törött kék cső, egy hatalmas és egy kicsi, áll ki a kőfalból."
+		]
+	},
+	"Ruined Smithy": {
+		"text": [
+			"Egy sötét kő csarnok meredek kék tetővel, elöl nyitott tornáccal, és a jobb falának támaszkodva egy oldalt nyitott fészerrel.",
+			"A tetőket mélykék zsindely borítja, szaggatott, kampós szélű réz gerendák között, és fekete vas tüskék futnak a legmagasabb gerinc mentén.",
+			"Egy rövid, vastag, hegyes sapkás kémény dől ki a bal lejtőből.",
+			"Széles lépcső vezet fel a tornácra, amelynek kikövezett padlója és kis, meredek saját teteje van.",
+			"A tornácon egy üllő fekszik felborulva fa ládák között.",
+			"A fészernek alacsony, lejtős teteje van kő oszlopokon, és nagy fogaskerekek fekszenek a deszkapadlóján.",
+			"A fészer és a tornác között egy hatalmas kék fém kalapács fekszik a földön, a fejében egy sor piros nyílással."
+		]
+	},
+	"Ruined Smokehouse": {
+		"text": [
+			"Egy kis fagerendás ház meredek piros tetővel, ép, kivéve a törött csöveit és a leesett kéményét.",
+			"A zsindely hegyes, piros és szürkéslila, és faragott kígyófejek emelkednek a megereszkedett gerinc mindkét végén.",
+			"Egy hegyes sapkás kékesfekete kémény fekszik laposan a hátsó lejtőn.",
+			"Az elülső lejtőn egy vastag kék cső áll ki a tetőből, lefelé hajlik, és a levegőben végződik.",
+			"Alatta egy alacsony, kerek vas kályha áll a földön, a rácsai mögött piros fény látszik.",
+			"A kályhától balra világos kőlépcső vezet fel egy piros ajtóhoz.",
+			"A sarok mögött, a bal fal mentén egy törött kerítés, egy laza csődarab, egy feldőlt hordó és egy mintás zöld és barnássárga napellenző van, amely ferdén lóg."
+		]
+	},
+	"Ruined Stamping Mill": {
+		"text": [
+			"Egy keskeny kőtorony egy kikövezett emelvény jobb oldalán, a bal oldalon pedig egy nagy gép törött darabjai fekszenek.",
+			"A toronynak kis, lekerekített, élénkkék zsindelyes teteje van moha foltokkal, és a tető alján élénkkék vizű ereszcsatorna fut.",
+			"Az ereszcsatorna alatt a felső szint egy része nyitott, a sarokoszlopok között csupasz kikövezett padlóval.",
+			"Alul rövid lépcső vezet fel egy boltíves bejárathoz, amelyben sötétzöld moha lóg.",
+			"A torony mellett egy nagy fa vízikerék fekszik megdőlve egy törött kőműves blokkon.",
+			"A kerék előtt egy hatalmas kék fém kalapács pihen fejjel lefelé a padlón, és egy sárgaréz és kék fém fogaskerék a lépcsőnek dől."
+		]
+	},
+	"Ruined Stonecutter Camp": {
+		"text": [
+			"Egy faszekér lekerekített tetővel, a vászna nagyrészt eltűnt, íves bordák és néhány élénkkék vászondarab maradt.",
+			"A bordákat kékesfekete vas köti össze, egy hosszú gerenda alatt, amely a tetején fut végig.",
+			"A közelebbi oldalon az egyik vászondarab szakadt csúcsban lóg le, egy másik pedig egy keresztrúd fölött kinyúlik, és kis napellenzőt alkot két vastag rúd között.",
+			"Mindkét kerék le van szerelve ezen az oldalon.",
+			"Tömör fából vannak, vassal szegélyezve, az egyik a szekérnek dől, a másik laposan fekszik a földön.",
+			"A túlsó oldalon a két kerék a helyén van.",
+			"Sötétszürke sziklatömbök fekszenek a szekér padlóján és a rudak körül, ládák, laza deszkák és egy csákány között."
+		]
+	},
+	"Ruined Storage": {
+		"text": [
+			"Egy nyitott raktárfészer deszkapadlóval, rövid, vastag vasoszlopokra emelve, egy nagy, lekerekített tető alatt, amely ferdén ül.",
+			"A tetőn felül repedezett piros deszkák, alul kopott fehér deszkákból álló sáv van, sötét vaspántokkal keresztbe.",
+			"Szürke oszlopok tartják a sarkokon, köztük falak nélkül.",
+			"A padlón ládák, egy az oldalán fekvő hordó, zsákok, tégelyek, egy rönk és egy leesett rúd fekszik.",
+			"Elöl a padló széle letört, és a rés alatt a földön szálkás deszkákból álló rámpa fekszik, rajta egy rönkkel és egy szürke kődarabbal."
+		]
+	},
+	"Ruined Supplier": {
+		"text": [
+			"Egy kétszintes raktárház, alul kőfalakkal és fölül többnyire nyitott emelettel, a jobb oldalán pedig két szintes fa fedélzettel.",
+			"A felső emelet csupasz deszka, és csak a hátsó felét fedi egy meredek, élénkpiros tető szürke oszlopokon.",
+			"Néhány sárga és zöld deszkapanel áll a tető alatt, és egy kisebb piros tetődarab ferdén lóg az egyik fölött.",
+			"Az alsó szintnek világos kőfalai, csúcsíves borostyánszínű ablakai és elöl egy piros ajtaja van.",
+			"A fedélzet mindkét szintjén törött korlátok vannak, és hordók, zöld tégelyek és zsákok hevernek rajtuk szerteszét.",
+			"Az ajtó előtt repedezett lépcső, egy leesett fa rámpa, egy megdőlt láda és egy az oldalán fekvő vas lámpás van, amely élénk narancssárgán világít."
+		]
+	},
+	"Ruined Tavern": {
+		"text": [
+			"Egy magas, keskeny ház fehér kőből és sötét gerendákból, a jobb falától lefelé és kifelé lejtő alacsony oldaltetővel.",
+			"A főtető meredek, kék palákkal és kevés mohával, vastag, ívelt gerendák között, és a hátuljából egy hegyes sapkás kék kémény emelkedik.",
+			"Egy laza ívelt rúd fekszik az elülső lejtőn, a rövid fa csapjai kiállnak.",
+			"Mindkét emeleten csúcsíves borostyánszínű üvegablakok vannak, és kőlépcső vezet fel a piros bejárati ajtóhoz.",
+			"Az oldaltető is kék, két külső oszlop tartja, és alatta egy második piros ajtó van.",
+			"Egy laza merevítő lejt a tető alatt, a földön pedig egy leesett cégtábla, egy láda, néhány rönk és néhány tégely fekszik."
+		]
+	},
+	"Ruined Tea Doctor": {
+		"text": [
+			"Egy sötét csarnok két szárnnyal, amelyek L alakban találkoznak, és a tető tetején megdőlve egy nagy, kerek kő üst áll.",
+			"Az üst nyitott szájában élénk bíbor örvény van.",
+			"Körülötte a lekerekített tetők tetején világos, repedezett kő van, alatta pedig zöld, levél alakú zsindely.",
+			"A falak kékesszürke táblák bütykös faragással és kis ibolyaszínű ablakokkal, fatörzsekből álló oszlopok között.",
+			"A bal oldali szárny előrenyúlik, és az elején egy róka faragott feje lóg két hosszú szarvval, az egyik oldalra dőlve.",
+			"A szárnyak közötti sarokban átlátszó kék szirmokból álló lepel lóg egy vas kályha és egy felborult fazék fölött.",
+			"A kályhától jobbra egy fekete, csúcsíves bejárat van vastag függőleges rudakkal, és az egyik oldalra dől."
+		]
+	},
+	"Ruined Tea House": {
+		"text": [
+			"Egy kis, négyzet alapú pavilon kupolás zöld tetővel.",
+			"A tetőt nagy, levél alakú zöld zsindely borítja négy ívelt barna borda között, és alul széles, rongyos rojtban végződik körös-körül.",
+			"A rojt alatt görbe fa oszlopok keretezik a kékesszürke falakat, az elsőben egy ibolyaszínű ablak lóg ferdén.",
+			"Az ablaktól jobbra egy keskeny, csúcsíves bejárat van vastag függőleges rudakkal, belül fekete.",
+			"A bejárat mellett két durva rúd áll kék lámpásokkal, az egyik dől, a másik laposan fekszik a földön.",
+			"A sarok mögött jobbra egy nagy kék fém tartály piros szelepkerékkel dől egy alacsony kő emelvénynek, és fölötte egy vastag, törött kék cső van."
+		]
+	},
+	"Ruined Temple": {
+		"text": [
+			"Egy kis templom fehér kőből és sötét gerendákból, a hosszú, meredek tetejének közepén egy kerek, az egyik oldalra dőlő toronysisakkal.",
+			"A tető kékesszürke, és a toronynak hegyes kék sapkája, a deszkáiban hézagok és kis borostyánszínű ablakai vannak.",
+			"Mindkét oldalfal mentén magas, csúcsíves borostyánszínű üvegablakok vannak.",
+			"Az elülső falon középen széles nyílás van, ajtók nélkül, a résen át csupasz gerendák futnak.",
+			"Bent üres deszkapadló van, rajta egy szakadt piros zászló.",
+			"Az elülső lépcső ferde, és a fehér kő korlátjuk egy darabja a közepükön fekszik.",
+			"Hátul egy csúcsíves ablak van, és az alatta lévő fal hiányzik."
+		]
+	},
+	"Ruined Temporary Engineering Station (no reward)": {
+		"text": [
+			"Egy megemelt deszka fedélzet rövid, vastag vasoszlopokon, fele íves tető alatt, fele nyitott, a nyitott felén egy izzó téglakohóval.",
+			"A tetőn középen karcos piros deszkák, a szélein kopott fehérek vannak, sötét vassal pántolva.",
+			"Kissé ferdén ül az oszlopain, egy sárga és zöld deszkákból álló fal fölött.",
+			"A kohó kékesszürke téglakupola, tetején magas, keskeny kéménnyel, és az alján lévő rostélyból pirosan izzó fény süt.",
+			"A mellette lévő korlát az egyik végén lelóg.",
+			"Néhány láda áll a fedélzeten, elöl pedig a törött fa lépcső halomban fekszik a fedélzet széle alatt."
+		]
+	},
+	"Ruined Tinctury": {
+		"text": [
+			"Egy alacsony, széles kunyhó lekerekített tetővel, rövid, vastag vasoszlopokra emelve, kövér kék csövekkel, amelyek több irányban kiállnak belőle.",
+			"A tető felül repedezett piros deszkákból, az oldalain piszkos fehérekből áll, néhány vaspánt meglazulva elhajlik.",
+			"Az eleje sárga deszkákból álló lapos fal, közepén sötétpiros ajtóval és előtte egy kis deszka lépcsőfokkal.",
+			"Balra egy cső a tetőről az elülső falig ível, egy másik alacsonyan jön ki, és egyenesen előre mutat a föld mentén.",
+			"Jobbra egy harmadik cső jön ki a tetőből, elhajlik a kunyhótól, és a levegőben végződik.",
+			"Egy rövid fa létra törötten fekszik a lépcsőfok előtt, egy láda, feldőlt hordók, egy zöld tégely és egy álló hordó mellett, amely élénkkék vízzel van tele."
+		]
+	},
+	"Ruined Tinkerer": {
+		"text": [
+			"Egy kis ház sötét kőből, meredek kék tetővel, és a jobb végének támaszkodva nehéz gépezet halmozódik.",
+			"Nagy, lekerekített kék zsindely borítja a tetőt, és három ívelt réz borda keresztezi elölről hátra, a középső ferde.",
+			"Rövid rézhegyek sora fut a tető alsó széle mentén, és egy hegyes sapkás kékesfekete kémény dől ki a hátsó lejtőből.",
+			"Az elülső falban egy keskeny, sötétpiros ajtó van, és mellette egy sárgaréz és kék fém fogaskerék dől a falnak.",
+			"A ház jobb végének támaszkodva két nagy, sárgaréz peremű kerék áll egy kő tömbön.",
+			"A tömb előtt egy hatalmas fém kalapács, a fejében egy sor piros nyílással, egy leesett üllő tetején fekszik."
+		]
+	},
+	"Ruined Toolshop": {
+		"text": [
+			"Egy sötét kő műhely, a bal fele meredek kék tető alatt, a jobb fele pedig lapos terasz vastag oszlopokon, amelyen át egy nagy réz kémény emelkedik.",
+			"A tetőn nagy, lekerekített kék zsindely van rongyos alsó széllel, a végein kampós réz gerendák között, és fekete vas tüskék futnak a gerinc mentén.",
+			"Alatta csúcsíves piros ablakok és egy keskeny, sötétpiros ajtó van, előtte felborulva egy üllő fekszik.",
+			"A terasz palával van kikövezve, és rajta egy láda, egy hordó és egy törött vas rúd fekszik.",
+			"A terasz alatti tér nyitott, és ott egy kerek réz kohó áll a kikövezett padlón, az oldalán narancssárga nyílásokkal.",
+			"A kémény e fölött a kohó fölött áll, de letört, és az egyik oldalra dől."
+		]
+	},
+	"Ruined Trading Post (no reward)": {
+		"text": [
+			"Egy kis, szétvert piactábor: egy kereskedő szekere leszerelt kerekekkel, mögötte egy kis üres menedék, jobbra pedig egy ferde útjelző oszlop.",
+			"A szekér laposan ül a földön, a teste az oldalán fekvő hordó alakú, tetején piros deszkákkal, oldalain sötétkék színnel, amelyre csavarodó fehér szalagokat festettek.",
+			"Fa lépcső vezet fel egy kerek tetejű ajtóhoz az elülső végén, egy nagy küllős kerék balra dől tőlük, egy másik pedig jobbra fekszik.",
+			"A menedéknek lekerekített zöld teteje van vassal pántolva, és egy törött gerenda lóg egy oszlopról a tetején.",
+			"Az útjelző oszlop tetején egy kék fém nyíl áll ki, és egy fa kar lóg le a földig.",
+			"Hordók, zsákok és ládák fekszenek a három között."
+		]
+	},
+	"Ruined Trappers Camp": {
+		"text": [
+			"Egy kerekeken álló ketrecnek épített szekér, a tetején nagy lyukakkal.",
+			"A keret vastag aranyszínű fagerendákból áll, kék vassal összekötve, és ívelt vasrudak futnak át a tetején és le az oldalakon, köztük széles hézagokkal.",
+			"Rongyos piros bőrcsíkok lógnak a tető megmaradt része fölött, egy pedig görbe rudakra van kifeszítve a bal oldalon kis napellenzőként.",
+			"A napellenző alatt két kis vasketrec fekszik, mellettük pedig egy kerek csapda szaggatott fogakkal.",
+			"A kerekek kék vasból vannak, a peremük körül hosszú tüskékkel.",
+			"A bent lévő deszkapadlón ládák, egy dézsa és egy nagy, világos csont van, és egy hosszú fejsze fekszik a földön elöl keresztben."
+		]
+	},
+	"Ruined Trappers Camp Primitive (no reward)": {
+		"text": [
+			"Egy ketrecnek épített faszekér, az egyik végén tágra nyitva, a teteje nagyrészt eltűnt.",
+			"A keret vastag, aranyszínű fagerenda, a sarkokon sötét vassal összekötve, és egy nehéz gerenda fut végig a tetején.",
+			"A gerenda közepe fölött ívelt vasrudakból álló lekerekített rész van.",
+			"Rongyos piros vászon- vagy bőrcsíkok lógnak a gerendáról mindkét oldalon le.",
+			"A nyitott végén deszkapadló, két láda és egy világos csont van.",
+			"A másik véget függőleges vasrudak zárják le, és az egyik oldalon lévők eldeformálódtak.",
+			"A kerekek vastagok és kékesszürkék, és furcsa szögben kifelé dőlnek.",
+			"A földön mellettük két kis vasketrec, egy széles, fénylő pengéjű fejsze és egy üres kerek dézsa fekszik."
+		]
+	},
+	"Ruined Weaver": {
+		"text": [
+			"Egy kétszintes fagerendás ház, amelynek csak a hátsó fele körül vannak falak, az elülső fele csupasz oszlopok és gerendák.",
+			"A hátsó fele ép, sárga és zöld deszkafalakkal, élénkpiros tetővel és kis borostyánszínű ablakokkal, az egyik ferdén lóg.",
+			"Az elülső felének vannak emeletei, de nincsenek falai és teteje, csak két gerenda, amely csúcsban találkozik, és egy laza gerenda lóg róluk.",
+			"A felső emeletén egy fakó barna vászon lóg egy piros ajtó mellett, amely a hátsó részbe vezet.",
+			"Az alsó emeleten egy halom fehér zsák, egy az oldalán fekvő zöld tégely és egy láda van.",
+			"A ház bal oldalának támaszkodva egy alacsony piros tető áll megdőlve rövid oszlopokon, és előtte a földön egy cégtábla fekszik."
+		]
+	},
+	"Ruined Woodcutters Camp": {
+		"text": [
+			"Egy lekerekített tetejű faszekér, az egyik oldalra dől, egy kereke hiányzik, és a tetejének fele hiányzik.",
+			"A tető egy sor íves kék vaskarika, köztük csak néhány piros deszkafolttal, és vastag rönkök vannak bent felhalmozva.",
+			"Egész nyírfatörzsek vannak mindkét oldalra hevederrel rögzítve, durván hegyesre faragva.",
+			"Az elülső vége nyitott boltív deszka rámpával.",
+			"Egy hatalmas fejsze fekszik ferdén a boltív tetején, és egy köteg hasított fa lóg ferdén mellette.",
+			"A szekértől balra a földön egy fatönk áll, hozzá támasztva egy közönséges fejsze, mellette néhány sötét rönk és egy törött kerítésdarab."
+		]
+	},
+	"Ruined Workshop": {
+		"text": [
+			"Egy nagy, L alakú rönképület vastag, lekerekített kéreg tetők alatt, amelyeknek a tetején nagy négyzetes nyílások vannak.",
+			"A tetők hullámos kéregrétegekből állnak, fölül narancssárgák és mohásak, alul világosak, és minden nyílást kék vas keret szegélyez.",
+			"Az elülső nyílásban egy hatalmas, fából és kék fémből készült dob fekszik ferdén.",
+			"A pereme nagy fa tüskékkel van kirakva, és a kerek vége egy szigorú öregember arcának van kifaragva, nagy orral és hosszú szakállal.",
+			"A tetők alatt egész fatörzsek állnak a rönkfalak sarkain, és az elülső ajtó kerek, kékeszöld és nagyon kicsi.",
+			"Az épület jobb vége alul nyitott, és egy fogas fém kerék és egy hatalmas körfűrész szaggatott, ívelt fogakkal fekszik ott."
+		]
+	}
+}

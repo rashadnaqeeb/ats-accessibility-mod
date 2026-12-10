@@ -1,0 +1,85 @@
+{
+	"construction": {
+		"text": [
+			{
+				"site=early": "Un'impalcatura di legno spoglia, con piani di assi su pali, fissata con giunti di metallo, con nuvolette di polvere intorno.",
+				"site=middle": "Un'alta impalcatura di legno con piani di assi su pali, fissata con giunti di metallo, con un edificio semisepolto che emerge dal terreno al suo interno.",
+				"site=late": "Una bassa impalcatura di legno si trova intorno ai muri."
+			}
+		]
+	},
+	"cysts": {
+		"text": [
+			{
+				"cysts=one&storm=no": "Un bocciolo chiuso grigio-blu, circondato da un anello di foglie verde vivo, cresce sull'edificio.",
+				"cysts=many&storm=no": "Boccioli chiusi grigio-blu, ciascuno circondato da un anello di foglie verde vivo, crescono sull'edificio.",
+				"cysts=one&storm=yes": "Un enorme fiore aperto cresce sull'edificio, con petali viola pallido, blu scuro sulle punte e segnati da macchie rosse e turchesi.",
+				"cysts=many&storm=yes": "Enormi fiori aperti crescono sull'edificio, con petali viola pallido, blu scuro sulle punte e segnati da macchie rosse e turchesi."
+			}
+		]
+	},
+	"fog": {
+		"text": [
+			{
+				"biome=Bay&season=Drizzle": "Una fitta nebbia verde petrolio intenso copre l'intera radura, fino agli alberi attorno al suo bordo.",
+				"biome=Bay&season=Clearance": "Una fitta nebbia verde petrolio chiaro copre l'intera radura, fino agli alberi attorno al suo bordo.",
+				"biome=Bay&season=Storm": "Una fitta nebbia blu navy intenso copre l'intera radura, fino agli alberi attorno al suo bordo.",
+				"biome=Cave&season=Drizzle": "Una fitta nebbia blu acciaio copre l'intera radura, fino agli alberi attorno al suo bordo.",
+				"biome=Cave&season=Clearance": "Una fitta nebbia blu grigiastro pallido, quasi bianca, copre l'intera radura, fino agli alberi attorno al suo bordo.",
+				"biome=Cave&season=Storm": "Una fitta nebbia blu intenso copre l'intera radura, fino agli alberi attorno al suo bordo.",
+				"biome=Coral Forest&season=Drizzle": "Una fitta nebbia viola-blu, con chiazze di blu più chiaro, copre l'intera radura, fino agli alberi attorno al suo bordo.",
+				"biome=Coral Forest&season=Clearance": "Una fitta nebbia viola, vicina al magenta, copre l'intera radura, fino agli alberi attorno al suo bordo.",
+				"biome=Coral Forest&season=Storm": "Una fitta nebbia blu-viola intenso copre l'intera radura, fino agli alberi attorno al suo bordo.",
+				"biome=Cursed Royal Woodlands&season=Drizzle": "Una fitta nebbia blu navy intenso copre l'intera radura, fino agli alberi attorno al suo bordo.",
+				"biome=Cursed Royal Woodlands&season=Clearance": "Una fitta nebbia verde petrolio-blu chiaro copre l'intera radura, fino agli alberi attorno al suo bordo.",
+				"biome=Cursed Royal Woodlands&season=Storm": "Una fitta nebbia blu reale intenso copre l'intera radura, fino agli alberi attorno al suo bordo.",
+				"biome=Moorlands&season=Drizzle": "Una fitta nebbia azzurro cielo pallido copre l'intera radura, fino agli alberi attorno al suo bordo.",
+				"biome=Moorlands&season=Clearance": "Una fitta nebbia blu molto pallido, biancastro, copre l'intera radura, fino agli alberi attorno al suo bordo.",
+				"biome=Moorlands&season=Storm": "Una fitta nebbia blu medio copre l'intera radura, fino agli alberi attorno al suo bordo.",
+				"biome=Poro Biome&season=Drizzle": "Una fitta nebbia verde mare copre l'intera radura, fino agli alberi attorno al suo bordo.",
+				"biome=Poro Biome&season=Clearance": "Una fitta nebbia verde petrolio vivo copre l'intera radura, fino agli alberi attorno al suo bordo.",
+				"biome=Poro Biome&season=Storm": "Una fitta nebbia verde petrolio scuro, che sfuma nel blu navy ai bordi, copre l'intera radura, fino agli alberi attorno al suo bordo.",
+				"biome=Royal Woodlands&season=Drizzle": "Una fitta nebbia blu-grigio copre l'intera radura, fino agli alberi attorno al suo bordo.",
+				"biome=Royal Woodlands&season=Clearance": "Una fitta nebbia grigio pallido con una leggera sfumatura lilla copre l'intera radura, fino agli alberi attorno al suo bordo.",
+				"biome=Royal Woodlands&season=Storm": "Una fitta nebbia blu intenso con una leggera sfumatura viola copre l'intera radura, fino agli alberi attorno al suo bordo.",
+				"biome=Sealed Biome&season=Drizzle": "Una fitta nebbia blu vivo, con fasce più chiare, copre l'intera radura, fino agli alberi attorno al suo bordo.",
+				"biome=Sealed Biome&season=Clearance": "Una fitta nebbia viola scuro e spento copre l'intera radura, fino agli alberi attorno al suo bordo.",
+				"biome=Sealed Biome&season=Storm": "Una fitta nebbia blu navy molto scuro, quasi nera, copre l'intera radura, fino agli alberi attorno al suo bordo.",
+				"biome=Wasteland&season=Drizzle": "Una fitta nebbia marrone chiaro polveroso copre l'intera radura, fino agli alberi attorno al suo bordo.",
+				"biome=Wasteland&season=Clearance": "Una fitta nebbia ocra dorato, vicina al giallo senape, copre l'intera radura, fino agli alberi attorno al suo bordo.",
+				"biome=Wasteland&season=Storm": "Una fitta nebbia marrone scuro opaco con una leggera sfumatura malva copre l'intera radura, fino agli alberi attorno al suo bordo.",
+				"biome=The Marshlands&season=Drizzle": "Una rete di fili blu-grigio pallido copre l'intera radura, fino agli alberi attorno al suo bordo. Sotto la rete il terreno è blu scuro, quasi nero, con arancione ruggine che si vede tra gli spazi vuoti.",
+				"biome=The Marshlands&season=Clearance": "Una rete di fili pallidi copre l'intera radura, fino agli alberi attorno al suo bordo. Sotto la rete il terreno è blu indaco, con arancione ruggine spento che si vede tra gli spazi vuoti.",
+				"biome=The Marshlands&season=Storm": "Una rete di fili blu-grigio pallido copre l'intera radura, fino agli alberi attorno al suo bordo. Sotto la rete il terreno è blu navy scuro, e solo un po' di arancione ruggine si vede tra gli spazi vuoti.",
+				"biome=other": "Una fitta nebbia copre l'intera radura, fino agli alberi attorno al suo bordo."
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "La superficie della nebbia è liscia, con deboli strisce più scure che l'attraversano in lunghe fasce oblique.",
+				"biome=Cursed Royal Woodlands": "Molte strisce scure, quasi nere, attraversano la superficie della nebbia in lunghe fasce oblique.",
+				"biome=Moorlands": "La superficie della nebbia è liscia, con morbide chiazze più scure di nuvola che scorrono sopra."
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Cursed Royal Woodlands,Moorlands,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "Non si vede nulla del terreno sottostante."
+			},
+			{
+				"marker=dangerous": "Sopra il centro della radura fluttua il teschio d'osso pallido di una bestia con un muso lungo e stretto e i denti scoperti, visto di fronte. Due grandi corna marrone scuro si curvano dalla testa verso i due lati e finiscono in spirali strette, con piccole spine lungo le spirali.",
+				"marker=forbidden": "Sopra il centro della radura fluttua uno scudo nero e spinoso a forma di testa di lupo con le orecchie appuntite, con un bagliore rosso intorno al bordo. Sullo scudo c'è il teschio d'osso pallido di una bestia che ringhia, con occhi rossi luminosi, una crepa scura lungo la fronte e le fauci spalancate piene di lunghe zanne.",
+				"marker=none&info=yes": "Sopra il centro della radura fluttua un piccolo rombo arancione con il bordo scuro e una lettera i nera."
+			},
+			{
+				"marker=dangerous&info=yes": "Accanto alla punta del corno destro c'è un piccolo rombo arancione con il bordo scuro e una lettera i nera.",
+				"marker=forbidden&info=yes": "In alto a destra dello scudo c'è un piccolo rombo arancione con il bordo scuro e una lettera i nera."
+			}
+		]
+	},
+	"worldfog": {
+		"text": [
+			"Nuvole di tempesta blu scuro coprono la terra, in strati pesanti e vorticosi di blu navy e grigio ardesia.",
+			"Sottili strisce di pioggia cadono attraverso le nuvole, e poche linee a zigzag scure e deboli le attraversano.",
+			"Non si vede nulla della terra sottostante.",
+			{
+				"marker=object": "Un punto interrogativo dorato fluttua sopra le nuvole."
+			}
+		]
+	}
+}

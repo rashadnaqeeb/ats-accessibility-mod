@@ -1,0 +1,44 @@
+{
+	"0_Square": {
+		"text": [
+			"Schiefe Fachwerkhäuser mit leuchtend orangefarbenen Dächern stehen dicht gedrängt unter einem blauen Himmel.",
+			"Dahinter steht ein riesiger grauer Steinturm, so groß, dass nur sein Sockel ins Bild passt."
+		]
+	},
+	"1_Forge": {
+		"text": [
+			"Ein dicker, quadratischer Turm aus weißen Ziegeln, mit Bändern aus dunklem Metall ringsum und Messingrohren an den Seiten.",
+			"Daneben steht ein Fachwerkhaus mit einem tiefblauen Dach, und hinter ihm zieht schwarzer Rauch über den Himmel."
+		]
+	},
+	"2_Pionieer": {
+		"text": [
+			"Die Seite eines hohen Fachwerkgebäudes, weiß zwischen den braunen Balken, mit einem Holzbalkon unter einem blauen Dach.",
+			"Rechts liegen niedrigere blaue Dächer, vor einem dunstigen grünen Wald und einem grauen Himmel."
+		]
+	},
+	"3_Archives": {
+		"text": [
+			"Ein großer grauer Eingang aus Stein, darüber zwei geschwungene Dachspitzen mit goldenem Rand, eine über der anderen.",
+			"Breite Stufen führen hinauf zu einer roten Bogentür mit je einem leuchtenden bernsteinfarbenen Fenster an beiden Seiten, und grüne Pflanzen hängen über die Mauervorsprünge."
+		]
+	},
+	"4_Temple": {
+		"text": [
+			"Eine weiße Kirche aus Stein mit dicken, quadratischen Türmen und steilen, hellblauen Dächern.",
+			"Orangefarbenes Licht füllt den Torbogen und die spitzen Fenster, und der Himmel dahinter ist schwer und grau."
+		]
+	},
+	"5_FirstDawn": {
+		"text": [
+			"Eine große Fachwerkhalle auf einer grasbewachsenen Anhöhe, mit einem blauen Dach und zwei runden Holztürmchen.",
+			"Drei hölzerne Räder, das größte halb so hoch wie die Halle, sind an ihrer Seite angebracht."
+		]
+	},
+	"6_ResearchTower": {
+		"text": [
+			"Ein schmaler schwarzer Turm auf einem kahlen Felsen, aus dessen Spitze blaue Blitze schießen.",
+			"Blaues Licht leuchtet in den schmalen Fenstern und zwischen den gebogenen Krallen an der Spitze, und orangefarbene Lava fließt an einem dunklen Berg dahinter hinab."
+		]
+	}
+}

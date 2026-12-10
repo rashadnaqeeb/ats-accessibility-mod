@@ -1,0 +1,378 @@
+{
+	"Modifier_2Races": {
+		"text": [
+			"Un cráneo gigante de roca pálida gris azulada, con una cueva oscura debajo de sus dientes superiores.",
+			"La parte posterior del cráneo descansa en el suelo como un montículo áspero y redondeado, y la cara está levantada al frente.",
+			"No tiene mandíbula inferior. Una gruesa losa de roca baja en pendiente desde cada mejilla hasta el suelo, y la cueva se abre entre las dos losas.",
+			"Sobre la corta hilera de dientes están el agujero de la nariz, manchado de rojo oscuro, y dos cuencas de los ojos profundas y redondas.",
+			"La frente que está sobre ellos está cubierta de largas arrugas.",
+			"Vetas de musgo amarillo verdoso y de color rojo óxido bajan por las mejillas.",
+			"El cráneo está sobre una plataforma escalonada de seis lados, de piedra pálida y agrietada."
+		]
+	},
+	"Modifier_3Orders": {
+		"text": [
+			"Un fuerte pequeño y sin techo: un anillo de seis lados de muro de piedra alrededor de un patio vacío, con una torre cuadrada en una esquina.",
+			"La torre es baja y gruesa, pero se eleva bastante por encima del muro.",
+			"Es de ladrillo gris azulado oscuro, con ventanas angostas y apuntadas.",
+			"Su parte superior plana es más ancha que la torre misma y tiene un gran bloque de piedra en cada esquina.",
+			"El muro es de piedra oscura y agrietada, cubierto con losas verde pálido, y un poste grueso lo sostiene en cada una de las otras esquinas.",
+			"Arcos apuntados sin puertas se abren en sus lados.",
+			"El fuerte está sobre una plataforma escalonada de seis lados, de piedra azul verdosa desgastada."
+		]
+	},
+	"Modifier_4Races": {
+		"text": [
+			"El tocón de un árbol enorme y viejo con el rostro de un anciano triste.",
+			"La parte superior del tocón está rota en diagonal, y musgo verde vivo la cubre donde estaría el cabello del anciano.",
+			"Sus cejas gruesas también son de musgo. Se inclinan hacia arriba en el medio con preocupación, sobre ojos pequeños y oscuros con grandes bolsas debajo.",
+			"Tiene una nariz larga y angosta y un bigote caído de musgo verde.",
+			"Debajo del bigote, la corteza baja en pliegues profundos que forman su barba y se ensanchan hasta la base del tocón.",
+			"La corteza del rostro es de un marrón claro y cálido.",
+			"Una rama delgada y sin hojas sale a cada lado.",
+			"El tocón está en medio de una plataforma escalonada de seis lados, de piedra pálida azul verdosa."
+		]
+	},
+	"Modifier_AbandonedSettlement": {
+		"text": [
+			"Tres casas diminutas y vacías dispuestas en un triángulo irregular, con rocas grandes y oscuras entre ellas.",
+			"Cada una tiene paredes de yeso gris blanquecino entre postes pálidos, y un techo azul intenso muy inclinado con bordes gruesos y elevados.",
+			"Una casa es un poco más grande que las otras, con un ala corta en un lado.",
+			"Las casas están inclinadas en distintos ángulos, y una está tan hundida que sus paredes apenas sobresalen del suelo.",
+			"No tienen puertas ni ventanas propiamente dichas, solo unos pocos agujeros pequeños y negros en el yeso.",
+			"Las rocas grandes tienen bordes afilados y son de color azul negruzco, y algunas son tan largas como una casa.",
+			"Todo está sobre una plataforma escalonada de seis lados, de piedra azul verdosa con manchas de musgo amarillento."
+		]
+	},
+	"Modifier_BanditCamp": {
+		"text": [
+			"Una sola tienda de campaña andrajosa con un estandarte negro en un poste a su lado.",
+			"La tienda es larga y baja, con dos lados inclinados que se juntan arriba, y cuelga entre dos postes gruesos de madera, uno en cada extremo.",
+			"Los lados son de lona pálida y remendada.",
+			"Una mancha de rojo vivo con bordes irregulares los recorre desde arriba, y los dos extremos de la tienda son de color rojo oscuro.",
+			"Cuerdas cortas sujetan los lados a estacas.",
+			"El estandarte cuelga de un travesaño en un poste grueso, que es más alto que la tienda. Es una tela negra lisa, cortada en punta en la parte inferior.",
+			"No hay nada más en la plataforma, que es de seis lados, escalonada y de piedra azul verdosa agrietada."
+		]
+	},
+	"Modifier_BarrenGrounds": {
+		"text": [
+			"Un cráneo gigante con forma humana y expresión de enojo, entre rocas.",
+			"El hueso es viejo y amarillento, y la parte superior del cráneo es ancha, lisa y abovedada.",
+			"Arrugas profundas suben por la frente entre dos cejas muy inclinadas, sobre cuencas de los ojos negras y vacías.",
+			"La nariz es un agujero oscuro y triangular, y debajo de ella una hilera de grandes dientes superiores descansa en el suelo.",
+			"Falta la mandíbula inferior.",
+			"Trozos de piedra gris azulada oscura están apoyados contra los lados y la parte posterior, y llegan más o menos a la altura de los pómulos.",
+			"El cráneo y las rocas están sobre una plataforma escalonada de seis lados, de piedra pálida y agrietada, con algunas manchas de musgo."
+		]
+	},
+	"Modifier_CornerstoneLimit": {
+		"text": [
+			"Una almeja gigante, bien abierta, con una perla del tamaño de una roca grande adentro.",
+			"La concha inferior está plana, y púas afiladas sobresalen por todo su borde.",
+			"La concha superior se levanta detrás de la perla y se curva hacia adelante sobre ella, y su borde tiene puntas romas y en forma de gancho.",
+			"Por dentro, ambas conchas son de un naranja vivo y luminoso.",
+			"La perla es de color blanco crema y muy brillante.",
+			"El exterior de la almeja es de color marfil opaco, más verdoso en la parte posterior, donde largas costillas se abren hacia arriba desde la bisagra.",
+			"Descansa sobre una plataforma escalonada de seis lados, de piedra azul verdosa."
+		]
+	},
+	"Modifier_DangerousLands": {
+		"text": [
+			"Las costillas desnudas y la columna rota de una bestia grande, medio enterradas en el suelo.",
+			"La columna es una hilera curva de huesos gruesos y pálidos que cruza por el medio, con un hueco.",
+			"A ambos lados, largas costillas afiladas sobresalen del suelo y se curvan una hacia la otra.",
+			"Algunas son altas, y otras son cortas o están casi enterradas.",
+			"No hay cráneo.",
+			"Rocas azul negruzco de bordes afilados están alrededor de los huesos.",
+			"Debajo de ellas hay una plataforma escalonada de seis lados, de piedra azul verdosa con manchas de musgo amarillo."
+		]
+	},
+	"Modifier_ForbiddenLands": {
+		"text": [
+			"Una barricada tosca de estacas afiladas, con un letrero en blanco en un poste a su lado.",
+			"La barricada es una sola viga larga, sostenida sobre el suelo por tres pares de estacas cruzadas.",
+			"Cada estaca es un poste grueso de madera cortado en punta afilada, con una banda azul debajo de la punta.",
+			"En cada par, una estaca es más alta y llega bastante por encima de la viga.",
+			"El letrero es una tabla lisa fijada a su poste, sin nada escrito.",
+			"Rocas grandes, oscuras y angulosas están en la base de las estacas y alrededor del poste.",
+			"Todo está sobre una plataforma escalonada de seis lados, de piedra azul verdosa cubierta de musgo."
+		]
+	},
+	"Modifier_FretileMeadows": {
+		"text": [
+			"Una planta dorada muy grande, una mata espesa de hojas enormes que crecen desde un solo punto.",
+			"Las hojas son anchas y rígidas, con dientes profundos y puntiagudos a lo largo de los bordes, y muchas de las puntas se enroscan en forma de gancho.",
+			"Las más altas están erguidas en el medio.",
+			"Las demás se inclinan hacia afuera en capas, hasta llegar a hojas pequeñas y arrugadas alrededor de la base.",
+			"Son de un dorado pálido y cálido, que se vuelve marrón anaranjado dentro de la mata.",
+			"La planta crece en medio de una plataforma escalonada de seis lados, de piedra azul verdosa."
+		]
+	},
+	"Modifier_Frosts": {
+		"text": [
+			"Un grupo de espigas de hielo altas y afiladas, que se elevan rectas desde una plataforma de piedra.",
+			"Son de un turquesa vivo y luminoso, perfectamente lisas, y cada una se estrecha hasta una punta muy fina.",
+			"La más alta está cerca de un borde de la plataforma y es varias veces más alta que la más pequeña.",
+			"Las demás están repartidas por el resto de la plataforma, de todos los tamaños.",
+			"En la base, las espigas más grandes se ensanchan en hielo grueso y abultado que se extiende sobre la piedra.",
+			"Debajo de la más alta, este hielo llega hasta los escalones de la plataforma.",
+			"La plataforma es de seis lados y de piedra gris verdosa opaca."
+		]
+	},
+	"Modifier_GatheringStorm": {
+		"text": [
+			"Tres grandes anillos de piedra azul oscuro, que giran en el aire alrededor de una esfera luminosa, con relámpagos azules a su alrededor.",
+			"Nada los sostiene ni los une entre sí.",
+			"Los anillos están uno dentro de otro, cada uno inclinado en su propio ángulo.",
+			"Los dos anillos exteriores son angostos y lisos, en tonos mezclados de negro, verde azulado y azul vivo.",
+			"El anillo interior es ancho y plano, formado por cuatro segmentos, con runas curvas que brillan en azul vivo.",
+			"La esfera del centro está tallada con una espiral y brilla con el mismo azul.",
+			"Relámpagos ramificados salen de los anillos y recorren el suelo, una luz azul los rodea, y chispas blancas y redondas flotan a su lado.",
+			"Debajo hay una plataforma escalonada de seis lados, vacía, de piedra pálida y cubierta de musgo."
+		]
+	},
+	"Modifier_HostilityPeople": {
+		"text": [
+			"Un gran montículo de roca gris desnuda con una cueva baja y oscura en un extremo y una pequeña plataforma de madera frente a ella.",
+			"La roca es más alta sobre la entrada de la cueva y baja en pendiente detrás de ella.",
+			"Su superficie tiene arrugas y pliegues, con manchas de musgo verde y amarillento.",
+			"La plataforma de madera son unas pocas tablas marrones y curvas.",
+			"Su extremo interior está encajado en la cueva, y su extremo exterior descansa sobre dos postes gruesos de madera con bandas azules cerca de la parte superior.",
+			"Rocas más pequeñas están apoyadas contra los lados de la roca grande.",
+			"Todo está sobre una plataforma escalonada de seis lados, de piedra azul verdosa."
+		]
+	},
+	"Modifier_InitialHostility": {
+		"text": [
+			"Dos espadas gigantes de piedra, clavadas con la punta hacia abajo en el suelo.",
+			"Se inclinan en direcciones distintas, una más grande que la otra, y la parte inferior de cada hoja está enterrada.",
+			"Las empuñaduras son de piedra pálida y desgastada, con puños largos y redondos, una bola en el extremo y guardas anchas y astilladas.",
+			"Las hojas son anchas y de color azul acero, con muescas a lo largo de los bordes y un panel oscuro manchado de óxido por el centro.",
+			"Una grieta cruza por completo la hoja más grande cerca del suelo.",
+			"Rocas azul negruzco están alrededor de las espadas, sobre una plataforma escalonada de seis lados, de piedra azul verdosa cubierta de musgo."
+		]
+	},
+	"Modifier_InitialImpatience": {
+		"text": [
+			"Un grupo apretado de cristales azules muy grandes, inclinados hacia afuera desde el centro en todas direcciones.",
+			"Dos de ellos son mucho más altos que los demás, gruesos en la base y estrechos hasta una punta afilada.",
+			"Los más pequeños crecen alrededor de la base de estos dos.",
+			"Los cristales son de un azul vivo y transparente, con una red de líneas más pálidas por toda su superficie, y se oscurecen hasta un azul marino en las puntas.",
+			"Sus lados son planos, con bordes afilados entre ellos.",
+			"Crecen desde el centro de una plataforma escalonada de seis lados, de piedra gris verdosa opaca."
+		]
+	},
+	"Modifier_LandOfGreed": {
+		"text": [
+			"Un sapo dorado enorme y gordo, sentado con las patas dobladas y una expresión de satisfacción en el rostro.",
+			"Su papada hinchada sobresale al frente y ocupa casi la mitad de su cuerpo.",
+			"Sobre la papada hay una boca muy ancha, con los labios apretados y vueltos hacia abajo en las comisuras.",
+			"Más arriba hay dos ojos redondos y pálidos con pupilas en forma de rendija oscura, medio cubiertos por párpados pesados.",
+			"La espalda baja suavemente por detrás, y las patas son simples bultos redondeados a los lados.",
+			"El oro es intenso y brillante, con sombras marrones en los pliegues, manchas azuladas y una red de líneas más brillantes sobre la papada.",
+			"El sapo está sentado en medio de una plataforma escalonada de seis lados, de piedra azul verdosa."
+		]
+	},
+	"Modifier_Move": {
+		"text": [
+			"Una piedra erguida, alta y verde, que flota en el aire, sujeta por cadenas.",
+			"La piedra es más ancha un poco por encima del medio. Se estrecha hasta un pico alto arriba y una punta roma abajo, y esa punta inferior queda justo sobre el suelo.",
+			"Es de color verde esmeralda con toques de turquesa.",
+			"El frente está tallado con líneas curvas: un pequeño ojo en forma de rombo arriba, dos tallos que se enroscan hacia abajo desde él y una media luna ancha con las puntas hacia arriba.",
+			"Debajo de la media luna, un collar grueso de hierro oscuro rodea la piedra.",
+			"Tres cadenas pesadas de color azul negruzco bajan en pendiente desde el collar hasta unas estacas cortas de madera.",
+			"Las estacas están en el borde de una plataforma escalonada de seis lados, vacía, de piedra pálida azul verdosa."
+		]
+	},
+	"Modifier_NoControl": {
+		"text": [
+			"Un monasterio pequeño y sólido, de dos pisos, con rocas grandes amontonadas alrededor de sus paredes.",
+			"El piso superior es mucho más pequeño que el inferior y está en medio de su techo.",
+			"Cada piso tiene un techo azul intenso muy inclinado con dos lados en pendiente.",
+			"Las paredes son de yeso liso gris lila pálido, y postes gruesos que se ensanchan hacia el suelo sostienen las esquinas inferiores.",
+			"No se ven puertas, y no hay ventanas, excepto unos pocos agujeros oscuros muy pequeños.",
+			"Las rocas grandes son de color gris oscuro y azul verdoso, y ocultan la parte inferior de las paredes.",
+			"Debajo de ellas hay una plataforma escalonada de seis lados, de piedra azul verdosa."
+		]
+	},
+	"Modifier_NoGeysers": {
+		"text": [
+			"Un buitre gigante, de pie con el cuello erguido y las alas medio extendidas.",
+			"Su cabeza sin plumas es de color rojo vivo, con ojos pequeños y negros y un pico grueso y ganchudo de color azul negruzco.",
+			"El cuello largo y sin plumas es arrugado y de un rojo más opaco.",
+			"El pecho está cubierto de plumas azul pálido, que se oscurecen hasta el negro hacia la cola.",
+			"Las alas están extendidas desde los hombros, negras y azules, con puntas redondeadas y el borde posterior desigual.",
+			"El buitre está de pie sobre dos patas rosadas con garras y mira fijamente hacia adelante.",
+			"No hay nada más en la plataforma escalonada de seis lados, de piedra verde pálido y agrietada."
+		]
+	},
+	"Modifier_NoGladeInfo": {
+		"text": [
+			"Cuatro lápidas oscuras, muy juntas entre rocas grandes, grises y dentadas.",
+			"Una está al fondo, mucho más alta que las demás, con la parte superior triangular.",
+			"Las tres de adelante son losas gruesas con la parte superior redondeada, sobre bases pesadas, y cada una está inclinada en un ángulo distinto.",
+			"Todas son de piedra azul verdosa, astillada en los bordes, con un panel hundido, profundo y oscuro en el frente.",
+			"No hay nombres en los paneles, solo tenues manchas de color rojo óxido.",
+			"La plataforma de abajo es de seis lados y escalonada, de la misma piedra fría y cubierta de musgo."
+		]
+	},
+	"Modifier_NoGoodsRefund": {
+		"text": [
+			"Un torbellino pálido que gira sobre una plataforma de piedra vacía y es lo bastante ancho para cubrir la mayor parte de ella.",
+			"El viento es medio transparente, de un blanco lechoso y polvoriento.",
+			"Visto desde arriba, forma anillos dentro de anillos, con un espacio vacío en el medio.",
+			"Líneas finas y brillantes atraviesan los anillos, y motas pálidas vuelan alrededor del borde exterior.",
+			"Debajo del viento, algunas rocas grandes gris azulado de bordes afilados están cerca del borde de la plataforma.",
+			"La plataforma es de seis lados, escalonada y azul verdosa, con una depresión poco profunda en el medio y algunas manchas amarillas."
+		]
+	},
+	"Modifier_NoHostility": {
+		"text": [
+			"Una torre de vigilancia cuadrada y gruesa, de piedra, con un techo azul vivo sobre un mirador abierto en la parte superior.",
+			"Las paredes son de ladrillo gris oscuro, y en cada esquina un soporte grueso de ladrillo se ensancha en escalones hacia el suelo.",
+			"Entre estos soportes, cada lado tiene una ventana angosta y apuntada, negra por dentro.",
+			"Arriba las paredes se ensanchan para sostener el piso del mirador, que tiene un gran bloque de piedra pálida en cada esquina.",
+			"Un poste corto de madera está sobre cada bloque, y los cuatro postes sostienen el techo, una pirámide de pizarras azules.",
+			"El mirador está vacío.",
+			"Unas pocas rocas angulosas están alrededor de la base de la torre, sobre una plataforma escalonada de seis lados, de piedra azul verdosa."
+		]
+	},
+	"Modifier_NoLeaving": {
+		"text": [
+			"Una pirámide escalonada de piedra pálida, con forma de estrella vista desde arriba.",
+			"Se eleva en niveles, cada uno más pequeño que el de abajo, y el borde de cada nivel forma zigzag con esquinas agudas.",
+			"Un canal de agua turquesa recorre la repisa de cada nivel.",
+			"Las paredes entre los canales son de color blanco crema, con pequeños agujeros oscuros, y enredaderas verde vivo cuelgan por ellas en algunos lugares.",
+			"En la cima hay una pirámide lisa y puntiaguda, casi blanca, con una banda oscura y delgada alrededor y una hilera de ranuras angostas debajo de la banda.",
+			"El templo está sobre una plataforma escalonada de seis lados, de piedra azul verdosa."
+		]
+	},
+	"Modifier_NoOrders": {
+		"text": [
+			"Un pequeño círculo de piedras erguidas y toscas, con largas losas colocadas sobre sus extremos superiores.",
+			"Las piedras erguidas son pilares cortos y gruesos de roca gris azulada oscura, agrietados y toscamente cuadrados.",
+			"Las losas son de un gris más claro, con extremos desgastados y redondeados, y cada una descansa sobre dos pilares.",
+			"El círculo está casi completo, pero hay espacios sin losa encima.",
+			"Adentro solo hay unas pocas rocas sueltas y oscuras y algo de musgo amarillo en el suelo.",
+			"El círculo está sobre una plataforma escalonada de seis lados, de piedra azul verdosa."
+		]
+	},
+	"Modifier_OminousPresence": {
+		"text": [
+			"Un grupo de enormes tentáculos que salen de un charco de niebla negra.",
+			"Los más gruesos están en el medio y se doblan en la punta.",
+			"Son casi negros en la base y de un verde azulado brillante en la parte superior.",
+			"Un patrón de puntas de flecha sube por su lomo, y hay una mancha de color magenta vivo debajo de las puntas.",
+			"A su alrededor se enroscan tentáculos más delgados y lisos, con agujeros negros y redondos cerca de sus extremos.",
+			"La niebla de abajo es negra con un toque de violeta, y no se ve ningún cuerpo en ella.",
+			"Los tentáculos y la niebla cubren la mayor parte de una plataforma escalonada de seis lados, de piedra pálida y agrietada."
+		]
+	},
+	"Modifier_OneInitialVillagerPerRace": {
+		"text": [
+			"Un cofre del tesoro gigante con un alto estandarte naranja inclinado detrás de él.",
+			"El cofre es de madera marrón rojiza con una tapa alta y redondeada, y gruesas bandas de acero plateado cruzan la tapa.",
+			"En el frente de la tapa hay una placa redonda de metal con el rostro de un león enojado, que tiene ojos naranjas luminosos.",
+			"Dos cerraduras pesadas, una a cada lado debajo del rostro, mantienen la tapa cerrada.",
+			"El estandarte se levanta desde detrás de una esquina, sobre un poste de hierro negro con una punta de lanza arriba.",
+			"Su tela es lisa y de color naranja oscuro, cuelga de un travesaño en pliegues suaves y termina en dos largas puntas en la parte inferior.",
+			"Ambos están sobre una plataforma escalonada de seis lados, de piedra azul verdosa."
+		]
+	},
+	"Modifier_OnePerk": {
+		"text": [
+			"Una estatua gigante de piedra de una figura con capucha, que muestra solo la cabeza, los hombros y el pecho sobre el suelo.",
+			"La capucha es alta y angosta, con una abertura ancha en el frente.",
+			"No hay rostro adentro, solo negro sólido, con dos ojos pequeños e inclinados que brillan en naranja.",
+			"Debajo de la capucha, una capa cubre los hombros redondos y pesados y cae en pliegues profundos por el pecho.",
+			"La piedra es gris azulada, lisa en la parte posterior y agrietada en el frente, y no se ven brazos ni manos.",
+			"Trozos de roca están alrededor de la estatua, sobre una plataforma escalonada de seis lados, de piedra azul verdosa cubierta de musgo."
+		]
+	},
+	"Modifier_OvergrownLibrary": {
+		"text": [
+			"Un pequeño edificio de piedra con forma de templo antiguo: un techo largo y muy inclinado sobre cuatro pilares en las esquinas, con una sala cerrada más atrás, debajo de él.",
+			"El techo está cubierto de pizarras gruesas y desiguales de color verde azulado oscuro, con motas de musgo amarillo verdoso entre ellas.",
+			"Los pilares están sobre una base sólida de bloques grises, y entre ellos se ven las paredes de la sala.",
+			"Al frente, unos escalones anchos suben por la base entre dos muros en pendiente.",
+			"Arriba de los escalones está la puerta de la sala. Es oscura, con barrotes verticales, en un marco gris azulado con una parte superior pequeña y apuntada.",
+			"El edificio está sobre una plataforma escalonada de seis lados, de piedra pálida con manchas de musgo."
+		]
+	},
+	"Modifier_PauseBlock": {
+		"text": [
+			"Cuatro losas altas y rotas de piedra pálida, casi blanca, una al lado de la otra en una hilera despareja.",
+			"A las dos del medio les falta una gran pieza redonda entre ellas.",
+			"La más alta de estas dos tiene un corte profundo en curva, y su parte superior sobresale sobre el hueco.",
+			"La que está a su lado tiene un corte en curva que coincide, de modo que juntas forman parte de un círculo.",
+			"Runas angulosas están talladas a lo largo de la curva en ambas.",
+			"Las dos losas exteriores son más bajas, agrietadas y lisas, con la parte superior inclinada y rota.",
+			"Rocas grandes de color azul oscuro están alrededor de la base, sobre una plataforma escalonada de seis lados, de piedra azul verdosa con una mancha de musgo amarillo."
+		]
+	},
+	"Modifier_PetrifiedNecropolis": {
+		"text": [
+			"Un escudo gigante de oro y turquesa, con forma de ataúd, que flota sobre una plataforma de piedra vacía.",
+			"Cuelga erguido, un poco inclinado, y se estrecha abajo hasta una punta justo sobre el suelo.",
+			"El marco es de oro grueso y desgastado, con una muesca en cada esquina superior.",
+			"Dentro del marco, el escudo es de un turquesa vivo con grietas oscuras y enroscadas.",
+			"La cabeza dorada de un monstruo sobresale del medio, con cejas pesadas y enojadas, ojos azul vivo y un hocico largo y angosto que apunta directo hacia abajo.",
+			"El otro lado del escudo tiene una cabeza idéntica.",
+			"La plataforma de abajo es de seis lados, escalonada y de piedra azul verdosa."
+		]
+	},
+	"Modifier_RandomizeSeasonsDuration": {
+		"text": [
+			"Una torre angosta de piedra azul acero, con cuatro espigas altas en la cima y un anillo de otras más cortas alrededor de la base.",
+			"La torre es redonda, con gruesas bandas de piedra alrededor, y está cubierta de ranuras talladas en remolino.",
+			"A mitad de su altura, unas pocas ventanas angostas brillan en rojo vivo.",
+			"La parte superior se ensancha en un techo plano, tallado con un signo en forma de estrella.",
+			"Las cuatro espigas están alrededor del borde de este techo, delgadas y dentadas, con manchas de color rojo óxido.",
+			"En la base, el anillo de espigas de piedra se inclina hacia afuera, alejándose de la torre.",
+			"Todo está sobre una plataforma escalonada de seis lados, de piedra verde pálido."
+		]
+	},
+	"Modifier_Ruins": {
+		"text": [
+			"La ruina de una casa de piedra, con una sola esquina en pie y una bandera roja ondeando sobre ella.",
+			"Dos paredes de grandes bloques gris azulado oscuro se unen en la esquina. Son más altas allí y se hacen más bajas hacia los lados.",
+			"Sobre la esquina, un poste delgado lleva una larga bandera roja con el extremo bifurcado.",
+			"Dentro de la esquina, vigas rotas de color marrón anaranjado se inclinan en ángulos extraños, y dos escalones torcidos de madera suben hasta un bloque bajo de piedra.",
+			"Al frente hay una lámpara intacta: un poste delgado y azul con un pequeño farol naranja encima, bajo un techo ancho con las esquinas hacia arriba.",
+			"Todo está sobre una plataforma escalonada de seis lados, de piedra pálida azul verdosa."
+		]
+	},
+	"Modifier_SmallMap": {
+		"text": [
+			"Un instrumento de agrimensura gigante de latón: un telescopio sostenido sobre cuatro patas largas, con una brújula debajo.",
+			"Las patas están sobre una base ancha de latón, dos a cada lado, y un travesaño las une en la parte superior.",
+			"El telescopio descansa sobre este travesaño.",
+			"Es un tubo grueso y dorado con una lente de vidrio oscuro en el extremo delantero, y un tubo más delgado está fijado a lo largo de su parte superior.",
+			"Junto al telescopio, un arco curvo de latón para medir ángulos cuelga del travesaño.",
+			"La brújula está sobre la base, entre las patas. Tiene un cuadrante redondo y blanco y una aguja roja, gruesa y en forma de rombo.",
+			"La base está sobre una plataforma escalonada de seis lados, de piedra azul verdosa."
+		]
+	},
+	"Modifier_TraderAttack": {
+		"text": [
+			"Un pequeño fuerte de piedra en dos partes: un bloque ancho y bajo, y una torre cuadrada más pequeña sobre su techo.",
+			"Almenas de bloques cuadrados de piedra recorren la parte superior de ambas partes.",
+			"La torre está hacia un extremo del techo y tiene arriba un piso de tablas marrones.",
+			"Las paredes son de color gris azulado pálido, con pequeños agujeros oscuros, y están manchadas de verde y amarillo cerca del suelo.",
+			"Un bloque grueso de piedra oscura con lados inclinados sostiene cada esquina de la parte inferior.",
+			"Una puerta de madera lisa en una de sus paredes largas está cerrada.",
+			"Rocas grandes de bordes afilados están apoyadas contra las paredes, sobre una plataforma escalonada de seis lados, de piedra azul verdosa."
+		]
+	},
+	"Modifier_UntamedWilds": {
+		"text": [
+			"Una raíz verde enorme que crece hacia arriba desde el suelo, con un anillo de raíces más pequeñas alrededor de su base.",
+			"La raíz grande es tan gruesa como el tronco de un árbol en la parte inferior.",
+			"Se eleva, se dobla por completo en la parte superior y se extiende hacia un lado, estrechándose hasta una punta afilada y curva.",
+			"Es de color verde oliva con crestas profundas y nudos, y se vuelve verde azulado vivo hacia la punta.",
+			"Algunas de las raíces más pequeñas están tendidas sobre la piedra, y otras levantan sus extremos y los enroscan en espirales.",
+			"Todas crecen desde un solo punto en medio de una plataforma escalonada de seis lados, de piedra pálida azul verdosa."
+		]
+	}
+}

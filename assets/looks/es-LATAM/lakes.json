@@ -1,0 +1,63 @@
+{
+	"Lake - Algae - Big 1": {
+		"text": [
+			"Una laguna de agua verde vivo dentro de un anillo de rocas grandes grises.",
+			"Las rocas tienen alturas desiguales, y en un lado hay una roca irregular y puntiaguda que se eleva a casi el doble de la altura de las demás.",
+			"Remolinos de luz verde más pálida se mueven sobre el agua y dan un tinte verde a las rocas que la rodean.",
+			"Tres matas de espadañas crecen a la orilla del agua, con cabezas marrones gruesas, tallos verde azulado y hojas amarillentas.",
+			"Plantas bajas de hojas verdes crecen a lo largo del exterior de las rocas."
+		]
+	},
+	"Lake - Algae - Small 1": {
+		"text": [
+			"Una laguna pequeña de agua verde vivo dentro de un anillo bajo de rocas grises y ásperas.",
+			"El anillo es más bajo en la parte delantera y se eleva hasta una roca grande, ancha y abultada en la parte trasera.",
+			"Remolinos de luz verde más pálida se mueven sobre el agua, y las piedras junto a ella tienen un tinte verde.",
+			"Dos matas de hojas verde oscuro con puntas afiladas, con algo de azul y naranja entre ellas, crecen a la orilla del agua."
+		]
+	},
+	"Lake - Fish - Big 1": {
+		"text": [
+			"Una laguna de agua azul vivo dentro de un anillo de rocas grandes grises.",
+			"Las rocas tienen alturas desiguales, y en un lado hay una roca irregular y puntiaguda que se eleva a casi el doble de la altura de las demás.",
+			"Remolinos de luz azul pálido se mueven sobre el agua y dan un tinte azul a las rocas que la rodean.",
+			"Tres matas de espadañas crecen a la orilla del agua, con cabezas marrones gruesas, tallos verde azulado y hojas amarillentas.",
+			"Plantas bajas de hojas verdes crecen a lo largo del exterior de las rocas."
+		]
+	},
+	"Lake - Fish - Small 1": {
+		"text": [
+			"Una laguna pequeña de agua azul vivo dentro de un anillo bajo de rocas grandes gris pardo.",
+			"El anillo es más bajo en la parte delantera y se eleva hasta una roca grande, ancha y abultada en la parte trasera.",
+			"Remolinos de luz azul más pálido se mueven sobre el agua, y las piedras junto a ella tienen un tinte azul.",
+			"No crecen plantas en la laguna ni a su alrededor."
+		]
+	},
+	"Lake - Scales - Big 1": {
+		"text": [
+			"Una laguna de agua naranja y dorada, con aspecto luminoso, dentro de un anillo de rocas grandes grises.",
+			"Las rocas tienen alturas desiguales, y en un lado hay una roca irregular y puntiaguda que se eleva a casi el doble de la altura de las demás.",
+			"Remolinos amarillo vivo se mueven sobre el agua, y las rocas que la rodean tienen vetas doradas y color óxido.",
+			"Pequeñas chispas naranjas se elevan desde la superficie.",
+			"Tres matas de espadañas crecen a la orilla del agua, con cabezas gruesas de color marrón dorado y tallos verde azulado, y plantas bajas de hojas verdes crecen a lo largo del exterior de las rocas."
+		]
+	},
+	"Lake - Scales - Small 1": {
+		"text": [
+			"Una laguna pequeña de agua naranja y dorada, con aspecto luminoso, dentro de un anillo bajo de rocas grises.",
+			"El anillo es más bajo en la parte delantera y se eleva hasta una roca grande, ancha y abultada en la parte trasera.",
+			"Remolinos amarillo vivo se mueven sobre el agua, y las piedras junto a ella están manchadas de dorado y naranja.",
+			"Pequeñas chispas naranjas se elevan desde la superficie.",
+			"No crecen plantas en la laguna ni a su alrededor."
+		]
+	},
+	"Lake - Toxic Slug - Big 1": {
+		"text": [
+			"Una laguna de agua azul vivo dentro de un anillo de rocas grandes grises.",
+			"Las rocas tienen alturas desiguales, y en un lado hay una roca irregular y puntiaguda que se eleva a casi el doble de la altura de las demás.",
+			"Remolinos de luz azul pálido se mueven sobre el agua y dan un tinte azul a las rocas que la rodean.",
+			"Tres matas de espadañas crecen a la orilla del agua, con cabezas marrones gruesas, tallos verde azulado y hojas amarillentas.",
+			"Plantas bajas de hojas verdes crecen a lo largo del exterior de las rocas."
+		]
+	}
+}

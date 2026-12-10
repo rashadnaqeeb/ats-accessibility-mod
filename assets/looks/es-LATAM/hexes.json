@@ -1,0 +1,113 @@
+{
+	"Bay": {
+		"text": [
+			"Tierras bajas de amarillo mostaza y verde oliva, con vetas de verde azulado y verde oscuro.",
+			"El terreno es bajo y tiene suaves pliegues, con crestas de verde azulado más oscuro y unos pocos picos pequeños y puntiagudos de verde azulado entre el amarillo.",
+			"En algunos lugares el verde azulado se junta en una sola mancha cerca del centro, y en otros se reparte en vetas sobre el amarillo.",
+			"Muchos tramos están cruzados por un río azul vivo que se divide en ramales delgados."
+		]
+	},
+	"Cave": {
+		"text": [
+			"Un montón de roca desnuda de gris claro.",
+			"La roca está partida en bloques ásperos y angulares, de gris plateado, con luz blanca en la parte de arriba y un leve tinte azul.",
+			"Grietas negras y profundas corren entre los bloques, y algunas grietas tienen un poco de verde oscuro.",
+			"En algunos lugares los bloques forman largas hileras plegadas, y en otros un hueco redondo y oscuro se hunde en la roca."
+		]
+	},
+	"Citadel": {
+		"text": [
+			"Un volcán alto y oscuro con una fortaleza de piedra clara sobre una terraza redonda a media altura de su ladera.",
+			"El cráter de la cima está lleno de lava brillante de rojo anaranjado, y vetas del mismo rojo bajan por las laderas, entre pliegues de roca negra, gris y azul verdosa.",
+			"Una columna de humo negro sale del cráter, con chispas anaranjadas.",
+			"La terraza sobresale de la ladera de la montaña y tiene un muro bajo de piedra clara alrededor de su borde.",
+			"Terreno de amarillo verdoso vivo se extiende justo debajo de ella.",
+			"La Ciudadela está en el centro de la terraza, con dos torres altas, rectas y angostas, una junto a la otra.",
+			"Entre las torres hay una puerta apuntada, y sobre la puerta hay un emblema rojo de una rama con hojas.",
+			"Edificios cuadrados más bajos están a ambos lados de las torres, y un camino pavimentado sale de la puerta y se ensancha hacia el muro.",
+			"Alrededor de la base del volcán hay colinas más pequeñas de roca desnuda y arrugada, con tierra verde en los bordes."
+		]
+	},
+	"Coral Forest": {
+		"text": [
+			"Colinas de violeta y azul.",
+			"Crestas bajas y desnudas cubren el centro del terreno, de gris azulado con bordes más pálidos.",
+			"A su alrededor el suelo baja suavemente, en manchas suaves de color que se funden unas con otras.",
+			"Algunos lugares son sobre todo de violeta apagado, otros sobre todo de un azul fuerte e intenso, y en otros los dos están mezclados por igual.",
+			"La luz es tenue."
+		]
+	},
+	"Cursed Royal Woodlands": {
+		"text": [
+			"Colinas de azul intenso con manchas de tierra marrón apagado.",
+			"El terreno alto es una masa de crestas bajas y afiladas, de un azul tan intenso que es casi violeta, con luz más pálida a lo largo de la parte de arriba.",
+			"Entre ellas hay manchas suaves de caqui y marrón claro.",
+			"Algunos tramos son casi todo azul, y en otros el marrón cubre la mayor parte del suelo.",
+			"Arroyos azules y delgados serpentean por muchos de ellos.",
+			"Casi no hay verde, y el terreno es oscuro y sombrío."
+		]
+	},
+	"Moorlands": {
+		"text": [
+			"Tierra de rojo ladrillo con crestas de gris pizarra y violeta grisáceo.",
+			"El suelo rojo forma laderas bajas y arrugadas.",
+			"Las crestas se elevan de él en roca desnuda, algunas en picos pequeños y afilados, con verde azulado oscuro en algunas de las quebradas.",
+			"Las crestas pueden formar una cordillera larga, un grupo apretado de picos o varios grupos pequeños con tierra roja entre ellos.",
+			"Arroyos angostos de azul violeta apagado serpentean por parte del suelo rojo."
+		]
+	},
+	"Poro Biome": {
+		"text": [
+			"Terreno de verde oliva y amarillo verdoso, salpicado de manchas redondas, casi negras.",
+			"El suelo es bajo y de aspecto blando, en caqui, verde oliva y dorado.",
+			"Parte de él se eleva en una meseta elevada y llena de bultos, sin agua.",
+			"En otras partes un río azul vivo serpentea por él, rodeando un banco elevado o dividiéndose en muchos ramales que cortan la tierra en islas."
+		]
+	},
+	"Royal Woodlands": {
+		"text": [
+			"Laderas verdes que suben hasta montañas bajas de verde azulado en el centro.",
+			"Los bordes son suaves y cubiertos de pasto, en muchos verdes, del verde lima al esmeralda, y el terreno sube suavemente desde allí.",
+			"En el centro la roca está desnuda, en picos bajos y arrugados de gris azulado y verde azulado.",
+			"Los picos pueden estar en un solo grupo, en dos grupos dispersos o formar una sola cresta larga.",
+			"En algunos lugares un arroyo azul vivo serpentea entre el verde.",
+			"El terreno se ve tranquilo."
+		]
+	},
+	"Sealed Biome": {
+		"states": {
+			"veins": [
+				"red",
+				"lavender"
+			]
+		},
+		"text": [
+			"Colinas de azul intenso bajo una red de venas brillantes.",
+			"El suelo es una masa de crestas bajas y afiladas, de un azul tan intenso que es casi violeta, con manchas de marrón apagado entre ellas.",
+			{
+				"veins=red": "Una luz roja viva recorre todo, en venas gruesas y retorcidas, y una línea roja recta corre a lo largo de cada borde.",
+				"veins=lavender": "Una luz lavanda viva recorre todo, en venas gruesas y retorcidas, y una línea lavanda recta corre a lo largo de cada borde."
+			},
+			"Arroyos azules y delgados se ven en algunos lugares.",
+			"El terreno es oscuro y sombrío."
+		]
+	},
+	"The Marshlands": {
+		"text": [
+			"Colinas de azul grisáceo pálido, frías y con neblina.",
+			"Los colores se mantienen muy cercanos, desde el azul pizarra hasta un gris pálido con un leve tinte verde azulado, y una luz blanca ilumina las cimas arrugadas.",
+			"Crestas bajas y plegadas cubren la mayor parte del suelo.",
+			"En muchos lugares arroyos azules brillantes se ramifican sobre él, dividiéndose en brazos delgados."
+		]
+	},
+	"Wasteland": {
+		"text": [
+			"Tierra de color óxido alrededor de un centro de roca gris ceniza.",
+			"El suelo bajo es un mosaico de naranja quemado, ocre y marrón rojizo oscuro.",
+			"Hacia el centro se vuelve gris, y allí están colinas desnudas y dentadas.",
+			"Algunos tramos son sobre todo de gris carbón, con naranja a lo largo de un lado.",
+			"Otros están más fragmentados, con un tinte verdoso en la piedra.",
+			"En algunos, una sola cresta pálida se eleva entre remolinos de naranja, con un arroyo azul vivo y ramificado a su lado."
+		]
+	}
+}

@@ -1,0 +1,44 @@
+{
+	"0_Square": {
+		"text": [
+			"Des maisons à colombages de travers, avec des toits orange vif, serrées les unes contre les autres sous un ciel bleu.",
+			"Derrière elles se trouve une immense tour de pierre grise, si grande que seule sa base tient dans le champ de vision."
+		]
+	},
+	"1_Forge": {
+		"text": [
+			"Une tour carrée et épaisse en brique blanche, entourée de bandes de métal sombre, avec des tuyaux de laiton le long de ses côtés.",
+			"À côté se trouve une maison à colombages avec un toit bleu foncé, et de la fumée noire passe dans le ciel derrière elle."
+		]
+	},
+	"2_Pionieer": {
+		"text": [
+			"Le côté d'un grand bâtiment à colombages, blanc entre ses poutres brunes, avec un balcon en bois sous un toit bleu.",
+			"Des toits bleus plus bas se trouvent à droite, devant une forêt verte embrumée et un ciel gris."
+		]
+	},
+	"3_Archives": {
+		"text": [
+			"Une grande entrée en pierre grise, surmontée de deux pointes de toit courbes bordées d'or, l'une au-dessus de l'autre.",
+			"De larges marches mènent à une porte rouge en arc, avec une fenêtre ambre lumineuse de chaque côté, et des plantes vertes pendent au-dessus des rebords."
+		]
+	},
+	"4_Temple": {
+		"text": [
+			"Une église en pierre blanche, avec des tours carrées et épaisses et des toits bleu pâle très pentus.",
+			"Une lumière orange remplit sa porte en arc et ses fenêtres pointues, et le ciel derrière elle est d'un gris lourd."
+		]
+	},
+	"5_FirstDawn": {
+		"text": [
+			"Une grande salle à colombages sur une butte herbeuse, avec un toit bleu et deux tourelles rondes en bois.",
+			"Trois roues en bois, dont la plus grande fait la moitié de la hauteur de la salle, sont fixées sur son côté."
+		]
+	},
+	"6_ResearchTower": {
+		"text": [
+			"Une tour noire et mince sur un rocher nu, avec un éclair bleu qui jaillit du sommet.",
+			"Une lumière bleue brille dans ses fenêtres étroites et entre les griffes courbes en haut de la tour, et de la lave orange coule sur une montagne sombre derrière."
+		]
+	}
+}

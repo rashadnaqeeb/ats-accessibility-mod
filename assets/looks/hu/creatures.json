@@ -1,0 +1,79 @@
+{
+	"Blight Cyst": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"storm=no": "Egy kövér, kerek virágbimbó, szürkéskék és szorosan zárt, tetején sötétkék csúcsok gyűrűjével, alatta öt szétterülő zöld levéllel.",
+				"storm=yes": "Egy hatalmas kék és ibolyaszínű virág, tágra nyílva, a közepén szemfogas szájjal."
+			},
+			{
+				"storm=no": "A bimbót egymást átfedő szirmok burkolják, rajtuk halvány, kiemelkedő, V alakú bordák sorai.",
+				"storm=yes": "A szirmok hosszúak és hegyesek, sötétkék csúcsaik kifelé kunkorodnak."
+			},
+			{
+				"storm=no": "A tetején lévő sötét csúcsok a szirmok hegyei, amelyek kifelé kunkorodnak.",
+				"storm=yes": "Kívül a szirmok szürkésibolyák, rajtuk halvány, kiemelkedő, V alakú bordák sorai."
+			},
+			{
+				"storm=no": "A csúcsok között egy kis rés van, amelyen át egy kis piros és türkiz látszik belül.",
+				"storm=yes": "Belül a szirmok ibolyaszínűek, és mindegyiken türkiz foltok csokra van, pirossal körülvéve."
+			},
+			{
+				"storm=yes": "A szájnak vastag ibolyaszínű ajkai vannak egy sötét torok körül, görbe elefántcsontszínű szemfogak állnak ki belőle minden irányba, és köztük valami fényes, kék dolog tekeredik."
+			},
+			{
+				"storm=no": "A levelek szélesek és hegyesek, középen zöldek, a szélükön sárgák.",
+				"storm=yes": "A virág alatt csak egy zöld levél csúcsa látszik."
+			}
+		]
+	},
+	"Blight Fighter Automaton": {
+		"text": [
+			"Egy magas, vékony fémember megkopott kékeszöld páncélban, a mellkasa közepéből egyenesen kifelé áll egy rövid ágyú.",
+			"A fején egy nyitott fém tölcsér van, felül széles, és tele van élénk türkiz vízzel.",
+			"Alatta az arc egy keskeny vasmaszk két kerek, izzó zöld szemmel.",
+			"A nyak két oldalához törött deszkák vannak erősítve, és mindkét vállából egy csipkézett fémlemez áll fel.",
+			"A karok vékonyak, az alkarokra még több deszka van szíjazva, és vastag, csuklós fémujjakban végződnek.",
+			"A lábak a térdig vékonyak, a sípcsontokon széles, szegecselt védők vannak.",
+			"A hátán egy nagy, kerek kazán van kék és réz fémből, körülötte horgas csövek állnak ki minden irányba."
+		]
+	},
+	"Cat": {
+		"text": [
+			"Félig kismacska, félig cápa: egy erős, szőrtelen állat négy vastag lábon, a hátán cápauszonnyal és cápafarokkal.",
+			"Sima bőre aranyos narancssárga, sötétebb rozsdaszínű foltokkal, az álla, a torka és a hasa fehér.",
+			"A feje széles, két kis füle uszony alakú, és nagy halványkék szemei vannak sötét vonalakkal körülöttük.",
+			"Barna szeplők pettyezik az arcát, mindegyik mögött egy sor ívelt kopoltyúrés van, és a széles száj mosolyra húzódik.",
+			"Az uszony a vállak között áll fel, magasan és élesen.",
+			"A lábak lefelé sötétbarnára váltanak, és nagy, kerek mancsokban végződnek.",
+			"A vastag farok kilendül hátul, és két hegyes lebenyben végződik."
+		]
+	},
+	"Hauler Cart": {
+		"text": [
+			"Egy kicsi, mély szekér négy kerékkel, felül és elöl nyitott, elöl négy vékony fémkar nyúlik ki belőle.",
+			"A váza horpadt kékesszürke fém, a tetején vastag peremmel, és minden sarkán egy erős oszloppal.",
+			"Az oldalai egyenetlen narancsbarna deszkák, rojtos végekkel és egy résszel köztük, a hátulját pedig szép, függőleges falécek zárják.",
+			"A belseje sötét, és két ívelt fémpánt fut át a nyitott eleje tetején.",
+			"Minden karnak több ízülete van, és egyetlen hosszú, görbe karomban végződik. Az egyik kar a perem fölé nyúlik, a másik három alacsonyan lóg elöl.",
+			"A kerekek vastagok és nyolcszögletűek, és messze kiállnak a szekér testéből."
+		]
+	},
+	"Large Woodcutter Automaton": {
+		"text": [
+			"Egy magas, vékony fémember kopott kékeszöld páncélban, a bal keze helyén egy hatalmas körfűrésszel.",
+			"A fején egy nyitott fém tölcsér van, felül széles, és tele van türkiz vízzel.",
+			"Alatta az arc egy keskeny vasmaszk két kerek, izzó zöld szemmel.",
+			"A mellkas egy kerek vasfazék, rajta egy sor függőleges réssel, és mindkét vállából egy csipkézett fémlemez áll fel.",
+			"A fűrész majdnem a földig lóg, egy fényes acéltárcsa hosszú, horgas fogakkal és a felső felén egy nehéz, lekerekített védővel.",
+			"A jobb kar vastag fémujjakban végződik, és a csuklóját szálkás deszkák fedik.",
+			"A lábak vékonyak, a sípcsontokon szegecselt védők vannak.",
+			"A hátán egy nagy, kerek kazán van kék és réz fémből, körülötte rövid, hegyes csövek állnak ki minden irányba."
+		]
+	}
+}

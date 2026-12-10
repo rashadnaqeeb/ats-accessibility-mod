@@ -1,0 +1,378 @@
+{
+	"Modifier_2Races": {
+		"text": [
+			"Un crâne géant de roche pâle gris-bleu, avec une grotte sombre sous ses dents du haut.",
+			"L'arrière du crâne repose sur le sol comme un monticule arrondi et rugueux, et le visage est relevé à l'avant.",
+			"Il n'y a pas de mâchoire inférieure. Une épaisse dalle de roche descend en pente de chaque pommette jusqu'au sol, et la grotte s'ouvre entre les deux dalles.",
+			"Au-dessus de la courte rangée de dents se trouvent le trou du nez, taché de rouge foncé, et deux profondes orbites rondes.",
+			"Le front au-dessus d'elles est couvert de longs plis.",
+			"Des traînées de mousse jaune-vert et de rouge rouille descendent le long des pommettes.",
+			"Le crâne repose sur une plate-forme à degrés à six côtés, en pierre pâle et fissurée."
+		]
+	},
+	"Modifier_3Orders": {
+		"text": [
+			"Un petit fort sans toit : un cercle à six côtés de mur de pierre autour d'une cour nue, avec une tour carrée à un coin.",
+			"La tour est courte et épaisse, mais elle s'élève bien au-dessus du mur.",
+			"Elle est en brique gris-bleu foncé, avec des fenêtres étroites pointues.",
+			"Son sommet plat est plus large que la tour elle-même et porte un grand bloc de pierre à chaque coin.",
+			"Le mur est en pierre sombre et fissurée, surmonté de dalles vert pâle, et un épais poteau le soutient à chacun des autres coins.",
+			"Des arcades pointues sans portes s'ouvrent dans ses côtés.",
+			"Le fort se trouve sur une plate-forme à degrés à six côtés, en pierre vert-bleu usée."
+		]
+	},
+	"Modifier_4Races": {
+		"text": [
+			"La souche d'un énorme vieil arbre avec le visage d'un vieil homme triste.",
+			"Le haut de la souche est cassé en biais, et de la mousse vert vif le couvre là où seraient ses cheveux.",
+			"Ses épais sourcils sont aussi de la mousse. Ils sont relevés au milieu par l'inquiétude, au-dessus de petits yeux sombres avec de grosses poches dessous.",
+			"Il a un long nez étroit et une moustache tombante de mousse verte.",
+			"Sous la moustache, l'écorce descend en plis profonds qui forment sa barbe et s'élargissent dans le pied de la souche.",
+			"L'écorce du visage est d'un brun clair et chaud.",
+			"Une branche mince et nue sort de chaque côté.",
+			"La souche se trouve au milieu d'une plate-forme à degrés à six côtés, en pierre vert-bleu pâle."
+		]
+	},
+	"Modifier_AbandonedSettlement": {
+		"text": [
+			"Trois minuscules maisons vides, disposées en un triangle lâche, avec des rochers sombres entre elles.",
+			"Chacune a des murs de plâtre gris-blanc entre des poteaux pâles, et un toit bleu profond à forte pente, avec d'épais bords relevés.",
+			"Une maison est un peu plus grande que les autres, avec une courte aile sur un côté.",
+			"Les maisons sont penchées à des angles différents, et l'une est enfoncée si profondément que ses murs dépassent à peine du sol.",
+			"Elles n'ont pas de portes ni de vraies fenêtres, seulement quelques petits trous noirs dans le plâtre.",
+			"Les rochers ont des arêtes vives et sont bleu-noir, et certains sont aussi longs qu'une maison.",
+			"Le tout se trouve sur une plate-forme à degrés à six côtés, en pierre vert-bleu avec des plaques de mousse jaunâtre."
+		]
+	},
+	"Modifier_BanditCamp": {
+		"text": [
+			"Une seule tente en lambeaux avec une bannière noire sur un poteau à côté.",
+			"La tente est longue et basse, avec deux côtés en pente qui se rejoignent en haut, et elle est tendue entre deux épais mâts de bois, un à chaque bout.",
+			"Les côtés sont en toile pâle et rapiécée.",
+			"Une tache rouge vif aux bords irréguliers descend dessus depuis le haut, et les deux extrémités de la tente sont rouge foncé.",
+			"De courtes cordes attachent les côtés à des piquets.",
+			"La bannière pend à une barre transversale sur un épais poteau, plus haut que la tente. C'est un simple tissu noir, découpé en pointe en bas.",
+			"Rien d'autre ne se trouve sur la plate-forme, qui est à six côtés, à degrés et en pierre vert-bleu fissurée."
+		]
+	},
+	"Modifier_BarrenGrounds": {
+		"text": [
+			"Un crâne géant semblable à un crâne humain, avec une expression furieuse, posé parmi des rochers.",
+			"L'os est vieux et jauni, et le haut du crâne est large, lisse et bombé.",
+			"De profondes rides montent sur le front entre deux sourcils fortement inclinés, au-dessus d'orbites noires et vides.",
+			"Le nez est un trou triangulaire sombre, et en dessous une rangée de grosses dents du haut repose sur le sol.",
+			"La mâchoire inférieure est absente.",
+			"Des blocs de pierre gris-bleu foncé sont appuyés contre les côtés et l'arrière, et montent à peu près à la hauteur des pommettes.",
+			"Le crâne et les rochers reposent sur une plate-forme à degrés à six côtés, en pierre pâle et fissurée avec quelques plaques de mousse."
+		]
+	},
+	"Modifier_CornerstoneLimit": {
+		"text": [
+			"Un bénitier géant grand ouvert, avec à l'intérieur une perle de la taille d'un gros rocher.",
+			"La coquille du bas est posée à plat, et des pointes acérées sortent tout autour de son bord.",
+			"La coquille du haut se dresse derrière la perle et se courbe vers l'avant au-dessus d'elle, et son bord a des pointes émoussées et recourbées.",
+			"À l'intérieur, les deux coquilles sont d'un orange vif et lumineux.",
+			"La perle est blanc crème et très brillante.",
+			"L'extérieur du bénitier est d'un ivoire terne, plus vert à l'arrière, où de longues côtes montent en éventail depuis la charnière.",
+			"Il repose sur une plate-forme à degrés à six côtés, en pierre vert-bleu."
+		]
+	},
+	"Modifier_DangerousLands": {
+		"text": [
+			"Les côtes nues et la colonne vertébrale brisée d'une grande bête, à moitié enfouies dans le sol.",
+			"La colonne est une rangée courbe d'os épais et pâles posée en travers du milieu, avec un vide dedans.",
+			"Des deux côtés, de longues côtes acérées sortent du sol et se courbent l'une vers l'autre.",
+			"Certaines sont hautes, et d'autres sont courtes ou presque enfouies.",
+			"Il n'y a pas de crâne.",
+			"Des rochers bleu-noir aux arêtes vives sont posés autour des os.",
+			"En dessous se trouve une plate-forme à degrés à six côtés, en pierre vert-bleu avec des plaques de mousse jaune."
+		]
+	},
+	"Modifier_ForbiddenLands": {
+		"text": [
+			"Une barricade grossière de pieux aiguisés, avec un panneau vierge sur un poteau à côté.",
+			"La barricade est une longue poutre, tenue au-dessus du sol par trois paires de pieux croisés.",
+			"Chaque pieu est un épais mât de bois taillé en pointe aiguë, avec une bande bleue sous la pointe.",
+			"Dans chaque paire, un pieu est plus haut et dépasse bien au-dessus de la poutre.",
+			"Le panneau est une simple planche fixée à son poteau, sans rien d'écrit dessus.",
+			"Des rochers sombres et anguleux sont posés au pied des pieux et autour du poteau.",
+			"Le tout se trouve sur une plate-forme à degrés à six côtés, en pierre vert-bleu couverte de mousse."
+		]
+	},
+	"Modifier_FretileMeadows": {
+		"text": [
+			"Une seule très grande plante dorée, une épaisse touffe d'énormes feuilles qui poussent d'un même point.",
+			"Les feuilles sont larges et raides, avec de profondes dents pointues sur les bords, et beaucoup de bouts se recourbent en crochets.",
+			"Les plus hautes se dressent au milieu.",
+			"Les autres s'inclinent vers l'extérieur par couches, jusqu'à de petites feuilles froissées autour du bas.",
+			"Elles sont d'un or pâle et chaud, qui devient brun-orange à l'intérieur de la touffe.",
+			"La plante pousse au milieu d'une plate-forme à degrés à six côtés, en pierre vert-bleu."
+		]
+	},
+	"Modifier_Frosts": {
+		"text": [
+			"Un groupe de hautes pointes de glace acérées, qui s'élèvent droit d'une plate-forme de pierre.",
+			"Elles sont d'un turquoise vif et lumineux, parfaitement lisses, et chacune s'amincit en une pointe très fine.",
+			"La plus haute se trouve près d'un bord de la plate-forme et fait plusieurs fois la hauteur de la plus petite.",
+			"Les autres sont dispersées sur le reste de la plate-forme, de toutes tailles.",
+			"En bas, les plus grandes pointes s'élargissent en une glace épaisse et bosselée qui s'étale sur la pierre.",
+			"Sous la plus haute, cette glace s'avance au-dessus des degrés de la plate-forme.",
+			"La plate-forme est à six côtés et en pierre gris-vert terne."
+		]
+	},
+	"Modifier_GatheringStorm": {
+		"text": [
+			"Trois grands anneaux de pierre bleu foncé, qui tournent en l'air autour d'une boule lumineuse, avec des éclairs bleus autour d'eux.",
+			"Rien ne les soutient ni ne les relie entre eux.",
+			"Les anneaux sont les uns dans les autres, chacun incliné selon son propre angle.",
+			"Les deux anneaux extérieurs sont étroits et unis, en nuances mêlées de noir, de vert sarcelle et de bleu vif.",
+			"L'anneau intérieur est large et plat, fait de quatre segments, avec des runes courbes qui brillent d'un bleu vif.",
+			"La boule au centre est sculptée d'une spirale et brille du même bleu.",
+			"Des éclairs fourchus partent des anneaux et s'étendent sur le sol, une lumière bleue les entoure, et des étincelles blanches et rondes passent en flottant.",
+			"En dessous se trouve une plate-forme nue à degrés à six côtés, en pierre pâle couverte de mousse."
+		]
+	},
+	"Modifier_HostilityPeople": {
+		"text": [
+			"Une grosse bosse de roche grise nue avec une grotte basse et sombre à une extrémité et une courte terrasse de bois devant elle.",
+			"La roche est la plus haute au-dessus de l'entrée de la grotte et descend en pente derrière elle.",
+			"Sa surface est plissée et repliée, avec des plaques de mousse verte et jaunâtre.",
+			"La terrasse est faite de quelques planches brunes courbes.",
+			"Son bout intérieur est coincé dans la grotte, et son bout extérieur repose sur deux épais poteaux de bois avec des bandes bleues près du sommet.",
+			"De plus petits rochers sont appuyés contre les côtés de la roche.",
+			"Le tout se trouve sur une plate-forme à degrés à six côtés, en pierre vert-bleu."
+		]
+	},
+	"Modifier_InitialHostility": {
+		"text": [
+			"Deux épées géantes de pierre, plantées pointe en bas dans le sol.",
+			"Elles penchent dans des directions différentes, l'une plus grande que l'autre, et le bas de chaque lame est enfoui.",
+			"Les gardes sont en pierre pâle et usée, avec de longues poignées rondes, un pommeau et de larges quillons ébréchés.",
+			"Les lames sont larges et bleu acier, avec des entailles le long des bords et un panneau sombre taché de rouille au milieu.",
+			"Une fissure traverse toute la plus grande lame près du sol.",
+			"Des rochers bleu-noir sont posés autour des épées, sur une plate-forme à degrés à six côtés, en pierre vert-bleu couverte de mousse."
+		]
+	},
+	"Modifier_InitialImpatience": {
+		"text": [
+			"Un groupe serré de très grands cristaux bleus, penchés vers l'extérieur depuis le centre dans toutes les directions.",
+			"Deux d'entre eux sont beaucoup plus hauts que les autres, épais à la base et s'amincissant en une pointe aiguë.",
+			"Les plus petits poussent autour du bas de ces deux-là.",
+			"Les cristaux sont d'un bleu vif et clair avec un réseau de lignes plus pâles sur toute leur surface, et ils foncent jusqu'au bleu marine aux pointes.",
+			"Leurs côtés sont plats, avec des arêtes vives entre eux.",
+			"Ils poussent au milieu d'une plate-forme à degrés à six côtés, en pierre gris-vert terne."
+		]
+	},
+	"Modifier_LandOfGreed": {
+		"text": [
+			"Un énorme crapaud doré et gras, assis les pattes repliées, avec un air suffisant sur le visage.",
+			"Son menton gonflé fait saillie à l'avant et occupe presque la moitié de son corps.",
+			"Au-dessus du menton se trouve une très large bouche, aux lèvres serrées et abaissées aux coins.",
+			"Au-dessus se trouvent deux yeux ronds et pâles avec des fentes sombres en guise de pupilles, à moitié couverts par de lourdes paupières.",
+			"Le dos descend en pente douce derrière, et les pattes sont de simples bosses arrondies sur ses côtés.",
+			"L'or est profond et brillant, avec des ombres brunes dans les plis, des plaques bleutées et un réseau de lignes plus claires sur le menton.",
+			"Le crapaud est assis au milieu d'une plate-forme à degrés à six côtés, en pierre vert-bleu."
+		]
+	},
+	"Modifier_Move": {
+		"text": [
+			"Une haute pierre dressée verte qui flotte en l'air, retenue par des chaînes.",
+			"La pierre est la plus large un peu au-dessus du milieu. Elle s'amincit en un haut sommet au-dessus et en une pointe émoussée en dessous, et cette pointe du bas flotte juste au-dessus du sol.",
+			"Elle est vert émeraude avec des touches de turquoise.",
+			"Le devant est sculpté de lignes courbes : un petit œil en forme de losange en haut, deux tiges qui s'enroulent vers le bas à partir de lui, et un large croissant dont les extrémités pointent vers le haut.",
+			"Sous le croissant, un épais collier de fer sombre fait le tour de la pierre.",
+			"Trois lourdes chaînes bleu-noir descendent en pente du collier jusqu'à de courts pieux de bois.",
+			"Les pieux se trouvent au bord d'une plate-forme nue à degrés à six côtés, en pierre vert-bleu pâle."
+		]
+	},
+	"Modifier_NoControl": {
+		"text": [
+			"Un petit monastère solide, de deux étages, avec de gros rochers entassés autour de ses murs.",
+			"L'étage supérieur est beaucoup plus petit que l'étage inférieur et se trouve au milieu de son toit.",
+			"Chaque étage a un toit bleu profond à forte pente, avec deux côtés inclinés.",
+			"Les murs sont en plâtre lisse gris-lilas pâle, et d'épais poteaux qui s'élargissent vers le sol soutiennent les coins du bas.",
+			"On ne voit aucune porte, et aucune fenêtre sauf quelques minuscules trous sombres.",
+			"Les rochers sont gris foncé et vert-bleu, et ils cachent le bas des murs.",
+			"En dessous se trouve une plate-forme à degrés à six côtés, en pierre vert-bleu."
+		]
+	},
+	"Modifier_NoGeysers": {
+		"text": [
+			"Un vautour géant, debout, le cou dressé et les ailes à moitié déployées.",
+			"Sa tête chauve est rouge vif, avec de petits yeux noirs et un épais bec crochu bleu-noir.",
+			"Le long cou nu est d'un rouge plus terne et ridé.",
+			"La poitrine est couverte de plumes bleu pâle, qui foncent jusqu'au noir vers la queue.",
+			"Les ailes sont écartées des épaules, noires et bleues, avec des bouts arrondis et un bord arrière en lambeaux.",
+			"Le vautour se tient sur deux pattes roses aux griffes pointues et regarde droit devant lui.",
+			"Il n'y a rien d'autre sur la plate-forme à degrés à six côtés, en pierre vert pâle et fissurée."
+		]
+	},
+	"Modifier_NoGladeInfo": {
+		"text": [
+			"Quatre pierres tombales sombres, serrées les unes contre les autres parmi des rochers gris déchiquetés.",
+			"L'une se trouve au fond, beaucoup plus haute que les autres, avec un sommet triangulaire.",
+			"Les trois devant elle sont de grosses dalles à sommet arrondi, sur de lourdes bases, et chacune penche selon un angle différent.",
+			"Toutes sont en pierre vert-bleu, ébréchées sur les bords, avec un panneau profond et sombre enfoncé dans le devant.",
+			"Il n'y a pas de noms sur les panneaux, seulement de faibles taches rouge rouille.",
+			"La plate-forme en dessous est à six côtés et à degrés, dans la même pierre froide et couverte de mousse."
+		]
+	},
+	"Modifier_NoGoodsRefund": {
+		"text": [
+			"Un tourbillon pâle, qui tourne au-dessus d'une plate-forme de pierre nue et assez large pour en couvrir la plus grande partie.",
+			"Le vent est à moitié transparent, d'un blanc laiteux et poussiéreux.",
+			"Vu d'en haut, il forme des anneaux dans des anneaux, avec un espace vide au milieu.",
+			"De fines lignes vives traversent les anneaux, et des particules pâles volent autour du bord extérieur.",
+			"Sous le vent, quelques rochers gris-bleu aux arêtes vives sont posés près du bord de la plate-forme.",
+			"La plate-forme est à six côtés, à degrés et vert-bleu, avec un creux peu profond au milieu et quelques taches jaunes."
+		]
+	},
+	"Modifier_NoHostility": {
+		"text": [
+			"Une épaisse tour de guet carrée en pierre, avec un toit bleu vif au-dessus d'un poste d'observation ouvert au sommet.",
+			"Les murs sont en brique gris foncé, et à chaque coin un épais support de brique s'élargit par degrés vers le sol.",
+			"Entre ces supports, chaque côté a une fenêtre étroite pointue, noire à l'intérieur.",
+			"Au sommet, les murs s'élargissent pour porter le plancher du poste d'observation, qui a un grand bloc de pierre pâle à chaque coin.",
+			"Un court poteau de bois se dresse sur chaque bloc, et les quatre poteaux soutiennent le toit, une pyramide d'ardoises bleues.",
+			"Le poste d'observation est vide.",
+			"Quelques rochers anguleux sont posés autour du bas de la tour, sur une plate-forme à degrés à six côtés, en pierre vert-bleu."
+		]
+	},
+	"Modifier_NoLeaving": {
+		"text": [
+			"Une pyramide à degrés en pierre pâle, en forme d'étoile vue d'en haut.",
+			"Elle s'élève en niveaux, chacun plus petit que celui du dessous, et le bord de chaque niveau fait des zigzags avec des angles aigus.",
+			"Un canal d'eau turquoise court autour du rebord de chaque niveau.",
+			"Les murs entre les canaux sont blanc crème, avec de petits trous sombres, et des lianes vert vif y pendent par endroits.",
+			"Au sommet se trouve une pyramide lisse et pointue, presque blanche, avec une fine bande sombre autour d'elle et une rangée de fentes étroites sous la bande.",
+			"Le temple se trouve sur une plate-forme à degrés à six côtés, en pierre vert-bleu."
+		]
+	},
+	"Modifier_NoOrders": {
+		"text": [
+			"Un petit cercle de pierres dressées brutes, avec de longues dalles posées en travers de leur sommet.",
+			"Les pierres dressées sont de courts piliers épais de roche gris-bleu foncé, fissurés et grossièrement carrés.",
+			"Les dalles sont d'un gris plus clair, avec des bouts usés et arrondis, et chacune repose sur deux piliers.",
+			"Le cercle est presque complet, mais il y a des vides sans dalle au-dessus.",
+			"À l'intérieur, il n'y a que quelques rochers sombres isolés et de la mousse jaune sur le sol.",
+			"Le cercle se trouve sur une plate-forme à degrés à six côtés, en pierre vert-bleu."
+		]
+	},
+	"Modifier_OminousPresence": {
+		"text": [
+			"Un groupe d'énormes tentacules, qui sortent d'une mare de brume noire.",
+			"Les plus épais se trouvent au milieu, et se courbent au bout.",
+			"Ils sont presque noirs en bas et vert sarcelle brillant en haut.",
+			"Un motif de pointes de flèche monte sur leur dos, et il y a une plaque magenta vif sous les bouts.",
+			"Autour d'eux s'enroulent des tentacules plus minces et plus unis, avec des trous noirs et ronds près de leurs bouts.",
+			"La brume en bas est noire avec une pointe de violet, et on n'y voit aucun corps.",
+			"Les tentacules et la brume couvrent la plus grande partie d'une plate-forme à degrés à six côtés, en pierre pâle et fissurée."
+		]
+	},
+	"Modifier_OneInitialVillagerPerRace": {
+		"text": [
+			"Un coffre au trésor géant avec une haute bannière orange appuyée derrière lui.",
+			"Le coffre est en bois brun-rouge avec un haut couvercle arrondi, et d'épaisses bandes d'acier argenté passent sur le couvercle.",
+			"Sur le devant du couvercle se trouve une plaque de métal ronde avec le visage d'un lion furieux, aux yeux orange lumineux.",
+			"Deux lourdes serrures, une de chaque côté sous le visage, maintiennent le couvercle fermé.",
+			"La bannière s'élève derrière un coin, sur un mât de fer noir avec un fer de lance au sommet.",
+			"Son tissu est uni, orange foncé, suspendu à une barre transversale en plis souples et découpé en deux longues pointes en bas.",
+			"Les deux se trouvent sur une plate-forme à degrés à six côtés, en pierre vert-bleu."
+		]
+	},
+	"Modifier_OnePerk": {
+		"text": [
+			"Une statue géante de pierre représentant un personnage à capuche, dont seuls la tête, les épaules et le torse dépassent du sol.",
+			"La capuche est haute et étroite, avec une large ouverture à l'avant.",
+			"Il n'y a pas de visage à l'intérieur, seulement du noir uni, avec deux petits yeux obliques qui brillent en orange.",
+			"Sous la capuche, une cape couvre les épaules rondes et lourdes et se rassemble en plis profonds sur le torse.",
+			"La pierre est gris-bleu, lisse dans le dos et fissurée devant, et on ne voit ni bras ni mains.",
+			"Des blocs de roche sont posés autour de la statue, sur une plate-forme à degrés à six côtés, en pierre vert-bleu couverte de mousse."
+		]
+	},
+	"Modifier_OvergrownLibrary": {
+		"text": [
+			"Un petit bâtiment de pierre en forme de temple antique : un long toit à forte pente sur quatre piliers d'angle, avec une pièce fermée en retrait en dessous.",
+			"Le toit est couvert d'ardoises épaisses et irrégulières vert sarcelle foncé, avec des taches de mousse jaune-vert entre elles.",
+			"Les piliers reposent sur une base solide de blocs gris, et les murs de la pièce se voient entre eux.",
+			"À l'avant, de larges marches montent le long de la base entre deux murs en pente.",
+			"En haut des marches se trouve la porte de la pièce. Elle est sombre, avec des barreaux verticaux, dans un cadre gris-bleu à petit sommet pointu.",
+			"Le bâtiment se trouve sur une plate-forme à degrés à six côtés, en pierre pâle avec des plaques de mousse."
+		]
+	},
+	"Modifier_PauseBlock": {
+		"text": [
+			"Quatre hautes dalles brisées de pierre pâle, presque blanches, côte à côte en une rangée irrégulière.",
+			"Aux deux du milieu, il manque entre elles un grand morceau rond.",
+			"La plus haute de ces deux dalles est découpée en une courbe profonde, et son sommet avance au-dessus du vide.",
+			"Celle qui est à côté est découpée en une courbe correspondante, si bien que, ensemble, elles forment une partie de cercle.",
+			"Des runes anguleuses sont sculptées le long de la courbe sur les deux.",
+			"Les deux dalles extérieures sont plus basses, fissurées et vierges, avec des sommets inclinés et brisés.",
+			"Des rochers bleu foncé sont posés autour du bas, sur une plate-forme à degrés à six côtés, en pierre vert-bleu avec une plaque de mousse jaune."
+		]
+	},
+	"Modifier_PetrifiedNecropolis": {
+		"text": [
+			"Un bouclier géant d'or et de turquoise, en forme de cercueil, qui flotte au-dessus d'une plate-forme de pierre nue.",
+			"Il est suspendu à la verticale, un peu incliné, et s'amincit en bas jusqu'à une pointe juste au-dessus du sol.",
+			"Le cadre est en or épais et usé, avec une encoche à chaque coin du haut.",
+			"À l'intérieur du cadre, le bouclier est turquoise vif avec de sombres fissures enroulées.",
+			"Une tête de monstre dorée sort du milieu, avec de lourds sourcils en colère, des yeux bleu vif et un long museau étroit qui pointe droit vers le bas.",
+			"L'autre face du bouclier a une tête identique.",
+			"La plate-forme en dessous est à six côtés, à degrés et en pierre vert-bleu."
+		]
+	},
+	"Modifier_RandomizeSeasonsDuration": {
+		"text": [
+			"Une tour étroite de pierre bleu acier, avec quatre hautes pointes à son sommet et un cercle de pointes plus courtes autour du bas.",
+			"La tour est ronde, avec de lourdes bandes de pierre autour d'elle, et couverte de rainures sculptées en tourbillons.",
+			"À peu près à mi-hauteur, quelques fenêtres étroites brillent d'un rouge vif.",
+			"Le haut s'élargit en un toit plat, sculpté d'un signe en forme d'étoile.",
+			"Les quatre pointes se dressent autour du bord de ce toit, fines et déchiquetées, avec des taches rouge rouille.",
+			"En bas, le cercle de pointes de pierre s'incline vers l'extérieur, loin de la tour.",
+			"Le tout se trouve sur une plate-forme à degrés à six côtés, en pierre vert pâle."
+		]
+	},
+	"Modifier_Ruins": {
+		"text": [
+			"La ruine d'une maison de pierre, dont il ne reste qu'un coin debout, avec un drapeau rouge qui flotte au-dessus.",
+			"Deux murs de gros blocs gris-bleu foncé se rejoignent dans le coin. Ils sont les plus hauts à cet endroit et deviennent plus bas de chaque côté.",
+			"Au sommet du coin, un mince mât porte un long drapeau rouge à bout fourchu.",
+			"À l'intérieur du coin, des poutres brun-orange brisées sont penchées à des angles bizarres, et deux marches de bois tordues mènent à un bloc de pierre bas.",
+			"Devant se trouve une lampe intacte : un mince poteau bleu avec une petite lanterne orange au sommet, sous un large toit aux coins relevés.",
+			"Le tout se trouve sur une plate-forme à degrés à six côtés, en pierre vert-bleu pâle."
+		]
+	},
+	"Modifier_SmallMap": {
+		"text": [
+			"Un énorme instrument d'arpentage en laiton : une lunette tenue en hauteur sur quatre longues pattes, avec une boussole posée en dessous.",
+			"Les pattes reposent sur une large base en laiton, deux de chaque côté, et une barre transversale les relie en haut.",
+			"La lunette est posée en travers de cette barre.",
+			"C'est un épais tube doré avec une lentille de verre sombre à l'extrémité avant, et un tube plus mince est fixé le long du dessus.",
+			"À côté de la lunette, un arc de laiton courbe pour mesurer les angles est suspendu à la barre.",
+			"La boussole est posée sur la base entre les pattes. Elle a un cadran rond blanc et une aiguille rouge épaisse en forme de losange.",
+			"La base repose sur une plate-forme à degrés à six côtés, en pierre vert-bleu."
+		]
+	},
+	"Modifier_TraderAttack": {
+		"text": [
+			"Un petit fort de pierre en deux parties : un bloc large et bas, et une tour carrée plus petite sur son toit.",
+			"Des créneaux de blocs de pierre carrés font le tour du haut des deux parties.",
+			"La tour se trouve vers une extrémité du toit et a au sommet un sol de planches brunes.",
+			"Les murs sont gris-bleu pâle avec de petits trous sombres, tachés de vert et de jaune près du sol.",
+			"Un épais bloc de pierre sombre aux côtés inclinés soutient chaque coin de la partie basse.",
+			"Une simple porte en bois dans l'un de ses longs murs est fermée.",
+			"De gros rochers aux arêtes vives sont posés contre les murs, sur une plate-forme à six côtés et à degrés, en pierre vert-bleu."
+		]
+	},
+	"Modifier_UntamedWilds": {
+		"text": [
+			"Une énorme racine verte qui sort du sol, avec un cercle de racines plus petites autour de son pied.",
+			"La grosse racine est aussi épaisse qu'un tronc d'arbre à sa base.",
+			"Elle monte, se courbe complètement en haut et s'étend sur le côté, en s'amincissant jusqu'à une pointe aiguë et recourbée.",
+			"Elle est vert olive avec de profondes crêtes et des nœuds, et devient turquoise vif vers la pointe.",
+			"Certaines des petites racines sont posées le long de la pierre, et d'autres relèvent leur bout et l'enroulent en spirale.",
+			"Toutes poussent d'un même point au milieu d'une plate-forme à six côtés et à degrés, en pierre vert-bleu pâle."
+		]
+	}
+}

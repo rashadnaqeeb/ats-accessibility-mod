@@ -1,0 +1,431 @@
+{
+	"Angry Ghost 1": {
+		"text": [
+			"Egy zömök, csuklyás hód, aki két lábon áll, tetőtől talpig élénkpirosan világít, és a kezében szinte akkora lángszórót tart, mint ő maga.",
+			"Az arca tompa, nagy orra és hosszú szakálla van, a hasa gömbölyű, a nagy csizmái szélesen szétvetve állnak.",
+			"Hosszú kabát lóg le mögötte, alatta széles, lapos farok látszik.",
+			"A fegyvert magasan a mellkasához tartja, és egyenesen előre szegezi.",
+			"A fegyver nem világít.",
+			"Kékeszöld fémből és sárgarézből készült, elöl három hosszú cső van egymás mellett, a végük alatt pedig egy rövid, széles fémkehely.",
+			"Alul egy kerek dob lóg rajta bordázott fa peremmel, és vastag, sötét tömlők kunkorodnak körülötte."
+		]
+	},
+	"Angry Ghost 10": {
+		"text": [
+			"Egy gyíknő, aki két lábon áll, harcra görnyedve, a kezében egy bárddal.",
+			"A szélein élénkpirosan világít, a teste közepe majdnem fekete.",
+			"Az egyik keze a térdén nyugszik, a másik a bárdot tartja felemelve, amelynek széles, nehéz pengéje van, és ugyanilyen piros.",
+			"Hosszú, sima, hegyes orra van, és egyenes haja a hátának feléig leér.",
+			"Rövid kabátot visel rojtos szőrmeszegéllyel, és szőrmével szegett nadrágot.",
+			"Vastag farok görbül ki mögötte."
+		]
+	},
+	"Angry Ghost 14": {
+		"text": [
+			"Egy karcsú emberi nő csuklyában és hosszú, kiszélesedő kabátban, tetőtől talpig élénkpirosan világít.",
+			"Az egyik lábát előreteszi, a keze lent van, a feje pedig oldalt fordul, mintha valamit nézne maga mellett lent.",
+			"A csuklya belsejében csak éles orra, az álla és a szeme árnyéka látszik.",
+			"Bőrgallért visel a vállán, szoros fűzőt és széles övet, az ujjai nagyon széles, felhajtott mandzsettában végződnek.",
+			"Az öv alatt a kabát elöl szétnyílik, magas csizma fölött.",
+			"A gallér, a fűző, a kesztyű és a csizma sötétebb piros, mint a többi része, helyenként majdnem fekete."
+		]
+	},
+	"Angry Ghost 15": {
+		"text": [
+			"Egy alacsony, nagyon széles, öreg hód áll két lábon, vastag alkarral; a széleinél élénkpirosan világít, belül sötétebb pirossal.",
+			"A széles, hegyes csuklya alatt kicsi, mogorva szemek, nagy, sötét orr és bajusz látszik, a bajusz fölött pedig hosszú szakáll, amelyet a hegyes vége közelében összekötöttek.",
+			"Nyitott kabátján széles hajtóka és durva öltések vannak.",
+			"A kabát szinte a földig lóg a rövid lábai és nagy csizmái két oldalán, és mögötte széles, lapos farok áll ki.",
+			"Lecsüggeszti a vállát, nehéz kesztyűs kezei lógnak, az arca oldalra fordult, és unottnak látszik."
+		]
+	},
+	"Angry Ghost 16": {
+		"text": [
+			"Egy gyíknő, aki két lábon áll, egyenesen és szigorúan, tetőtől talpig mélypirosan világít.",
+			"A lába szélesen szétvetve áll, az üres keze lóg az oldalánál, és egyenesen előre néz.",
+			"Sima orra van, amely hegyesen keskenyedik.",
+			"Egyenes haja az arca két oldalán és a hátán messze lelóg.",
+			"Rövid kabátja a vállánál hegyesen kiáll, és bozontos szőrme szegi, és még több szőrme fut végig a nadrágja két oldalán.",
+			"Vastag farok ér le a földig mögötte."
+		]
+	},
+	"Angry Ghost 17": {
+		"text": [
+			"Egy vékony férfi tollas karral és madárlábakkal, félelmében összehúzza magát, és tetőtől talpig élénkpirosan világít.",
+			"Mélyen előrehajol, a térde megroggyan, így az arcát eltakarja a csuklyája, amelynek hosszú hegye van elöl, mint egy csőr.",
+			"Az egyik karja a feje mellett fel van emelve, hogy védje, és a rajta növő hosszú, rojtos tollak oldalra állnak.",
+			"A másik karját maga előtt tartja, és a tollai lelógnak a teste előtt.",
+			"Olyan kabátot visel, amely hátul két csúcsban végződik.",
+			"Alatta a lába nagyon vékony, a madárlába pedig nagy, szétterpesztett karmokkal."
+		]
+	},
+	"Angry Ghost 18": {
+		"text": [
+			"Egy kövér hódnő, aki két lábon áll, összeroskadva és szomorúan, tetőtől talpig élénkpirosan világít.",
+			"A feje lehajtva, a válla lekerekedik, a karja hosszú bőrkesztyűben lóg az oldalánál.",
+			"Nagy, bő csuklya takarja a fejét, és alatta csak egy sötét szem, egy puha orca és egy széles orr látszik.",
+			"Széles hajtókájú kabátot visel steppelt felső fölött, bőrfűzőt, széles csatos övet, szoros nadrágot és erős csizmát.",
+			"Hosszú szoknya lóg az öv hátuljáról, elöl nyitott, és a szegélye alatt pikkelyekkel mintázott széles, lapos farok látszik."
+		]
+	},
+	"Angry Ghost 19": {
+		"text": [
+			"Egy széles vállú emberi férfi, a hátán hatalmas fából készült héjjal, az egész élénkpirosan világít.",
+			"A héj félig kettévágott tojás alakú, a hegye fent van, az üreges oldala felé fordul.",
+			"A teteje előrenyúlik a feje fölé, így alatta csak az orra és egy mogorva száj látszik.",
+			"Hátulról a héj szinte teljesen eltakarja őt, a külseje függőleges deszkákból és keresztezett faszalagokból áll.",
+			"Elöl két pánt tartja a vállához, rövid, gombos palást és övvel átkötött kabát fölött, nagy, felhajtott mandzsettával.",
+			"Nehézkesen áll, kesztyűs keze félig behajlítva van maga előtt."
+		]
+	},
+	"Angry Ghost 2": {
+		"text": [
+			"Egy magas, nagyon vékony nő tollas karral és madárlábakkal, dühében ordít, és tetőtől talpig élénkpirosan világít.",
+			"Apró derékból előredől, a karját szélesre tárja, az ujjai szétnyílnak.",
+			"Hosszú, rojtos tollak nőnek a karja mentén, és a keze mellett túlnyúlnak.",
+			"A csuklyája eleje hosszú csúcsban nyúlik ki, mint egy csőr, és olyan mélyen lóg, hogy az arca rejtve marad.",
+			"Hosszú, sima kabát szélesedik ki mögötte.",
+			"Alatta a lába nagyon vékony, a madárlába pedig nagy, szétterpesztett karmokkal."
+		]
+	},
+	"Angry Ghost 20": {
+		"text": [
+			"Egy fáradt gyíknő, aki két lábon áll, az egyik kezében nagy fakalapáccsal, tetőtől talpig élénkpirosan világít.",
+			"A válla lehanyatlik, a feje mélyen lóg, így hosszú, sima orra a földre mutat, és a haja körülesik rajta.",
+			"A kalapács lóg a kezéből.",
+			"A feje vastag rönkből van kifaragva, és látszik a fa szálirányú erezete és a végén az évgyűrűk.",
+			"Rövid kabátot és nadrágot visel, mindkettőt rojtos szőrme szegi, amely narancsosabb, mint a többi része.",
+			"Nehéz farok lóg le a földig mögötte."
+		]
+	},
+	"Angry Ghost 21": {
+		"text": [
+			"Egy vékony férfi tollas karral és hosszú madárlábakkal, tetőtől talpig tompapirosan világít.",
+			"Szédülőnek és bizonytalannak látszik, a karja erőtlenül lóg, a térde behajlik.",
+			"Keskeny arca van mélyen ülő szemmel, magas csuklya alatt, amelynek hosszú hegye van elöl, mint egy csőr.",
+			"Rojtos tollak nőnek a karja mentén, és messze a keze alá lógnak.",
+			"Gombos mellényt visel, és olyan kabátot, amely hátul két csúcsban végződik.",
+			"A rövid nadrágja a térdénél össze van húzva.",
+			"Alatta a lába nagyon vékony, a madárlába pedig nagy, szétterpesztett karmokkal."
+		]
+	},
+	"Angry Ghost 24": {
+		"text": [
+			"Egy karcsú emberi nő kemény, szigorú arccal, csuklyában és hosszú kabátban, tetőtől talpig élénkpirosan világít.",
+			"A csuklya alatt egyenes orr, keskeny áll és rojtos frufru látszik, amely a szemére hull.",
+			"Mereven áll, hátrafeszített vállal, kesztyűs keze egyenesen lóg az oldalánál, nagyon széles, bő mandzsetta alatt.",
+			"Széles bőrgallér takarja a vállát és a mellkasát, középen végig csatolt pánttal, és csatok sora zárja a fűzőt a derekánál.",
+			"Onnan a kabátja kiszélesedik, és elöl szétnyílik magas, sötét csizma fölött."
+		]
+	},
+	"Angry Ghost 31": {
+		"text": [
+			"Egy gyíkférfi, aki két lábon áll, harcra görnyedve egy kerek pajzs mögött, tetőtől talpig élénkpirosan világít.",
+			"A hátát behajlítja, az egyik lába elöl, a másik hátul van, és a szabad kezében rövid, nehéz bárdot tart.",
+			"A bárd és a pajzs ugyanilyen piros.",
+			"A feje hosszú és sima, tompa orral, és előre és lefelé nyújtja.",
+			"Bozontos irha borítja a hátát, és a vállánál recés hegyek állnak ki.",
+			"Ruhacsíkok vannak az alkarja köré tekerve és a hosszú, vastag farka köré, amely a végén felkunkorodik."
+		]
+	},
+	"Angry Ghost 32": {
+		"text": [
+			"Egy rókaférfi, aki két lábon áll, nagy kerek pajzzsal és bárddal felfegyverkezve, tetőtől talpig élénkpirosan világít.",
+			"Az egyik lábára előrelendül, a pajzs pereme fölött villogva néz, a bárd lent van a másik kezében.",
+			"Az arca éles és keskeny.",
+			"Fölötte két hosszú, merev, hegyes fül áll fel, mögöttük pedig két vékony, hajlott szarv nő a nyakából.",
+			"Széles, hegyes vállvértet visel, az egyik alatt rojtos tollakkal, és bő nadrágot, amely a térdénél össze van húzva.",
+			"Hosszú, ívelt tövisek nőnek az alkarjából és a lábszárából.",
+			"A lába mezítelen, és hosszú farok lendül ki mögötte, amely széles és a végén hegyes."
+		]
+	},
+	"Angry Ghost 34": {
+		"text": [
+			"Egy kövér hódnő, aki két lábon áll, összeroskadva és szomorúan, tetőtől talpig élénkpirosan világít.",
+			"A feje lehajtva, a válla lekerekedik, a karja hosszú bőrkesztyűben lóg az oldalánál.",
+			"Nagy, bő csuklya takarja a fejét, és alatta csak egy sötét szem, egy puha orca és egy széles orr látszik.",
+			"Széles hajtókájú kabátot visel steppelt felső fölött, bőrfűzőt, széles csatos övet, szoros nadrágot és erős csizmát.",
+			"Hosszú szoknya lóg az öv hátuljáról, elöl nyitott, és a szegélye alatt pikkelyekkel mintázott széles, lapos farok látszik."
+		]
+	},
+	"Angry Ghost 4": {
+		"text": [
+			"Egy gyíknő, aki két lábon áll, dühében kiabál, a karját szélesre tárja.",
+			"A szélein élénkpirosan világít, belül sötétebb piros.",
+			"A csípőjéből előredől, a térde behajlik, és hosszú, hegyes orrát lefelé, a föld felé nyújtja.",
+			"Nyitott keze majdnem fekete, egyenes haja csúcsban végződve lóg a hátán.",
+			"Rövid kabátot visel szőrmeszegéllyel, és nadrágot, amely a combján szőrmecsíkok között fel van fűzve.",
+			"Nehéz farok lóg mögötte, merev és egyenes."
+		]
+	},
+	"Angry Ghost 41": {
+		"text": [
+			"Egy hatalmas, nehéz békaférfi, aki két lábon áll, az egyik kezében nagy fakalapáccsal, tetőtől talpig élénkpirosan világít.",
+			"Támadásra előrelép, a másik keze ökölbe szorítva van maga előtt.",
+			"A kalapács feje vastag rönkdarab.",
+			"A saját feje széles, vastag dupla állal és nyak nélkül, és két éles szarv emelkedik villogó szeme fölé.",
+			"Nagy, kerek, meztelen hasa és nagyon izmos karja van, az alkarján fűzött bőrvédővel.",
+			"A csípője körül rövid szoknya van, hegyes bőrcimpákkal.",
+			"A meztelen lába hosszú és lapos."
+		]
+	},
+	"Angry Ghost 42": {
+		"text": [
+			"Egy sovány denevér, aki két lábon áll, karként szárnyakkal és még egy pár fémből készült karral, tetőtől talpig sötétpirosan világít.",
+			"Két keskeny fül áll ki a csuklyájából.",
+			"Az arcát fémmaszk takarja, csontos és üreges szemű, a száj fölött lélegzőnyílásokkal.",
+			"A szárnyak félig összehajtva vannak az oldalánál, mindegyiknek horog van a hajlatánál, és hosszú ujjcsontjai karomban végződnek.",
+			"A fémkarok vastagok és ízületesek, és a dereka körüli fémlemezhez vannak erősítve.",
+			"Az egyik lóg, a másik a teste előtt hadonászik, ahogy beszél."
+		]
+	},
+	"Angry Ghost 43": {
+		"text": [
+			"Egy denevér, aki két lábon áll, harc közepén, két szárnnyal és két vastag fémkarral, tetőtől talpig élénkpirosan világít.",
+			"Hosszú lába szélesen szét van vetve.",
+			"Csuklyát visel, amelyen két magas, hegyes fül áll ki, és csontos, üreges szemű fémmaszk takarja az arcát.",
+			"A szárnyak egy rövid palást alól nőnek ki.",
+			"Mindkettő fel van emelve és félig összehajtva, és a hajlataiknál lévő horgok a feje két oldalán állnak fel.",
+			"A fémkarok a dereka körüli fémlemezhez vannak erősítve.",
+			"Az egyik oldalra van kinyújtva, a másik lent nyúl előre nyitott karmával."
+		]
+	},
+	"Angry Ghost 5": {
+		"text": [
+			"Egy kigyúrt emberi férfi dühében kiabál, a karját szélesre tárja, a hátán hatalmas fából készült héj, az egész élénkpirosan világít.",
+			"A héj félig kettévágott tojás alakú, a hegye fent van, az üreges oldala felé fordul.",
+			"Az egész hátát befedi, és ahogy előredől, a teteje a feje fölé lóg, és az orrán és az állán kívül mindent eltakar.",
+			"A külseje deszkákból és keresztezett faszalagokból áll.",
+			"Elöl rövid, ráncos palástot visel gombsorral, és övvel átkötött kabátot nagyon széles mandzsettával.",
+			"A kabát szétnyílik nehéz csizma fölött."
+		]
+	},
+	"Angry Ghost 6": {
+		"text": [
+			"Egy emberi nő csuklyában és hosszú kabátban, rémületében meghajolva, tetőtől talpig élénkpirosan világít.",
+			"Olyan mélyen előredől, hogy az arca nem látszik, csak a csuklyája lekerekített teteje.",
+			"Az egyik keze a feje mellett fel van emelve, hogy védje, a másik a mellkasa előtt ökölbe van szorítva.",
+			"Kesztyűs öklei kicsik és sötétek a nagyon széles, felhajtott mandzsettákban.",
+			"A térde behajlik.",
+			"A kabát szorosan át van kötve a derekánál, és merev szárnyakban lóg a lába körül, magas csizma fölött, amely középen fekete, a szélein élénkpiros."
+		]
+	},
+	"Angry Ghost 9": {
+		"text": [
+			"Egy magas, erős emberi férfi csuklyás kabátban, tetőtől talpig mélypirosan világít.",
+			"Az arca hosszú és szigorú, nehéz szemöldökkel, erős orral és olyan szájjal, amelynek sarka lefelé hajlik.",
+			"Rövid, ráncos palást, elöl végig begombolva, takarja széles vállát.",
+			"Az ujjain a felkarnál durva öltések vannak, és nagy, szögletes mandzsettában végződnek.",
+			"A kabát a derekánál át van kötve, és a sípcsontjáig lóg, elöl nyitva nehéz csizma fölött.",
+			"A karját az oldalánál tartja, a keze félig behajlítva, a feje pedig oldalt fordul hideg tekintettel."
+		]
+	},
+	"Calm Ghost 11": {
+		"text": [
+			"Egy nagy emberi férfi csuklyás kabátban, görnyedten és megsebesülve, élénkkéken világít.",
+			"A karja lóg, és az egyik csizmás lábát húzza a másik után.",
+			"A feje lehajtva, és sápadt, kemény arc látszik a csuklya pereme alatt.",
+			"Rövid palást gombsorral takarja nehéz vállát, hosszú, övvel átkötött kabát fölött, széles, felhajtott mandzsettával.",
+			"A csuklyán, a páston és a kabáton élénksárga és zöld tűnik át a kéken."
+		]
+	},
+	"Calm Ghost 12": {
+		"text": [
+			"Egy gyíknő, aki két lábon áll, nagy kerek kalapban, a teste majdnem fekete élénkkék körvonal belsejében.",
+			"A kalap széles és lapos, közepén kis heggyel, és tiszta, világoskékben világít.",
+			"Alatta hosszú haj lóg a válla mögött.",
+			"Az orra sima és hegyes, lefelé billentve, szem és jelek nélkül.",
+			"Az ujjai hegyes rétegekben állnak ki a vállánál.",
+			"Nyugodtan áll, a karja lazán, a keze nyitva, és vastag, nehéz farok ereszkedik ferdén a földig mögötte."
+		]
+	},
+	"Calm Ghost 13": {
+		"text": [
+			"Egy görnyedt férfi tollas karral és madárlábakkal, tetőtől talpig világoskékben világít.",
+			"A csípőjéből előredől, mint egy nagyon öreg ember, vékony keze összehúzva van előtte.",
+			"A csuklyája eleje hosszú hegy, mint egy csőr, a tetején recés, sötét taréjjal, és az arca fölé lóg.",
+			"Tollrétegek nőnek a karja mentén, és a térdéig lelógnak.",
+			"Olyan kabátot visel, amely hátul két csúcsban végződik.",
+			"Alatta a lába nagyon vékony, a madárlába pedig nagy, szétterpesztett karmokkal."
+		]
+	},
+	"Calm Ghost 22": {
+		"text": [
+			"Egy csuklyás emberi nő bárddal és pajzzsal, kéken, halványsárgán és zölden világít.",
+			"Guggol, a térde szélesen szétvetve, a feje lehajtva, és maga körül a talajt figyeli.",
+			"A csuklya alatt csak éles, fehér orra és álla látszik.",
+			"Mélykék bőrgallért és fűzőt visel, és hosszú kabátot, amely magas, sötét csizma fölött nyílik szét.",
+			"Az egyik karján nagy kerek pajzsot hord, a szélén nagyon élénkkék.",
+			"A másik keze rövid bárdot tart oldalra."
+		]
+	},
+	"Calm Ghost 23": {
+		"text": [
+			"Egy gyíkférfi, aki két lábon áll, védekezésre görnyedve, széles, lapos kalapban, tetőtől talpig kéken világít.",
+			"A kalap kerek, bordák futnak a pereméig, a közepén kis kúp van, és alatta csak sápadt orra hegye látszik.",
+			"Az egyik karja a feje mellett fel van emelve, hogy kivédjen egy ütést, a másikat a teste előtt tartja.",
+			"Mindkét alkarja és keze kötéssel van betekerve.",
+			"Részben zöld szőrmeirha lóg a hátán csúcsban végződve.",
+			"Alatta hosszú, vastag farok van, amelyet tövétől végéig ruhacsíkok tekernek be."
+		]
+	},
+	"Calm Ghost 25": {
+		"text": [
+			"Egy gyíkférfi, aki két lábon áll, tetőtől talpig kéken világít, előrehajolva keres egy nagy lámpás fényénél.",
+			"A lámpást a tetején lévő gyűrűnél fogva tartja fel.",
+			"Fémteteje, sötét sarokoszlopai és meleg sárga fényű üvegtáblái vannak, és narancssárga sugarak világítanak ki belőle minden irányba.",
+			"Olyan mélyen előrehajol, hogy széles, kerek, bordázott kalapja előre néz, és eltakarja a fejét.",
+			"Bozontos irha borítja a hátát, és a vállánál recés hegyek állnak ki.",
+			"Ruhacsíkok vannak az alkarja köré tekerve, és a mögötte lógó hosszú, nehéz farka köré."
+		]
+	},
+	"Calm Ghost 26": {
+		"text": [
+			"Egy alacsony, zömök hódnő, aki két lábon áll, mélyen meghajolva, mint egy nagyon öreg asszony, kék ragyogás veszi körül.",
+			"Mélyzöld csuklyát visel, és az alatta lévő arc a legfényesebb része, fehér, sötét szegélyű szemekkel és széles kék orral.",
+			"A kezei fölé görnyed, amelyeket nagy, sötét kesztyűben tart maga előtt.",
+			"Nyitott kabát alatt élénkkék steppelt felsőt visel, a nyakán sállal.",
+			"Hosszú zöld szoknya lóg nehéz redőkben az öve hátuljáról, és a szegélye alatt pikkelyekkel mintázott széles, lapos farok látszik."
+		]
+	},
+	"Calm Ghost 27": {
+		"text": [
+			"Egy öreg gyíkférfi, aki két lábon áll, olyan görnyedten, hogy elölről a kalapja eltakarja a nagy részét, tetőtől talpig kéken világít.",
+			"A kalap széles, lapos korong, a közepén hegyes sapkával, és bordák futnak a pereméig, egyes helyeken kék, másokon kékeszöld.",
+			"A karimája alatt kötéses kezei fel vannak húzva előtte, mellettük az orra vége.",
+			"Szőrös irha borítja a púpos hátát.",
+			"Hosszú, vastag farka, amelyet ruhacsíkok tekernek be, lóg mögötte."
+		]
+	},
+	"Calm Ghost 28": {
+		"text": [
+			"Egy karcsú nő tollas karral és hosszú madárlábakkal, csendben áll, tetőtől talpig tisztakéken világít.",
+			"A csuklyája eleje hosszú csúcsban nyúlik ki, mint egy csőr, a tetején sötét taréjjal, és lehajtott arca árnyékban van alatta.",
+			"Hosszú tollak nőnek a karja mentén, és a sípcsontjáig lelógnak, és ezek a legfényesebb részei.",
+			"Vékony keze a csípőjén pihen, szoros fűző és mélyebb kék nadrág fölött.",
+			"Halvány, sima kabát szélesedik ki mögötte.",
+			"Alatta a lába nagyon vékony, a madárlába pedig nagy, szétterpesztett karmokkal."
+		]
+	},
+	"Calm Ghost 29": {
+		"text": [
+			"Egy magas, vékony férfi tollas karral és madárlábakkal, sír, tetőtől talpig kéken világít, a szélein a legfényesebben.",
+			"A feje lehajtva, a keze az arcához emelve.",
+			"Hosszú tollak nőnek a karja mentén, és a teste előtt és az egyik oldalán lelógnak.",
+			"A csuklyájának hosszú hegye van elöl, mint egy csőr.",
+			"Hosszú kabátot visel, amely hátul két csúcsban végződik, és a térdénél összehúzott nadrágot.",
+			"Alatta a lába nagyon vékony, a madárlába pedig nagy, szétterpesztett karmokkal."
+		]
+	},
+	"Calm Ghost 3": {
+		"text": [
+			"Egy alacsony, kövér hódférfi, aki két lábon áll, félelmében összegörnyedve, türkizen és élénkkéken világít.",
+			"Olyan mélyen meghajol, hogy a csuklyája és a kabátja eltakarja a nagy részét.",
+			"A mély csuklya a fejére van húzva, és a pereménél csak egy kevés fehér szakálla látszik.",
+			"Az egyik nagy kesztyűs keze az arca mellett fel van emelve, hogy védje, a másikat az álla alatt tartja.",
+			"Vastag ujjain durva keresztöltések vannak.",
+			"A hosszú kabát mereven áll ki mögötte, alatta széles, lapos farokkal."
+		]
+	},
+	"Calm Ghost 30": {
+		"text": [
+			"Egy gyíknő, aki két lábon áll, a kezében hosszú lándzsával, a teste majdnem fekete élénkkék körvonal belsejében.",
+			"A feje fel van emelve és oldalt fordul, így hosszú, tompa orra oldalról látszik, sima, szem és jelek nélkül.",
+			"Dús haj borítja a feje tetejét, és messze lelóg a hátán.",
+			"Szélesen szétvetett lábbal áll, és vastag farok görbül ki mögötte.",
+			"A lándzsa magasabb nála, hosszában kiemelkedő csomók vannak rajta, és mindkét végén meg van hegyezve.",
+			"Az oldalánál tartja, az egyik vége a föld felé ferdén lóg."
+		]
+	},
+	"Calm Ghost 33": {
+		"text": [
+			"Egy zömök, öreg hód, aki két lábon áll, hosszú szakállal, kéken és türkizen világít.",
+			"A szakáll nagyon élénk fehér, és csúcsban végződik a gömbölyű hasa fölött.",
+			"Fölötte, tágas csuklya alatt, nagy, sötét orr és kis szemek vannak, amelyek oldalra néznek.",
+			"Vastag karját, amely hosszú, varrott kesztyűben van, kissé eltartja az oldalától, és nyugodtnak látszik, ahogy beszél.",
+			"Nyitott kabátot visel széles hajtókával, amely hátul hosszan lóg, és nehéz csizmát.",
+			"A kabát hátulja alatt széles, lapos farok látszik."
+		]
+	},
+	"Calm Ghost 35": {
+		"text": [
+			"Egy karcsú rókanő, aki két lábon áll, kéken és zölden világít, az alkarjából és a lábszárából hosszú, ívelt tövisek nőnek.",
+			"Keskeny arca van, a homlokán élénk narancssárga folttal, és két hosszú, sima, merev füle felfelé és hátrafelé mutat.",
+			"A haja nagy, egymást átfedő levelekből áll, zöldek, egy kevés narancssárgával, és vastag, halvány szőrme borítja a torkát és a mellkasát.",
+			"Rövid zöld felsőt visel levélmintával, vállvértet csak az egyik vállán, és szoros nadrágot.",
+			"Karmos keze lazán lóg, és lenéz, ahogy beszél.",
+			"Hosszú farok, élénk végével, húzódik a földön mögötte."
+		]
+	},
+	"Calm Ghost 36": {
+		"text": [
+			"Egy rókaférfi, aki két lábon áll, imádkozik, a karját szélesre tárva az ég felé emeli, a kék sok árnyalatában világít.",
+			"Hátradől, keskeny arcát felemeli, és ferde szeme fehéren világít sötét foltok belsejében.",
+			"Két hosszú, sima, merev füle hátrafelé mutat a fejétől, alattuk pedig két vékony, hajlott szarv nő a nyakából.",
+			"Széles vállvértet visel, amelynek szélein kunkorodó minták vannak, levélmintás mellvértet, és bő nadrágot, amely a térdénél ki van hímezve.",
+			"Hosszú, ívelt tövisek nőnek az alkarjából és a lábszárából.",
+			"A lába mezítelen, és hosszú farok, amelynek közepén nyílhegyek sora van, lóg a földig mögötte."
+		]
+	},
+	"Calm Ghost 38": {
+		"text": [
+			"Egy hatalmas, nehéz békaférfi, aki két lábon áll, zölden és türkizen élénkkék körvonal belsejében.",
+			"A feje széles és nyak nélküli, mindkét kis szeme fölött hegyes szarv van.",
+			"A széles száj sarka lefelé hajlik, vastag állredők fölött, amelyek egyenesen a mellkasába futnak.",
+			"A mellkasa és a nagy, gömbölyű hasa meztelen, halvány és ráncos.",
+			"Nagyon vastag alkarját fűzött bőrvédő borítja.",
+			"A csípője körül rövid, halvány szoknya van sötét, hegyes bőrcimpákkal, és sötét pólyák borítják a sípcsontját.",
+			"Nyugodtan áll hosszú, lapos lábon, nagy, üres keze lóg az oldalánál."
+		]
+	},
+	"Calm Ghost 39": {
+		"text": [
+			"Egy békanő, aki két lábon áll, rövid, halvány ruhában, kéken és zölden világít.",
+			"Széles feje tompa orrban keskenyedik, és nagy, sötét szeme fölött két vékony szarv ível felfelé és kifelé.",
+			"A ruhának nincs ujja.",
+			"Széles, mintás gallérja van, amely elöl csúcsban végződik, széles öve kerek csattal, és bő szoknyája, amely a térde fölött ér véget.",
+			"Pántok fogják körül sima, erős karját.",
+			"Kifelé fordított hosszú, lapos lábbal áll, és nyugodtan lenéz, ahogy beszél."
+		]
+	},
+	"Calm Ghost 40": {
+		"text": [
+			"Egy hatalmas, nehéz békaférfi, aki két lábon áll, zölden és türkizen élénkkék körvonal belsejében.",
+			"A feje széles és nyak nélküli, mindkét kis szeme fölött hegyes szarv van.",
+			"A széles száj sarka lefelé hajlik, vastag állredők fölött, amelyek egyenesen a mellkasába futnak.",
+			"A mellkasa és a nagy, gömbölyű hasa meztelen, halvány és ráncos.",
+			"Nagyon vastag alkarját fűzött bőrvédő borítja.",
+			"A csípője körül rövid, halvány szoknya van sötét, hegyes bőrcimpákkal, és sötét pólyák borítják a sípcsontját.",
+			"Nyugodtan áll hosszú, lapos lábon, nagy, üres keze lóg az oldalánál."
+		]
+	},
+	"Calm Ghost 44": {
+		"text": [
+			"Egy vékony denevér, aki két lábon áll, karként szárnyakkal és még egy pár fémből készült karral, tetőtől talpig világoskéken világít.",
+			"Két hegyes fül emelkedik ki sötét csuklyájából.",
+			"Az arcát fehér fémmaszk takarja, csontos és üreges szemű, a száj fölött lélegzőnyílásokkal és a homlokán élénk rombusz alakkal.",
+			"A szárnyak hosszúak és félig összehajtva vannak az oldalánál, mindegyiknek horog van a hajlatánál, és ujjcsontjai karomban végződnek.",
+			"A fémkarok vastagok és zöldesek, és a dereka körüli fémlemezhez vannak erősítve, amelynek közepén kerek, piros lencse ragyog.",
+			"Az egyik lóg, a másik a lencse előtt hadonászik, ahogy beszél."
+		]
+	},
+	"Calm Ghost 7": {
+		"text": [
+			"Egy kigyúrt, szakállas hód, aki két lábon áll, türkizen és élénkkéken világít.",
+			"Az egyik lába előrébb van, a feje oldalt fordul, és széles, hegyes csuklya alól oldalra pillant.",
+			"Az orra nagy és sötét.",
+			"Hosszú szakálla felül élénk fehér, hegyes végén zöld, és a közepén össze van kötve.",
+			"A kabátja nyitva lóg nagy, gömbölyű hasa fölött, és nagyon nagy kesztyűt visel, amely az alkaránál varrott.",
+			"A kabát hátul hosszú, és alatta széles, lapos farok áll ki."
+		]
+	},
+	"Calm Ghost 8": {
+		"text": [
+			"Egy alacsony, erős hódnő, aki két lábon áll, szilárd, komoly tekintettel, élénkkék fény rajzolja körül.",
+			"Kerek, krémfehér arca egyenesen kinéz egy mélyzöld csuklyából, a szeme körül sötét gyűrűkkel és hosszú, kékesfekete orral.",
+			"Sálat visel, zöld kabátot, élénkkék steppelt felsőt, nagy csatos övet, és magas csizmába tűrt nadrágot.",
+			"Hosszú zöld szoknya lóg az öv hátuljáról, és a szegélye alatt pikkelyekkel mintázott széles, lapos farok látszik.",
+			"Egy lépés közepén áll, kesztyűs keze az oldalánál."
+		]
+	}
+}

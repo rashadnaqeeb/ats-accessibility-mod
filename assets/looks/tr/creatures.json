@@ -1,0 +1,79 @@
+{
+	"Blight Cyst": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"storm=no": "Şişman, yuvarlak bir çiçek tomurcuğu; gri-mavi renkte ve sıkıca kapalı, üstünde bir halka koyu mavi uç var, altında beş yeşil yaprak yayılıyor.",
+				"storm=yes": "Kocaman, mavi ve mor renkli, iyice açılmış bir çiçek; ortasında sivri dişli bir ağız var."
+			},
+			{
+				"storm=no": "Tomurcuk, birbirinin üzerine binen taç yapraklarla sarılı; yapraklarda açık renkli, kabarık, V biçimli sırtlar sıra sıra uzanıyor.",
+				"storm=yes": "Taç yaprakları uzun ve sivri, koyu mavi uçları dışarı doğru kıvrılıyor."
+			},
+			{
+				"storm=no": "Üstteki koyu uçlar, dışarı doğru kıvrılan taç yaprağı uçları.",
+				"storm=yes": "Taç yapraklarının dışı gri-mor renkte; üzerlerinde açık renkli, kabarık, V biçimli sırtlar sıra sıra uzanıyor."
+			},
+			{
+				"storm=no": "Uçların arasında küçük bir aralık var; içeride biraz kırmızı ve turkuaz görünüyor.",
+				"storm=yes": "Taç yapraklarının içi mor renkte; her birinde, kırmızıyla çevrili turkuaz benekler topluluğu var."
+			},
+			{
+				"storm=yes": "Ağızda, koyu bir boğazı çevreleyen kalın mor dudaklar var; kıvrık fildişi renkli sivri dişler her yöne çıkıyor, aralarında parlak mavi bir şey kıvrılmış duruyor."
+			},
+			{
+				"storm=no": "Yapraklar geniş ve sivri, ortası yeşil, kenarları sarı.",
+				"storm=yes": "Çiçeğin altında yalnızca yeşil bir yaprağın ucu görünüyor."
+			}
+		]
+	},
+	"Blight Fighter Automaton": {
+		"text": [
+			"Yıpranmış mavi-yeşil zırhlı, uzun ve ince bir metal adam; göğsünün ortasından dümdüz öne çıkan kısa bir topu var.",
+			"Başında açık bir metal huni var; huni üstte geniş ve parlak turkuaz suyla dolu.",
+			"Altındaki yüz, iki yuvarlak ve parlayan yeşil gözü olan dar bir demir maske.",
+			"Boynun iki yanına kırık kalaslar tutturulmuş; her omuzdan dikenli bir metal plaka yukarı çıkıyor.",
+			"Kollar ince; ön kollara daha fazla kalas bağlanmış; kollar kalın, eklemli metal parmaklarla bitiyor.",
+			"Bacaklar dizlere kadar ince; kaval kemiklerinin üzerinde geniş, perçinli koruyucular var.",
+			"Sırtında mavi ve bakır renkli metalden, büyük ve yuvarlak bir kazan var; çevresinde kancalı borular her yöne çıkıyor."
+		]
+	},
+	"Cat": {
+		"text": [
+			"Yarı yavru kedi, yarı köpekbalığı; dört kalın bacağı olan, tüysüz, sağlam yapılı bir hayvan; sırtında köpekbalığı yüzgeci, kuyruğu da köpekbalığı kuyruğu.",
+			"Pürüzsüz derisi altın turuncu renkte, üzerinde daha koyu pas rengi lekeler var; çene, boğaz ve karın beyaz.",
+			"Baş geniş; yüzgeç biçiminde iki küçük kulağı ve etrafı koyu çizgili, büyük, soluk mavi gözleri var.",
+			"Yanaklarda kahverengi çiller var; her yanağın arkasında bir sıra kıvrık solungaç yarığı bulunuyor; geniş ağzı gülümseyerek yukarı kıvrılıyor.",
+			"Yüzgeç omuzların arasında uzun ve keskin duruyor.",
+			"Bacaklar aşağıya doğru koyu kahverengiye dönüyor ve büyük, yuvarlak patilerle bitiyor.",
+			"Kalın kuyruk arkaya doğru uzanıyor ve iki sivri lobla bitiyor."
+		]
+	},
+	"Hauler Cart": {
+		"text": [
+			"Dört tekerlekli, küçük ve derin bir araba; üstü ve önü açık, önünden uzanan dört ince metal kolu var.",
+			"Çerçevesi ezik mavi-gri metalden; üstünde kalın bir kenar, her köşesinde sağlam bir direk var.",
+			"Yanlar eşit olmayan turuncu-kahverengi kalaslardan, uçları pürüzlü, aralarında boşluk var; arka tarafı düzgün, dikey tahtalar kapatıyor.",
+			"İç kısım karanlık; açık ön tarafın üstünden iki kavisli metal bant geçiyor.",
+			"Her kolun birkaç eklemi var ve tek bir uzun, kavisli pençeyle bitiyor. Bir kol kenarın üstüne kadar uzanıyor, diğer üçü önde aşağıda sarkıyor.",
+			"Tekerlekler kalın ve sekiz köşeli; gövdeden oldukça dışarıda duruyorlar."
+		]
+	},
+	"Large Woodcutter Automaton": {
+		"text": [
+			"Aşınmış mavi-yeşil zırhlı, uzun ve ince bir metal adam; sol elinin yerinde kocaman bir daire testere var.",
+			"Başında açık bir metal huni var; huni üstte geniş ve turkuaz suyla dolu.",
+			"Altındaki yüz, iki yuvarlak ve parlayan yeşil gözü olan dar bir demir maske.",
+			"Göğsü, üzerinde bir sıra dikey yarık olan yuvarlak bir demir kazan; her omuzdan dikenli bir metal plaka yukarı çıkıyor.",
+			"Testere neredeyse yere kadar sarkıyor; uzun, kancalı dişleri olan parlak çelik bir disk, üst yarısında ağır, yuvarlak bir koruyucu var.",
+			"Sağ kol kalın metal parmaklarla bitiyor, bileği kıymıklı kalaslarla sarılı.",
+			"Bacaklar ince; kaval kemiklerinin üzerinde perçinli koruyucular var.",
+			"Sırtında mavi ve bakır renkli metalden, büyük ve yuvarlak bir kazan var; çevresinde kısa, sivri borular her yöne çıkıyor."
+		]
+	}
+}

@@ -1,0 +1,332 @@
+{
+	"Adopted Town 1 - close": {
+		"text": [
+			"Egy elhanyagolt város enyhe esőben, közel balra egy magas, régi házzal, a füvön túl jobbra egy alacsony, kerek házzal, a távolban tornyokkal.",
+			"A magas ház falai foltos vakolatból és barna fagerendákból állnak, nagy kék kőtömbökből álló alapon.",
+			"A palatetője középen behorpad, elöl éles csúcsban emelkedik, egyetlen keskeny ablak felett.",
+			"Az alacsony ház falai vakolatból vannak, kis kerek ajtónyílása van, és a teteje zöld moha halma.",
+			"Egy letört fatönk áll a halom tetején, gyökerei lefutnak a mohán át.",
+			"Egy sekély kék patak kanyarog át a füvön elöl.",
+			"Hátrébb magas, keskeny tornyok és behorpadt tetők halványodnak el a kék ködben, széles, fehér felhőcsíkokkal tarkított kék ég alatt.",
+			"Egyetlen ablak sem világít, és senki sincs kint, a hely hidegnek és magányosnak tűnik."
+		]
+	},
+	"Adopted Town 1 - far": {
+		"text": [
+			"Egy elhanyagolt város enyhe esőben, közel balra egy magas, régi házzal, a füvön túl jobbra egy alacsony, kerek házzal, a távolban tornyokkal.",
+			"A magas ház falai foltos vakolatból és barna fagerendákból állnak, nagy kék kőtömbökből álló alapon.",
+			"A palatetője középen behorpad, elöl éles csúcsban emelkedik, egyetlen keskeny ablak felett.",
+			"Az alacsony ház falai vakolatból vannak, kis kerek ajtónyílása van, és a teteje zöld moha halma.",
+			"Egy letört fatönk áll a halom tetején, gyökerei lefutnak a mohán át.",
+			"Egy sekély kék patak kanyarog át a füvön elöl.",
+			"Hátrébb magas, keskeny tornyok és behorpadt tetők halványodnak el a kék ködben, széles, fehér felhőcsíkokkal tarkított kék ég alatt.",
+			"Egyetlen ablak sem világít, és senki sincs kint, a hely hidegnek és magányosnak tűnik."
+		]
+	},
+	"Adopted Town 1 - mid": {
+		"text": [
+			"Egy elhanyagolt város enyhe esőben, közel balra egy magas, régi házzal, a füvön túl jobbra egy alacsony, kerek házzal, a távolban tornyokkal.",
+			"A magas ház falai foltos vakolatból és barna fagerendákból állnak, nagy kék kőtömbökből álló alapon.",
+			"A palatetője középen behorpad, elöl éles csúcsban emelkedik, egyetlen keskeny ablak felett.",
+			"Az alacsony ház falai vakolatból vannak, kis kerek ajtónyílása van, és a teteje zöld moha halma.",
+			"Egy letört fatönk áll a halom tetején, gyökerei lefutnak a mohán át.",
+			"Egy sekély kék patak kanyarog át a füvön elöl.",
+			"Hátrébb magas, keskeny tornyok és behorpadt tetők halványodnak el a kék ködben, széles, fehér felhőcsíkokkal tarkított kék ég alatt.",
+			"Egyetlen ablak sem világít, és senki sincs kint, a hely hidegnek és magányosnak tűnik."
+		]
+	},
+	"Adopted Town 2 - close": {
+		"text": [
+			"Egy elhanyagolt város enyhe esőben, közel balra egy magas, régi házzal, a füvön túl jobbra egy alacsony, kerek házzal, a távolban tornyokkal.",
+			"A magas ház falai foltos vakolatból és barna fagerendákból állnak, nagy kék kőtömbökből álló alapon.",
+			"A palatetője középen behorpad, elöl éles csúcsban emelkedik, egyetlen keskeny ablak felett.",
+			"Az alacsony ház falai vakolatból vannak, kis kerek ajtónyílása van, és a teteje zöld moha halma.",
+			"Egy letört fatönk áll a halom tetején, gyökerei lefutnak a mohán át.",
+			"Egy sekély kék patak kanyarog át a füvön elöl.",
+			"Hátrébb magas, keskeny tornyok és behorpadt tetők halványodnak el a kék ködben, széles, fehér felhőcsíkokkal tarkított kék ég alatt.",
+			"Egyetlen ablak sem világít, és senki sincs kint, a hely hidegnek és magányosnak tűnik."
+		]
+	},
+	"Adopted Town 2 - far": {
+		"text": [
+			"Egy elhanyagolt város enyhe esőben, közel balra egy magas, régi házzal, a füvön túl jobbra egy alacsony, kerek házzal, a távolban tornyokkal.",
+			"A magas ház falai foltos vakolatból és barna fagerendákból állnak, nagy kék kőtömbökből álló alapon.",
+			"A palatetője középen behorpad, elöl éles csúcsban emelkedik, egyetlen keskeny ablak felett.",
+			"Az alacsony ház falai vakolatból vannak, kis kerek ajtónyílása van, és a teteje zöld moha halma.",
+			"Egy letört fatönk áll a halom tetején, gyökerei lefutnak a mohán át.",
+			"Egy sekély kék patak kanyarog át a füvön elöl.",
+			"Hátrébb magas, keskeny tornyok és behorpadt tetők halványodnak el a kék ködben, széles, fehér felhőcsíkokkal tarkított kék ég alatt.",
+			"Egyetlen ablak sem világít, és senki sincs kint, a hely hidegnek és magányosnak tűnik."
+		]
+	},
+	"Adopted Town 2 - mid": {
+		"text": [
+			"Egy elhanyagolt város enyhe esőben, közel balra egy magas, régi házzal, a füvön túl jobbra egy alacsony, kerek házzal, a távolban tornyokkal.",
+			"A magas ház falai foltos vakolatból és barna fagerendákból állnak, nagy kék kőtömbökből álló alapon.",
+			"A palatetője középen behorpad, elöl éles csúcsban emelkedik, egyetlen keskeny ablak felett.",
+			"Az alacsony ház falai vakolatból vannak, kis kerek ajtónyílása van, és a teteje zöld moha halma.",
+			"Egy letört fatönk áll a halom tetején, gyökerei lefutnak a mohán át.",
+			"Egy sekély kék patak kanyarog át a füvön elöl.",
+			"Hátrébb magas, keskeny tornyok és behorpadt tetők halványodnak el a kék ködben, széles, fehér felhőcsíkokkal tarkított kék ég alatt.",
+			"Egyetlen ablak sem világít, és senki sincs kint, a hely hidegnek és magányosnak tűnik."
+		]
+	},
+	"Bankrupt Trader": {
+		"text": [
+			"Egy csuklyás kereskedő egy esős erdőben, görnyedten áll összekulcsolt kézzel, szembenéz veled, és széles, ravasz mosolyt mutat.",
+			"A csuklya zöld, a benne lévő arc halványzöld és mélyen ráncos, hosszú orra a szája fölé hajlik.",
+			"Kerek, sötét keretes szemüveg takarja a szemét, a lencsék aranyszínűen csillognak.",
+			"A kereskedő sötét, varrott bőrkabátot visel zöld ujjakkal, és fölötte vékony, átlátszó esőköpenyt, saját csuklyával.",
+			"A kezei barna bőrkesztyűben egymáson nyugszanak a derekánál.",
+			"Magas fatörzsek állnak mindenütt körülötte, és eltűnnek a hideg, kékeszöld esőben."
+		]
+	},
+	"Black Amber Syndicate": {
+		"text": [
+			"Egy óriási, csuklyás lény lárvatesttel és két fém karral, aranypénzeket számol sötétzöld háttér előtt.",
+			"Vastag, halványszürke teste alulról emelkedik, és balra hajol át, gyűrűs redők futnak végig rajta, és mindkét oldalán egy sor ívelt, lilásvörös tüske van.",
+			"Sötét, rongyos, tompa arany szegélyű csuklya takarja a fejét, és az egyik vége jobbra egy rongyos hegyben húzódik el.",
+			"A csuklyában kemény, repedezett, szürkésfehér arc van, egy piros szem látszik, és két pár izzó piros szemfog ível be a száj körül.",
+			"A karok ízelt acélból vannak, és hosszú fém karmokban végződnek.",
+			"Az egyik kéz egy kis kupac izzó aranypénzt tart a teste előtt, a másik egyetlen pénzt tart fölötte, a karmai hegye között."
+		]
+	},
+	"Blightroted Viceroy": {
+		"text": [
+			"Egy hatalmas, görnyedt alak rongyos köpenyben, oldalról nézve, egyedül egy élénkkék ködtől teli erdőben.",
+			"A háta annyira előrehajlik, hogy a feje jobbra előre lóg, a válla alatt.",
+			"A szakadt, mustársárga csuklya alatt egy fehér álarc van, amely alul hegyben végződik, sötét szemnyílással, alatta pedig egy szakadt piros sál.",
+			"A köpeny oldalt nyitva van, duzzadt, szürkésibolya hús látszik, a váll mögött nagy kinövéssel, amelyet egy mély, sötét seb hasít ketté.",
+			"Egy vastag kar lóg le a nyílásból, a hátán egy sor tompa, csontos tüskével és hosszú, karmos ujjakkal.",
+			"A köpeny szegélye alatt nincsenek lábak, csak két vastag szürke csáp, kinyújtva egy narancssárga és sötétpiros levelekből álló erdei talaj felett.",
+			"Nagy, sötét fatörzsek állnak mindkét oldalán."
+		]
+	},
+	"Brass Order Engineers": {
+		"text": [
+			"Egy termetes, fehér szakállú hód és egy magas fém automata egymás mellett az esőben, viharos kék ég alatt.",
+			"A hód elöl áll balra, nagyon széles, cserzett, mogorva arccal, sötétkék orral, hosszú fehér hajjal és vastag szakállal.",
+			"Mustársárga kabátot visel, sötét bőrkötényt és széles övet hatalmas, szögletes csattal.",
+			"Vitatkozik, az egyik kesztyűs kezét tenyérrel felfelé nyújtja.",
+			"Az automata mögötte áll jobbra, sokkal magasabb, ízelt fém lábakon.",
+			"Kis fején kerek, izzó zöld szemek és egy magas fém kalap van, amely a nyitott teteje felé szélesedik.",
+			"A kalap tele van esővízzel, amely a pereme fölött kiömlik, és a gép nyitott mellkasán át lefolyik.",
+			"A test horpadt, rozsdás páncél, a jobb vállon lévő rész lovagsisak alakú, egy sor nyílással.",
+			"A látóhatár mentén az ég vékony sávja halványsárgán izzik."
+		]
+	},
+	"Catastrophic Experiment": {
+		"text": [
+			"Egy kétfejű, angolnaszerű szörny jön ki egy tönkrement fa szekérből, mögötte arany fénnyel.",
+			"A bőre nedves és pettyes, a fényben türkiz, a hátán sötétkék, és egyik fejének sincs szeme.",
+			"A bal oldali fej alacsonyan lóg a szekér oldala fölött, széles állkapcsa görbe fehér fogakkal teli.",
+			"A másik vastag nyakon emelkedik jobbra, szája tágra nyitva, és egy második, keskenyebb száj nyúlik ki belőle, hosszú, sötét és hegyes, rongyos szélekkel.",
+			"Csápok lógnak a fejek alatt: az egyik hurokba csavarodik a levegőben, mások a szekér oldalán és egy törött kerék küllői között fekszenek.",
+			"A kerék a szekér elejének támaszkodik, fényes arany agyával, és szálkás deszkák hevernek körülötte a sötét, sáros talajon."
+		]
+	},
+	"Cloaked Wanderer": {
+		"text": [
+			"Egy szarvas, csuklyás alak guggol erős szélben, durva aranyszínű ecsetvonásokkal festve sötétpiros alapra.",
+			"Az alak jobbra néz, és halvány tengerzöld köpeny és aranyszínű köntös áramlik mögötte balra.",
+			"A sárga csuklya merev, éles sarkokkal és hátul hosszú heggyel, és két sötét, csavarodott szarv áll ki a ruhán át.",
+			"A csuklyában csak fekete árnyék van, arc nem látszik.",
+			"Az egyik térde, zöld ruhába csavarva, előre van tolva, és mindkét karja alacsonyan és szélesen áll, sötét, karmos kezekkel.",
+			"Élénk narancssárga ékkő ragyog a derekán.",
+			"Az alak mögött élénkpiros széles sáv fut át a sötét háttéren sarokból sarokba, és a hangulat feszült és veszélyes."
+		]
+	},
+	"Commenda Contract": {
+		"text": [
+			"Egy zömök, jól öltözött hódnő áll egy sötétkék pult mögött, tudálékos mosollyal.",
+			"Fekete kalapot visel széles karimával és magas fejrésszel, rövid, hullámos sötét haja felett.",
+			"Az arca sápadt, a szeme körül pirosra pirult, kék szemhéjfestékkel, kék ajkakkal és kerek kék orral.",
+			"Széles, redőzött krémszínű gallér takarja a vállát, elöl kis fehér bojtokkal megkötve, alatta sötét, kékesibolya ruha van nagyon bő ujjakkal.",
+			"Az egyik szürke keze laposan a pulton fekszik, a másikat oldalra nyújtja, nyitottan, felkínáló mozdulattal.",
+			"A mögötte lévő fal lazán szürkéslilára van festve, az oldalain fehér fénnyel."
+		]
+	},
+	"Crashed Airship": {
+		"text": [
+			"Egy hatalmas léghajó roncsa, kerek, piros madár alakú, a ködben fekszik sötétzöld fák koronái között.",
+			"Halványszürke sávok futnak át a kerek törzsén, és az orra, jobbra, egy madár arcává van formálva.",
+			"Az arcon két kerek narancssárga szem van, köztük sötét, hegyes fém csőrrel.",
+			"Közvetlenül az egyik szem mögött hatalmas, rongyos lyuk van a törzsön, a sötét belsejében törött gerendák látszanak.",
+			"Hátrébb, balra egy szálkás szárny letört és meghajolva lóg, és a farokból egy magas, rongyos uszony áll ki.",
+			"Laza kötelek lógnak az arc alól a ködbe.",
+			"A roncson túl egy sáv sötét tenger és nagy, krémsárga felhők fekszenek, puha, ködös fényben, amitől a jelenet békés."
+		]
+	},
+	"Eremite": {
+		"text": [
+			"Egy öreg, csuklyás hód dől a viharba, egyik ökle magasan felemelve fölötte, egy sötét botot markolva.",
+			"Széles és erős, derékig látszik, kék köpenyben, hátrahajló hegyes csuklyával.",
+			"Egy kerek kék orr és barázdált arc látszik a csuklya alatt, az egyik szeme üresen fehéren világít, a másik árnyékban van.",
+			"Vastag fehér bajusza és nagyon hosszú szakálla le van fújva a teste fölött, és a festmény alsó sarkáig ér.",
+			"Az ujja visszacsúszott a felemelt karjáról, vastag, szőrös, vörösesbarna alkart mutatva, a másik karja alacsonyan, mögötte kinyújtva.",
+			"Az egész jelenet megdöntött, fény és eső szeli át ferdén, hideg, sötétkék és halványzöld színekben, és a hangulat zord és elszánt."
+		]
+	},
+	"Fire Moths": {
+		"text": [
+			"Egy kis, köpenyes alak áll egy nagy tűz előtt éjszaka, miközben egy hatalmas, szarvas, szárnyas vadállat emelkedik a lángok mögött.",
+			"Az alak alul, középen áll, nyugodtan, háttal feléd, karjai az oldalánál.",
+			"A vadállat a tűz felett feléd néz, sokszor magasabb az alaknál, két hosszú, ívelt szarvval, kis piros szemekkel és agyarakkal egy sötét száj körül.",
+			"A tűz fénye élénk narancssárgára festi a torkát és a hasát, és szikrák szállnak fel a mellkasa előtt.",
+			"Széles, bőrszerű szárnyai mindkét oldalon fel vannak emelve, belül sötétpirosak, kékesszürke szegéllyel.",
+			"Dőlő kőlapok állnak a tűz körül, narancssárgák, ahol a fény éri, és feketék mögötte, és két kőbe spirálok vannak faragva.",
+			"A vadállat háta felett hideg kék éjszaka van; látszik egy meredek hegy, sötét fenyők, néhány csillag és vékony eső."
+		]
+	},
+	"First Dawn Caravan": {
+		"text": [
+			"Három zord utazó az esőben, durva ecsetvonásokkal festve sötét szürkészöld és krémszínű színekkel.",
+			"A középső az egyértelműen legmagasabb, halvány, hegyes álarcot visel két keskeny fekete szemrésszel és éles gerinccel a közepén.",
+			"Sötét csuklyája hosszú, vékony hegyben emelkedik, és nehéz köpeny lóg nyitva rétegzett vállpáncél, egy gombos tunika és egy széles öv felett.",
+			"Felemel egy sötét kesztyűs kezet begörbített ujjakkal, egy érv hangsúlyozása közben.",
+			"Balra egy gyík áll nagyon széles, kerek kalapban, a tetején egy halvány köteggel, oldalra néz.",
+			"Jobbra, kisebben és lejjebb, egy csuklyás öreg hód hosszú fehér bajusszal a szemöldöke alól bámul ki.",
+			"Esőcsíkok szelik át ferdén mellettük."
+		]
+	},
+	"First Elder": {
+		"text": [
+			"Egy dühös öreg férfi rohan előre, fa sétabotját magasan a feje fölé emelve.",
+			"Ember és kopasz, vastag fehér szemöldökkel és villogó kék szemmel, a szája tágra nyitva kiabál.",
+			"Hosszú fehér szakálla az egyik oldalra fújja, és egy göndörben végződik.",
+			"Élénkzöld, csuklyás köntöst visel narancssárga béléssel, nagyon széles, bő ujjakkal, és a szabad keze előtte van kinyújtva, ujjai szétterítve.",
+			"A bot vastag és barna, nagy, horgas fogantyúval.",
+			"Mögötte napfény esik egy sárgászöld rétre két fenyővel, mélykék ég alatt, fehér felhőkkel és finom, ferde esővel.",
+			"A jelenet világos és egy kicsit komikus."
+		]
+	},
+	"Forsaken Gods Followers": {
+		"text": [
+			"Egy köpenyes alak hátulról nézve, mindkét karját imádatban szélesre tárva, tüzes narancssárga fény előtt.",
+			"A fekete, hegyes csuklya a fény felé van billentve.",
+			"A bal kéz felnyúlik, ujjai szétterítve, a jobb alacsonyan oldalra van nyújtva.",
+			"Hosszú fekete csápok kunkorodnak ki a test két oldalán, némelyik tömör, mások vékonyak és füstösek.",
+			"A köpeny sötétkék, a gerinc mentén varrással, és éles gerincek futnak le róla ferdén mindkét oldalon, alul pedig hosszú, sötét szoknyává szélesedik.",
+			"Minden ferdén van megfestve, durva, karcos ecsetvonásokkal.",
+			"A fény az alak feje körül majdnem fehér, és a szélek felé rozsdaszínűre és feketére sötétedik."
+		]
+	},
+	"Gambler": {
+		"text": [
+			"Egy nagy idegen, részben madár, mélyen egy megdöntött felület fölé hajol, teljes egészében kifakult barna, sárga és zöldesfekete színekkel festve.",
+			"A feje kopasz és csontos, inkább koponya, mint arc, mély fekete szemüregekkel, rövid, horgas felső csőrrel és sokkal hosszabb, hegyes alsó állkapoccsal.",
+			"Egy magas, V alakú gallérból van előretolva.",
+			"Rongyos sötét tollak állnak ki minden irányba a feje és a válla mögött.",
+			"Egy szakadt halvány kendő fekszik a vállán, a széle hegyek sorára szakadt, dús, puffos ujjak felett.",
+			"Az egyik hosszú ujjú fekete kéz szétterítve a mellkasán van, a másik árnyékban nyugszik a felületen előtte.",
+			"A mögötte lévő tér üres, tompa sárga fénnyel, és az idegen egyenesen előre bámul, türelmesen és nyugtalanítóan."
+		]
+	},
+	"Ghost Town": {
+		"text": [
+			"Szellemek néma tömege izzó kék, csuklyás köntösben, szorosan egymás mellett a sötétben.",
+			"Egyiküknek sincs arca, és minden csuklyában csak feketeség van.",
+			"A két legközelebbi, elöl egymás mellett, a legfényesebb, izzó türkiz.",
+			"A bal oldali feléd hajlik, széles ujjai nyitva lógnak, a jobb oldali oldalra dől, a csuklyája tetejéről fénycsík húzódik.",
+			"Mögöttük és fölöttük, középen egy nagyon magas szellem áll teljesen egyenesen, köntöse hosszú redőkben omlik.",
+			"Mások a szélén állnak, halványabb és sötétebb kékek, és a jobb szélen egy kis, petyhüdt kéz lóg ki az egyik ujjából, akinek a csuklyája vékony füstcsíkká nyúlik felfelé.",
+			"Apró kék fénypontok lebegnek a fekete térben fent, és a hangulat hideg és gyászos."
+		]
+	},
+	"Hanged Viceroy": {
+		"text": [
+			"Egy üres hurok lóg egy hatalmas, csavarodott öreg fáról, halvány és viharos ég előtt.",
+			"A törzs balra áll, és C betű alakban hajlik, jobbra nyitva, kékesszürke, mélyen barázdált és csavarodott kéreggel.",
+			"Ágai a jelenet egész tetején szétterülnek, sűrűn száraz barna levelekkel.",
+			"Egy hosszú, csupasz ágról egyetlen sötét kötél lóg, a végén hurokba kötve, teljesen egyenesen, és senki sincs benne.",
+			"Lent vastag gyökerek ívelnek ki a földből, kusza barna aljnövényzet felett.",
+			"Fényes fehér felhő a hurok mögött világosan kiemeli, és minden más csendes és kietlen."
+		]
+	},
+	"Loremaster": {
+		"text": [
+			"Egy kis, feketébe öltözött tudós egy nyitott könyvből olvas egy hatalmas kő sárkány feje előtt.",
+			"A tudós jobbra áll, egy sötét, füves emelkedőn közel hozzád, hosszú, rongyos ujjú köntösben és elöl hosszú hegyben végződő csuklyában.",
+			"A könyv fehér lapjai kiemelkednek a fekete köntös előtt.",
+			"Egy zöld völgyön át balra fekszik a sárkány, akkora, mint egy domb, teste a feje fölött magas ívben hajlik repedezett, mohos kőtömbökből.",
+			"A lehajtott fején hosszú tüskék vannak a tetején, éles, csőrszerű orr, mindkét oldalán egy-egy kunkorodó agyar, és egy halvány, kerek szem, amely az olvasó felé fordul.",
+			"Sárga napfény foltja esik a fűre közöttük.",
+			"Fent fehér felhők nyílnak szét, hogy élénkkék ég látsszon, és a jelenet csendes és békés."
+		]
+	},
+	"Mosquito Nest": {
+		"text": [
+			"Egy óriási szúnyog, akkora, mint egy domb, hideg kék ködben sétál, hosszú, függőleges nyakkal, mint egy zsiráfé.",
+			"A nyakán a hátán tüskék vannak, és egy kis fejre hajlik át, kidülledő, üveges fekete szemekkel és lógó csápokkal.",
+			"Vékony, éles szívócső, nagyjából olyan hosszú, mint a nyak, ferdén lejt a fejtől jobbra, a hegye felé sötétpiros.",
+			"A torka és a mellkasa halvány cserzett színű és csontos, és sötét, egymást fedő páncéllemezek borítják a hátát.",
+			"A hosszú potroh mögötte elkeskenyedik, az oldalán mélyvörös folttal.",
+			"A lábai egy része vékony és ízelt, mások vastagok és bozontosak, és fehér köd kígyózik a talajon körülöttük.",
+			"A távolban jobbra egy csipkézett, halványkék hegy áll üreges tetővel, és apró pontok felhője rajzik fölötte."
+		]
+	},
+	"Roaming Fishmen Tribe": {
+		"text": [
+			"Három halember tolong közel, és lenéz rád az esőn át, alulról nézve.",
+			"A bőrük nedves és szőrtelen, sárgászöld és kékeszöld árnyalatokban, kidülledő rózsaszínesvörös szemük egymástól távol ül széles, lapos fejükön.",
+			"A legközelebbi, balra lent, ráncos és sárgászöld, széles, lefelé húzódó szája nyitva lóg néhány rövid, tompa fogon.",
+			"Fölötte egy másik kinyújtja vastag nyakát, és apró, éles fogak hosszú sorát mutatja.",
+			"A harmadik, jobbra, nehéz mellkasú, és a száját csukva tartja, mogorva összeráncolt arccal.",
+			"A tekintetük üres.",
+			"Halvány esőcsíkok szelik át a borús zöld eget, fenyőfák sötét csúcsai fölött."
+		]
+	},
+	"Sadrath The Wise": {
+		"text": [
+			"Egy hatalmas lény élénkpiros köntösben, szilárdan áll egy halvány, ködös erdőben, és vigyorog.",
+			"A hegyes piros csuklyája alatt nincsenek szemek, csak sima, kidülledő narancssárga homlok, alatta pedig széles, éles piros fogakkal teli száj.",
+			"Vastag, kékesfekete szakáll kunkorodik ki az állkapcsából mindkét oldalon.",
+			"A köntös merev rétegekből készült, szaggatott hegyekkel a vállán és a mellkasán, és vékony arany széllel minden rétegen.",
+			"Két vastag, narancsbarna kar lóg az oldalán, nehéz, horgas karmú kezekben végződve.",
+			"A háta mögött hosszú fekete csápok kunkorodnak ki balra és jobbra.",
+			"A körülötte lévő fák majdnem fehérek, esőtől csíkosak és sodródó füsttel, és a lény nyugodtnak és fenyegetőnek látszik."
+		]
+	},
+	"Somber Procession": {
+		"text": [
+			"Egy csuklyás alak fekszik egy nagy, izzó borostyántömb belsejében, felülről nézve.",
+			"A borostyán durva, lapos lapokra van vágva és koporsó alakú, a fej körül aranyszínű, a láb felé rozsdaszínűre és sötétpirosre sötétedik.",
+			"Az alak sima, hegyes álarcot visel két keskeny szemnyílással, és az egyik oldala letörött, csak sötétséget hagyva.",
+			"A karjai a mellkasán vannak összefonva, egy nyitott gyűrűvel végződő arany jogar körül.",
+			"Hegyes, díszes páncél fedi a vállát, és a derekán egy rombusz alakú csat egy kis, élénkkék drágakövet tart.",
+			"Mélyzöld fű nő sűrűn mindkét oldalon, és elhajlik a koporsótól.",
+			"Fehér esőcsíkok hullanak mindenfelől a jelenet közepe felé, és a sötétben a meleg fény csendesnek és ünnepélyesnek tűnik."
+		]
+	},
+	"Storm Ant Column": {
+		"text": [
+			"Egy óriási hangya mászik ki a sötétből, arca alacsonyan a föld fölött, egyenesen feléd fordulva.",
+			"A teste kemény, acélkék lemezekkel borított, és két kerek szeme élénk türkizen izzik.",
+			"A szemei alatt egy pár hatalmas, ívelt állkapocs tárul szét, a hegyén fekete, és kis horgokkal szegett.",
+			"Két vastag, ízelt csáp nyúlik fel és ki a látómezőből, köztük egy durva, sötét szőrcsomóval.",
+			"A hosszú lábak egymástól távol állnak a halvány, homokos talajon.",
+			"A hangya mögött teljesen fekete minden, kivéve sok kis pár halvány kék fényt, a távolabb lévő további hangyák szemét."
+		]
+	},
+	"Stormbird Egg": {
+		"text": [
+			"Egy óriási tojás áll függőlegesen egy durva ágakból álló fészekben, villám csap bele.",
+			"A héja a szélein sötét és köves, de a közepe mély, tiszta kékkel izzik.",
+			"Az alján lekerekített, köves lemezek borítják.",
+			"Egy szaggatott fehér villám jön le a jobb felső sarokból, és fényrobbanással eltalálja a tojás oldalát, egy vékonyabb a bal oldalát érinti, és egy kis szikra cikcakkban fut át a héj elején.",
+			"A fészek vastag, csupasz, törött ágak gubanca, néhány nagy szürkésbarna levéllel, amely beleakadt.",
+			"Mögötte az ég a tetején kékesszürkéből a láthatár közelében halvány, tompa zöldbe halványodik, és a hangulat feszült."
+		]
+	},
+	"Tree Grazer": {
+		"text": [
+			"Egy óriási, féregszerű vadállat elülső vége nyúlik ki egy esős erdő fölé, feje sokszor nagyobb, mint a fák.",
+			"Vastag, ráncos teste balról jön be, magasan a föld felett, és tompa feje jobbra lóg le.",
+			"A bőre narancsbarna, redőzött és repedezett.",
+			"A feje egy nagy, csupasz kupola szem nélkül, az alján pedig egy kerek, sötét száj van kis, tompa fogakkal körülvéve.",
+			"A száj két oldalán egy nehéz végtag ível lefelé és befelé, és rongyos szürke karomban végződik.",
+			"Az alatta lévő fák kerek tetejűek, sűrű, sötétkék levelekkel, és egy csupasz, csavarodott szürke fa áll közel balra.",
+			"Vékony eső szeli át ferdén a sötét, viharos eget, halványsárga fénnyel alul a távoli hegyek fölött."
+		]
+	}
+}

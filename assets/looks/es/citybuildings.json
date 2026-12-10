@@ -1,0 +1,44 @@
+{
+	"0_Square": {
+		"text": [
+			"Casas torcidas de entramado de madera con tejados de un naranja vivo, apiñadas bajo un cielo azul.",
+			"Detrás de ellas se alza una enorme torre de piedra gris, tan grande que solo su base cabe en la vista."
+		]
+	},
+	"1_Forge": {
+		"text": [
+			"Una torre gruesa y cuadrada de ladrillo blanco, con bandas de metal oscuro alrededor y tuberías de latón a los lados.",
+			"Al lado hay una casa de entramado de madera con un tejado azul intenso, y humo negro cruza el cielo detrás de ella."
+		]
+	},
+	"2_Pionieer": {
+		"text": [
+			"El lateral de un edificio alto de entramado de madera, blanco entre las vigas marrones, con un balcón de madera bajo un tejado azul.",
+			"A la derecha hay tejados azules más bajos, delante de un bosque verde y brumoso y un cielo gris."
+		]
+	},
+	"3_Archives": {
+		"text": [
+			"Una gran entrada de piedra gris, coronada por dos picos de tejado curvos con borde dorado, uno encima del otro.",
+			"Unos escalones anchos suben hasta una puerta roja con arco, con una ventana de ámbar resplandeciente a cada lado, y plantas verdes cuelgan sobre las repisas."
+		]
+	},
+	"4_Temple": {
+		"text": [
+			"Una iglesia de piedra blanca con torres gruesas y cuadradas y tejados empinados de azul pálido.",
+			"Una luz naranja llena la puerta con arco y las ventanas apuntadas, y el cielo detrás es de un gris plomizo."
+		]
+	},
+	"5_FirstDawn": {
+		"text": [
+			"Un gran salón de entramado de madera sobre una loma de hierba, con un tejado azul y dos torretas redondas de madera.",
+			"Tres ruedas de madera, la mayor de la mitad de la altura del salón, están montadas en su lateral."
+		]
+	},
+	"6_ResearchTower": {
+		"text": [
+			"Una torre negra y delgada sobre una roca desnuda, con un rayo azul que sale de la parte superior.",
+			"Una luz azul brilla en sus ventanas estrechas y entre las garras curvas de su parte superior, y lava naranja baja por una montaña oscura al fondo."
+		]
+	}
+}

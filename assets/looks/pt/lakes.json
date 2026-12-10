@@ -1,0 +1,63 @@
+{
+	"Lake - Algae - Big 1": {
+		"text": [
+			"Uma poça de água verde-viva dentro de um anel de pedregulhos cinza.",
+			"As rochas têm alturas desiguais, e de um lado uma rocha pontiaguda e irregular se eleva a cerca do dobro da altura das outras.",
+			"Redemoinhos de luz em verde mais claro se movem sobre a água e dão um tom verde às rochas ao redor.",
+			"Três touceiras de taboas crescem na beira da água, com espigas marrons grossas, hastes verde-azuladas e folhas amareladas.",
+			"Plantas baixas, de folhas verdes, crescem ao longo do lado de fora das rochas."
+		]
+	},
+	"Lake - Algae - Small 1": {
+		"text": [
+			"Uma pequena poça de água verde-viva dentro de um anel baixo de rochas cinza ásperas.",
+			"O anel é mais baixo na frente e sobe até um pedregulho largo e irregular nos fundos.",
+			"Redemoinhos de luz em verde mais claro se movem sobre a água, e as pedras ao lado dela têm um tom verde.",
+			"Dois tufos espinhosos de folhas verde-escuras, com um pouco de azul e laranja, crescem na beira da água."
+		]
+	},
+	"Lake - Fish - Big 1": {
+		"text": [
+			"Uma poça de água azul-viva dentro de um anel de pedregulhos cinza.",
+			"As rochas têm alturas desiguais, e de um lado uma rocha pontiaguda e irregular se eleva a cerca do dobro da altura das outras.",
+			"Redemoinhos de luz em azul-claro se movem sobre a água e dão um tom azul às rochas ao redor.",
+			"Três touceiras de taboas crescem na beira da água, com espigas marrons grossas, hastes verde-azuladas e folhas amareladas.",
+			"Plantas baixas, de folhas verdes, crescem ao longo do lado de fora das rochas."
+		]
+	},
+	"Lake - Fish - Small 1": {
+		"text": [
+			"Uma pequena poça de água azul-viva dentro de um anel baixo de pedregulhos cinza-amarronzados.",
+			"O anel é mais baixo na frente e sobe até um pedregulho largo e irregular nos fundos.",
+			"Redemoinhos de luz em azul mais claro se movem sobre a água, e as pedras ao lado dela têm um tom azul.",
+			"Nenhuma planta cresce na poça nem ao redor dela."
+		]
+	},
+	"Lake - Scales - Big 1": {
+		"text": [
+			"Uma poça de água brilhante em laranja e dourado dentro de um anel de pedregulhos cinza.",
+			"As rochas têm alturas desiguais, e de um lado uma rocha pontiaguda e irregular se eleva a cerca do dobro da altura das outras.",
+			"Redemoinhos amarelo-vivos se movem sobre a água, e as rochas ao redor têm listras douradas e cor de ferrugem.",
+			"Pequenas faíscas laranja sobem da superfície da água.",
+			"Três touceiras de taboas crescem na beira da água, com espigas marrom-douradas grossas e hastes verde-azuladas, e plantas baixas, de folhas verdes, crescem ao longo do lado de fora das rochas."
+		]
+	},
+	"Lake - Scales - Small 1": {
+		"text": [
+			"Uma pequena poça de água brilhante em laranja e dourado dentro de um anel baixo de rochas cinza.",
+			"O anel é mais baixo na frente e sobe até um pedregulho largo e irregular nos fundos.",
+			"Redemoinhos amarelo-vivos se movem sobre a água, e as pedras ao lado dela estão manchadas de dourado e laranja.",
+			"Pequenas faíscas laranja sobem da superfície da água.",
+			"Nenhuma planta cresce na poça nem ao redor dela."
+		]
+	},
+	"Lake - Toxic Slug - Big 1": {
+		"text": [
+			"Uma poça de água azul-viva dentro de um anel de pedregulhos cinza.",
+			"As rochas têm alturas desiguais, e de um lado uma rocha pontiaguda e irregular se eleva a cerca do dobro da altura das outras.",
+			"Redemoinhos de luz em azul-claro se movem sobre a água e dão um tom azul às rochas ao redor.",
+			"Três touceiras de taboas crescem na beira da água, com espigas marrons grossas, hastes verde-azuladas e folhas amareladas.",
+			"Plantas baixas, de folhas verdes, crescem ao longo do lado de fora das rochas."
+		]
+	}
+}

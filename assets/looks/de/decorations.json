@@ -1,0 +1,707 @@
+{
+	"Aestherics 2x2 - Garden": {
+		"text": [
+			"Eine große blaue Teekanne aus Metall auf gegliederten Metallbeinen, die mitten in einem quadratischen, eingezäunten Blumenbeet steht.",
+			"Der Zaun besteht aus braunen Holzlatten, mit dicken Pfosten, die in blauen Steinblöcken stehen.",
+			"Darin wachsen breite grüne Blätter und Stängel mit runden weißen Blüten.",
+			"Die Beine der Teekanne sind dunkelblau und breit zwischen den Pflanzen gespreizt, mit kleinen braunen Schaufelrädern daran.",
+			"Unter der Kanne treffen sie sich in einem dicken Stiel.",
+			"Die Kanne ist rund, breit und verbeult, und sie neigt sich zu ihrer gebogenen Tülle.",
+			"Hellblauer Dampf zieht um die Tülle.",
+			"Die Kanne hat keinen Deckel und ist voll mit leuchtend grüner Flüssigkeit, mit einem Messingrand um die Öffnung.",
+			"Eine Stange liegt quer über der Öffnung und hält einen kleinen Messingpflanzkübel mit stacheligen grünen Blättern.",
+			"Dicker, leuchtend gelber Rauch steigt aus dem Pflanzkübel hoch in die Luft."
+		]
+	},
+	"Aestherics 2x2 - Groundwater Extractor": {
+		"text": [
+			"Ein runder blauer Wassertank mit einem dicken Rohr an jeder Seite und der oberen Hälfte eines großen Rades, das davor steht.",
+			"Der Tank hat drei Messingreifen ringsum und eine gewölbte, blaugrüne Oberseite.",
+			"Die Rohre kommen aus seinen Seiten und biegen sich nach unten in Messingringe am Boden.",
+			"An jedem Rohr sitzt in der Biegung ein rotes Ventilrad, und ein drittes rotes Rad ist an der Rückseite des Tanks.",
+			"Das halbe Rad steht auf einer dunklen Metallplatte und hat grüne Metallschaufeln zwischen zwei gravierten Messingrändern."
+		]
+	},
+	"Ancient Gravestone": {
+		"text": [
+			"Eine dicke, aufrechte Platte aus goldenem Sandstein mit abgerundeter Oberseite, die in einem Haufen zackiger blauer Felsen steht.",
+			"Eine Borte aus geschnitzten Haken und Spiralen folgt der Rundung der Oberseite.",
+			"In der Mitte der Platte ist eine schwarze Sonne mit wellenförmigen Strahlen tief in den Stein geschnitten, und in ihrer Mitte leuchtet ein kleines orangegelbes Licht.",
+			"Eine gerade schwarze Rille führt von der Sonne hinunter zu den Felsen, und der Stein zu beiden Seiten der Rille ist rostorange verfärbt.",
+			"Beide Seiten der Platte sind auf die gleiche Weise gemeißelt."
+		]
+	},
+	"Anvil": {
+		"text": [
+			"Ein schwerer Schmiedeamboss aus blauschwarzem Eisen.",
+			"Er hat eine lange, flache Oberseite und an einem Ende ein kurzes Horn, das in einer stumpfen Spitze ausläuft.",
+			"Unter der Oberseite ist der Amboss schmal, und er verbreitert sich zu einem breiten Fuß mit unebenen Rändern.",
+			"Die Ränder sind bis zu einem hellblauen Glanz abgenutzt, und auf der Oberseite und an den Seiten sind Flecken roten Rosts."
+		]
+	},
+	"Arch": {
+		"text": [
+			"Ein hoher Steinbogen, der allein auf zwei dicken, quadratischen Pfeilern steht.",
+			"Der obere Teil ist ein Halbkreis aus rissigen blaugrünen Blöcken, die nahe den Pfeilern braun werden, und ein erhabenes Band aus goldenem Stein verläuft von einer Seite zur anderen darüber.",
+			"Die Pfeiler sind aus denselben blaugrünen Blöcken gebaut, mit Streifen aus goldenem Stein an den Seiten und ein wenig gelbgrünem Moos.",
+			"Schmale Absätze aus goldenem und rostrotem Stein verlaufen um jeden Pfeiler oben und unten."
+		]
+	},
+	"Archaeology Scorpion Positive": {
+		"text": [
+			"Das Skelett eines riesigen Skorpions in Angriffshaltung, auf einer erhöhten, runden Plattform.",
+			"Die Knochen sind hell elfenbeinfarben.",
+			"Vorn sitzt ein kleiner, schmaler Kopf mit Stacheln oben darauf und schwarz-goldenen Schlitzen als Augen.",
+			"An jeder Seite des Kopfes ragt ein Arm heraus, der dort, wo eine Schere sein müsste, in einem langen Schädel voller Reißzähne endet.",
+			"Einer dieser Schädel ist erhoben, und der andere ist nach unten gesenkt.",
+			"Hinten ist der Schwanz eine Kette aus stacheligen Knochen, die sich hoch über den Körper wölbt und in einem schweren, hakenförmigen Stachel endet.",
+			"Goldenes Licht scheint aus der Mitte der Plattform zwischen den Knochen nach oben.",
+			"Die Plattform ist ein großes Zahnrad aus dunkelblauem Metall, das flach auf einer dicken, runden Säule liegt, mit orangefarbenen Laternen, die an seinen Zähnen hängen.",
+			"Auf dem Boden neben der Säule steigt Dampf aus einem kleineren Zahnrad, das aufrecht in einem Trog steht."
+		]
+	},
+	"Archaeology Snake Positive": {
+		"text": [
+			"Das Skelett einer riesigen Schlange, die sich aus ihrem zusammengerollten Schwanz auf einer erhöhten, runden Plattform aufrichtet.",
+			"Der Schwanz liegt in einer flachen Spirale aus hell elfenbeinfarbenen Knochen, mit einer Reihe dünner, aufrechter Dornen darauf, und in der Mitte der Spirale leuchtet ein helles goldenes Licht.",
+			"Von dort erhebt sich der Körper in S-Form, zuerst mit dünnen, eng stehenden Rippen und weiter oben mit breiteren, offeneren.",
+			"Der Hals biegt sich oben nach vorn, mit hakenförmigen Dornen an seiner Rückseite, und der lange Schädel mit den Reißzähnen blickt nach unten.",
+			"Die Plattform ist ein großes Zahnrad aus dunkelblauem Metall, das flach auf einer dicken, runden Säule liegt, mit orangefarbenen Laternen, die an seinen Zähnen hängen.",
+			"Auf dem Boden neben der Säule steigt Dampf aus einem kleineren Zahnrad, das aufrecht in einem Trog steht."
+		]
+	},
+	"Archaeology Spider Positive": {
+		"text": [
+			"Das Skelett einer riesigen Spinne, die geduckt auf einer erhöhten, runden Plattform hockt.",
+			"Die Knochen sind hell elfenbeinfarben.",
+			"Ihr Körper ist ein breiter, runder Käfig aus Rippen, mit einer Reihe hoher, gebogener Dornen auf dem Rücken.",
+			"Vorn hängt ein schmaler, spitzer Schädel mit mehreren runden Augenhöhlen.",
+			"Die langen Beine wölben sich auf beiden Seiten hoch nach oben, mit Dornen an den Gelenken, und enden in langen, gebogenen Krallen.",
+			"Helles goldenes Licht scheint hinter den Knochen von der Plattform nach oben.",
+			"Die Plattform ist ein großes Zahnrad aus dunkelblauem Metall, das flach auf einer dicken, runden Säule liegt, mit orangefarbenen Laternen, die an seinen Zähnen hängen.",
+			"Auf dem Boden neben der Säule steigt Dampf aus einem kleineren Zahnrad, das aufrecht in einem Trog steht."
+		]
+	},
+	"Archeology office": {
+		"text": [
+			"Ein kleines, quadratisches Haus aus hellem Stein und braunem Holz, mit einem großen Tierschädel über der Haustür und einer überdachten Terrasse auf der rechten Seite.",
+			"Die hintere Hälfte des Hauses hat ein flaches Dach aus Brettern, mit einem runden blauen Schornstein rechts und einer großen, dunklen Kiste mit gewölbtem Deckel links.",
+			"Die vordere Hälfte ist niedriger, und ihr Dach aus bemoosten blauen Schieferplatten fällt zwischen dicken Holzbalken in einer tiefen Kurve nach vorn ab.",
+			"Der Schädel ist in einem Metallring an der Vorderkante der Schieferplatten befestigt, und er hat einen Schnabel, der offen herabhängt.",
+			"Darunter führen breite Stufen aus Brettern zu einer roten Tür hinauf.",
+			"Links von den Stufen leuchtet eine Laterne orange an der Hausecke, und rechts liegt ein Haufen hellblauer Felsen.",
+			"Die Terrasse hat eine gemusterte Stoffmarkise in Beige, Grün und Gelb.",
+			"Unter der Markise liegen Säcke, grüne Töpfe, weitere Schädel und ein runder Schild, auf den ein grinsendes Gesicht mit violetten Augen gemalt ist.",
+			"Die Fenster in der linken und hinteren Wand sind klein und oben spitz, mit Bernsteinglas."
+		]
+	},
+	"Bamboo Plant": {
+		"text": [
+			"Ein hoher Bambusbusch in einem kleinen, quadratischen Beet, unten mit kahlen Stämmen und oben mit einem dichten Kegel aus Blättern.",
+			"Die Blätter hängen in dichten, überlappenden Schichten herab.",
+			"Sie sind an der Spitze leuchtend grün und werden nach unten dunkler, bis zu einem tiefen Blau am ausgefransten unteren Rand.",
+			"Die Stämme sind dick und blaugrün, mit dunklen Ringen darum, und ein paar dünnere Stämme neigen sich an den Seiten nach außen.",
+			"Das Beet besteht aus nackter brauner Erde in einem Rahmen aus blaugrauem Metall, mit einem quadratischen Block an jeder Ecke."
+		]
+	},
+	"Bank": {
+		"text": [
+			"Eine schlichte Bank ohne Lehne, aus einer dicken Platte aus goldbraunem Holz auf zwei dicken, dunklen Stützen.",
+			"Die Maserung oben bildet zwei große ovale Wirbel, einen auf jeder Hälfte der Sitzfläche.",
+			"Die Ränder der Platte sind dunkler, rissig und rau."
+		]
+	},
+	"Barrels": {
+		"text": [
+			"Drei Holzfässer, die dicht beieinander stehen, mit zwei grünen Lehmtöpfen daneben.",
+			"Die Fässer sind dunkel rotbraun, jedes mit zwei dicken blauen Reifen ringsum, und ihre Deckel aus goldenem Holz sitzen ein wenig unterhalb des Randes.",
+			"Die Töpfe sind etwa halb so hoch wie die Fässer.",
+			"Sie sind leer und leicht rissig, mit breiten Rändern und einem Band aus blaugrünen Quadraten um die Mitte."
+		]
+	},
+	"Bat Fence": {
+		"text": [
+			"Ein kurzes Stück schwerer Steinzaun: zwei dunkle Pfeiler mit einer niedrigen Mauer dazwischen und einer großen goldenen Mondsichel, die auf der Mauer steht.",
+			"Die Pfeiler sind raue blauschwarze Blöcke, jeder auf einem breiten Sockel und mit einer dicken, quadratischen Kappe aus gesprenkeltem Kupfer.",
+			"Die Mauer besteht aus demselben dunklen Stein, mit einem Kupfersims.",
+			"Die Spitzen der Mondsichel zeigen nach oben, je eine an einem Pfeiler, und ihre Innenkante ist in kleine Stufen geschnitten."
+		]
+	},
+	"Bat Fence Corner": {
+		"text": [
+			"Eine Ecke aus schwerem Steinzaun: drei dunkle Pfeiler in L-Form, durch zwei niedrige Mauern verbunden.",
+			"Die Pfeiler sind raue blauschwarze Blöcke, jeder auf einem breiten Sockel und mit einer dicken, quadratischen Kappe aus gesprenkeltem Kupfer.",
+			"Die Mauern bestehen aus demselben dunklen Stein, mit einem Kupfersims.",
+			"Auf jeder Mauer steht eine große goldene Mondsichel mit den Spitzen nach oben, die den Raum zwischen zwei Pfeilern ausfüllt.",
+			"Die Innenkante jeder Mondsichel ist in kleine Stufen geschnitten."
+		]
+	},
+	"Bonfire": {
+		"text": [
+			"Ein Lagerfeuer in einem Steinring, über dem ein großer Eisenkessel hängt.",
+			"Die Steine sind rau und blaugrau, und im Ring brennen kleine gelbe Flammen auf verkohlten Holzscheiten über einem Bett aus glühender orangefarbener Glut.",
+			"Über dem Feuer liegt eine dicke, helle Holzstange, die an beiden Enden auf zwei gekreuzten Pfosten ruht.",
+			"Der Kessel ist rund und blauschwarz, mit aufgesetztem Deckel, und hängt in der Mitte der Stange an einem schweren Haken.",
+			"Auf jeder Seite von ihm hängt ein kleiner Wassereimer.",
+			"Eine Bratpfanne mit langem Stiel lehnt an einem der Pfosten."
+		]
+	},
+	"Bush": {
+		"text": [
+			"Ein niedriger, belaubter Busch in einem quadratischen Gartenbeet.",
+			"Seine Blätter sind breit, spitz und dunkelgrün mit helleren Streifen, und sie breiten sich im Kreis nach außen aus.",
+			"Ein kahler, hellbrauner Ast ragt in der Mitte nach oben und gabelt sich in zwei.",
+			"Rund um den Busch wachsen Büschel dünnen olivgrünen Unkrauts in rötlich brauner Erde.",
+			"Das Beet hat einen Rahmen aus rauen Holzbalken, mit einem Block aus blaugrauem Metall an jeder Ecke."
+		]
+	},
+	"Cages": {
+		"text": [
+			"Vier leere Käfige aus dunkelblauem Eisen, die dicht beieinander am Boden stehen.",
+			"Zwei sind quadratisch, einer groß und einer klein, mit dicken Rahmen und festen Oberseiten, die in der Mitte eingesunken sind.",
+			"Die anderen beiden sind rund und schmaler, mit niedrigen, spitzen Deckeln.",
+			"Alle vier haben dicke, senkrechte Stäbe, die dicht beieinander stehen, und keiner hat eine Tür.",
+			"Das Metall ist fleckig und trüb und an den Rändern hell blaugrün."
+		]
+	},
+	"Cave Plant": {
+		"text": [
+			"Ein kahler, schwarzbrauner Baum, der oben aus einem blauen Felsblock wächst, in einem kleinen, quadratischen Gartenbeet.",
+			"Der Baum hat einen dicken, krummen Stamm, mit dünneren, blattlosen Ästen, die sich bis etwa zur halben Höhe um ihn nach oben biegen.",
+			"Der Felsblock ist klumpig, mit zwei stumpfen Felsspitzen oben und gelbgrünem Moos in den Rissen.",
+			"Graue, dornige Ranken liegen in Gewirren um den unteren Teil des Felsblocks.",
+			"Das Beet besteht aus brauner Erde in einem Rahmen aus rostigem blaugrauem Metall."
+		]
+	},
+	"Chest": {
+		"text": [
+			"Eine hölzerne Schatztruhe mit hohem, rundem Deckel, geschlossen und verriegelt.",
+			"Sie besteht aus braunen Brettern und ist mit dicken Bändern aus blaugrünem Metall beschlagen.",
+			"Große sechseckige Bolzen ragen aus den Bändern, an den Ecken der Truhe und entlang beider Enden des Deckels.",
+			"Ein großes Schloss mit einem großen, dunklen Schlüsselloch sitzt in der Mitte der Vorderseite, und an jedem Ende hängt ein runder Metallring zum Tragen."
+		]
+	},
+	"Chest Syndicate": {
+		"text": [
+			"Eine massive Schatztruhe aus Holz und Metall, mit hohem, rundem Deckel und einem großen Metallgesicht auf der Vorderseite.",
+			"Der Unterbau ist ein niedriger Kasten aus rotbraunem Holz in einem schweren blaugrauen Metallrahmen, mit zwei großen Schlössern vorn und zwei weiteren hinten.",
+			"Der Deckel besteht aus demselben rotbraunen Holz, eingelegt mit dunklen, eckigen Haken, und zwei breite Metallbänder laufen darüber.",
+			"Ein dicker Metallbogen bedeckt jedes Ende des Deckels.",
+			"Das Gesicht sitzt in einer runden grauen Scheibe in der Mitte der Vorderseite.",
+			"Es ist ein finster blickender alter Mann mit schweren Brauen, einem langen Schnurrbart, einem dichten Bart und leuchtend orangefarbenen Augen."
+		]
+	},
+	"Coastal Grove Plant": {
+		"text": [
+			"Eine dicke, vasenförmige Pflanze mit einer weiten, offenen Mündung oben, die in einem niedrigen, quadratischen Beet wächst.",
+			"Ein einzelnes Blatt bedeckt einen Teil der Mündung, und ein gebogener Stiel an der Rückseite hält es hoch.",
+			"Das Blatt ist gelbgrün mit gezackten Rändern und in der Mitte leuchtend rotorange.",
+			"Der Rand der Mündung ist dick, gerippt und rötlich braun, und das Innere ist glatt und blaugrün.",
+			"Unterhalb der Mündung wölbt sich die Pflanze nach außen, an den Seiten und hinten grün, vorn cremeweiß und faltig.",
+			"Ein Kranz aus langen, tiefblauen Blättern breitet sich um den unteren Teil aus, und einige davon reichen über den blaugrauen Metallrahmen des Beets."
+		]
+	},
+	"Comfort 2x2 - Park": {
+		"text": [
+			"Ein quadratischer Blumengarten, dicht bepflanzt, mit einem Lattenzaun ringsum.",
+			"Büschel leuchtend violetter Blumen wachsen in der Mitte, und hohe Stängel mit runden weißen Blüten ragen dazwischen auf und neigen sich über die Seiten hinaus.",
+			"Breite grüne Blätter bedecken fast die gesamte Erde.",
+			"Der Zaun besteht aus braunem Holz, mit Latten von ungleicher Höhe zwischen dicken Pfosten.",
+			"Die Pfosten haben spitze Kappen und stehen in dunkelblauen Steinblöcken."
+		]
+	},
+	"Coral Decor": {
+		"text": [
+			"Eine Pflanze mit verdrehten blauen Stängeln und breiten, flachen, runden Blättern, die in einem quadratischen Beet wächst.",
+			"Die Stängel steigen in einem dicken Bündel aus der Erde auf, neigen sich dann nach außen und knicken oben scharf ab.",
+			"Jeder endet in einem einzelnen Blatt mit gekräuseltem Rand und dunklen, verzweigten Adern.",
+			"Die größten Blätter sind oben, eines über dem anderen, manche leuchtend grün und manche türkis mit violetten Flecken.",
+			"Ein paar kleine orangefarbene Blätter wachsen dicht am Boden.",
+			"Das Beet besteht aus nackter brauner Erde in einem Rahmen aus rostigem blaugrauem Metall."
+		]
+	},
+	"CornerFence": {
+		"text": [
+			"Eine Ecke eines hölzernen Lattenzauns, mit drei dicken Pfosten und zwei kurzen Reihen von Latten, die im rechten Winkel aufeinandertreffen.",
+			"Die Pfosten sind raues braunes Holz, in der Mitte etwas schmaler, mit spitzen, vierseitigen Kappen und Sockeln aus dunkelblauem Stein.",
+			"Die Latten sind spitz und von ungleicher Höhe, und an jeder Seite verläuft eine Holzleiste an ihnen entlang.",
+			"Sie stehen auf einem niedrigen Balken aus blauem Metall, der von Rost gezeichnet ist."
+		]
+	},
+	"Crates": {
+		"text": [
+			"Ein Stapel aus vier großen Kisten, drei auf dem Boden in verschiedenen Winkeln und eine oben darauf.",
+			"Sie sind alle gleich: Würfel aus orangebraunen Brettern in dicken Rahmen aus dunkelblaugrünem Metall.",
+			"Die Bretter haben dunkle Flecken, und die Rahmen sind an den Kanten eingekerbt und blass abgewetzt."
+		]
+	},
+	"Decay Altar Positive": {
+		"text": [
+			"Eine hohe Statue einer Gestalt mit Kapuze aus blaugrünem Stein, die hinter einer Feuerschale auf einem runden, gestuften Sockel steht.",
+			"In der tiefen Kapuze ist nur Schwärze und zwei dünne, rosa Augen.",
+			"Die Robe ist an der Brust offen, über Fleischfalten mit violettem Schimmer.",
+			"Dicke Tentakel wachsen aus dem Rücken der Statue und winden sich in alle Richtungen nach außen, mit dunklen Saugnäpfen an den Spitzen.",
+			"Die Schale wird von einem steinernen Stiel getragen, der sich in weitere Tentakel teilt, und steinerne Reißzähne stehen rund um ihren Rand.",
+			"Sie leuchtet innen rosa und orange, und gelbe Flammen steigen aus ihr bis zur Brust der Statue auf.",
+			"Ein dünner roter Feuerstreifen geht an der Kapuze vorbei nach oben.",
+			"Die Stufen des Sockels sind mit kleinen Spiralen verziert."
+		]
+	},
+	"Fence": {
+		"text": [
+			"Ein kurzes Stück hölzerner Lattenzaun zwischen zwei dicken Pfosten.",
+			"Die Pfosten sind raues braunes Holz, in der Mitte etwas schmaler, mit spitzen, vierseitigen Kappen und Sockeln aus dunkelblauem Stein.",
+			"Dazwischen stehen vier spitze Latten, eine höher als die übrigen, und an jeder Seite verläuft eine Holzleiste an ihnen entlang.",
+			"Die Latten stehen auf einem niedrigen Balken aus blauem Metall, der von Rost gezeichnet ist."
+		]
+	},
+	"Fire Shrine": {
+		"text": [
+			"Ein großes offenes Feuer in einer niedrigen, quadratischen Steineinfassung.",
+			"An jeder Ecke steht ein dicker, hellgrauer Steinpfeiler, unten breiter, mit einer flachen, fast weißen Oberseite.",
+			"Zwischen den Pfeilern sind niedrige Mauern aus rauen Steinblöcken, mit einem schweren Balken aus dunklem, rostigem Eisen oben auf jeder.",
+			"An zwei gegenüberliegenden Seiten hängt außen am Balken ein altes hölzernes Wagenrad.",
+			"Leuchtend gelbes Feuer füllt den Raum im Inneren, und orangefarbene Flammen steigen hoch über die Pfeiler auf, mit Funken und dunklem Rauch."
+		]
+	},
+	"Fish": {
+		"text": [
+			"Ein riesiger orangefarbener Fisch, der an seinem Maul an einem dicken Holzpfosten hängt.",
+			"Der Fisch ist fast so lang, wie der Pfosten hoch ist, und hängt mit dem Kopf nach oben, den Bauch zum Pfosten gewandt.",
+			"Ein kleiner Metallhaken hält ihn an seinem offenen, hellen Kiefer.",
+			"Er hat die Gestalt eines Hais, mit breitem Kopf, orangefarbenen und roten Schuppen und einem cremeweißen Bauch.",
+			"Gebogene Stacheln ragen entlang seines Rückens heraus, und an jeder Seite steht eine große Flosse ab.",
+			"Der Pfosten ist graues Holz mit einem quadratischen Kragen aus dunkelblauem Metall nahe der Spitze, und er steht auf einem schweren blauen Steinsockel."
+		]
+	},
+	"Fishmen Lighthouse Positive": {
+		"text": [
+			"Ein hoher, schmaler, runder Turm aus braunen Brettern und hellen Stoßzähnen, mit einem Feuer, das oben unter einem spitzen Dach brennt.",
+			"Das Dach besteht aus orangefarbener, schuppiger Haut, die zwischen langen Stoßzähnen gespannt ist, welche sich unten nach außen biegen.",
+			"Darunter brennt das Feuer in einer weiten blaugrünen Schale, die nach allen Seiten offen ist, und beleuchtet die Haut.",
+			"Drei Metallkragen mit kurzen Stacheln laufen um den Turm, einer unter der Schale, einer auf halber Höhe und einer nahe dem Boden.",
+			"Ein Kranz aus großen, gebogenen Stoßzähnen zeigt von jedem Kragen nach oben, und der oberste Kranz steht um das Feuer.",
+			"Zwischen den Kragen sind Schnüre aus weißen Knochen um die Bretter geschlungen.",
+			"Der Turm steht auf einem Hügel aus dunklen Felsblöcken, und rundherum ragen hölzerne Pfähle mit Knochenspitzen in alle Richtungen aus dem Boden."
+		]
+	},
+	"Flower Bed": {
+		"text": [
+			"Fünf große violettrosa Blumen, die in einem niedrigen, quadratischen Pflanzkasten wachsen.",
+			"Ihre Blütenblätter sind breit und rund und werden zu einer kleinen grünen Mitte hin dunkler.",
+			"Leuchtend hellgrüne Blätter ragen unter ihnen heraus, und einige reichen über den Rand.",
+			"Der Pflanzkasten ist ein Rahmen aus schweren blaugrauen Metallstangen, verbeult und mit Rost gesprenkelt, mit einem quadratischen Block an jeder Ecke und rötlich brauner Erde darin."
+		]
+	},
+	"Fountain": {
+		"text": [
+			"Ein Brunnen aus dunkel blaugrauem Stein, mit einem kleinen Becken, das auf einem dicken Stiel über einem breiten Teich erhöht ist, und vier hellen steinernen Seepferdchen an der Spitze.",
+			"Die Seepferdchen stehen aufrecht um den Rand des Beckens, einander zugewandt, mit unter sich eingerollten Schwänzen.",
+			"Leuchtend türkisfarbenes Wasser strömt aus ihren langen Schnauzen in die Mitte des Beckens.",
+			"Von dort läuft es in langen, glatten Strahlen über den Rand hinab in den Teich.",
+			"Riesige steinerne Blätter mit gemeißelten Adern liegen am Boden rund um den Teich, alle in dieselbe Richtung gebogen."
+		]
+	},
+	"Fox Fence": {
+		"text": [
+			"Ein niedriger Bogen aus zwei gebogenen Ästen, unter dem große türkisfarbene Blätter hängen.",
+			"Die Äste sind dick, rau und braun, und sie neigen sich zueinander, kreuzen sich oben und enden in langen, gebogenen Spitzen, eine höher als die andere.",
+			"Die Blätter sind breit und fächerförmig, mit dunklen Adern, braunen Streifen nahe dem Stiel und einem hellen, welligen Rand.",
+			"Sie hängen in zerzausten Schichten und enden weit über dem Boden."
+		]
+	},
+	"Fox Fence Corner": {
+		"text": [
+			"Zwei niedrige Bögen aus gebogenen Ästen, im rechten Winkel zu einer Ecke angeordnet, mit großen türkisfarbenen Blättern, die darunter hängen.",
+			"Die Bögen teilen sich dort, wo sie aufeinandertreffen, einen dicken Pfosten aus zwei aneinandergepressten Stämmen.",
+			"Jeder Bogen besteht aus zwei rauen braunen Ästen, die sich oben kreuzen und in scharfen, gebogenen Spitzen enden.",
+			"Die Blätter sind breit und fächerförmig, mit dunklen Adern, braunen Streifen nahe dem Stiel und einem hellen, welligen Rand.",
+			"Sie hängen in zerzausten Schichten und enden weit über dem Boden."
+		]
+	},
+	"Frog Tree": {
+		"text": [
+			"Ein hoher, schlanker, immergrüner Strauch in einem kleinen Steintopf.",
+			"Der Strauch ist glatt und dicht, ein wenig über dem Topf am breitesten, und wird von dort aus zu einer scharfen Spitze schmaler.",
+			"Seine Blätter sind an der Spitze leuchtend grün und weiter unten ein dunkleres Blaugrün.",
+			"Der Topf ist niedrig und rund, aus rissigem grauem Stein mit einem breiten, hellen Rand."
+		]
+	},
+	"Gargoyle Positive": {
+		"text": [
+			"Eine hohe, schlanke Statue eines Fledermausdämons aus blaugrauem Stein, dessen gefaltete Flügel einen langen, weiten Rock bilden.",
+			"Er hat zwei große, runde Ohren, die senkrecht nach oben stehen, und ein stumpfes Gesicht ohne Augen und mit offenem Maul voller Reißzähne.",
+			"Die Schultern sind breit und die Taille ist sehr schmal.",
+			"Die Arme sind gebeugt, die Hände an der Taille, und von dort reichen extrem lange Finger fast bis zum Boden hinunter.",
+			"Die Flügel sind zwischen diesen Fingern gespannt und bilden die beiden Seiten des Rocks, mit Krallen, die sich am unteren Rand nach außen biegen.",
+			"Weitere Steinfalten hängen hinten herab und schleifen auf dem Boden.",
+			"Die Ränder der Flügel und die Vertiefungen des Körpers sind dunkelrot gefärbt.",
+			"Die Statue steht auf einer niedrigen Felsplatte, mit brennenden Kerzen unterschiedlicher Höhe an der Vorderseite und an den Seiten."
+		]
+	},
+	"Gate": {
+		"text": [
+			"Ein steinernes Torhaus: zwei dicke, quadratische Türme, die durch ein kurzes Mauerstück mit einem schmalen, offenen Torbogen verbunden sind.",
+			"Der Stein ist graugrün, in großen, rissigen Blöcken, und die Türme sind unten breiter als oben.",
+			"Ein langes Dach aus blauem Schiefer bedeckt die Türme und die Mauer, eingefasst in dicke braune Balken, und seine Flächen biegen sich unten nach außen.",
+			"Über der Vorder- und Rückseite jedes Turms hat das Dach eine kleine Spitze, die von zwei gebogenen Balken eingefasst ist.",
+			"Dunkle, gebogene Streben an den Türmen halten die Dachränder.",
+			"Ein Eisengeländer mit spitzen Stäben verläuft oben auf dem Dach von einem Ende zum anderen, und über jedem Turm kreuzt es ein kürzeres Geländer."
+		]
+	},
+	"Golden Leaf": {
+		"text": [
+			"Eine niedrige Pflanze mit sehr großen, hell goldenen Blättern, die in einem quadratischen Pflanzkasten wächst.",
+			"Die Blätter breiten sich von der Mitte in alle Richtungen aus und wölben sich nach außen, und ihre Spitzen hängen über die Seiten des Pflanzkastens.",
+			"Jedes ist lang, mit einem ausgefransten Rand aus Spitzen und Haken.",
+			"Ein paar dünne, kahle Zweige stehen in der Mitte der Pflanze aufrecht, einige schwarz und einige rostrot, und weitere wachsen aus der braunen Erde um sie herum.",
+			"Der Pflanzkasten besteht aus verbeultem blaugrauem Metall, mit einem quadratischen Block an jeder Ecke."
+		]
+	},
+	"Harmony Spirit Altar Positive": {
+		"text": [
+			"Eine steinerne Statue eines Hirsches, der auf einem runden, gestuften Sockel sitzt, mit einer Feuerschale zwischen den Vorderbeinen.",
+			"Sein Körper besteht aus glattem, blaugrünem Stein, und sein kleiner Kopf ist zu den Flammen gesenkt.",
+			"Das Geweih ist riesig und golden und biegt sich nach oben und außen zu Spitzen mit Widerhaken.",
+			"Der Hirsch trägt ein spitzes goldenes Band über der Stirn und einen breiten goldenen Kragen.",
+			"Vier steinerne Reißzähne stehen rund um den Rand der Schale.",
+			"Das Feuer darin ist gelb und orange, und eine dünne rote Flamme steigt an der Nase des Hirsches vorbei nach oben zwischen das Geweih.",
+			"Auf dem Rücken des Hirsches ist ein dunkles Bild eines Baumes, dessen Äste und Wurzeln sich zu Spiralen einrollen.",
+			"Die Stufen des Sockels sind mit Wirbeln verziert und mit Moos gesprenkelt."
+		]
+	},
+	"Industrial Chimney": {
+		"text": [
+			"Ein dicker, runder Turm aus Ziegeln mit einem schmalen Schornstein oben darauf, der wie eine Weinflasche geformt ist.",
+			"Der Schornstein ist tiefrot und wird unten schwarz, mit einem Messingrand und einem Ring aus Messingschuppen kurz unterhalb der offenen Spitze.",
+			"Rund um den unteren Teil des Schornsteins ist die Spitze des Turms abgerundet und mit überlappenden Platten aus dunklem Eisen bedeckt.",
+			"Messingbänder laufen kurz unter den Platten um den Turm.",
+			"Von den Bändern verlaufen hohe, schmale Schlitze in Messingrahmen an allen Seiten fast bis zum Boden und leuchten gelb und orange.",
+			"Die Ziegel dazwischen sind oben dunkelrot und weiter unten blaugrau."
+		]
+	},
+	"Lamp": {
+		"text": [
+			"Ein dicker, gebogener Lampenpfahl aus Holz, mit einer Laterne, die an einem kurzen Metallarm hängt.",
+			"Der Pfahl ist ein einzelnes Stück graubraunes Holz, und sein gesägtes oberes Ende ragt durch einen dunkelblauen Metallkragen heraus.",
+			"Der blaugrüne Arm geht von einer Seite des Kragens ab.",
+			"Die Laterne ist unten breiter als oben, mit orangefarbenem Glas in einem dunklen Metallrahmen.",
+			"Das untere Ende des Pfahls steckt in einem schweren Block aus abgesplittertem blauem Metall."
+		]
+	},
+	"Lizard Post": {
+		"text": [
+			"Ein massiver Holzpfosten, fast vollständig mit dunklem Stein bedeckt, mit zwei langen roten Bannern, die nahe der Spitze hängen.",
+			"Der Stein ist blauschwarz und rissig und besteht aus drei Hauptteilen: einer quadratischen Kappe oben, einem langen Block, der nach unten breiter wird, und einem dicken, runden Sockel.",
+			"Direkt unter der Kappe ist ein kurzes Stück des Holzes frei, und daraus ragt auf zwei gegenüberliegenden Seiten ein gebogener hölzerner Querbalken heraus.",
+			"An jedem Querbalken hängt ein Banner.",
+			"Die Banner sind schmal, mit gegabelten Enden, und mit scharfen, gebogenen weißen Zeichen bedeckt."
+		]
+	},
+	"Lore Tablet 1": {
+		"text": [
+			"Eine dicke, aufrechte Platte aus goldenem Sandstein mit abgerundeter Oberseite, die in einem Haufen zackiger blauer Felsen steht.",
+			"Eine Borte aus geschnitzten Haken und Spiralen folgt der Rundung der Oberseite.",
+			"In der Mitte der Platte ist eine schwarze Sonne mit wellenförmigen Strahlen tief in den Stein geschnitten, und in ihrer Mitte leuchtet ein kleines orangegelbes Licht.",
+			"Eine gerade schwarze Rille führt von der Sonne hinunter zu den Felsen, und der Stein zu beiden Seiten der Rille ist rostorange verfärbt.",
+			"Beide Seiten der Platte sind auf die gleiche Weise gemeißelt."
+		]
+	},
+	"Monolith Positive": {
+		"text": [
+			"Ein dicker, vierseitiger Pfeiler aus türkisfarbenem Stein mit spitzer Oberseite, unten etwas breiter.",
+			"In jeder Seite ist ein hohes, vertieftes Feld mit einem leuchtend blauen Symbol aus verbundenen Kreisen und spitzen Schlaufen.",
+			"Unter jedem Symbol ist eine Reihe kleiner, dunkel gemeißelter Schnörkel.",
+			"Rund um den unteren Teil des Pfeilers sind die braune Erde und das Pflaster in steilen Falten aufgeworfen, und zerbrochene Platten liegen am Boden.",
+			"Türkisfarbenes Licht leuchtet um den Pfeiler, mit kleinen hellen Funken darin, und lange, dünne Strahlen desselben Lichts steigen an der Spitze vorbei in den Himmel."
+		]
+	},
+	"Moument of Greed": {
+		"text": [
+			"Eine Statue einer sehr fetten goldenen Kröte, die auf einem quadratischen Marmorsockel sitzt.",
+			"Ihr Maul ist breit, flach und geschlossen, über einer geschwollenen Kehle, die sich zwischen den Vorderfüßen nach außen wölbt.",
+			"Zwei helle Augen mit schlitzförmigen Pupillen blicken unter dicken Brauen hervor und geben ihr ein mürrisches Aussehen.",
+			"Das Gold ist von einem Netz feiner Linien überzogen, hell an Stirn und Knien und darunter dunkler, mit Flecken blaugrünen Anlaufs.",
+			"Der Sockel besteht aus zwei Platten aus graugrünem Marmor mit einem schmaleren goldenen Band dazwischen, und die Kröte füllt fast seine Oberseite aus."
+		]
+	},
+	"Mushroom Decor": {
+		"text": [
+			"Ein breiter, schalenförmiger türkisfarbener Pilz in einem quadratischen Pflanzkasten, aus dessen Mitte eine Gruppe kleiner blauer Pilze nach oben wächst.",
+			"Die kleinen Pilze haben gesprenkelte, leuchtend blaue Hüte, einige spitz und einige rund.",
+			"Sie stehen in unterschiedlicher Höhe auf langen, dünnen, gebogenen Stielen, die von Blau oben über Weiß zu Braun verblassen.",
+			"Das Innere der Schale ist gerippt und olivfarben und dunkelbraun gefärbt.",
+			"Unter der Schale breiten sich flache türkisfarbene Hüte mit schwarzen Flecken über der braunen Erde aus.",
+			"Der Pflanzkasten besteht aus rostigem blaugrauem Metall, mit einem quadratischen Block an jeder Ecke."
+		]
+	},
+	"Nightfern": {
+		"text": [
+			"Ein stacheliger, dunkelblauer Farn in einem niedrigen, quadratischen Pflanzkasten, mit einem hohen Wedel, der in der Mitte fast aufrecht steht.",
+			"Andere Wedel breiten sich um ihn aus, und die untersten liegen fast flach und reichen über den Rand des Pflanzkastens hinaus.",
+			"Jeder Wedel ist lang und steif, mit hakenförmigen Zähnen an beiden Seiten, und geht von dunklem Violett unten zu hellem Blau an der Spitze über.",
+			"Helle graue, dornige Ranken winden sich über die orangebraune Erde.",
+			"Der Pflanzkasten ist ein Rahmen aus verbeultem blaugrauem Metall, mit einem quadratischen Block an jeder Ecke."
+		]
+	},
+	"Ornate Column": {
+		"text": [
+			"Eine dicke, quadratische Säule aus grünem Stein mit Goldverzierung, die allein steht und nichts auf der Spitze trägt.",
+			"Sie endet in einer breiten, flachen Platte aus hellem, blau gesprenkeltem Marmor, mit einem schmalen goldenen Band und einem Marmorsims direkt darunter.",
+			"Die Mitte der Säule ist dunkel blaugrün, mit Flecken in leuchtendem Moosgrün.",
+			"Nahe dem Boden verläuft ein breiteres goldenes Band schräg nach außen zwischen zwei Simsen aus grauem Marmor.",
+			"Die Säule steht auf einer quadratischen Plattform aus großen, hellgrünen Blöcken."
+		]
+	},
+	"Pipe": {
+		"text": [
+			"Ein kurzes, gerades, sehr dickes Metallrohr, das auf zwei Baumstämmen über dem Boden liegt.",
+			"Das Metall ist blau und mit Rost gefleckt, mit einer spitzen Platte, die nahe jedem Ende angenietet ist.",
+			"Jedes Ende hat einen breiten Messingkragen, bedeckt mit Rillen und ineinandergreifenden Platten, mit einem Ring aus hellem, zerkratztem Stahl um eine runde schwarze Öffnung.",
+			"Die beiden rauen Baumstämme bilden ein V, unten dicht beieinander, und das Rohr ruht dazwischen."
+		]
+	},
+	"Pipe Cross": {
+		"text": [
+			"Vier kurze, dicke Metallrohre, die in einem Kreuz verbunden sind, waagerecht liegen und auf Baumstämmen über dem Boden liegen.",
+			"Die Rohre bestehen aus glattem blauem Metall und sind ein wenig verbeult.",
+			"Jedes endet in einem breiten, genieteten Messingkragen, mit einem Ring aus zerkratztem blauem Stahl um eine runde schwarze Öffnung.",
+			"Vier raue Baumstämme tragen das Kreuz, einer in jeder Ecke zwischen den Rohren.",
+			"Die Baumstämme stehen unten dicht beieinander und neigen sich nach außen."
+		]
+	},
+	"Pipe Elbow": {
+		"text": [
+			"Ein kurzes, dickes Metallrohr, das um eine Ecke biegt und von zwei Baumstämmen über dem Boden gehalten wird.",
+			"Das Metall ist tiefblau und von Rost gezeichnet, mit einer genieteten Platte nahe jedem Ende.",
+			"Jedes Ende hat einen breiten Messingkragen, bedeckt mit Rillen und ineinandergreifenden Platten, mit einem Ring aus hellblauem Stahl um eine dunkle, runde Öffnung.",
+			"Die beiden rauen Baumstämme bilden ein V, unten dicht beieinander, und das Rohr ruht dazwischen."
+		]
+	},
+	"Pipe End": {
+		"text": [
+			"Ein kurzes, dickes Metallrohr, das gerade aus dem Boden aufsteigt und sich nach vorn biegt, mit dem offenen Ende nach vorn.",
+			"Es erhebt sich aus einem breiten, dicken Messingring, der flach auf dem Boden liegt und mit Nieten und ineinandergreifenden Platten bedeckt ist.",
+			"Das Rohr ist tiefblau, mit zwei genieteten Platten an der Rückseite und ein wenig Rost.",
+			"Ein zweiter Messingkragen, etwas kleiner als der Ring am Boden, läuft um das offene Ende, mit einem Rand aus zerkratztem, hellblauem Stahl darin."
+		]
+	},
+	"Pipe T Cross": {
+		"text": [
+			"Drei kurze, dicke Metallrohre, die in einem T verbunden sind, waagerecht liegen und auf Baumstämmen über dem Boden liegen.",
+			"Die Rohre sind blaugrün und leicht verbeult, und der gerade Teil hat genietete Platten mit rostigen Rändern.",
+			"Jedes der drei Enden hat einen breiten Messingkragen, mit einem Ring aus abgenutztem blauem Stahl um eine runde schwarze Öffnung.",
+			"Drei raue Baumstämme tragen die Rohre, unten dicht beieinander und nach außen geneigt."
+		]
+	},
+	"Pipe Valve": {
+		"text": [
+			"Ein kurzes, dickes blaues Rohr mit einem großen roten Ventilrad oben darauf, das auf zwei Baumstämmen über dem Boden liegt.",
+			"Das Rad liegt flach, ist dunkelrot, mit dicken Speichen und einem glänzenden, leuchtend roten Knauf in der Mitte.",
+			"Darunter wölbt sich das Rohr nach außen, und sein Metall ist zerknittert und mit Rost gesprenkelt.",
+			"Jedes Ende hat einen breiten, genieteten Messingkragen, mit einem Ring aus hellblauem Stahl um eine runde schwarze Öffnung.",
+			"Die beiden rauen Baumstämme bilden ein V, unten dicht beieinander, und das Rohr ruht dazwischen."
+		]
+	},
+	"Rain Totem Positive": {
+		"text": [
+			"Eine grobe Figur eines vierbeinigen Tieres, gebaut aus Knochen und Holzstangen, mit einem kleinen Feuer an jedem Fuß.",
+			"Die Beine sind braune Stangen, zwei auf jeder Seite.",
+			"Jedes Paar neigt sich zusammen und kreuzt sich oben, wo Metallbänder es halten, und lange, scharfe Knochenspitzen sind an den Enden befestigt.",
+			"Der Kopf ist zwischen den beiden Beinpaaren, ein langer, schmaler Schädel mit leeren Augenhöhlen und einem dünnen, herabhängenden Kiefer, eingesetzt in einen dicken Metallring.",
+			"Hinter dem Ring biegt sich ein Rückgrat aus großen Wirbeln nach unten zum Boden, mit dünnen Stacheln daran.",
+			"Die Feuer brennen in dunklen Schalen, jede auf einem kleinen, quadratischen Sockel aus hellgrauen Ziegeln."
+		]
+	},
+	"Rainpunk Barrels": {
+		"text": [
+			"Drei Holzfässer, die gestapelt auf der Seite liegen, zwei unten und eines oben, und alle zeigen in dieselbe Richtung.",
+			"Sie sind rötlich braun, mit Knoten und Wirbeln in der Maserung, und jedes hat zwei dicke Reifen aus blauem Metall ringsum.",
+			"Das vordere Ende jedes Fasses hat einen rauen Rand aus hellem Holz, mit einer glänzenden, gewölbten dunkelblauen Scheibe darin.",
+			"Die hinteren Enden sind schlichtes, dunkles Holz."
+		]
+	},
+	"Road Sign": {
+		"text": [
+			"Ein schiefer Wegweiser mit zwei pfeilförmigen Brettern, die im rechten Winkel zueinander zeigen.",
+			"Die Bretter bestehen aus graubraunem Holz in Rahmen aus leuchtend blaugrünem Metall, mit scharfen Spitzen, und jedes trägt eine Zeile dunkler, geschwungener Buchstaben in einer unbekannten Schrift.",
+			"Sie sind an einem dunkelblauen Metallkragen nahe der Spitze des Pfahls befestigt.",
+			"Der Pfahl ist ein einzelnes dickes Stück graubraunes Holz mit einer leichten S-förmigen Biegung, und sein unteres Ende steckt in einem schweren Block aus abgesplittertem blauem Metall."
+		]
+	},
+	"Sacrifice Totem Positive": {
+		"text": [
+			"Ein großer Schädel, der auf zwei gekreuzten Holzstangen montiert ist, mit vier kleinen Feuern darum.",
+			"Der Schädel ist rund und hat einen Schildkrötenschnabel, mit tiefen Augenhöhlen und einem dünnen Unterkiefer, der weit offen hängt.",
+			"Er sitzt in einem schweren Ring aus dunklem Metall.",
+			"Hölzerne Spitzen mit Spitzen aus hellem Knochen ragen aus dem Ring heraus, zwei nach links und zwei nach rechts.",
+			"Unter dem Ring kreuzen sich die braunen Stangen zu einem X, und ihre Knochenspitzen stecken im Boden.",
+			"Ein Rückgrat aus breiten Wirbeln hängt hinten herab.",
+			"Die Feuer brennen hoch und orange, in dunklen Schalen auf quadratischen Sockeln aus hellgrauen Ziegeln, eines an jeder Ecke."
+		]
+	},
+	"Scarlet Decor": {
+		"text": [
+			"Eine stachelige Pflanze in einem niedrigen, quadratischen Pflanzkasten, mit hohem grauem Schilf in der Mitte und einem Kranz von Blättern mit roten Spitzen darum.",
+			"Das Schilf ist steif und spitz, einiges aufrecht und einiges geneigt.",
+			"Schmale Blätter mit gezähnten Rändern ragen daraus hervor, grau mit orangefarbenen Flecken.",
+			"Die Blätter im Kranz darunter sind dick und zerfranst, in der Mitte graublau und zu den Spitzen hin leuchtend rot, und die Spitzen rollen sich nach unten.",
+			"Dornige blaugraue Ranken winden sich über die braune Erde und über den Rand des Pflanzkastens hinaus, der aus dicken, rostigen Metallstangen besteht."
+		]
+	},
+	"Seal Guidepost": {
+		"text": [
+			"Eine hohe steinerne Gestalt in Kapuze und langer Robe, mit einem großen Ring, der aufrecht hinter ihren Schultern steht, und Flügeln, die sich von dem Ring ausbreiten.",
+			"Unter der spitzen Kapuze ist kein Gesicht, nur Schwärze und zwei schräge, leuchtend grüne Augen.",
+			"Die Gestalt hat gemeißelte Schulterplatten und auf der Brust eine große tropfenförmige Brosche mit einem silbrigen Stein.",
+			"Die Robe hängt gerade bis zum Boden, oben hell grünlich golden und weiter unten mattblau, mit einem schwarzen Feld vorn.",
+			"Der Ring hat dasselbe helle Gold und ist oben offen, wo sich seine beiden Enden zu dünnen Spitzen nach oben biegen.",
+			"An jeder Seite von ihm sind drei kleine Flügel, mit langen, gebogenen Klingen als Federn.",
+			"Ein Wirbel aus hellblauem Licht schwebt über der Kapuze im Inneren des Rings, und ein langer blauer Strahl zeigt daraus in eine Richtung."
+		]
+	},
+	"Signboard": {
+		"text": [
+			"Ein dicker, gebogener Holzpfahl, an dessen kurzem Metallarm ein kleines, leeres Schild hängt.",
+			"Das Schild ist oben flach und unten spitz, mit einem Feld aus schlichtem, goldbraunem Holz in einem dicken Rahmen aus grünblauem Metall.",
+			"Der Arm ragt nahe der Spitze des Pfahls aus einem dunkelblauen Metallkragen.",
+			"Der Pfahl ist graubraun, und sein unteres Ende steckt in einem schweren Block aus zerkratztem blauem Metall."
+		]
+	},
+	"Stone Fence": {
+		"text": [
+			"Ein kurzes, gerades Stück niedriges Steingeländer zwischen zwei quadratischen Pfeilern.",
+			"Die Pfeiler haben gestufte Sockel und breite, flache Oberseiten aus hellem, blau gesprenkeltem Stein.",
+			"Dazwischen verläuft ein dicker Handlauf, der auf zwei schlichten, quadratischen Pfosten ruht, mit offenem Raum dazwischen.",
+			"Die Pfosten stehen auf einer niedrigen Reihe von Blöcken mit gelbem Schimmer.",
+			"Der übrige Stein ist eine Mischung aus Grau und Meergrün, angeschlagen und fleckig."
+		]
+	},
+	"Stone Fence Corner": {
+		"text": [
+			"Eine Ecke aus niedrigem Steingeländer, mit zwei kurzen, geraden Stücken, die im rechten Winkel aufeinandertreffen.",
+			"Ein quadratischer Pfeiler steht an der Ecke und je einer an den Enden, mit gestuften Sockeln und breiten, flachen Oberseiten aus hellem, blau gesprenkeltem Stein.",
+			"Zwischen den Pfeilern verlaufen dicke Handläufe, die jeweils auf zwei schlichten, quadratischen Pfosten ruhen, mit offenem Raum dazwischen.",
+			"Die Pfosten stehen auf einer niedrigen Reihe von Blöcken mit gelbem Schimmer.",
+			"Der übrige Stein ist eine Mischung aus Grau und Meergrün, angeschlagen und fleckig."
+		]
+	},
+	"Stormbird Positive": {
+		"text": [
+			"Ein großer blauer Vogel mit Flügeln wie bei einer Fledermaus, der in einem Nest oben auf einem Felsblock über seinen Eiern kauert.",
+			"Das Nest ist breit, flach und aus braunen Zweigen gebaut, und der Felsblock darunter ist graugrün und bemoost, mit kleineren Steinen ringsum.",
+			"Der Körper des Vogels ist mit zerzausten, tiefblauen Federn bedeckt, und hinten ragt ein langer Schwanz mit Federbüscheln heraus.",
+			"Sein Kopf ist nach vorn und tief gestreckt, mit leuchtend blauen Augen und einem hakenförmigen, hellgrauen Schnabel, der offen steht und ein rotes Maul zeigt.",
+			"Die Flügel bestehen aus hellblauer Haut mit violetten Rändern, und sie wölben sich nach beiden Seiten und hängen über den Rand des Nestes hinab.",
+			"Drei gesprenkelte, hellblaue Eier liegen vor seinen Krallenfüßen."
+		]
+	},
+	"Termite Burrow Positive": {
+		"text": [
+			"Ein hoher, rauer Kegel aus brauner Erde, voller runder schwarzer Löcher, aus dem ein dickes blaues Rohr herauskommt.",
+			"Die Seiten des Kegels sind tief gerillt, und er läuft zu mehreren zerklüfteten Spitzen schmaler zu.",
+			"Ein Ring aus blauem Metall liegt um den unteren Teil, mit vier schweren Halterungen darauf, die mit dunklen, geschwungenen Zeichen versehen sind.",
+			"Das Rohr kommt tief an einer Seite heraus und biegt sich nach unten in den Boden, mit Messingkragen darum und einem leuchtend roten Ventilrad oben darauf.",
+			"Der Boden rund um den Kegel ist dunkler Schlamm."
+		]
+	},
+	"Tomb": {
+		"text": [
+			"Ein kleines, quadratisches Grabmal aus dunklem Stein mit einem hohen, spitzen blauen Dach und Kupfertürmchen.",
+			"Das Dach ist mit großen, runden Schuppen bedeckt, und oben darauf steht ein langes Kupfertürmchen.",
+			"Vier kürzere Türmchen, von Dornen umringt, stehen rund um das Dach an den Ecken der Mauern.",
+			"Zwischen den vorderen beiden hockt oben auf der Mauer ein graues Steintier mit Hörnern, einer spitzen Schnauze und ausgebreiteten Fledermausflügeln.",
+			"In der Mitte jeder Mauer ist eine geschlossene Steintür in einem spitzen, kupferbraunen Bogen.",
+			"Lange, leuchtend rote Banner hängen zu beiden Seiten der vorderen und der hinteren Tür.",
+			"Quadratische Stufen aus dunklem Stein führen an allen Seiten zum Boden hinab."
+		]
+	},
+	"Tower": {
+		"text": [
+			"Ein kurzer, dicker, quadratischer Turm aus graugrünem Stein, an allen vier Seiten gleich, mit einem Dach aus blauem Schiefer.",
+			"Die Wände bestehen aus großen, rissigen Blöcken ohne Türen oder Fenster und neigen sich nach oben hin nach innen.",
+			"Das Dach hat zwei Firste, die sich in der Mitte kreuzen, sodass über jeder Wand eine kleine Spitze entsteht.",
+			"Dicke braune Balken fassen jede Spitze ein und biegen sich nach unten und außen zu den Ecken, wo dunkle, gebogene Streben sie halten.",
+			"Eisengeländer mit spitzen Stäben stehen entlang beider Firste und kreuzen sich in der Mitte."
+		]
+	},
+	"Town Board": {
+		"text": [
+			"Eine breite hölzerne Anschlagtafel auf zwei dicken Pfosten, mit einer Reihe roter Spitzen oben und roten Bannern an jeder Seite.",
+			"Die Tafel besteht aus braunen Brettern in einem dunklen Metallrahmen, und zerfetzte Papiere sind daran befestigt, einige voller gekritzelter Linien und ein kleines mit einer groben Zeichnung in schwarzer Tinte.",
+			"Die Spitzen sind fünf Dreiecke aus rotem Holz mit dunkler Metallkante, mit der höchsten in der Mitte.",
+			"Die Banner hängen an zwei Holzstangen, die an den Seiten der Tafel schräg nach oben und außen verlaufen und an den Enden Speerspitzen aus Stahl tragen.",
+			"Unter den Papieren ist eine dicke hölzerne Leiste, und darunter stehen die Pfosten.",
+			"Die Rückseite sieht gleich aus, auch mit Papieren."
+		]
+	},
+	"Umbrella": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein riesiger mechanischer Regenschirm aus violettem Stoff und Messing, der aufrecht in einem dicken blauen Metallständer steht.",
+			{
+				"storm=no": "Der Regenschirm ist geschlossen und bildet einen hohen, schmalen Kegel.",
+				"storm=yes": "Der Regenschirm ist weit geöffnet und bildet eine breite violette Kuppel, viel breiter als der Ständer."
+			},
+			{
+				"storm=no": "Schwere, gegliederte Messingrippen sind außen um den Stoff herabgeklappt, der sich unten in violetten Falten bauscht.",
+				"storm=yes": "Schwere, gegliederte Messingrippen verlaufen von der Spitze außen am Stoff entlang nach unten, und ihre dünnen, hakenförmigen Enden reichen über den spitzen Rand hinaus."
+			},
+			"Unter dem Stoff führt eine kurze Messingstange in den Ständer, einen glatten Zylinder in tiefem Blau mit einem Messingkragen oben und einem Messingrand unten."
+		]
+	},
+	"Wall": {
+		"text": [
+			"Ein kurzes Stück dicke, hohe Steinmauer, mit einem eigenen schmalen Dach oben.",
+			"Die Mauer ist aus großen, rissigen, graugrünen Blöcken gebaut, mit einem dickeren Pfeiler an jedem Ende, der sich zum Boden hin verbreitert.",
+			"Das Dach besteht aus blauem Schiefer, eingefasst in schwere braune Balken, und fällt nach beiden Seiten ab und biegt sich unten über die Mauer hinaus nach außen.",
+			"Dunkle, gebogene Streben an den Pfeilern halten die Dachränder.",
+			"Ein Eisengeländer mit spitzen Stäben verläuft oben auf dem Dach."
+		]
+	},
+	"Wall Corner": {
+		"text": [
+			"Eine Ecke aus dicker, hoher Steinmauer, mit einem schmalen Dach oben, das mit ihr abbiegt.",
+			"Die Mauer ist aus großen, rissigen, graugrünen Blöcken gebaut und unten breiter als oben.",
+			"An der Außenseite der Ecke ist der mittlere Teil der Mauer ein wenig zurückgesetzt.",
+			"Das Dach besteht aus blauem Schiefer, eingefasst in schwere braune Balken, und seine Flächen biegen sich unten über die Mauer hinaus nach außen.",
+			"Dunkle, gebogene Streben an der Mauer halten die Dachränder.",
+			"Ein Eisengeländer mit spitzen Stäben verläuft oben auf dem Dach und biegt im rechten Winkel ab."
+		]
+	},
+	"Water Barrels": {
+		"text": [
+			"Drei Holzfässer, die dicht beieinander stehen, oben offen und fast voll mit Wasser.",
+			"Das Wasser ist leuchtend türkis, mit kleinen Ringen auf der ganzen Oberfläche.",
+			"Die Fässer sind dunkelbraun, mit Knoten und Wirbeln in der Maserung, und ihre dicken Ränder sind hell und gesplittert.",
+			"Jedes hat zwei schwere Reifen aus verbeultem blauem Metall ringsum."
+		]
+	},
+	"Water Shrine": {
+		"text": [
+			"Ein runder, offener Tempel aus hellem, bemoostem Stein, mit einem leuchtend blauen Becken auf dem Dach und einem weiteren auf dem Boden darunter.",
+			"Das Becken auf dem Dach hat ein niedriges Steingeländer ringsum, und außerhalb des Geländers fällt das Dach in breiten, kreisrunden Stufen ab.",
+			"Weißes Licht wirbelt durch das Wasser.",
+			"Ein Kreis aus Säulen trägt das Dach, oben nackter grauer Stein und unten tiefblau bemalt.",
+			"Zwischen den Säulen sind keine Wände.",
+			"Das untere Becken füllt die Mitte des Bodens und leuchtet im selben hellen Blau.",
+			"Weitere kreisrunde Stufen, grün von Moos, führen zum Boden hinab."
+		]
+	},
+	"Well": {
+		"text": [
+			"Ein runder Steinbrunnen unter einem steilen roten Dach, mit Pflanzen, die ringsum wachsen.",
+			"Zwei dicke, krumme Baumstämme, einer auf jeder Seite des Brunnens, tragen das Dach.",
+			"Das Dach hat dicke, unregelmäßige rote Schindeln mit gelbgrünen Moosstreifen und oben einen langen Balken, der sich an beiden Enden zu einer Spitze nach oben biegt.",
+			"Eine Laterne mit leuchtend orangefarbenem Glas hängt an einem kurzen Balken an einem Ende des Daches.",
+			"Zwischen den Stämmen ist eine hölzerne Walze mit einer vierarmigen Kurbel, und ein Seil hängt von ihr in den Brunnen.",
+			"Der Brunnen ist aus blauem Stein gebaut, mit zwei hölzernen Reifen darum.",
+			"Belaubte Kletterpflanzen hängen über seinen Rand, und Farne wachsen rund um den Fuß, auf einem runden Boden aus blauen Pflastersteinen."
+		]
+	}
+}

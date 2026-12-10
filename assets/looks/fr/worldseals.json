@@ -1,0 +1,161 @@
+{
+	"0 Normal Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Une énorme rune vert vif, qui flotte à la verticale au-dessus d'un cadre noir à six côtés aux fins bords or bronze, avec de la terre visible à l'intérieur.",
+				"fog=yes": "Une énorme rune vert vif, qui flotte à la verticale au-dessus des nuages."
+			},
+			"La moitié gauche de la rune est un épais croissant aux bords dentelés, ouvert vers la droite.",
+			"Le croissant a une pointe émoussée en haut, et son extrémité inférieure se rétrécit vers la droite.",
+			"De la partie haute du croissant, un bras s'étend vers la droite et s'abaisse un peu en chemin.",
+			"À son bout, le bras se relève en un mince crochet courbe.",
+			"Un petit losange séparé flotte sous le bras, à droite de l'extrémité inférieure du croissant.",
+			"Une lumière verte brille autour de la rune.",
+			"Un cercle magique de fines lignes vertes se trouve derrière la rune.",
+			"De petites étincelles vertes flottent autour d'elle, et un faible rayon de lumière vert pâle monte de la rune tout droit vers le haut."
+		]
+	},
+	"1 Hard Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Une énorme rune cyan vif, qui flotte à la verticale au-dessus d'un cadre noir à six côtés aux fins bords or bronze, avec de la terre visible à l'intérieur.",
+				"fog=yes": "Une énorme rune cyan vif, qui flotte à la verticale au-dessus des nuages."
+			},
+			"La rune est une large forme irrégulière avec des pointes en crochet sur son bord.",
+			"Sur le côté gauche, un grand crochet se courbe vers le bas en haut, un plus petit sort en dessous, et une large pointe sort en bas.",
+			"À droite, un bras épais se termine en deux pointes qui tournent vers le bas.",
+			"Une grande encoche ronde est taillée dans le côté inférieur droit.",
+			"Sous l'encoche, la rune se termine par un angle aigu en bas et par une longue pointe vers la droite.",
+			"La lueur autour d'elle est bleu foncé.",
+			"Un cercle magique de fines lignes bleues se trouve derrière la rune."
+		]
+	},
+	"13 Ascension X Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Une énorme rune bleu vif en forme d'épais anneau brisé, qui flotte à la verticale au-dessus d'un cadre noir à six côtés aux fins bords or bronze, avec de la terre visible à l'intérieur.",
+				"fog=yes": "Une énorme rune bleu vif en forme d'épais anneau brisé, qui flotte à la verticale au-dessus des nuages."
+			},
+			"L'extérieur de l'anneau a cinq angles, et la plupart sortent en pointes aiguës.",
+			"L'anneau est ouvert à droite, où ses deux extrémités se rétrécissent en fines pointes et se touchent presque.",
+			"L'espace au milieu a un bord irrégulier et est rempli de lumière violette.",
+			"La rune est cyan en haut et tire vers le violet au point le plus bas, et la lueur autour d'elle est pourpre.",
+			"Un cercle magique de fines lignes bleues se trouve derrière la rune."
+		]
+	},
+	"18 Ascension XV Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Une énorme rune rouge vif en forme de coupe à deux bras levés, qui flotte à la verticale au-dessus d'un cadre noir à six côtés aux fins bords or bronze, avec de la terre visible à l'intérieur.",
+				"fog=yes": "Une énorme rune rouge vif en forme de coupe à deux bras levés, qui flotte à la verticale au-dessus des nuages."
+			},
+			"La coupe est large et lourde, avec des pointes aiguës sur l'extérieur.",
+			"Le bras gauche se termine par une corne courbe, et le bras droit par une large lame pointue.",
+			"Trois petits points flottent dans l'espace entre les bras, et une pièce séparée et pointue se trouve en bas à droite de la coupe.",
+			"La corne et la lame sont d'un rouge plein, tandis que la coupe est transparente, avec des contours rouge vif.",
+			"Une faible brume rouge entoure la rune.",
+			"Un cercle magique de fines lignes rouges se trouve derrière la rune."
+		]
+	},
+	"2 Very Hard Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Une énorme rune magenta vif en forme d'épaisse arche à deux cornes, qui flotte à la verticale au-dessus d'un cadre noir à six côtés aux fins bords or bronze, avec de la terre visible à l'intérieur.",
+				"fog=yes": "Une énorme rune magenta vif en forme d'épaisse arche à deux cornes, qui flotte à la verticale au-dessus des nuages."
+			},
+			"Les cornes sont aiguës et pointent droit vers le haut, une de chaque côté de l'arche, et celle de gauche est plus haute.",
+			"La jambe gauche de l'arche est longue, avec un large pied pointu. La jambe droite est courte et se rétrécit en pointe.",
+			"Dans l'espace sous l'arche flotte une boucle séparée, fine en haut, épaisse et ronde en bas.",
+			"Le long de ses bords, la rune a un second contour, plus faible, et la lueur autour d'elle est bleu-violet foncé.",
+			"Un cercle magique de fines lignes violettes se trouve derrière la rune."
+		]
+	},
+	"23 Ascension XX Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Une énorme rune blanc argenté en forme de cœur grossier, qui flotte à la verticale au-dessus d'un cadre noir à six côtés aux fins bords or bronze, avec de la terre visible à l'intérieur.",
+				"fog=yes": "Une énorme rune blanc argenté en forme de cœur grossier, qui flotte à la verticale au-dessus des nuages."
+			},
+			"Le cœur est une épaisse bande, pointue en bas et ouverte en haut.",
+			"Ses deux angles supérieurs sortent en pointes aiguës, et celui de droite est plus haut que celui de gauche.",
+			"À partir de ces angles, les bouts de la bande tournent vers l'intérieur, se rétrécissent en longues pointes fines et s'inclinent l'un vers l'autre, avec un petit espace entre eux.",
+			"La lueur autour de la rune est d'un rose cramoisi intense, et elle est la plus vive à l'intérieur du cœur.",
+			"Un cercle magique de fines lignes rose pâle se trouve derrière la rune."
+		]
+	},
+	"3 Impossible Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Une énorme rune jaune vif en forme d'épaisse arche, qui flotte à la verticale au-dessus d'un cadre noir à six côtés aux fins bords or bronze, avec de la terre visible à l'intérieur.",
+				"fog=yes": "Une énorme rune jaune vif en forme d'épaisse arche, qui flotte à la verticale au-dessus des nuages."
+			},
+			"De grandes pointes aiguës sortent le long du haut et du côté droit de l'arche.",
+			"La jambe gauche est mince et dentelée, et se termine en pointe.",
+			"La jambe droite est large et arrondie, et se courbe en une pointe aiguë en bas à droite.",
+			"Une petite pièce séparée à trois angles flotte en haut à gauche.",
+			"L'air autour de la rune brille d'orange et de rouge foncé.",
+			"Un cercle magique de fines lignes dorées se trouve derrière la rune."
+		]
+	},
+	"8 Ascension V Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Une énorme rune blanc vif en forme de portail, qui flotte à la verticale au-dessus d'un cadre noir à six côtés aux fins bords or bronze, avec de la terre visible à l'intérieur.",
+				"fog=yes": "Une énorme rune blanc vif en forme de portail, qui flotte à la verticale au-dessus des nuages."
+			},
+			"Elle a deux longues jambes, chacune se rétrécissant en une pointe aiguë en bas.",
+			"Une épaisse poutre les joint en haut et s'affaisse un peu au milieu.",
+			"Les bouts de la poutre dépassent les jambes et se relèvent en cornes, et celle de droite est plus haute et plus épaisse que celle de gauche.",
+			"La rune a des bords bleu pâle, et une lueur bleu-vert l'entoure.",
+			"Un cercle magique de fines lignes gris-blanc se trouve derrière la rune."
+		]
+	}
+}

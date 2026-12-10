@@ -1,0 +1,73 @@
+{
+	"BrassForge": {
+		"text": [
+			"Mohutná čtvercová věž ze světlých cihel, Mosazná kovárna, stojí na nízkém skalním pahorku napravo od Citadely.",
+			"Kolem věže vedou kamenné římsy, na jejích bocích jsou připevněné silné modré roury s mosaznými objímkami a na střeše stojí dva krátké komíny s mosaznými stříškami.",
+			"K její levé straně přiléhá malá hrázděná hala s modrou střechou a za ní je řada velkých ozubených kol."
+		]
+	},
+	"Cathedral": {
+		"text": [
+			"Na vrcholu skalnaté výšiny vpravo stojí Klášter Bdělého plamene, kostel z bílého kamene se dvěma čtvercovými věžemi a vysokými, ostrými světle modrými věžicemi.",
+			"Zlaté světlo svítí z obloukových dveří a z dvojice zašpičatělých oken mezi věžemi a dlouhá, tmavá hala za nimi mizí v modré mlze."
+		]
+	},
+	"Citadel": {
+		"text": [
+			"Dole je Citadela široká a bílá, se silnými, šikmými zdmi po obou stranách vysoké obloukové brány a nad branou s kroucenými tmavými kovovými ozdobami.",
+			"Odtud se věž po stupních zužuje, lemovaná řadami vysokých oblouků, až ke dvěma štíhlým polovinám nahoře.",
+			"Jejich vnitřní okraje září oranžově a na tmavém panelu mezi nimi svítí oranžový znak olistěné větvičky."
+		]
+	},
+	"First Dawn Headquaters": {
+		"text": [
+			"Na samém vrcholu vysoké skály vlevo, vysoko nad rovinou, stojí Velitelství První Zory.",
+			"Je to vysoká hrázděná hala s bílými cihlovými stěnami, zakřivenou modrou střechou a dvěma kulatými dřevěnými věžičkami se špičatými modrými střechami a na její boční straně jsou připevněna tři velká dřevěná kola s paprsky."
+		]
+	},
+	"Home": {
+		"text": [
+			"Na trávě v popředí, kousek vlevo od středu, stojí váš domov, malý dřevěný dům.",
+			"Jeho střecha z modrých šindelů porostlá mechem se svažuje od vysokého, ostrého hřebene k zemi na obě strany a jeho oranžovohnědá přední strana má dva malé zašpičatělé dveřní otvory a nad nimi jedno úzké okno.",
+			"Vedle něj stojí balvan vytesaný do podoby hlavy zamračeného starce s dlouhým knírem a vousem."
+		]
+	},
+	"Market": {
+		"text": [
+			"Stovky hrázděných domů a nízkých kulatých věží s jasně oranžovočervenými střechami, město kolem Šeré náměstí, stojí těsně u sebe na rovině u úpatí Citadely.",
+			"Drobná okna ve zdech září žlutě a ulicemi se vznáší modrá mlha."
+		]
+	},
+	"Obsidian Archives": {
+		"text": [
+			"Velká šedá kamenná budova s několika křídly, Obsidiánový archiv, stojí na trávě na úpatí levého svahu.",
+			"Její modré střechy porostlé mechem končí zakřivenými špicemi se zlatými okraji a pod nimi září v řadách špičatých oken jantarové světlo.",
+			"Obloukové dveře jsou červené a pravý konec budovy pokrývá hustý zelený břečťan."
+		]
+	},
+	"PioneersGate": {
+		"text": [
+			"Na okraji lesa v pravém popředí stojí Průkopnická brána, vysoký hrázděný dům s bílými stěnami a strmými, mechem porostlými modrými střechami, které se dole zakřivují ven.",
+			"K jeho boku přiléhá dlouhý otevřený přístřešek s krytými vozy uvnitř a u předních schodů stojí další vůz s jasně červeným krytem."
+		]
+	},
+	"Vanguard Spire": {
+		"text": [
+			"Daleko vlevo od Citadely, na vrcholu úzkého výběžku tmavé skály, stojí Věž Předvoje.",
+			"Je to tenká, kulatá věž tmavé modrošedé barvy, s vzpřímenými žebry a prstenci malých háků po celé své výšce a nahoře se kruh velkých drápů zakřivuje dovnitř kolem prázdného prostoru."
+		]
+	},
+	"whole view": {
+		"text": [
+			"Široké, zamlžené údolí při pohledu shora, s obrovskou bílou věží uprostřed a ještě větší sopkou za ní.",
+			"Vlevo je obloha světle modrá a krémová, s trochou zlaté v mracích, a směrem doprava tmavne do hluboké modré bouře.",
+			"Sopka vyplňuje pozadí vpravo od středu, se pruhy žhnoucí oranžové lávy na šedozelených svazích a s vrcholem skrytým v bouři.",
+			"Bílá věž u jejího úpatí je Citadela, která je nahoře rozdělená na dvě části.",
+			"V rozštěpu hoří jasné oranžové světlo a z něj šlehá přímo nahoru do mraků paprsek oranžového ohně.",
+			"Nalevo od Citadely stojí úzký výběžek tmavé skály před nízkými, zamlženými kopci a napravo leží nízký pahorek z holé skály.",
+			"Před věží se rozprostírá plochá rovina a blíž k vám údolí překračuje pás tmavého lesa s mlhou mezi stromy.",
+			"V levém popředí stoupá zelený svah posetý balvany k vysoké skále, jejíž plochý vrchol se naklání nad kolmý sráz, a vede k ní vinoucí se světlá stezka.",
+			"Vpravo vystupuje z lesa druhá skalnatá výšina, od níž se nese hustá mlha."
+		]
+	}
+}

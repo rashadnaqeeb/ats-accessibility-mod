@@ -1,0 +1,378 @@
+{
+	"Modifier_2Races": {
+		"text": [
+			"Soluk, mavimsi gri kayadan dev bir kafatası; üst dişlerinin altında koyu renkli bir mağara vardır.",
+			"Kafatasının arka kısmı yerde pürüzlü, yuvarlak bir tümsek gibi durur ve yüz ön tarafta yukarı kalkıktır.",
+			"Alt çene yoktur. Her yanaktan yere doğru eğimli kalın bir kaya levhası iner ve mağara iki levhanın arasında açılır.",
+			"Kısa diş sırasının üstünde, koyu kırmızıya boyanmış burun deliği ve iki derin, yuvarlak göz çukuru vardır.",
+			"Bunların üstündeki alın uzun çizgilerle kaplıdır.",
+			"Yanaklardan aşağı sarımsı yeşil karayosunu ve paslı kırmızı çizgiler iner.",
+			"Kafatası, soluk, çatlak taştan yapılmış, basamaklı, altı köşeli bir platformun üzerinde durur."
+		]
+	},
+	"Modifier_3Orders": {
+		"text": [
+			"Çatısız küçük bir kale: çıplak bir avlunun etrafında altı köşeli bir taş duvar halkası ve bir köşesinde kare bir kule.",
+			"Kule kısa ve kalındır ama duvarın hayli üzerine çıkar.",
+			"Koyu mavimsi gri tuğladandır ve dar, sivri pencereleri vardır.",
+			"Düz tepesi kulenin kendisinden geniştir ve her köşesinde büyük birer taş blok vardır.",
+			"Duvar koyu, çatlak taştandır ve üstü soluk yeşil levhalarla kaplıdır; diğer köşelerin her birinde kalın bir direk duvarı destekler.",
+			"Yanlarında kapısız sivri kemerler açılır.",
+			"Kale, aşınmış mavimsi yeşil taştan yapılmış, basamaklı, altı köşeli bir platformun üzerinde durur."
+		]
+	},
+	"Modifier_4Races": {
+		"text": [
+			"Üzerinde üzgün yaşlı bir adamın yüzü olan, kocaman, eski bir ağaç kütüğü.",
+			"Kütüğün tepesi eğik biçimde kırılmıştır ve saçının olacağı yeri parlak yeşil karayosunu kaplar.",
+			"Kalın kaşları da karayosunudur; endişeden ortada yukarı doğru eğilirler. Altlarında ağır torbalar olan küçük, koyu gözlerin üstünde dururlar.",
+			"Uzun, ince bir burnu ve yeşil karayosunundan sarkık bir bıyığı vardır.",
+			"Bıyığın altında kabuk derin kıvrımlarla aşağı iner, sakalı oluşturur ve kütüğün dibine doğru genişler.",
+			"Yüzün kabuğu sıcak, açık kahverengidir.",
+			"Her yandan ince, çıplak birer dal çıkar.",
+			"Kütük, soluk mavimsi yeşil taştan yapılmış, basamaklı, altı köşeli bir platformun ortasında durur."
+		]
+	},
+	"Modifier_AbandonedSettlement": {
+		"text": [
+			"Gevşek bir üçgen biçiminde duran üç minik, boş ev; aralarında koyu renkli kaya blokları vardır.",
+			"Her birinin soluk direkler arasında gri-beyaz sıvalı duvarları ve kalın, yükseltilmiş kenarlı, dik, koyu mavi bir çatısı vardır.",
+			"Evlerden biri diğerlerinden biraz daha büyüktür ve bir yanında kısa bir kanadı vardır.",
+			"Evler farklı açılarda eğilmiştir; biri o kadar derine batmıştır ki duvarları zemin seviyesinden güçlükle yükselir.",
+			"Kapıları ve düzgün pencereleri yoktur, sıvada yalnızca birkaç küçük siyah delik vardır.",
+			"Kaya blokları keskin kenarlı ve mavimsi siyahtır; bazıları bir ev kadar uzundur.",
+			"Hepsi, sarımsı karayosunu lekeleri olan, mavimsi yeşil taştan yapılmış, basamaklı, altı köşeli bir platformun üzerinde durur."
+		]
+	},
+	"Modifier_BanditCamp": {
+		"text": [
+			"Yırtık pırtık tek bir çadır ve yanında bir direkte siyah bir bayrak.",
+			"Çadır uzun ve alçaktır; iki eğimli yanı tepede birleşir ve her uçta birer tane olmak üzere iki kalın ahşap direk arasında durur.",
+			"Yanlar soluk, yamalı kanvastır.",
+			"Tepeden aşağı doğru, kenarları tırtıklı parlak kırmızı bir leke iner ve çadırın iki ucu koyu kırmızıdır.",
+			"Kısa iplikler yanları kazıklara bağlar.",
+			"Bayrak, çadırdan daha uzun olan kalın bir direğin çapraz çubuğundan sarkar. Düz siyah bir kumaştır ve altı sivri kesilmiştir.",
+			"Platformda başka bir şey yoktur; platform altı köşeli, basamaklı ve çatlak mavimsi yeşil taştandır."
+		]
+	},
+	"Modifier_BarrenGrounds": {
+		"text": [
+			"Kayaların arasında yatan, kızgın bir ifadesi olan, insana benzer dev bir kafatası.",
+			"Kemik eski ve sararmıştır; kafatasının tepesi geniş, pürüzsüz ve kubbelidir.",
+			"Derin çizgiler, keskin eğimli iki kaşın arasından alnın üzerine doğru çıkar; kaşların altında boş siyah göz çukurları vardır.",
+			"Burun koyu, üçgen bir deliktir; altında büyük üst dişlerden oluşan bir sıra yerde durur.",
+			"Alt çene eksiktir.",
+			"Koyu mavimsi gri taş parçaları yanlara ve arkaya yaslanır ve yaklaşık elmacık kemiklerine kadar yükselir.",
+			"Kafatası ve kayalar, birkaç karayosunu lekesi olan, soluk, çatlak taştan yapılmış, basamaklı, altı köşeli bir platformun üzerinde yatar."
+		]
+	},
+	"Modifier_CornerstoneLimit": {
+		"text": [
+			"İçinde bir kaya bloğu büyüklüğünde inci olan, ağzı sonuna kadar açık dev bir istiridye.",
+			"Alt kabuk düz yatar ve kenarının her yanından keskin dikenler çıkar.",
+			"Üst kabuk incinin arkasında dik durur ve öne doğru üzerine kıvrılır; kenarında küt, kancalı uçlar vardır.",
+			"İçeride her iki kabuk da parlayan, canlı turuncudur.",
+			"İnci krem beyazdır ve çok parlaktır.",
+			"İstiridyenin dışı mat fildişi rengindedir, menteşeden yukarı doğru yayılan uzun kaburgaların olduğu arka tarafta daha yeşildir.",
+			"Mavimsi yeşil taştan yapılmış, basamaklı, altı köşeli bir platformun üzerinde durur."
+		]
+	},
+	"Modifier_DangerousLands": {
+		"text": [
+			"Yarısı toprağa gömülü, büyük bir canavarın çıplak kaburgaları ve kırık omurgası.",
+			"Omurga, ortada boydan boya uzanan, kalın, soluk kemiklerden oluşan kavisli bir sıradır ve içinde bir boşluk vardır.",
+			"Her iki yanda uzun, keskin kaburgalar yerden yukarı çıkar ve birbirine doğru kıvrılır.",
+			"Bazıları uzun, bazıları kısa ya da çoğunlukla gömülüdür.",
+			"Kafatası yoktur.",
+			"Kemiklerin çevresinde keskin kenarlı, mavimsi siyah kayalar yatar.",
+			"Altlarında, sarı karayosunu lekeleri olan, mavimsi yeşil taştan yapılmış, basamaklı, altı köşeli bir platform vardır."
+		]
+	},
+	"Modifier_ForbiddenLands": {
+		"text": [
+			"Sivriltilmiş kazıklardan yapılmış kaba bir barikat ve yanında bir direkte boş bir tabela.",
+			"Barikat, üç çift çapraz kazığın yerden yukarıda tuttuğu uzun bir kirişten oluşur.",
+			"Her kazık, ucu sivri kesilmiş kalın bir ahşap direktir ve sivri ucun altında mavi bir bant vardır.",
+			"Her çiftte bir kazık daha uzundur ve kirişin hayli üzerine çıkar.",
+			"Tabela direğine çakılmış düz bir kalastır ve üzerinde hiçbir şey yazılı değildir.",
+			"Kazıkların dibinde ve direğin çevresinde koyu, köşeli kaya blokları yatar.",
+			"Hepsi, karayosunlu mavimsi yeşil taştan yapılmış, basamaklı, altı köşeli bir platformun üzerinde durur."
+		]
+	},
+	"Modifier_FretileMeadows": {
+		"text": [
+			"Tek bir çok büyük altın renkli bitki: tek bir noktadan büyüyen, kalın bir dev yaprak öbeği.",
+			"Yapraklar geniş ve serttir; kenarlarında derin, sivri dişler vardır ve uçların çoğu kancalar halinde kıvrılır.",
+			"En uzunları ortada dik durur.",
+			"Geri kalanlar katmanlar halinde dışa doğru eğilir; dibin çevresindeki küçük, buruşuk yapraklara kadar alçalırlar.",
+			"Soluk, sıcak bir altın renktedirler ve öbeğin içinde turuncumsu kahverengiye döner.",
+			"Bitki, mavimsi yeşil taştan yapılmış, basamaklı, altı köşeli bir platformun ortasında büyür."
+		]
+	},
+	"Modifier_Frosts": {
+		"text": [
+			"Bir taş platformdan dümdüz yukarı yükselen, uzun, keskin buz sivrilerinden oluşan bir grup.",
+			"Parlayan, canlı turkuaz renklidirler, tamamen pürüzsüzdürler ve her biri çok ince bir uca doğru daralır.",
+			"En uzunu platformun bir kenarına yakın durur ve en küçüğünden birkaç kat yüksektir.",
+			"Diğerleri her boyda, platformun geri kalanına dağılmış durur.",
+			"Altta, büyük sivriler kalın, tümsekli buza doğru genişler ve buz taşın üzerine yayılır.",
+			"En uzun sivrinin altında bu buz platformun basamaklarının üzerine uzanır.",
+			"Platform altı köşelidir ve mat gri-yeşil taştan yapılmıştır."
+		]
+	},
+	"Modifier_GatheringStorm": {
+		"text": [
+			"Parlayan bir topun etrafında havada dönen, koyu mavi taştan üç büyük halka; çevrelerinde mavi şimşekler vardır.",
+			"Onları hiçbir şey tutmaz ve birbirine bağlamaz.",
+			"Halkalar birbirinin içindedir ve her biri kendi açısında eğiktir.",
+			"Dıştaki iki halka dar ve sadedir; siyah, petrol mavisi ve parlak mavinin karışık tonlarındadır.",
+			"İçteki halka geniş ve düzdür, dört parçadan oluşur ve parlak mavi parlayan kavisli runleri vardır.",
+			"Ortadaki topta sarmal biçiminde oyma vardır ve aynı mavi renkte parlar.",
+			"Halkalardan çatallı şimşekler uzanır ve yerin üzerine yayılır; mavi ışık onları çevreler ve yuvarlak beyaz kıvılcımlar yanlarından süzülür.",
+			"Altlarında çıplak, soluk, karayosunlu taştan yapılmış, basamaklı, altı köşeli bir platform vardır."
+		]
+	},
+	"Modifier_HostilityPeople": {
+		"text": [
+			"Bir ucunda alçak, koyu bir mağara ve önünde kısa bir ahşap güverte olan, çıplak gri kayadan büyük bir tümsek.",
+			"Kaya mağara ağzının üzerinde en yüksektir ve arkasında aşağı doğru eğimlenir.",
+			"Yüzeyi çizgili ve kıvrımlıdır, yeşil ve sarımsı karayosunu lekeleri vardır.",
+			"Güverte, birkaç kavisli kahverengi kalastan oluşur.",
+			"İç ucu mağaraya sıkıştırılmıştır ve dış ucu, üst kısımlarının yakınında mavi bantları olan iki kalın ahşap direğin üzerinde durur.",
+			"Daha küçük kaya blokları kayanın yanlarına yaslanır.",
+			"Hepsi, mavimsi yeşil taştan yapılmış, basamaklı, altı köşeli bir platformun üzerinde durur."
+		]
+	},
+	"Modifier_InitialHostility": {
+		"text": [
+			"Ucu aşağı gelecek biçimde yere saplanmış iki dev taş kılıç.",
+			"Biri diğerinden büyük olan kılıçlar farklı yönlere eğilir ve her bıçağın alt kısmı gömülüdür.",
+			"Kabzalar soluk, aşınmış taştandır; uzun, yuvarlak bir tutacakları, uçta bir topuzları ve geniş, kırık siperleri vardır.",
+			"Bıçaklar geniş ve çelik mavisidir; kenarlarında çentikler ve ortadan inen koyu, pas lekeli bir panel vardır.",
+			"Büyük bıçağın yere yakın yerinde tam enine bir çatlak uzanır.",
+			"Mavimsi siyah kaya blokları kılıçların çevresinde, karayosunlu mavimsi yeşil taştan yapılmış, basamaklı, altı köşeli bir platformun üzerinde yatar."
+		]
+	},
+	"Modifier_InitialImpatience": {
+		"text": [
+			"Ortadan her yöne doğru dışa eğilen, sıkı bir çok büyük mavi kristal öbeği.",
+			"İkisi diğerlerinden çok daha uzundur; dipleri kalındır ve sivri bir uca doğru daralır.",
+			"Daha küçük olanlar bu ikisinin dibinin çevresinde büyür.",
+			"Kristaller parlak, berrak mavidir; her yanlarında daha soluk çizgilerden bir ağ vardır ve uçlarda lacivert renge döner.",
+			"Yüzleri düzdür ve aralarında keskin kenarlar vardır.",
+			"Mat gri-yeşil taştan yapılmış, basamaklı, altı köşeli bir platformun ortasından büyürler."
+		]
+	},
+	"Modifier_LandOfGreed": {
+		"text": [
+			"Bacakları kıvrık oturan, yüzünde kendini beğenmiş bir ifade olan koca, şişman, altın renkli bir kurbağa.",
+			"Şişmiş çenesi önde dışarı çıkar ve vücudunun neredeyse yarısını kaplar.",
+			"Çenenin üstünde çok geniş bir ağız vardır; dudakları sımsıkı kapalıdır ve köşeleri aşağı dönüktür.",
+			"Onun üstünde, ağır göz kapaklarıyla yarı örtülü, koyu yarık gözbebekli iki yuvarlak, soluk göz vardır.",
+			"Sırt arkada düzgünce aşağı eğimlenir; bacaklar yanlarda sade, yuvarlak tümseklerdir.",
+			"Altın rengi koyu ve parlaktır; kıvrımlarda kahverengi gölgeler, mavimsi lekeler ve çenenin üzerinde daha parlak çizgilerden bir ağ vardır.",
+			"Kurbağa, mavimsi yeşil taştan yapılmış, basamaklı, altı köşeli bir platformun ortasında oturur."
+		]
+	},
+	"Modifier_Move": {
+		"text": [
+			"Zincirlerle yere bağlı, havada süzülen uzun, yeşil bir dikili taş.",
+			"Taş ortanın biraz üstünde en geniştir. Yukarıda uzun bir tepeye, aşağıda küt bir uca doğru daralır ve bu alt uç yerin hemen üzerinde durur.",
+			"Zümrüt yeşilidir ve hafif turkuaz dokunuşları vardır.",
+			"Ön yüzünde kavisli çizgiler oyulmuştur: üstte küçük, baklava biçiminde bir göz, ondan aşağı kıvrılan iki sap ve uçları yukarı bakan geniş bir hilal.",
+			"Hilalin altında taşın çevresinden kalın, koyu bir demir halka geçer.",
+			"Üç ağır, mavimsi siyah zincir halkadan kısa ahşap kazıklara doğru aşağı eğimlenir.",
+			"Kazıklar, soluk mavimsi yeşil taştan yapılmış, çıplak, basamaklı, altı köşeli bir platformun kenarında durur."
+		]
+	},
+	"Modifier_NoControl": {
+		"text": [
+			"İki katlı, küçük, sağlam bir Manastır; duvarlarının çevresinde büyük kaya blokları yığılıdır.",
+			"Üst kat alt kattan çok daha küçüktür ve alt katın çatısının ortasında durur.",
+			"Her katın iki eğimli yanı olan, dik, koyu mavi bir çatısı vardır.",
+			"Duvarlar pürüzsüz, soluk gri-eflatun sıvadır; zemine doğru genişleyen kalın direkler alt köşeleri destekler.",
+			"Görünür bir kapı yoktur; birkaç minik koyu delik dışında pencere de yoktur.",
+			"Kaya blokları koyu gri ve mavimsi yeşildir ve duvarların alt kısmını gizler.",
+			"Altlarında mavimsi yeşil taştan yapılmış, basamaklı, altı köşeli bir platform vardır."
+		]
+	},
+	"Modifier_NoGeysers": {
+		"text": [
+			"Boynu yukarı kalkık, kanatları yarı açık duran dev bir akbaba.",
+			"Tüysüz başı parlak kırmızıdır; küçük siyah gözleri ve kalın, kancalı, mavimsi siyah bir gagası vardır.",
+			"Uzun, çıplak boynu kırışık ve daha mat bir kırmızıdır.",
+			"Göğsü soluk mavi tüylerle kaplıdır; tüyler kuyruğa doğru siyaha döner.",
+			"Kanatlar omuzlardan açık tutulur; siyah ve mavidirler, uçları yuvarlaktır ve arka kenarı pürüzlüdür.",
+			"Akbaba pembe, pençeli iki ayağı üzerinde durur ve dümdüz ileri bakar.",
+			"Soluk yeşil, çatlak taştan yapılmış, basamaklı, altı köşeli platformda başka hiçbir şey yoktur."
+		]
+	},
+	"Modifier_NoGladeInfo": {
+		"text": [
+			"Tırtıklı gri kaya blokları arasında birbirine yakın duran dört koyu mezar taşı.",
+			"Biri arkada durur, diğerlerinden çok daha uzundur ve üstü üçgendir.",
+			"Önündeki üçü, ağır kaideler üzerinde, üstü yuvarlak kalın levhalardır ve her biri farklı bir açıda eğiktir.",
+			"Hepsi mavimsi yeşil taştandır, kenarları kırıktır ve önlerine derin, koyu bir panel yerleştirilmiştir.",
+			"Panellerde isim yoktur, yalnızca soluk, paslı kırmızı lekeler vardır.",
+			"Altlarındaki platform altı köşelidir ve basamaklıdır, aynı soğuk, karayosunlu taştandır."
+		]
+	},
+	"Modifier_NoGoodsRefund": {
+		"text": [
+			"Çıplak bir taş platformun üzerinde dönen ve çoğunu kaplayacak kadar geniş, soluk bir hortum.",
+			"Rüzgâr yarı saydamdır, sütlü, tozlu bir beyazdır.",
+			"Yukarıdan bakıldığında iç içe halkalar oluşturur ve ortasında boş bir alan vardır.",
+			"İnce, parlak çizgiler halkaların içinden geçer ve dış kenarın etrafında soluk benekler uçuşur.",
+			"Rüzgârın altında, platformun kenarına yakın yerde, keskin kenarlı, mavimsi gri birkaç kaya bloğu yatar.",
+			"Platform altı köşelidir, basamaklıdır ve mavimsi yeşildir; ortasında sığ bir çukur ve birkaç sarı leke vardır."
+		]
+	},
+	"Modifier_NoHostility": {
+		"text": [
+			"Üstte açık bir gözetleme yeri üzerinde parlak mavi bir çatısı olan, kalın, kare bir taş gözetleme kulesi.",
+			"Duvarlar koyu gri tuğladandır ve her köşede kalın bir tuğla destek zemine doğru basamaklar halinde genişler.",
+			"Bu desteklerin arasında her yanda içi siyah, dar, sivri bir pencere vardır.",
+			"Üstte duvarlar, gözetleme yerinin zeminini taşımak için genişler; zeminin her köşesinde soluk taştan büyük birer blok vardır.",
+			"Her bloğun üzerinde kısa bir ahşap direk durur ve dört direk, mavi kayrak taşlardan yapılmış piramit biçimli çatıyı taşır.",
+			"Gözetleme yeri boştur.",
+			"Kulenin dibinde birkaç köşeli kaya bloğu, mavimsi yeşil taştan yapılmış, basamaklı, altı köşeli bir platformun üzerinde yatar."
+		]
+	},
+	"Modifier_NoLeaving": {
+		"text": [
+			"Soluk taştan basamaklı bir piramit; yukarıdan bakıldığında yıldız biçimindedir.",
+			"Katlar halinde yükselir, her kat bir alttakinden daha küçüktür ve her katın kenarı keskin köşelerle içeri dışarı zikzak yapar.",
+			"Her katın çıkıntısı boyunca turkuaz sulu bir kanal akar.",
+			"Kanallar arasındaki duvarlar krem beyazdır, üzerlerinde küçük koyu delikler vardır ve bazı yerlerden parlak yeşil sarmaşıklar sarkar.",
+			"En üstte, pürüzsüz, sivri, neredeyse beyaz bir piramit vardır; çevresinde ince koyu bir bant ve bandın altında bir sıra dar yarık bulunur.",
+			"Tapınak, mavimsi yeşil taştan yapılmış, basamaklı, altı köşeli bir platformun üzerinde durur."
+		]
+	},
+	"Modifier_NoOrders": {
+		"text": [
+			"Üstlerine uzun levhalar yatırılmış, kaba dikili taşlardan oluşan küçük bir daire.",
+			"Dikili taşlar, koyu mavimsi gri kayadan kısa, kalın, çatlak ve kabaca köşeli sütunlardır.",
+			"Levhalar daha açık gridir, uçları aşınmış ve yuvarlaktır ve her biri iki sütunun üzerinde durur.",
+			"Daire neredeyse tamamdır ama üstünde levha olmayan boşluklar vardır.",
+			"İçinde yalnızca birkaç gevşek, koyu kaya bloğu ve zeminde biraz sarı karayosunu vardır.",
+			"Daire, mavimsi yeşil taştan yapılmış, basamaklı, altı köşeli bir platformun üzerinde durur."
+		]
+	},
+	"Modifier_OminousPresence": {
+		"text": [
+			"Siyah bir sis havuzundan yükselen dev dokunaçlardan oluşan bir küme.",
+			"En kalınları ortada durur ve uçlarında öne doğru eğilir.",
+			"Altta neredeyse siyahtırlar, üstte parlak petrol mavisidir.",
+			"Sırtlarında yukarı doğru bir ok ucu deseni vardır ve uçların altında parlak eflatun bir leke bulunur.",
+			"Çevrelerinde, uçlarına yakın yuvarlak siyah delikleri olan daha ince, daha sade dokunaçlar kıvrılır.",
+			"Alttaki sis morumsu bir tonla siyahtır ve içinde hiçbir gövde görünmez.",
+			"Dokunaçlar ve sis, soluk, çatlak taştan yapılmış, basamaklı, altı köşeli bir platformun çoğunu kaplar."
+		]
+	},
+	"Modifier_OneInitialVillagerPerRace": {
+		"text": [
+			"Arkasına uzun turuncu bir bayrağın yaslandığı dev bir hazine sandığı.",
+			"Sandık kırmızımsı kahverengi ahşaptandır, kapağı yüksek ve yuvarlaktır ve kapağın üzerinden gümüşi çelikten kalın bantlar geçer.",
+			"Kapağın ön yüzünde, kızgın bir aslan yüzü olan yuvarlak bir metal plaka vardır; aslanın gözleri parlayan turuncudur.",
+			"Yüzün altında, her yanda bir tane olmak üzere iki ağır kilit kapağı kapalı tutar.",
+			"Bayrak, bir köşenin arkasından, üstünde mızrak ucu olan siyah bir demir direk üzerinde yükselir.",
+			"Kumaşı düz, koyu turuncudur, bir çapraz çubuktan yumuşak kıvrımlarla sarkar ve altı iki uzun sivri uç olarak kesilmiştir.",
+			"İkisi birlikte, mavimsi yeşil taştan yapılmış, basamaklı, altı köşeli bir platformun üzerinde durur."
+		]
+	},
+	"Modifier_OnePerk": {
+		"text": [
+			"Yerin üzerinde yalnızca başı, omuzları ve göğsü görünen, başlıklı bir figürün dev taş heykeli.",
+			"Başlık uzun ve dardır, önünde geniş bir açıklık vardır.",
+			"İçinde yüz yoktur, yalnızca düz siyah ve parlayan turuncu, küçük, eğik iki göz vardır.",
+			"Başlığın altında bir pelerin yuvarlak, ağır omuzları kaplar ve göğüs boyunca derin kıvrımlar halinde toplanır.",
+			"Taş mavimsi gridir, arkada pürüzsüz, önde çatlaktır ve görünür kol ya da el yoktur.",
+			"Kaya parçaları heykelin çevresinde, karayosunlu mavimsi yeşil taştan yapılmış, basamaklı, altı köşeli bir platformun üzerinde yatar."
+		]
+	},
+	"Modifier_OvergrownLibrary": {
+		"text": [
+			"Antik bir tapınak biçiminde küçük bir taş bina: dört köşe sütunun üzerinde uzun, dik bir çatı ve altında geride duran kapalı bir oda.",
+			"Çatı, koyu petrol mavisi, kalın, düzensiz kayrak taşlarla kaplıdır ve taşların arasında sarımsı yeşil karayosunu benekleri vardır.",
+			"Sütunlar gri bloklardan sağlam bir kaide üzerinde durur ve odanın duvarları sütunların arasında görünür.",
+			"Önde, geniş basamaklar iki eğimli duvarın arasından kaideye çıkar.",
+			"Basamakların tepesinde odanın kapısı vardır. Koyudur, dik parmaklıklıdır ve üstü küçük sivri, mavimsi gri bir çerçevenin içindedir.",
+			"Bina, karayosunu lekeleri olan soluk taştan yapılmış, basamaklı, altı köşeli bir platformun üzerinde durur."
+		]
+	},
+	"Modifier_PauseBlock": {
+		"text": [
+			"Yan yana, düzensiz bir sıra halinde duran, neredeyse beyaz, soluk taştan dört uzun, kırık levha.",
+			"Ortadaki ikisinin arasında büyük, yuvarlak bir parça eksiktir.",
+			"Bu ikisinden uzun olanı derin bir kavisle kesilmiştir ve tepesi boşluğun üzerine uzanır.",
+			"Yanındaki de eşleşen bir kavisle kesilmiştir, böylece birlikte bir dairenin bir parçasını oluştururlar.",
+			"Her ikisinde de kavis boyunca köşeli runler oyulmuştur.",
+			"Dıştaki iki levha daha alçaktır, çatlaktır ve boştur, tepeleri eğik ve kırıktır.",
+			"Koyu mavi kaya blokları, sarı karayosunu lekesi olan mavimsi yeşil taştan yapılmış, basamaklı, altı köşeli bir platformun üzerinde, diplerin çevresinde yatar."
+		]
+	},
+	"Modifier_PetrifiedNecropolis": {
+		"text": [
+			"Çıplak bir taş platformun üzerinde süzülen, altın ve turkuaz renkli, tabut biçiminde dev bir kalkan.",
+			"Dik asılıdır, biraz eğiktir ve altta yerin hemen üzerinde bir uca doğru daralır.",
+			"Çerçeve kalın, aşınmış altındır ve her üst köşesinde bir çentik vardır.",
+			"Çerçevenin içinde kalkan parlak turkuazdır ve koyu, kıvrımlı çatlakları vardır.",
+			"Ortasından altın renkli bir canavar başı çıkar; ağır, kızgın kaşları, parlak mavi gözleri ve dümdüz aşağı bakan uzun, dar bir burnu vardır.",
+			"Kalkanın öbür yüzünde de tıpatıp aynı bir baş vardır.",
+			"Alttaki platform altı köşelidir, basamaklıdır ve mavimsi yeşil taştandır."
+		]
+	},
+	"Modifier_RandomizeSeasonsDuration": {
+		"text": [
+			"Tepesinde dört uzun diken ve dibinde bir halka kısa diken olan, çelik mavisi taştan dar bir kule.",
+			"Kule yuvarlaktır, çevresinde ağır taş bantlar vardır ve oyulmuş, kıvrılan oluklarla kaplıdır.",
+			"Yaklaşık yarı yüksekliğinde birkaç dar pencere parlak kırmızı parlar.",
+			"Tepe, yıldız biçimli bir işaret oyulmuş düz bir çatıya doğru genişler.",
+			"Dört diken bu çatının kenarında durur; ince ve tırtıklıdırlar, paslı kırmızı lekeleri vardır.",
+			"Dipte, taş dikenlerden oluşan halka kuleden uzağa, dışa doğru eğilir.",
+			"Hepsi, soluk yeşil taştan yapılmış, basamaklı, altı köşeli bir platformun üzerinde durur."
+		]
+	},
+	"Modifier_Ruins": {
+		"text": [
+			"Yalnızca bir köşesi ayakta kalmış, üzerinde kırmızı bir bayrak dalgalanan, taş bir evin harabesi.",
+			"Büyük, koyu mavimsi gri bloklardan iki duvar köşede birleşir. Orada en yüksektirler ve iki yana doğru alçalırlar.",
+			"Köşenin üstünde ince bir direk, ucu çatallı uzun kırmızı bir bayrak taşır.",
+			"Köşenin içinde, kırık turuncumsu kahverengi kirişler garip açılarda yaslanır ve iki eğri ahşap basamak alçak bir taş bloğa çıkar.",
+			"Önde hasarsız bir lamba durur: ince mavi bir direk ve üstünde, köşeleri yukarı kıvrık geniş bir çatının altında küçük turuncu bir fener.",
+			"Hepsi, soluk mavimsi yeşil taştan yapılmış, basamaklı, altı köşeli bir platformun üzerinde durur."
+		]
+	},
+	"Modifier_SmallMap": {
+		"text": [
+			"Dev bir pirinç ölçüm aleti: dört uzun bacak üzerinde duran bir teleskop ve altında duran bir pusula.",
+			"Bacaklar geniş bir pirinç tabanın üzerinde durur, her yanda iki tane; üstte bir çapraz çubuk bacakları birbirine bağlar.",
+			"Teleskop bu çubuğun üzerine yatırılmıştır.",
+			"Kalın, altın renkli bir borudur; ön ucunda koyu renkli bir cam mercek vardır; üst kısmına daha ince bir boru sabitlenmiştir.",
+			"Teleskopun yanında, açı ölçmek için kullanılan kavisli bir pirinç yay çubuktan sarkar.",
+			"Pusula bacakların arasında, tabanın üzerinde durur. Yuvarlak, beyaz bir kadranı ve kalın, baklava biçiminde kırmızı bir ibresi vardır.",
+			"Taban, mavimsi yeşil taştan yapılmış, basamaklı, altı köşeli bir platformun üzerinde durur."
+		]
+	},
+	"Modifier_TraderAttack": {
+		"text": [
+			"İki bölümlü küçük bir taş kale: geniş, alçak bir blok ve onun çatısında daha küçük, kare bir kule.",
+			"Her iki bölümün üst kenarını kare taş bloklardan siperler çevreler.",
+			"Kule çatının bir ucuna doğru durur ve üstünde kahverengi kalaslardan bir zemin vardır.",
+			"Duvarlar açık mavimsi gridir, üzerlerinde küçük koyu delikler vardır ve zemine yakın yerlerde yeşil ve sarı lekelidir.",
+			"Alt bölümün her köşesini, yanları eğimli kalın bir koyu taş blok destekler.",
+			"Alt bölümün uzun duvarlarından birindeki sade ahşap kapı kapalıdır.",
+			"Büyük, keskin kenarlı kaya blokları duvarlara yaslanmış durur; hepsi mavimsi yeşil taştan yapılmış, basamaklı, altı köşeli bir platformun üzerindedir."
+		]
+	},
+	"Modifier_UntamedWilds": {
+		"text": [
+			"Yerden yukarı doğru büyüyen tek, kocaman yeşil bir kök; dibinde daha küçük köklerden oluşan bir halka vardır.",
+			"Büyük kökün alt kısmı bir ağaç gövdesi kadar kalındır.",
+			"Yukarı doğru yükselir, üst kısmında tamamen eğilir ve yana doğru uzanır; ucu inceleşir ve sivri, kavisli bir uçta biter.",
+			"Zeytin yeşilidir, derin çıkıntıları ve düğümleri vardır, uca doğru parlak petrol mavisine döner.",
+			"Küçük köklerin bir kısmı taşın üzerinde yatar, bir kısmı uçlarını kaldırıp sarmal biçiminde kıvırır.",
+			"Hepsi, açık mavimsi yeşil taştan yapılmış, basamaklı, altı köşeli bir platformun ortasındaki tek bir noktadan büyür."
+		]
+	}
+}

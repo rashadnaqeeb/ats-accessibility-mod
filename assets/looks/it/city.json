@@ -1,0 +1,73 @@
+{
+	"BrassForge": {
+		"text": [
+			"Una massiccia torre quadrata di mattoni chiari, la Fucina d'Ottone, si trova sul basso rialzo di roccia a destra della Cittadella.",
+			"Cornici di pietra corrono intorno alla torre, grossi tubi blu con collari di ottone sono fissati ai suoi lati, e due corti camini con la sommità di ottone stanno sul tetto.",
+			"Una piccola sala di travi con un tetto blu è costruita contro il suo lato sinistro, con una fila di grandi ruote dentate dietro."
+		]
+	},
+	"Cathedral": {
+		"text": [
+			"In cima all'altura rocciosa a destra si trova il Monastero della Fiamma Vigile, una chiesa di pietra bianca con due torri quadrate e alte guglie aguzze azzurro chiaro.",
+			"Una luce dorata brilla dalla porta ad arco e dalla coppia di finestre a sesto acuto tra le torri, e la lunga sala scura dietro scompare nella foschia blu."
+		]
+	},
+	"Citadel": {
+		"text": [
+			"In basso, la Cittadella è larga e bianca, con spesse pareti inclinate su entrambi i lati di un alto portone ad arco, e arricciati ferri battuti scuri sopra il portone.",
+			"Da lì la torre si restringe a gradini, rivestita di file di alti archi, fino alle due sottili metà in cima.",
+			"I loro bordi interni brillano di arancione, e su un pannello scuro in mezzo brilla un emblema arancione di un ramoscello frondoso."
+		]
+	},
+	"First Dawn Headquaters": {
+		"text": [
+			"Proprio in cima all'alta rupe a sinistra, molto sopra la pianura, si trova il Quartier Generale della Prima Alba.",
+			"È una sala alta con struttura di travi e pareti di mattoni bianchi, un tetto blu curvo e due torrette rotonde di legno con tetti blu a punta, e tre grandi ruote di legno a raggi sono fissate al suo lato."
+		]
+	},
+	"Home": {
+		"text": [
+			"Sull'erba in primo piano, appena a sinistra del centro, si trova la tua casa, una piccola casa di legno.",
+			"Il suo tetto coperto di muschio e di scandole blu scende da un alto colmo aguzzo fino a terra su entrambi i lati, e la sua facciata marrone-arancione ha due piccole porte a sesto acuto e una stretta finestra sopra.",
+			"Accanto c'è un masso scolpito a forma della testa di un vecchio con la fronte aggrottata, con lunghi baffi e una lunga barba."
+		]
+	},
+	"Market": {
+		"text": [
+			"Centinaia di case di travi e corte torri rotonde con tetti arancione-rosso vivo, la città intorno alla Piazza Fioca, stanno vicine tra loro sulla pianura ai piedi della Cittadella.",
+			"Minuscole finestre brillano di giallo nelle pareti, e una foschia blu si muove tra le strade."
+		]
+	},
+	"Obsidian Archives": {
+		"text": [
+			"Un grande edificio di pietra grigia con diverse ali, l'Archivio d'Ossidiana, si trova sull'erba ai piedi del pendio a sinistra.",
+			"I suoi tetti blu coperti di muschio finiscono in colmi curvi con il bordo dorato, e sotto una luce ambra brilla in file di finestre a sesto acuto.",
+			"Le porte ad arco sono rosse, e una fitta edera verde copre l'estremità destra dell'edificio."
+		]
+	},
+	"PioneersGate": {
+		"text": [
+			"Al margine della foresta in primo piano a destra si trova la Porta dei Pionieri, una casa alta con struttura di travi, pareti bianche e ripidi tetti blu coperti di muschio che curvano verso l'esterno in basso.",
+			"Una lunga tettoia aperta con carri coperti all'interno è costruita sul suo lato, e un altro carro con un telo rosso vivo sta vicino ai gradini anteriori."
+		]
+	},
+	"Vanguard Spire": {
+		"text": [
+			"Lontano a sinistra della Cittadella, in cima allo stretto sperone di roccia scura, si trova la Guglia dell'Avanguardia.",
+			"È una torre sottile e rotonda grigio-azzurro scuro, con costole verticali e anelli di piccoli ganci fino in cima, e in alto un cerchio di grandi artigli curva verso l'interno intorno a uno spazio vuoto."
+		]
+	},
+	"whole view": {
+		"text": [
+			"Un'ampia valle nebbiosa vista dall'alto, con un'enorme torre bianca al centro e un vulcano ancora più grande dietro.",
+			"A sinistra il cielo è azzurro chiaro e crema, con un po' d'oro nelle nuvole, e verso destra diventa scuro in una profonda tempesta blu.",
+			"Il vulcano riempie lo sfondo a destra del centro, con strisce di lava arancione luminosa sui suoi pendii grigio-verdi e la sommità nascosta nella tempesta.",
+			"La torre bianca ai piedi è la Cittadella, che in cima è divisa in due.",
+			"Una luce arancione vivo brucia nella divisione, e un raggio di fuoco arancione sale dritto da essa fino alle nuvole.",
+			"A sinistra della Cittadella, uno stretto sperone di roccia scura sta davanti a basse colline brumose, e a destra c'è un basso rialzo di roccia nuda.",
+			"Una pianura piatta si estende davanti alla torre, e più vicino a te una fascia di foresta scura attraversa la valle, con foschia tra gli alberi.",
+			"In primo piano a sinistra, un pendio verde cosparso di massi sale fino a un'alta rupe, la cui sommità piatta sporge sopra un precipizio, e un sentiero chiaro vi sale a spirale.",
+			"A destra, una seconda altura rocciosa si alza dalla foresta, con una fitta foschia che si muove via da essa."
+		]
+	}
+}

@@ -1,0 +1,79 @@
+{
+	"Blight Cyst": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"storm=no": "Tlusté, kulaté poupě květu, šedomodré a pevně zavřené, s kruhem tmavě modrých hrotů nahoře a pěti zelenými listy rozloženými pod ním.",
+				"storm=yes": "Obrovský modrofialový květ, dokořán otevřený, s tlamou plnou tesáků uprostřed."
+			},
+			{
+				"storm=no": "Poupě je obalené překrývajícími se okvětními lístky, pokrytými řadami světlých, vystouplých hřebenů ve tvaru V.",
+				"storm=yes": "Okvětní lístky jsou dlouhé a špičaté a jejich tmavě modré hroty se stáčejí ven."
+			},
+			{
+				"storm=no": "Tmavé hroty nahoře jsou konce okvětních lístků, které se stáčejí ven.",
+				"storm=yes": "Zvenku jsou okvětní lístky šedofialové, s řadami světlých, vystouplých hřebenů ve tvaru V."
+			},
+			{
+				"storm=no": "Mezi hroty je malá mezera, kterou je uvnitř vidět trochu červené a tyrkysové barvy.",
+				"storm=yes": "Zevnitř jsou okvětní lístky fialové a každý má shluk tyrkysových skvrn s červeným okrajem."
+			},
+			{
+				"storm=yes": "Tlama má tlusté fialové rty kolem tmavého hrdla, z něj do všech stran vyčnívají zakřivené slonovinové tesáky a mezi nimi je stočeno cosi lesklého a modrého."
+			},
+			{
+				"storm=no": "Listy jsou široké a špičaté, uprostřed zelené a na okrajích žluté.",
+				"storm=yes": "Pod květem je vidět jen špička zeleného listu."
+			}
+		]
+	},
+	"Blight Fighter Automaton": {
+		"text": [
+			"Vysoký, tenký kovový muž v otlučeném modrozeleném brnění, s krátkým dělem, které čouhá rovně ze středu jeho hrudi.",
+			"Na hlavě má otevřený kovový trychtýř, nahoře široký a plný jasně tyrkysové vody.",
+			"Obličej pod ním je úzká železná maska se dvěma kulatými zářícími zelenýma očima.",
+			"Po obou stranách krku jsou upevněny rozbitá prkna a z každého ramene vyčnívá zubatá kovová deska.",
+			"Paže jsou tenké, s dalšími prkny připoutanými kolem předloktí, a končí tlustými, kloubovými kovovými prsty.",
+			"Nohy jsou tenké až ke kolenům, se širokými nýtovanými chrániči přes holeně.",
+			"Na zádech má velký kulatý kotel z modrého a měděného kovu, kolem něhož ze všech stran čouhají zahnuté roury."
+		]
+	},
+	"Cat": {
+		"text": [
+			"Napůl kotě, napůl žralok: statné zvíře bez srsti na čtyřech tlustých nohou, se žraločí ploutví na hřbetě a žraločím ocasem.",
+			"Jeho hladká kůže je zlatooranžová s tmavšími rezavými skvrnami a brada, hrdlo a břicho jsou bílé.",
+			"Hlava je široká, se dvěma malýma ušima tvaru ploutví a velkýma světle modrýma očima s tmavými čarami kolem.",
+			"Hnědé pihy tečkují tváře a za každou je řada zakřivených žaberních štěrbin a široká tlama se zvedá do úsměvu.",
+			"Ploutev stojí mezi lopatkami, vysoká a ostrá.",
+			"Nohy dole tmavnou do tmavě hnědé a končí velkými kulatými tlapami.",
+			"Tlustý ocas se vysouvá dozadu a končí dvěma špičatými laloky."
+		]
+	},
+	"Hauler Cart": {
+		"text": [
+			"Malý, hluboký vozík na čtyřech kolech, nahoře a vpředu otevřený, se čtyřmi tenkými kovovými rameny sahajícími z přední strany.",
+			"Jeho rám je z promáčknutého modrošedého kovu, s tlustým okrajem nahoře a pevným sloupkem v každém rohu.",
+			"Boky jsou z nerovných oranžovohnědých prken se zubatými konci a mezerou mezi nimi a záda uzavírají úhledné svislé desky.",
+			"Vnitřek je tmavý a přes horní část otevřené přední strany vedou dva zakřivené kovové pásy.",
+			"Každé rameno má několik kloubů a končí jediným dlouhým, zakřiveným drápem. Jedno rameno sahá nahoru přes okraj a ostatní tři visí nízko vpředu.",
+			"Kola jsou tlustá, osmihranná a vyčnívají daleko od korby."
+		]
+	},
+	"Large Woodcutter Automaton": {
+		"text": [
+			"Vysoký, tenký kovový muž v otřepaném modrozeleném brnění, s obrovskou kruhovou pilou místo levé ruky.",
+			"Na hlavě má otevřený kovový trychtýř, nahoře široký a plný tyrkysové vody.",
+			"Obličej pod ním je úzká železná maska se dvěma kulatými zářícími zelenýma očima.",
+			"Hruď je kulatý železný hrnec s řadou svislých štěrbin napříč a z každého ramene vyčnívá zubatá kovová deska.",
+			"Pila visí téměř až k zemi, je to jasný ocelový kotouč s dlouhými, zahnutými zuby a těžkým, zaobleným krytem přes horní polovinu.",
+			"Pravá paže končí tlustými kovovými prsty a její zápěstí je ovinuté roztřepenými prkny.",
+			"Nohy jsou tenké, s nýtovanými chrániči přes holeně.",
+			"Na zádech má velký kulatý kotel z modrého a měděného kovu, kolem něhož ze všech stran čouhají krátké, špičaté roury."
+		]
+	}
+}

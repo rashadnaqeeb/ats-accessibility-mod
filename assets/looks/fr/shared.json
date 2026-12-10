@@ -1,0 +1,85 @@
+{
+	"construction": {
+		"text": [
+			{
+				"site=early": "Un échafaudage de bois nu, fait de plateformes de planches posées sur des poteaux et fixées par des joints en métal, avec de la poussière qui s'élève autour.",
+				"site=middle": "Un haut échafaudage de bois, fait de plateformes de planches posées sur des poteaux et fixées par des joints en métal, avec un bâtiment à moitié enfoui qui sort du sol à l'intérieur.",
+				"site=late": "Un échafaudage bas en bois se trouve autour des murs."
+			}
+		]
+	},
+	"cysts": {
+		"text": [
+			{
+				"cysts=one&storm=no": "Un bourgeon fermé gris-bleu, entouré d'un cercle de feuilles vert vif, pousse sur le bâtiment.",
+				"cysts=many&storm=no": "Des bourgeons fermés gris-bleu, chacun entouré d'un cercle de feuilles vert vif, poussent sur le bâtiment.",
+				"cysts=one&storm=yes": "Une énorme fleur ouverte pousse sur le bâtiment, avec des pétales violet pâle, bleu foncé aux pointes et marqués de taches rouges et turquoise.",
+				"cysts=many&storm=yes": "D'énormes fleurs ouvertes poussent sur le bâtiment, avec des pétales violet pâle, bleu foncé aux pointes et marqués de taches rouges et turquoise."
+			}
+		]
+	},
+	"fog": {
+		"text": [
+			{
+				"biome=Bay&season=Drizzle": "Une épaisse brume bleu-vert foncé couvre toute la clairière, jusqu'aux arbres de son bord.",
+				"biome=Bay&season=Clearance": "Une épaisse brume bleu-vert clair couvre toute la clairière, jusqu'aux arbres de son bord.",
+				"biome=Bay&season=Storm": "Une épaisse brume bleu marine foncé couvre toute la clairière, jusqu'aux arbres de son bord.",
+				"biome=Cave&season=Drizzle": "Une épaisse brume bleu acier couvre toute la clairière, jusqu'aux arbres de son bord.",
+				"biome=Cave&season=Clearance": "Une épaisse brume bleu grisâtre pâle, presque blanche, couvre toute la clairière, jusqu'aux arbres de son bord.",
+				"biome=Cave&season=Storm": "Une épaisse brume bleu foncé couvre toute la clairière, jusqu'aux arbres de son bord.",
+				"biome=Coral Forest&season=Drizzle": "Une épaisse brume bleu violet, avec des plages d'un bleu plus clair, couvre toute la clairière, jusqu'aux arbres de son bord.",
+				"biome=Coral Forest&season=Clearance": "Une épaisse brume violette, proche du magenta, couvre toute la clairière, jusqu'aux arbres de son bord.",
+				"biome=Coral Forest&season=Storm": "Une épaisse brume bleu-violet foncé couvre toute la clairière, jusqu'aux arbres de son bord.",
+				"biome=Cursed Royal Woodlands&season=Drizzle": "Une épaisse brume bleu marine foncé couvre toute la clairière, jusqu'aux arbres de son bord.",
+				"biome=Cursed Royal Woodlands&season=Clearance": "Une épaisse brume bleu-vert clair couvre toute la clairière, jusqu'aux arbres de son bord.",
+				"biome=Cursed Royal Woodlands&season=Storm": "Une épaisse brume bleu roi foncé couvre toute la clairière, jusqu'aux arbres de son bord.",
+				"biome=Moorlands&season=Drizzle": "Une épaisse brume bleu ciel pâle couvre toute la clairière, jusqu'aux arbres de son bord.",
+				"biome=Moorlands&season=Clearance": "Une épaisse brume bleu très pâle, blanchâtre, couvre toute la clairière, jusqu'aux arbres de son bord.",
+				"biome=Moorlands&season=Storm": "Une épaisse brume bleu moyen couvre toute la clairière, jusqu'aux arbres de son bord.",
+				"biome=Poro Biome&season=Drizzle": "Une épaisse brume vert d'eau couvre toute la clairière, jusqu'aux arbres de son bord.",
+				"biome=Poro Biome&season=Clearance": "Une épaisse brume bleu-vert vif couvre toute la clairière, jusqu'aux arbres de son bord.",
+				"biome=Poro Biome&season=Storm": "Une épaisse brume bleu-vert sombre, qui devient bleu marine sur les bords, couvre toute la clairière, jusqu'aux arbres de son bord.",
+				"biome=Royal Woodlands&season=Drizzle": "Une épaisse brume gris-bleu couvre toute la clairière, jusqu'aux arbres de son bord.",
+				"biome=Royal Woodlands&season=Clearance": "Une épaisse brume gris pâle, avec une légère teinte lilas, couvre toute la clairière, jusqu'aux arbres de son bord.",
+				"biome=Royal Woodlands&season=Storm": "Une épaisse brume bleu foncé, avec une légère teinte violette, couvre toute la clairière, jusqu'aux arbres de son bord.",
+				"biome=Sealed Biome&season=Drizzle": "Une épaisse brume bleu vif, avec des bandes plus claires, couvre toute la clairière, jusqu'aux arbres de son bord.",
+				"biome=Sealed Biome&season=Clearance": "Une épaisse brume violet sombre couvre toute la clairière, jusqu'aux arbres de son bord.",
+				"biome=Sealed Biome&season=Storm": "Une épaisse brume bleu marine très foncé, presque noire, couvre toute la clairière, jusqu'aux arbres de son bord.",
+				"biome=Wasteland&season=Drizzle": "Une épaisse brume beige poussiéreux couvre toute la clairière, jusqu'aux arbres de son bord.",
+				"biome=Wasteland&season=Clearance": "Une épaisse brume ocre doré, proche du jaune moutarde, couvre toute la clairière, jusqu'aux arbres de son bord.",
+				"biome=Wasteland&season=Storm": "Une épaisse brume brun foncé terne, avec une légère teinte mauve, couvre toute la clairière, jusqu'aux arbres de son bord.",
+				"biome=The Marshlands&season=Drizzle": "Un réseau de filaments gris-bleu pâle couvre toute la clairière, jusqu'aux arbres de son bord. Dessous, le sol est d'un bleu foncé, presque noir, avec de l'orange rouille qui apparaît dans les espaces.",
+				"biome=The Marshlands&season=Clearance": "Un réseau de filaments pâles couvre toute la clairière, jusqu'aux arbres de son bord. Dessous, le sol est bleu indigo, avec de l'orange rouille terne qui apparaît dans les espaces.",
+				"biome=The Marshlands&season=Storm": "Un réseau de filaments gris-bleu pâle couvre toute la clairière, jusqu'aux arbres de son bord. Dessous, le sol est bleu marine foncé, et seulement un peu d'orange rouille apparaît dans les espaces.",
+				"biome=other": "Une épaisse brume couvre toute la clairière, jusqu'aux arbres de son bord."
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "Sa surface est lisse, avec de faibles traînées plus sombres qui la traversent en longues bandes obliques.",
+				"biome=Cursed Royal Woodlands": "De nombreuses traînées sombres, presque noires, traversent sa surface en longues bandes obliques.",
+				"biome=Moorlands": "Sa surface est lisse, avec des taches de nuage plus sombres et douces qui la traversent."
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Cursed Royal Woodlands,Moorlands,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "Rien du sol en dessous n'apparaît à travers."
+			},
+			{
+				"marker=dangerous": "Au-dessus du milieu de la clairière flotte le crâne d'os pâle d'une bête au long museau étroit et aux dents découvertes, vu de face. Deux grandes cornes brun foncé sortent de sa tête de chaque côté et se terminent en spirales serrées, avec de petites épines le long des cornes.",
+				"marker=forbidden": "Au-dessus du milieu de la clairière flotte un bouclier noir et hérissé de pointes, en forme de tête de loup aux oreilles pointues, avec une lueur rouge sur son bord. Dessus se trouve le crâne d'os pâle d'une bête qui gronde, avec des yeux rouges lumineux, une fissure sombre sur le front et une gueule grande ouverte pleine de longs crocs.",
+				"marker=none&info=yes": "Au-dessus du milieu de la clairière flotte un petit losange orange au bord sombre, avec une lettre i noire."
+			},
+			{
+				"marker=dangerous&info=yes": "À côté de la pointe de la corne droite se trouve un petit losange orange au bord sombre, avec une lettre i noire.",
+				"marker=forbidden&info=yes": "En haut à droite du bouclier se trouve un petit losange orange au bord sombre, avec une lettre i noire."
+			}
+		]
+	},
+	"worldfog": {
+		"text": [
+			"De sombres nuages d'orage bleus couvrent le pays, en épaisses couches tourbillonnantes de bleu marine et de gris ardoise.",
+			"De fines traînées de pluie tombent à travers eux, et quelques faibles lignes sombres en zigzag les traversent.",
+			"Rien du pays en dessous n'apparaît à travers.",
+			{
+				"marker=object": "Un point d'interrogation doré flotte au-dessus des nuages."
+			}
+		]
+	}
+}

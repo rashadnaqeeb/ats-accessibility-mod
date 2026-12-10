@@ -1,0 +1,79 @@
+{
+	"Blight Cyst": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"storm=no": "Gruby, okrągły pąk kwiatu, szaroniebieski i szczelnie zamknięty, z pierścieniem ciemnoniebieskich szpiców na górze i pięcioma zielonymi liśćmi rozłożonymi pod nim.",
+				"storm=yes": "Ogromny niebiesko-fioletowy kwiat, szeroko otwarty, z paszczą pełną kłów pośrodku."
+			},
+			{
+				"storm=no": "Pąk jest owinięty zachodzącymi na siebie płatkami, pokrytymi rzędami jasnych, wypukłych prążków w kształcie litery V.",
+				"storm=yes": "Płatki kwiatu są długie i spiczaste, a ich ciemnoniebieskie końce zwijają się na zewnątrz."
+			},
+			{
+				"storm=no": "Ciemne szpice na górze pąku to końce płatków, zwinięte na zewnątrz.",
+				"storm=yes": "Z zewnątrz płatki kwiatu są szarofioletowe, z rzędami jasnych, wypukłych prążków w kształcie litery V."
+			},
+			{
+				"storm=no": "Między szpicami pąku jest mała szczelina, w której widać trochę czerwieni i turkusu.",
+				"storm=yes": "Od wewnątrz płatki kwiatu są fioletowe, a na każdym jest skupisko turkusowych plam obwiedzionych czerwienią."
+			},
+			{
+				"storm=yes": "Paszcza kwiatu ma grube fioletowe wargi wokół ciemnego gardła, z zakrzywionymi kłami koloru kości słoniowej sterczącymi pod różnymi kątami i czymś błyszczącym i niebieskim zwiniętym między nimi."
+			},
+			{
+				"storm=no": "Liście pąku są szerokie i spiczaste, zielone pośrodku i żółte na brzegach.",
+				"storm=yes": "Pod kwiatem widać tylko czubek zielonego liścia."
+			}
+		]
+	},
+	"Blight Fighter Automaton": {
+		"text": [
+			"Wysoki, chudy metalowy człowiek w poobijanej niebieskozielonej zbroi, z krótką armatą wystającą prosto ze środka jego piersi.",
+			"Na jego głowie jest otwarty metalowy lejek, szeroki u góry i pełen jaskrawoturkusowej wody.",
+			"Twarz pod lejkiem to wąska żelazna maska z dwojgiem okrągłych, świecących zielonych oczu.",
+			"Połamane deski są przymocowane po obu stronach szyi, a z każdego ramienia sterczy postrzępiona metalowa płyta.",
+			"Ramiona automatu są chude, z kolejnymi deskami przywiązanymi wokół przedramion, i kończą się grubymi, przegubowymi metalowymi palcami.",
+			"Nogi automatu są chude aż do kolan, z szerokimi, nitowanymi osłonami na goleniach.",
+			"Na jego plecach jest duży okrągły kocioł z niebieskiego i miedzianego metalu, z zakrzywionymi rurami sterczącymi wokół niego na wszystkie strony."
+		]
+	},
+	"Cat": {
+		"text": [
+			"Pół kotek, pół rekin: krępe zwierzę bez sierści, na czterech grubych łapach, z płetwą rekina na grzbiecie i ogonem rekina.",
+			"Jego gładka skóra jest złotopomarańczowa, z ciemniejszymi rdzawymi plamami, a broda, gardło i brzuch są białe.",
+			"Głowa kota jest szeroka, z dwoma małymi uszami w kształcie płetw i dużymi bladoniebieskimi oczami z ciemnymi liniami wokół nich.",
+			"Brązowe piegi pokrywają policzki, a za każdym policzkiem jest rząd zakrzywionych szczelin skrzelowych. Szeroki pysk kota układa się w uśmiech.",
+			"Płetwa kota stoi między łopatkami, wysoka i ostra.",
+			"Łapy kota ciemnieją do brązu ku dołowi i kończą się dużymi, okrągłymi poduszkami.",
+			"Gruby ogon kota odchyla się do tyłu i kończy się dwoma spiczastymi płatami."
+		]
+	},
+	"Hauler Cart": {
+		"text": [
+			"Mały, głęboki wózek na czterech kołach, otwarty u góry i z przodu, z czterema cienkimi metalowymi ramionami wysuniętymi z przodu.",
+			"Jego rama jest z wgniecionego niebieskoszarego metalu, z grubym obrzeżem wokół góry i mocnym słupkiem w każdym rogu.",
+			"Boki wózka są z nierównych pomarańczowobrązowych desek o postrzępionych końcach, z przerwą między nimi, a tył zamykają równe, pionowe deski.",
+			"Wnętrze wózka jest ciemne, a dwa zakrzywione metalowe pasy biegną w poprzek góry otwartego przodu.",
+			"Każde ramię ma kilka przegubów i kończy się jednym długim, zakrzywionym szponem. Jedno ramię wznosi się nad obrzeże, a pozostałe trzy zwisają nisko z przodu.",
+			"Koła wózka są grube i ośmiokątne, i wystają daleko poza korpus."
+		]
+	},
+	"Large Woodcutter Automaton": {
+		"text": [
+			"Wysoki, chudy metalowy człowiek w zatartej niebieskozielonej zbroi, z ogromną piłą tarczową zamiast lewej ręki.",
+			"Na jego głowie jest otwarty metalowy lejek, szeroki u góry i pełen turkusowej wody.",
+			"Twarz pod lejkiem to wąska żelazna maska z dwojgiem okrągłych, świecących zielonych oczu.",
+			"Pierś automatu to okrągły żelazny garnek z rzędem pionowych szczelin w poprzek, a z każdego ramienia sterczy postrzępiona metalowa płyta.",
+			"Piła zwisa prawie do ziemi. To jasna stalowa tarcza z długimi, hakowatymi zębami i ciężką, zaokrągloną osłoną nad górną połową.",
+			"Prawe ramię automatu kończy się grubymi metalowymi palcami, a jego nadgarstek jest owinięty drzazgowatymi deskami.",
+			"Nogi automatu są chude, z nitowanymi osłonami na goleniach.",
+			"Na jego plecach jest duży okrągły kocioł z niebieskiego i miedzianego metalu, z krótkimi, spiczastymi rurami sterczącymi wokół niego na wszystkie strony."
+		]
+	}
+}

@@ -1,0 +1,161 @@
+{
+	"0 Normal Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Un'enorme runa verde vivo, sospesa in verticale sopra una cornice nera a sei lati con sottili bordi oro-bronzo, con la terra che si vede al suo interno.",
+				"fog=yes": "Un'enorme runa verde vivo, sospesa in verticale sopra le nuvole."
+			},
+			"La metà sinistra della runa è una spessa mezzaluna con i bordi frastagliati, aperta a destra.",
+			"La mezzaluna ha una punta smussata in alto, e la sua estremità inferiore si restringe verso destra.",
+			"Dalla parte alta della mezzaluna, un braccio si protende a destra e si abbassa un po' lungo il percorso.",
+			"All'estremità il braccio si volge verso l'alto in un uncino sottile e curvo.",
+			"Un piccolo rombo separato fluttua sotto il braccio, a destra dell'estremità inferiore della mezzaluna.",
+			"Una luce verde brilla intorno alla runa.",
+			"Un cerchio magico di sottili linee verdi sta dietro la runa.",
+			"Piccole scintille verdi fluttuano intorno alla runa, e un debole fascio di luce verde pallido sale dalla runa dritto verso l'alto."
+		]
+	},
+	"1 Hard Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Un'enorme runa ciano vivo, sospesa in verticale sopra una cornice nera a sei lati con sottili bordi oro-bronzo, con la terra che si vede al suo interno.",
+				"fog=yes": "Un'enorme runa ciano vivo, sospesa in verticale sopra le nuvole."
+			},
+			"La runa è una forma larga e irregolare con punte uncinate intorno al bordo.",
+			"Sul lato sinistro, in alto un grande uncino si curva verso il basso, uno più piccolo sporge sotto, e una punta larga sporge in basso.",
+			"A destra, un braccio spesso finisce in due punte rivolte verso il basso.",
+			"Una grande tacca rotonda è ritagliata nel lato in basso a destra.",
+			"Sotto la tacca, la runa finisce con uno spigolo acuto in basso e una lunga punta verso destra.",
+			"Il bagliore intorno alla runa è blu intenso.",
+			"Un cerchio magico di sottili linee blu sta dietro la runa."
+		]
+	},
+	"13 Ascension X Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Un'enorme runa blu vivo a forma di anello spesso e interrotto, sospesa in verticale sopra una cornice nera a sei lati con sottili bordi oro-bronzo, con la terra che si vede al suo interno.",
+				"fog=yes": "Un'enorme runa blu vivo a forma di anello spesso e interrotto, sospesa in verticale sopra le nuvole."
+			},
+			"L'esterno dell'anello ha cinque angoli, e la maggior parte sporge in punte acute.",
+			"L'anello è aperto a destra, dove le sue due estremità si restringono in punte sottili e quasi si toccano.",
+			"Lo spazio al centro ha un bordo irregolare ed è pieno di luce violetta.",
+			"La runa è ciano in alto e vira verso il violetto nel punto più basso, e il bagliore intorno alla runa è viola.",
+			"Un cerchio magico di sottili linee blu sta dietro la runa."
+		]
+	},
+	"18 Ascension XV Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Un'enorme runa rosso vivo a forma di coppa con due bracci alzati, sospesa in verticale sopra una cornice nera a sei lati con sottili bordi oro-bronzo, con la terra che si vede al suo interno.",
+				"fog=yes": "Un'enorme runa rosso vivo a forma di coppa con due bracci alzati, sospesa in verticale sopra le nuvole."
+			},
+			"La coppa è larga e pesante, con punte affilate lungo l'esterno.",
+			"Il braccio sinistro finisce in un corno curvo, e il braccio destro in una larga lama appuntita.",
+			"Tre piccoli punti fluttuano nello spazio tra i bracci, e un pezzo separato e appuntito si trova in basso a destra della coppa.",
+			"Il corno e la lama sono rossi pieni, mentre la coppa è trasparente, con contorni rosso vivo.",
+			"Una foschia rossa tenue circonda la runa.",
+			"Un cerchio magico di sottili linee rosse sta dietro la runa."
+		]
+	},
+	"2 Very Hard Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Un'enorme runa magenta vivo a forma di arco spesso con due corna, sospesa in verticale sopra una cornice nera a sei lati con sottili bordi oro-bronzo, con la terra che si vede al suo interno.",
+				"fog=yes": "Un'enorme runa magenta vivo a forma di arco spesso con due corna, sospesa in verticale sopra le nuvole."
+			},
+			"Le corna sono affilate e puntano dritte verso l'alto, uno da ogni lato dell'arco, e quello sinistro è più alto.",
+			"La gamba sinistra dell'arco è lunga, con un piede largo e appuntito. La gamba destra è corta e si restringe a punta.",
+			"Nello spazio sotto l'arco fluttua un ricciolo separato, sottile in alto e spesso e rotondo in basso.",
+			"Lungo i suoi bordi la runa ha un secondo contorno, più debole, e il bagliore intorno alla runa è blu-viola intenso.",
+			"Un cerchio magico di sottili linee viola sta dietro la runa."
+		]
+	},
+	"23 Ascension XX Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Un'enorme runa bianco argenteo a forma di cuore grezzo, sospesa in verticale sopra una cornice nera a sei lati con sottili bordi oro-bronzo, con la terra che si vede al suo interno.",
+				"fog=yes": "Un'enorme runa bianco argenteo a forma di cuore grezzo, sospesa in verticale sopra le nuvole."
+			},
+			"Il cuore è una spessa banda, appuntita in basso e aperta in alto.",
+			"I suoi due angoli superiori sporgono in punte acute, e quello destro è più alto del sinistro.",
+			"Da questi angoli le estremità della banda si volgono verso l'interno, si restringono in lunghe punte sottili e si inclinano l'una verso l'altra, con un piccolo spazio in mezzo.",
+			"Il bagliore intorno alla runa è rosa cremisi intenso, ed è più luminoso all'interno del cuore.",
+			"Un cerchio magico di sottili linee rosa pallido sta dietro la runa."
+		]
+	},
+	"3 Impossible Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Un'enorme runa giallo vivo a forma di arco spesso, sospesa in verticale sopra una cornice nera a sei lati con sottili bordi oro-bronzo, con la terra che si vede al suo interno.",
+				"fog=yes": "Un'enorme runa giallo vivo a forma di arco spesso, sospesa in verticale sopra le nuvole."
+			},
+			"Grandi punte affilate sporgono lungo la parte alta e il lato destro dell'arco.",
+			"La gamba sinistra è sottile e frastagliata, e finisce in una punta.",
+			"La gamba destra è larga e arrotondata, e si curva in una punta acuta in basso a destra.",
+			"Un piccolo pezzo separato con tre angoli fluttua in alto a sinistra.",
+			"L'aria intorno alla runa brilla di arancione e rosso scuro.",
+			"Un cerchio magico di sottili linee dorate sta dietro la runa."
+		]
+	},
+	"8 Ascension V Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Un'enorme runa bianco vivo a forma di portale, sospesa in verticale sopra una cornice nera a sei lati con sottili bordi oro-bronzo, con la terra che si vede al suo interno.",
+				"fog=yes": "Un'enorme runa bianco vivo a forma di portale, sospesa in verticale sopra le nuvole."
+			},
+			"La runa ha due lunghe gambe, e ciascuna si restringe in una punta acuta in basso.",
+			"Una spessa trave le unisce in alto e si incurva un po' al centro.",
+			"Le estremità della trave si estendono oltre le gambe e si volgono verso l'alto in corna, e la destra è più alta e più spessa della sinistra.",
+			"La runa ha i bordi azzurro pallido, e un bagliore blu-verde la circonda.",
+			"Un cerchio magico di sottili linee grigio-bianco sta dietro la runa."
+		]
+	}
+}

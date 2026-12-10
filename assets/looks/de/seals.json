@@ -1,0 +1,50 @@
+{
+	"0 Normal Seal": {
+		"text": [
+			"Eine gezackte Rune in leuchtendem Limettengrün mit einem weichen grünen Schein.",
+			"Ihr Hauptteil ist ein dicker, kantiger Ring, der unten rechts offen ist, mit einer kleinen, getrennten Raute in der Lücke und einem gebogenen, spitzen Haken, der oben rechts aufsteigt."
+		]
+	},
+	"1 Hard Seal": {
+		"text": [
+			"Eine unregelmäßige, stachelige Rune in Himmelblau mit einem blauen Schein.",
+			"Spitze Haken stehen an allen Seiten ab, und an ihrer unteren rechten Seite ist eine tiefe, runde Kerbe."
+		]
+	},
+	"13 Ascension X Seal": {
+		"text": [
+			"Ein Ring in tiefem Kobaltblau mit scharfen Ecken, in einem violetten Schein.",
+			"Der Ring schließt sich nicht ganz: Rechts reichen seine beiden langen, spitzen Enden aufeinander zu."
+		]
+	},
+	"18 Ascension XV Seal": {
+		"text": [
+			"Eine schwere, leuchtend rote Rune in Form eines U mit dicken, gezackten, spitzen Armen.",
+			"Zwei kleine rote Punkte schweben übereinander zwischen den Armen, und unten rechts liegt ein getrennter, gebogener Splitter."
+		]
+	},
+	"2 Very Hard Seal": {
+		"text": [
+			"Eine hohe, leuchtend violette Rune mit zwei langen Spitzen, die oben nach oben zeigen.",
+			"Unten teilt sie sich in zwei Zinken, einen langen links und einen kurzen rechts, mit einer getrennten kommaförmigen Windung dazwischen."
+		]
+	},
+	"23 Ascension XX Seal": {
+		"text": [
+			"Ein kantiger Ring in blassem Silber, oben offen, in einem tiefrosa Schein.",
+			"Unten läuft er spitz zu, und seine beiden scharfen Enden neigen sich oben zueinander."
+		]
+	},
+	"3 Impossible Seal": {
+		"text": [
+			"Eine dicke goldene Rune in Form eines Bogens mit einem orangefarbenen Schein.",
+			"Die linke Seite des Bogens ist dünn und spitz, die rechte Seite breit und gebogen, und oben links liegt ein kleines, getrenntes Stück."
+		]
+	},
+	"8 Ascension V Seal": {
+		"text": [
+			"Eine eisweiße Rune mit scharfen Spitzen, in einem kalten blauen Schein.",
+			"Zwei lange senkrechte Balken werden unten spitz, und der Balken, der sie oben verbindet, senkt sich in der Mitte und steigt an beiden Enden zu einer Spitze an."
+		]
+	}
+}

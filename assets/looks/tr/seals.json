@@ -1,0 +1,50 @@
+{
+	"0 Normal Seal": {
+		"text": [
+			"Parlak limon yeşili, tırtıklı bir rün; etrafında yumuşak yeşil bir ışıltı var.",
+			"Ana kısmı kalın, köşeli bir halkadır; halka sağ altta açıktır; boşlukta ayrı duran küçük bir elmas şekli vardır ve sağ üstten yukarı doğru kavisli, sivri bir kanca çıkar."
+		]
+	},
+	"1 Hard Seal": {
+		"text": [
+			"Gök mavisi, düzensiz ve dikenli bir rün; etrafında mavi bir ışıltı var.",
+			"Her yandan kancalı sivri uçlar çıkar; sağ alt tarafında derin ve yuvarlak bir çentik vardır."
+		]
+	},
+	"13 Ascension X Seal": {
+		"text": [
+			"Koyu kobalt mavisi, keskin köşeli bir halka; etrafında mor bir ışıltı var.",
+			"Halka tam kapanmaz; sağ tarafta, iki uzun ve sivri ucu birbirine doğru uzanır."
+		]
+	},
+	"18 Ascension XV Seal": {
+		"text": [
+			"U şeklinde, ağır görünümlü, parlak kırmızı bir rün; kolları kalın, tırtıklı ve sivridir.",
+			"Kolların arasında alt alta duran iki küçük kırmızı nokta havada durur; sağ altta ayrı, kavisli bir kıymık vardır."
+		]
+	},
+	"2 Very Hard Seal": {
+		"text": [
+			"Uzun, parlak mor bir rün; üstünde yukarı bakan iki uzun diken var.",
+			"Alt kısmı iki çatala ayrılır: solda uzun, sağda kısa bir çatal; ikisinin arasında virgül biçiminde, ayrı bir kıvrım vardır."
+		]
+	},
+	"23 Ascension XX Seal": {
+		"text": [
+			"Soluk gümüş rengi, köşeli bir halka; üstü açıktır ve etrafında koyu pembe bir ışıltı var.",
+			"Altta bir noktada sivrilir; üstte, iki keskin ucu birbirine doğru eğilir."
+		]
+	},
+	"3 Impossible Seal": {
+		"text": [
+			"Kemer şeklinde, kalın, altın renginde bir rün; etrafında turuncu bir ışıltı var.",
+			"Kemerin sol tarafı ince ve sivri, sağ tarafı geniş ve kavislidir; sol üstte ayrı duran küçük bir parça vardır."
+		]
+	},
+	"8 Ascension V Seal": {
+		"text": [
+			"Buz beyazı, sivri uçlu bir rün; etrafında soğuk mavi bir ışıltı var.",
+			"İki uzun dikey çubuk altta sivrilir; onları üstte birleştiren çubuk ortada çukurlaşır ve her iki ucunda sivri birer noktaya yükselir."
+		]
+	}
+}

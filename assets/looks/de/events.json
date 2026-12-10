@@ -1,0 +1,775 @@
+{
+	"AncientBurrialGrounds": {
+		"text": [
+			"Ein kleiner, quadratischer Friedhof in Ruinen, nach oben offen, mit einer niedrigen, zerbrochenen Mauer ringsum und vier Grabsteinen darin.",
+			"An jeder Ecke der Mauer steht ein kurzer, dicker Pfeiler mit einer flachen, orangefarbenen Kupferkappe in Form eines gezackten Sterns.",
+			"In der Mitte jeder Seite befindet sich ein Torbogen, höher als die Pfeiler, aus hellem blaugrünem Stein mit goldenem Rand. Zwei der Bögen sind unversehrt. Die anderen beiden sind auf halber Höhe abgebrochen, sodass nur eine geschwungene Hälfte übrig ist.",
+			"Die Grabsteine stehen auf rissigem Pflaster, jeder in einem kleinen Haufen aus Felsbrocken. Sie bestehen aus hellem cremefarbenem Stein, sind oben abgerundet, und in jeden ist eine stachelige schwarze Sonne über einer langen schwarzen Linie eingemeißelt.",
+			"Zwei dicke braune Wurzeln kommen aus dem Boden. Eine biegt sich über einen zerbrochenen Bogen, und die andere liegt an einer Ecke quer über der Mauer."
+		]
+	},
+	"AncientGate": {
+		"text": [
+			"Ein großer Steinbogen, der von hellem Licht erfüllt ist, steht in der Mitte eines Rings aus kleineren Bögen.",
+			"Der große Bogen steht allein auf zwei schweren Pfeilern. Er besteht aus blaugrünen und rotbraunen Blöcken, mit einem goldenen Band um die Oberseite.",
+			"Das Licht füllt die Öffnung von einer Seite zur anderen, in der Mitte türkis und an den Rändern tief violettblau.",
+			"Die kleineren Bögen bestehen aus demselben Stein und Gold. Sie stehen nebeneinander, und jeder teilt seine Pfeiler mit dem nächsten, und der Ring ist vorn offen und lässt einen Zugang frei.",
+			"Der Boden im Inneren des Rings ist eine breite Scheibe aus hellgrünem Stein, in die Ringe aus gewundenen Kupferlinien eingelassen sind.",
+			"Hinter dem Ring ragt eine riesige braune Wurzel aus zerbrochenem Pflaster, und ihre Spitze biegt sich über die Bögen."
+		]
+	},
+	"AncientShrine_T1": {
+		"text": [
+			"Drei große Steinbögen hintereinander, Überreste eines kurzen Durchgangs, der den größten Teil seines gewölbten Dachs verloren hat.",
+			"Der erste und der letzte Bogen sind unversehrt. Es sind dicke Halbkreise aus blaugrünen und rotbraunen Blöcken, mit abgenutztem Gold gesäumt, und sie stehen auf quadratischen Pfeilern mit rostroten Bändern.",
+			"Der mittlere Bogen ist nahe der Spitze abgebrochen, und das Ende seines goldenen Rands ragt in die Luft.",
+			"Auf einer Seite ist zwischen dem mittleren und dem letzten Bogen ein gebogenes Stück des Dachs erhalten. Seine hellen Blöcke sind mit gelbgrünem Moos gesprenkelt.",
+			"Die Mauern, die die Pfeiler an den Seiten verbinden, sind größtenteils zerfallen, niedrig und gezackt.",
+			"Auf dem Boden des Durchgangs liegt eine kleine runde Platte mit eingelassenen Kupferringen, und scharfe Stücke blauen Steins stehen aufrecht darauf und darum herum."
+		]
+	},
+	"AncientTemple": {
+		"text": [
+			"Die Ruinen eines annähernd quadratischen Tempels, nach oben offen, mit zerbrochenen Bögen an den Seiten.",
+			"Der Eingang führt durch zwei runde Bögen nebeneinander.",
+			"Genau gegenüber, in der Mitte der Rückwand, steht ein größerer Bogen, der von einer riesigen aufrechten Platte aus cremefarbenem und orangefarbenem Fels verschlossen ist.",
+			"In die Platte ist eine schwarze Sonne mit gewellten Strahlen eingeschnitten. In der Mitte der Sonne glimmt ein Fleck orangefarbenes Feuer, und ein langer schwarzer Schlitz führt von dort nach unten. Auf der Rückseite der Platte ist dieselbe Sonne.",
+			"An beiden Seiten sind die Bögen auf halber Höhe abgebrochen, und zwischen ihnen sind Stücke eines gewölbten, bemoosten Dachs erhalten.",
+			"Alle Bögen bestehen aus blaugrünem und rotbraunem Stein mit goldenen Rändern.",
+			"Der Boden in der Mitte ist eine breite, helle Scheibe mit eingelassenen Kupferringen, und auf jeder Seite davon biegt sich eine dicke braune Wurzel über die Mauer."
+		]
+	},
+	"AngryGhostChest_T1": {
+		"text": [
+			"Eine große Schatztruhe mit hohem, gewölbtem Deckel und dem Gesicht eines Löwen auf der Vorderseite.",
+			"Das Gesicht ist in silbrigen Stein gemeißelt, auf einer runden Platte, die vom Deckel fast bis zum Boden reicht.",
+			"Es sieht wütend aus, mit schwerer Braue, breiter, flacher Nase und schmalen orangefarbenen Augen, und das Maul hängt offen unter dicken Schnurrhaaren.",
+			"Der Deckel ist rotbraunes Holz, in das dunkle, eckige, hakenförmige Linien eingelassen sind.",
+			"Dicke Reifen aus blaugrauem Metall verlaufen von vorn nach hinten über ihn, zwei um die Mitte und weitere dicht beieinander an jedem Ende.",
+			"Der Kasten unter dem Deckel ist niedrig, aus roten Brettern in einem schweren Metallsockel. Quadratische Schlösser mit Schlüssellöchern halten die äußeren Reifen vorn und hinten daran fest."
+		]
+	},
+	"BatBattleground_T1": {
+		"text": [
+			"Zwei tote Fledermäuse, so groß wie Menschen, die auf dem Rücken liegen, die Füße beisammen und die Flügel auf dem Boden ausgebreitet.",
+			"Ihre Flügel haben lange, knochige weiße Finger, zwischen denen leuchtend rote Haut gespannt ist. Ihre Gesichter haben lange Schnauzen und sind dunkel mit weißen Zeichnungen.",
+			"Eine Fledermaus trägt einen kurzen roten Umhang und eine Kapuze mit Goldbesatz und eine braune Hose. Ihr Kopf ruht an einem grauen Felsblock.",
+			"Die andere ist von der Kapuze bis zu den Stiefeln in Dunkelviolett gekleidet.",
+			"Auf der Brust jeder Fledermaus ist eine Messingmaschine mit einer runden, leuchtend roten Linse festgeschnallt. Sie hat zwei gegliederte Metallarme, die in Klauen enden und an den Seiten der Fledermaus liegen.",
+			"Eine Spitzhacke mit langem Stahlkopf liegt zwischen den beiden Körpern, eine Schaufel mit kurzem Stiel liegt neben dem Felsblock, und kahle, gegabelte Zweige ragen ringsum aus dem Boden."
+		]
+	},
+	"BeaverBattleground_T1": {
+		"text": [
+			"Zwei stämmige, tote Biber in hellgrünen Kapuzenmänteln, die auf dem Boden liegen, mit ihren Äxten neben sich.",
+			"Einer liegt auf dem Rücken, Arme und Beine weit ausgebreitet. In seiner offenen Kapuze sind orangefarbenes Fell, eine dunkle Nase und ein langer, heller Bart, der seine Brust bedeckt.",
+			"Der andere liegt mit dem Gesicht nach unten, mit einem braunen Ledergürtel um den Mantel und großen braunen Handschuhen. Unter dem Saum ragt ein flacher, runder grauer Schwanz hervor.",
+			"Beide Äxte haben dunkelblaue Stahlköpfe und dicke, rotbraune Stiele.",
+			"Ein paar helle, blattlose Zweige ragen rings um die Körper aus dem Boden."
+		]
+	},
+	"Black Stag": {
+		"text": [
+			"Ein dunkelblaugrauer Hirsch mit leuchtend roten Geweihen und einem Gesicht aus blankem Knochen, der mit hoch erhobenem Kopf dasteht.",
+			"Das Geweih ist dunkel, wo es aus dem Kopf wächst, und wird dann leuchtend rot. Es biegt sich weit zu den Seiten aus und verzweigt sich nach oben in scharfe Spitzen.",
+			"Dazwischen hängt ein vierzackiger Stern aus goldenem Licht, mit einem roten Schein darum.",
+			"Das Gesicht ist ein heller, rissiger Schädel mit dunkler Nase und großen, leuchtend roten Augen, die von Schatten umrandet sind.",
+			"Eine dicke, zottelige blaugraue Mähne bedeckt Hals und Brust.",
+			"Der Körper ist kräftig und glatt, und die Beine werden an den Hufen fast schwarz.",
+			"Gelbes Licht leuchtet auf dem Boden unter dem Hirsch, und goldene und orangefarbene Funken steigen auf. Breite, gebogene Streifen aus gelbem Licht kreisen um das ganze Tier."
+		]
+	},
+	"Blight Bomb": {
+		"text": [
+			"Ein riesiges Fass, das auf der Seite liegt, in einem kleinen Viereck, das mit vier kurzen Holzpfosten und einem Seil abgesperrt ist.",
+			"Das Fass besteht aus schwerem, goldbraunem Holz mit zwei breiten Reifen aus blaugrauem Metall, und es ruht auf einer rauen Metallplatte, die mit großen Bolzen befestigt ist.",
+			"In der Mitte des einen Endes sitzt ein Messingring mit einem leuchtend roten Ventilrad.",
+			"Das andere Ende hat eine glatte, matt gelbe Kappe, die nach außen gewölbt ist.",
+			"Das Seil zwischen den Pfosten ist dunkel und schlaff, und ein kleines, leeres Holzschild steht vor dem Rad."
+		]
+	},
+	"Blightrot - Clone": {
+		"text": [
+			"Eine große rote Blume auf einem kurzen, dicken Stängel, mit langen Blütenblättern, die ringsum fast bis zum Boden herabhängen.",
+			"Ganz oben sitzt ein glänzender schwarzroter Knauf, umgeben von einem Ring aus glänzenden roten Perlen.",
+			"Breite, leuchtend rote Blütenblätter breiten sich unter dem Knauf aus und biegen sich nach allen Seiten nach unten. Sie haben dunkle Adern und werden an den Spitzen schwarz.",
+			"Dazwischen hängen längere, dünnere Blütenblätter, die sich ein Stück weit nach unten biegen und in scharfen Spitzen enden.",
+			"Der Stängel ist dunkles, verdrehtes Holz, und unten teilt er sich in mehrere dicke Wurzeln, die auf dem Boden stehen."
+		]
+	},
+	"Blightrot Cauldron": {
+		"text": [
+			"Ein dicker eiserner Kessel, der auf vier langen mechanischen Beinen steht, mit fünf Tentakeln, die oben aus ihm wachsen.",
+			"Die Beine ragen unter dem Topf weit nach außen, steigen zu einem Knie an und knicken scharf nach unten zu spitzen Füßen ab. Sie sind mit blauen Metallplatten bedeckt, die mit mattem Gold eingefasst sind, mit großen runden Bolzen an den Gelenken.",
+			"Der Topf ist blaugrau, zerkratzt, verbeult und von Rost befleckt, mit einem dicken, runden Rand.",
+			"Etwas leuchtet in ihm hell magentafarben, und die Tentakel wachsen aus dem Leuchten nach oben.",
+			"Sie sind matt violett und oben rissig, mit hellen, gerippten Unterseiten, und sie werden zu dunklen, gekringelten Spitzen schmaler. Einer ragt gerade nach oben, und die anderen biegen sich über den Rand und hängen zum Boden herab.",
+			"Ein dicker magentafarbener Nebel steigt in hohen, flackernden Streifen auf und breitet sich auf allen Seiten über den Boden aus, und leuchtende rosa Punkte treiben darin."
+		]
+	},
+	"Camp_T1": {
+		"text": [
+			"Ein kleines, einfaches Lager mit einem Steinring in der Mitte, einem niedrigen Zelt dahinter und ein paar Dorfbewohnern, die herumstehen.",
+			"Der Ring besteht aus graublauen Steinen und enthält einen ordentlichen Kegel aus Brennholz. Es gibt keine Flammen, aber eine lange Spur grauen Rauchs steigt daraus in den Himmel.",
+			"Die Dorfbewohner gehören verschiedenen Arten an und stehen dicht beim rauchenden Holz.",
+			"Das Zelt ist eine Stoffbahn, die über ein grobes Holzgestell gehängt ist, an beiden Enden offen und in der Mitte durchhängend. Der Stoff ist cremefarben und senfgelb, mit einem leuchtend grünen und türkisfarbenen Streifen.",
+			"Auf einer Seite der Steine steht die Ecke eines Pfosten-und-Latten-Zauns, mit einer Bretterbank darin und einem Holzeimer auf der Bank.",
+			"Auf der anderen Seite liegt ein kleiner Stapel Baumstämme."
+		]
+	},
+	"Camp_T2": {
+		"text": [
+			"Ein einfaches Lager mit einem Feuer in der Mitte, zwei niedrigen Zelten auf der einen Seite und zwei Bänken auf der anderen.",
+			"Das Feuer brennt gelb und orange in einem Ring aus graublauen Felsen. Funken fliegen daraus auf, und eine Spur hellgrauen Rauchs steigt hoch darüber auf. Ein paar Dorfbewohner verschiedener Arten stehen um die Flammen.",
+			"Die Bänke bestehen aus einfachen Brettern und stehen dicht am Feuer.",
+			"Die Zelte sind durchhängende Stoffbahnen über Holzgestellen, an beiden Enden offen. Der Stoff ist cremefarben und senfgelb, mit leuchtend grünen und türkisfarbenen Streifen, und hinter einem der Zelte steht ein Holzeimer.",
+			"Neben diesem Zelt liegt ein Stapel Baumstämme, und neben den Stämmen steht ein großer Baumstumpf, in dessen Oberseite eine Axt steckt.",
+			"Dicke Holzzäune stehen um zwei gegenüberliegende Ecken des Lagers, einer hinter den Zelten und einer hinter den Bänken."
+		]
+	},
+	"Caravan_T1": {
+		"text": [
+			"Ein Planwagen mit rundem Dach, der an einer Ecke nach unten geneigt ist, wo ein Rad abgegangen ist.",
+			"Das Dach besteht aus leuchtend roten Brettern mit blauen Metallkanten.",
+			"Über der Mitte jeder Seite hängt ein spitzer grüner und goldener Wimpel, und die dunkelblauen Wände dahinter sind mit weißen Bändern bemalt, die einander kreuzen.",
+			"Ein niedriger Zaun aus gelben Brettern läuft um den unteren Teil des Wagens, auf einem schweren blauen Rahmen.",
+			"Drei der Räder sind an ihrem Platz, groß und mit Speichen, mit blauen Felgen. Das vierte lehnt an der Ecke, von der es abgegangen ist.",
+			"Fracht liegt auf beiden Seiten des Wagens auf dem Boden: kleine Kisten mit Metallkanten, ein Fass auf der Seite und offene Säcke. Eine Axt lehnt an einer der Kisten, und eine Spitzhacke liegt im Dreck."
+		]
+	},
+	"Caravan_T2": {
+		"text": [
+			"Zwei Planwagen mit runden Dächern, die hintereinander stehen, wobei der zweite schräg gedreht ist.",
+			"Die Dächer bestehen aus leuchtend roten Brettern mit blauen Metallkanten.",
+			"Über der Mitte jeder Seite hängt ein spitzer grüner und goldener Wimpel, und die dunkelblauen Wände dahinter sind mit weißen Bändern bemalt, die einander kreuzen.",
+			"Ein niedriger Zaun aus gelben Brettern läuft um den unteren Teil jedes Wagens.",
+			"Beide Wagen sitzen auf ihren schweren blauen Rahmen flach auf dem Boden, ohne Räder darunter.",
+			"Die großen Speichenräder sind in der Nähe, manche halb in die Erde eingesunken und andere flach liegend.",
+			"Eine kleine, gewölbte Holztür lehnt am Ende eines Wagens.",
+			"Fracht liegt an beiden Seiten entlang: Fässer, kleine Kisten mit Metallkanten, braune Säcke und runde grüne Gefäße. Auf dem Boden liegt eine Spitzhacke, und eine Axt liegt quer über einem der flachen Räder."
+		]
+	},
+	"Corrupted Caravan": {
+		"text": [
+			"Zwei zerstörte Wagen dicht beieinander, mit einer riesigen Blume, die auf dem Dach jedes Wagens wächst, und einer dritten Blume auf den Kisten dahinter.",
+			"Die Blumen sind fast so breit wie die Wagen. Ihre hängenden Blütenblätter sind hellviolett, an den Spitzen dunkelblau, mit runden roten und türkisfarbenen Flecken.",
+			"In der Mitte jeder Blume sind dunkle, offene Kiefer mit schiefen, gelblichen Zähnen und lange, dünne Fühler, die sich zu leuchtend türkisfarbenen Spitzen aufrollen.",
+			"Die Wagen sind offene Gestelle aus gelbbraunem Holz mit blauen Metallverbindungen.",
+			"Einer steht aufrecht, mit zerrissenem orangefarbenem Stoff über seiner gewölbten Oberseite, der mit blauen Zickzackmustern gemustert ist.",
+			"Der andere ist nach vorn gekippt, mit zerrissenem rotem Stoff auf dem Dach, und eines seiner massiven Räder liegt flach auf dem Boden daneben.",
+			"Auf dem Boden neben den Wagen liegt ein bärtiger Biber in einem grünen Mantel tot auf dem Rücken neben einer Axt. Eine Person in Gelb liegt auf der anderen Seite mit dem Gesicht nach unten."
+		]
+	},
+	"Decay Altar": {
+		"text": [
+			"Eine hohe Steinstatue einer Gestalt mit Kapuze, die über einer Schale mit leuchtend rosa Licht steht, mit Tentakeln aus Stein, die aus ihrem Rücken wachsen.",
+			"Alles ist aus blaugrünem Stein gemeißelt, auf einem runden, gestuften Sockel, in den kleine Spiralen eingeschnitten sind.",
+			"In der tiefen Kapuze ist nur Schwärze, mit zwei dünnen rosa Schlitzen als Augen.",
+			"Das Gewand ist unter der Kapuze offen, und die Brust darin ist von gebogenen, fleischigen violetten Wülsten bedeckt.",
+			"Vor der Gestalt steigt ein dicker Stängel aus dem Sockel auf und teilt sich in gewundene Tentakel, die die Schale von allen Seiten halten. Scharfe Steinstacheln stehen rings um den Rand.",
+			"In der Schale brennt eine Lichtkugel, in der Mitte weiß und ringsum leuchtend rosa, mit dünnen violetten und blauen Flammen, die daraus aufsteigen.",
+			"Die Tentakel auf dem Rücken der Gestalt sind dick und winden sich in alle Richtungen, und ihre stumpfen Spitzen sind mit dunklen Saugnäpfen besetzt."
+		]
+	},
+	"Escaped Convicts": {
+		"text": [
+			"Ein kleines Lager um ein Feuer, mit zwei hohen eisernen Käfigen, die leer dahinter stehen, und zwei niedrigen Zelten davor.",
+			"Die Käfige sind groß genug, dass ein Mensch darin stehen kann, aus dicken blauschwarzen Stäben gebaut, mit einem Dorn an jeder oberen Ecke. Die Tür des einen steht halb offen, und die Vorderseite des anderen ist weit offen.",
+			"Entflohene Gefangene verschiedener Arten stehen am Feuer. Es brennt gelb und orange in einem Ring aus Felsen, mit Funken und einer Säule grauen Rauchs, die daraus aufsteigen.",
+			"Die Zelte sind durchhängende Stoffbahnen in Creme und Senfgelb mit grünen und türkisfarbenen Streifen, an beiden Enden offen.",
+			"Auf einer Seite der Käfige liegt ein Haufen Kisten und Fässer, und auf der anderen stehen ein Schild und ein Schwert.",
+			"An jeder Ecke des Lagers steht eine Reihe dicker Holzpfähle, um die Ecke gebogen. Sie sind zu hellen Spitzen angespitzt, und jeder hat einen eisernen Stachelring."
+		]
+	},
+	"Feast Hall - Funeral Event 1": {
+		"text": [
+			"Ein langer, niedriger Saal mit abgerundeten Ecken, weißen Wänden und einem violetten Dach, über dem ein großer Baldachin aus violettem Stoff ausgebreitet ist.",
+			"Der Baldachin ist ein Halbkreis, der auf einem dicken Pfosten an der Rückseite des Dachs ruht. Fünf lange Stangen aus Messing und Blau gehen von der Spitze des Pfostens aus, und der Stoff hängt dazwischen durch.",
+			"Unter dem Baldachin ist die Mitte des Dachs zum Himmel offen.",
+			"An der Vorder- und Rückseite der Öffnung verläuft eine Reihe abgerundeter Buntglasfenster in Blau, Violett, Türkis und Grün.",
+			"An beiden Enden fällt das Dach in violetten Stufen ab, mit blauen und messingfarbenen Rohren am Rand.",
+			"Die Vorderwand ist eine Reihe schmaler, bogenförmiger Türöffnungen zwischen geschwungenen goldenen Pfosten, die von einem Streifen hellvioletten Stoffs beschattet werden. An jeder vorderen Ecke steht ein spitzer Nadelbaum in einem weißen Topf."
+		]
+	},
+	"Fishmen Cave": {
+		"text": [
+			"Ein Hügel aus graublauem Fels mit einer kleinen Holztür in der Vorderseite, einem Fischschädel über der Tür und Spießen auf beiden Seiten.",
+			"Der Fels ist faltig und gewellt, und er steigt zu einem stumpfen Gipfel an, mit Flecken grünen Mooses auf der Rückseite.",
+			"Die Tür besteht aus einfachen, dunkelbraunen Brettern und sitzt tief zwischen zwei Felswülsten.",
+			"Der Schädel hängt über ihr in einem runden Metallrand, so groß, dass er den oberen Teil des Eingangs verdeckt. Er ist hell, mit runden schwarzen Augenhöhlen und einem dünnen Unterkiefer, der offen hängt.",
+			"Die Spieße ragen in einem ungleichmäßigen Bündel auf jeder Seite der Tür aus dem Boden und neigen sich nach außen. Jeder ist ein Holzschaft, mit grauem Metall umwickelt, mit einem langen, scharfen Knochen als Spitze.",
+			"An der Seite, unten am Fels, liegen ein runder Schädel und ein loser Knochen."
+		]
+	},
+	"Fishmen Lighthouse": {
+		"text": [
+			"Ein hoher, schlanker Holzturm, der mit Knochen und Stoßzähnen bedeckt ist und auf einem Haufen dunkler Felsblöcke steht, mit einem grünen Licht nahe der Spitze.",
+			"Das Dach ist eine spitze Kappe aus schuppiger, goldbrauner Haut, die am unteren Rand in zackige Spitzen geschnitten ist.",
+			"Acht lange, helle Stoßzähne halten die Haut fest. Sie sind an der Spitze durch einen Metallring verbunden, und von dort biegen sie sich über die Kappe nach unten und nach außen zu scharfen Spitzen.",
+			"Direkt unter der Kappe ist der Turm ringsum offen, und ein helles grünes Licht und grüne Funken kommen aus der Lücke.",
+			"Der Schaft darunter besteht aus braunem Holz mit drei Eisenringen mit Nieten darum. Lange, dünne Knochen sind quer über das Holz gebunden, und drei Reihen riesiger, gebogener Fangzähne stehen ringsum aufrecht, eine Reihe über der anderen.",
+			"Auf dem Boden rings um die Felsblöcke neigen sich Bündel von Holzpfählen mit Knochenspitzen nach außen."
+		]
+	},
+	"Fishmen Outpost": {
+		"text": [
+			"Ein kleines, überfülltes Kriegslager mit zwei Zelten in einem Zaun aus hohen Pfählen, mit einem Tor an jedem Ende.",
+			"Die Pfähle sind dickes Holz, mit grauem Metall umbunden und mit langen, rissigen Spitzen aus hellem Knochen versehen.",
+			"Jedes Tor besteht aus zwei hohen Pfosten und einem Querbalken. Knochenspitzen zeigen von den Pfosten nach oben und von den Enden des Balkens nach außen.",
+			"In der Mitte jedes Querbalkens sitzt ein großer Fischschädel in einem runden Metallrand, der nach außen blickt, und sein dünner Kiefer hängt offen.",
+			"Die Zelte im Inneren sind schräge Bahnen aus Fell über Holzgestellen. Das Fell ist unten ziegelrot, dann strohgelb mit einer Reihe aufgemalter Zacken, dann am oberen Rand leuchtend grün.",
+			"Neben einem Tor liegen ein Haufen weißer Säcke und stehen zwei grüne Gefäße. Neben dem anderen hält ein kurzer Pfosten aus gestapelten Knochen einen runden Schild."
+		]
+	},
+	"Fishmen Soothsayer": {
+		"states": {
+			"working": [
+				"no",
+				"Blue",
+				"Red"
+			]
+		},
+		"text": [
+			"Ein großes, buckliges Wesen, halb Mann und halb Aal, mit glänzender blauer Haut und einem riesigen Schwanz.",
+			"Sein Kopf ist lang und stumpf und ragt auf einem dicken Hals nach vorn, mit kleinen bernsteinfarbenen Augen und einem breiten Maul voller schiefer Fangzähne.",
+			"Sein Unterkiefer und die Seiten seiner Kehle sind leuchtend rot.",
+			"Eine hohe rote Flosse läuft von seinem Hinterkopf an seiner gewölbten Wirbelsäule hinab.",
+			"Er hat die breite, muskulöse Brust eines Mannes, mit hellem Bauch, roten Unterarmen und roten Händen mit Klauen. Seine Füße haben Schwimmhäute, mit Magenta zwischen den Zehen.",
+			"Sein Schwanz ist dicker als seine Beine und länger, als er hoch ist. Er biegt sich hinter ihm herum, mit einer roten Flosse auf ganzer Länge.",
+			{
+				"working=no": "Der Wahrsager steht tief gebückt da und hält die Hände dicht vor sich.",
+				"working=Blue": "Dünne Schleier aus blauem Licht wirbeln um den Körper und den Schwanz des Wahrsagers, und seine Hände greifen nach vorn.",
+				"working=Red": "Die Hände des Wahrsagers sind erhoben und leuchten rot. Dünne Schleier aus rotem Licht wirbeln um seinen Körper, und zerfranste, dunkelrote Formen steigen über ihm durch die Luft."
+			}
+		]
+	},
+	"Fishmen Totem": {
+		"text": [
+			"Ein kurzer Pfosten aus Knochen, mit einem großen Fischschädel vorn und einem großen Dorn oben.",
+			"Der Dorn ist ein langer Kegel aus rissigem, elfenbeinfarbenem Knochen, der in einem gezackten Holzring sitzt und gerade nach oben zeigt.",
+			"Direkt darunter ist ein runder Metallschild, und der Schädel ragt aus der Mitte des Schilds hervor.",
+			"Der Schädel ist glatt und gewölbt, mit tiefen, dunklen Augenhöhlen, einer kleinen, stumpfen Schnauze und einem dünnen Kiefer, der offen hängt.",
+			"Unter dem Schild ist der Pfosten von drei dicken, knotigen Stücken Rückgrat bedeckt, eines über dem anderen. Jedes hat auf beiden Seiten einen dicken, kurzen Knochen, der nach oben gebogen ist, und einen dünnen, gebogenen Stachel, der hinten herausragt.",
+			"Das untere Ende des Pfostens ist eine schlichte Metallhülse."
+		]
+	},
+	"ForsakenCrypt": {
+		"text": [
+			"Eine große Steinbüste auf einem Sockel, die vor einer massiven Mauer mit abgerundeter Oberseite steht.",
+			"Die Büste ist höher als ihr Sockel und aus glattem grauem Stein gemeißelt. Sie zeigt eine Gestalt mit tiefer Kapuze, mit einem Umhang, der unten zu schweren Falten gerafft ist.",
+			"Unter der Kapuze ist kein Gesicht, nur Schwärze und zwei kleine, schräge orangefarbene Augen.",
+			"Die Mauer dahinter besteht aus blaugrünen und rotbraunen Blöcken, mit einem goldenen Rand um die gewölbte Oberseite.",
+			"Hoch in der Mitte der Mauer sitzt eine große goldene Scheibe mit Nieten rings um den Rand. Darauf ist das Gesicht eines Ungeheuers, mit vier schmalen violetten Augen und einem breiten Grinsen voller langer, spitzer Zähne. Die Rückseite der Mauer zeigt dasselbe Gesicht.",
+			"Von den Mauern zu beiden Seiten stehen nur noch Stümpfe, und zackige Stücke hellblauen Steins stehen auf dem kahlen Boden davor."
+		]
+	},
+	"FoxBattleground_T1": {
+		"text": [
+			"Zwei tote Füchse, schlank und langgliedrig, die ein paar Schritte voneinander entfernt liegen, mit Fallen und Waffen um sich.",
+			"Eine liegt auf dem Rücken, die schwarzen Hände über den Kopf gestreckt. Sie ist in Blattgrün gekleidet, mit einem rotbraunen Gürtel, und hat eine leuchtend orangefarbene Mähne und blaue Ohren.",
+			"Der andere liegt mit dem Gesicht nach unten in einer blaugrünen Tunika mit Blattmuster. Dunkle, spitze Stacheln stehen rings um seinen Kopf, und seine schmale orangefarbene und weiße Schnauze ist zur Seite gedreht.",
+			"Beide haben lange, dicke Schwänze, die orange und grau gestreift und weiß gespitzt sind.",
+			"Direkt an der Schnauze des zweiten Fuchses liegt eine offene Stahlfalle, ein Ring aus spitzen Zähnen, und hinter der Falle stehen drei dicke, angespitzte Pfähle.",
+			"Bei den Händen der Füchse liegen ein runder Holzschild mit breitem Stahlrand und eine Sichel mit kurzem Stiel. Trockene, gegabelte Zweige ragen hier und da aus dem Boden."
+		]
+	},
+	"FrogBattleground_T1": {
+		"text": [
+			"Zwei tote Frösche, so groß wie Menschen, die dicht beieinander zwischen Bausteinen und fallen gelassenem Werkzeug liegen.",
+			"Einer ist sehr fett, mit einem nackten, hellgrünen Körper in schweren Falten. Er trägt einen weißen und kastanienbraunen Kilt und geschnürte Lederstulpen.",
+			"Ein rotes Auge ist an der Seite seines breiten Kopfes geöffnet, und ein Arm greift nach einem großen Holzhammer.",
+			"Der andere Frosch ist schlanker, mit einem spitzen roten Kamm und roten Zeichnungen um die Augen. Er trägt eine weiße Tunika mit breitem goldenem Kragen und goldenen Armbändern, und seine Arme sind gerade zu den Seiten ausgestreckt.",
+			"Beide haben blaue Hände und lange, flache blaue Füße.",
+			"Auf einer Seite der Körper liegen zwei sauber behauene graue Blöcke übereinander, mit einer Schaufel daneben. Auf der anderen Seite steht ein dritter Block neben einem dicken, rissigen Brett."
+		]
+	},
+	"Fuming Machinery": {
+		"text": [
+			"Ein großer, aufrechter Metalltank, aus dem gebogene Rohre kommen, mit Wolken weißen Dampfes auf beiden Seiten.",
+			"Der Tank ist rund und dick, staubblau, mit drei schweren Messingreifen und einem glatten, gewölbten Deckel.",
+			"Von jeder Seite biegt sich ein dickes Rohr nach unten zum Boden, mit einem kleinen roten Ventilrad auf halbem Weg. Ein kräftiger Strahl weißen Dampfes schießt neben jedem Rad nach außen und breitet sich zu einer dicken Wolke aus.",
+			"Ein drittes Rohr biegt sich von der Vorderseite des Tanks nach unten in die Oberseite eines niedrigen, runden Brenners, und dort, wo sie sich treffen, steigt mehr Dampf auf.",
+			"Der Brenner ist oben aus blauem Metall und unten aus dunklen, angesengten Brettern, auf einer zerfransten Messingplatte, mit einem matten roten Glühen um seine Oberseite.",
+			"Kurze Düsen ragen ringsum heraus, und sie glühen innen orange."
+		]
+	},
+	"Gargoyle": {
+		"text": [
+			"Eine hohe Steinstatue einer Dame in einem langen, weiten Kleid, mit dem Kopf einer Fledermaus und Flügeln anstelle von Händen.",
+			"Ihre Ohren sind sehr groß und stehen gerade nach oben. Darunter besteht ihr Gesicht nur aus Schnauze und Maul, faltig und ohne sichtbare Augen, und ihre Kiefer sind geöffnet und zeigen scharfe Fangzähne.",
+			"Sie steht sehr aufrecht, mit schmaler Taille, runden, gebauschten Schultern und einem eng anliegenden Oberteil mit tiefem V-Ausschnitt.",
+			"Ihre Arme kommen vorn an ihrem Rock herunter, und dort werden ihre Hände zu Flügeln. Lange, knochige Finger reichen fast bis zum Boden, mit Haut aus Stein dazwischen, die beide Seiten des Rocks bedeckt.",
+			"Hinter ihr hängt der Rock in Schichten aus langen, spitzen Bahnen, hinab zu einem niedrigen, runden, unebenen Sockel.",
+			"Der Stein ist blaugrau und fein rissig. In den Vertiefungen und entlang der Ränder der Flügel ist er dunkelrot, und zwischen ihren Schultern ist ein großer, leuchtend roter Fleck."
+		]
+	},
+	"Ghost Treasure Stag": {
+		"text": [
+			"Der Geist eines Hirsches, aus hellblauem Licht, der ruhig mit erhobenem Kopf dasteht.",
+			"Das Leuchten ist entlang seines Umrisses am stärksten, und das Innere des Körpers ist weicher und dunkler.",
+			"Das Geweih biegt sich zu den Seiten aus und gabelt sich nach oben in dünne, scharfe Spitzen, und es wird zu den Enden hin rot.",
+			"Ein goldener Stern leuchtet dazwischen, in einem runden, warmen Schein.",
+			"Das Gesicht des Hirsches ist lang und knochig und überall rissig, mit dunklen Augenhöhlen und einem schwachen roten Schimmer darin.",
+			"Zottiges Fell ist am Hals und an der Brust zu erkennen.",
+			"Seine Beine werden unten weiß, wo goldenes Licht auf dem Boden leuchtet. Rings um ihn steigen dünne Streifen aus hellblauem Licht in die Luft, und winzige goldene und blaue Punkte treiben dazwischen."
+		]
+	},
+	"Giant Stormbird": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ein riesiger blauer Vogel, der über ihren Eiern steht, in einem weiten Nest auf einem hellen Felsblock.",
+			"Sie ist teils Rabe und teils Drache, mit zerzausten, dunkelblauen Federn, einem stacheligen Kamm und einem schweren, hakenförmigen silbernen Schnabel.",
+			{
+				"working=no": "Der Kopf des Vogels ist erhoben und ihr Schnabel ist geschlossen, und ihre kleinen, leuchtend blauen Augen beobachten das Land um sie herum.",
+				"working=yes": "Der Vogel kauert tief über dem Nest, mit ausgestrecktem Hals und weit geöffnetem Schnabel in einem wütenden Schrei, und ihre kleinen Augen leuchten hellblau."
+			},
+			"Ihre Flügel sind nackte, ledrige Haut, entlang des Arms violett und darunter hellblaugrau. Sie biegen sich zu beiden Seiten aus und hängen über den Rand des Nests hinab.",
+			"Ein langer Schwanz aus spitzen Federn ragt hinter ihr heraus.",
+			"Vor ihren dunklen Füßen mit Klauen liegen drei gesprenkelte, hell türkisfarbene Eier.",
+			"Das Nest ist eine flache Schale aus festgepackten braunen Zweigen, mit krummen Wurzeln, die rings um seinen Rand herausragen.",
+			"Der Felsblock darunter ist schmaler als das Nest. Er besteht aus weißlichem Gestein, mit gelben und grünen Flecken, und kleinere Steine liegen an seinem Fuß."
+		]
+	},
+	"Glade Trader - The Hermit": {
+		"text": [
+			"Ein hagerer, gehörnter Fuchs in feiner blaugrüner Rüstung, der neben einem schweren Holzkarren steht.",
+			"Sein Gesicht ist leuchtend orange, mit weißem Kiefer und hellblauen Augen, und zwei lange blaugrüne Hörner biegen sich von seinem Kopf nach oben und hinten.",
+			"Er trägt einen anliegenden Brustpanzer und breite Schulterschützer aus glänzendem Blaugrün, mit gewundenem Kupfer eingefasst, mit blattförmigen Platten, die von den Schultern hängen.",
+			"Unter einem braunen Gürtel ist seine weite blaugrüne Hose mit Leder geflickt und am Knie gerafft, mit einem wirbelnden schwarzen und goldenen Emblem auf jedem Oberschenkel.",
+			"Seine Arme sind mit weißem Fell bedeckt, mit langen schwarzen Händen, und seine Füße sind schwarz und nackt.",
+			"Der Karren neben ihm ist oben offen, mit vier großen Rädern, die mit Eisen beschlagen sind, dicken, quadratischen Eckpfosten und gebogenen Holzseiten. Eine Bretterrampe führt von einem Ende nach unten.",
+			"Er ist voll mit Kisten, Töpfen und Säcken, mit einer Spitzhacke, einer Schaufel und einer Rolle blauen Stoffs.",
+			"Neben dem Karren steht eine grobe Baumstammbank mit einem Metalltopf darauf."
+		]
+	},
+	"Glade Trader - The Seer": {
+		"text": [
+			"Eine schlanke, gehörnte Fuchsfrau, die neben einem offenen Wagen voller Töpfe und Säcke steht.",
+			"Sie hat ein schmales orangefarbenes und weißes Gesicht, eine dunkle Nase und hellblaue Augen, und zwei lange blaugraue Hörner biegen sich von ihrer Stirn nach hinten.",
+			"Ihr orangefarbenes Haar hängt hinter ihr in überlappenden, spitzen Büscheln herab.",
+			"Sie trägt ein hellgrünes Oberteil mit einem blattförmigen Schulterschutz, ein rotbraunes Taillenband und enge grüne Beinkleider mit einem Muster aus dunklen Blattadern.",
+			"Ihre Arme sind weiß, mit spitzen Büscheln an den Ellbogen und langen schwarzen Händen, und hinter ihr ist ein dicker Schwanz, orange und weiß gestreift.",
+			"Der Wagen ist ein niedriger, offener Kasten aus goldenem Holz auf vier Speichenrädern mit Eisenfelgen, und tiefgrüner Stoff hängt an jeder Seite herab.",
+			"Darin sind große silbrige Töpfe, Kisten, geflickte Säcke und eine Rolle blauen Stoffs.",
+			"Vorn ragen zwei dicke Balken heraus, zwischen denen eine stachelige Eisenkette hängt, und hinten ist eine schräge Ladeklappe aus alten Brettern."
+		]
+	},
+	"Glade Trader - The Shaman": {
+		"text": [
+			"Eine gebückte Echse in einem breiten Strohhut, die neben einem Planwagen eine leuchtende Laterne hochhält.",
+			"Der Hut ist rund, mit einer Metallspitze in der Mitte, und nur die Spitze seiner langen, hakenförmigen braunen Schnauze und sein heller Unterkiefer sind darunter zu sehen.",
+			"Er trägt eine dunkelviolette Tunika, die vor der Brust gekreuzt ist, mit zerfransten Spitzen an den Schultern, und ein zottiges, rostfarbenes Fell über dem Rücken. Seine Hose ist weit, und seine Stiefel sind hoch und dunkel.",
+			"Seine Arme und Hände sind in graue Bandagen gewickelt, ebenso der lange Schwanz, der hinter ihm herausragt.",
+			"Die Laterne gibt warmes orangefarbenes Licht ab.",
+			"Sein Wagen ist hoch und an den Seiten offen, auf vier massiven Holzrädern mit blaugrünen Metallfelgen. Leuchtend violetter Stoff ist über die gebogenen Rippen seines Dachs gespannt.",
+			"Kisten, Töpfe und Säcke sind darin gepackt, und eine Bretterrampe führt an einem Ende nach oben.",
+			"Daneben steht eine kleine Baumstammbank mit einem Tongefäß darauf."
+		]
+	},
+	"Gold Stag": {
+		"text": [
+			"Ein goldener Hirsch mit leuchtendem Geweih, der mit hoch erhobenem Kopf dasteht.",
+			"Das Geweih ist hell, leuchtend gelb. Es biegt sich weit zu den Seiten aus und verzweigt sich nach oben in lange, scharfe Spitzen.",
+			"Ein Stern mit vier langen Zacken leuchtet dazwischen, mit einem hellen goldenen Schein darum.",
+			"Das Gesicht des Hirsches ist dunkel und glatt, ein rauchiges Blau mit feinen Rissen, mit braunen Zeichnungen um die Stirn und schmalen, hellblauen Augen.",
+			"Eine dicke, lockige weiße Mähne bedeckt Hals und Brust.",
+			"Das Fell ist warmes Gold über einem kräftigen, breiten Körper und wird an den Beinen braun, und der Schwanz ist kurz und flauschig.",
+			"Goldenes Licht leuchtet auf dem Boden unter dem Hirsch, und winzige gelbe Lichter schweben um ihn. Breite, gebogene Streifen aus gelbem Licht kreisen auf beiden Seiten durch die Luft."
+		]
+	},
+	"Harmony Spirit Altar": {
+		"text": [
+			"Eine Steinstatue eines Hirsches mit großem goldenem Geweih, der den Kopf über einer leeren Feuerschale senkt, auf einer niedrigen, runden Plattform.",
+			"Das Geweih ist fast so hoch wie der Rest der Statue. Es ist breit und gewunden und biegt sich nach oben und außen zu hakenförmigen Spitzen.",
+			"Der Kopf ist klein, mit einem spitzen goldenen Schmuck an der Stirn, und um den Hals liegt ein gestufter goldener Kragen.",
+			"Unter dem Kragen ist kein Tierkörper, nur ein hohler Umhang aus glattem blaugrünem Stein, vorn offen. Seine beiden Kanten biegen sich auf beiden Seiten der Schale nach vorn und unten.",
+			"Die Schale ist weit und rund, mit spitzen, gebogenen Steinen, die rings um ihren Rand aufragen.",
+			"Die Plattform steigt in Stufen an, ist mit Spiralen und Kreisen verziert und mit gelbgrünem Moos gesprenkelt.",
+			"Auf die Rückseite des Umhangs ist ein schwarzer Baum gemalt, mit Ästen und Wurzeln, die sich zu Spiralen winden."
+		]
+	},
+	"HarpyBattleground_T1": {
+		"text": [
+			"Zwei tote Harpyien, die auf dem Rücken liegen, Fuß an Fuß, mit ihren weißen Flügeln auf dem Boden ausgebreitet.",
+			"Sie sind groß und sehr dünn, halb Mensch und halb Vogel. Anstelle von Armen haben sie Flügel, an der Schulter weiß und an den Spitzen blau, und ihre langen schwarzen Vogelbeine enden in blaugrauen Füßen mit Klauen.",
+			"Jede trägt eine tiefe weiße Kapuze in Form eines Vogelschnabels, und die Gesichter darin sind hellblau.",
+			"Ihre Kleidung sind eng anliegende violette Anzüge mit Goldbesatz unter hellen, offenen Mänteln, und eine hat ein leuchtend rotes Band quer über der Brust.",
+			"Auf einer Seite von ihnen steht eine Holzkiste mit Stahlrahmen, und auf der anderen liegt ein großes Fass auf der Seite.",
+			"Kahle Zweige ragen rings um sie aus dem Boden."
+		]
+	},
+	"HumanBattleground_T1": {
+		"text": [
+			"Zwei tote Menschen in leuchtend gelben Mänteln, die mit dem Gesicht nach unten liegen, mit hochgezogenen Kapuzen.",
+			"Der größere ist ein breiter Mann, dessen Arme zu beiden Seiten ausgestreckt sind und dessen Hände unbedeckt sind. Sein langer Mantel hat einen braunen Ledergürtel und breitet sich um seine Beine aus, über dunkler Hose und schweren braunen Stiefeln.",
+			"Die kleinere Person liegt ein paar Schritte entfernt mit beiden Armen angewinkelt, in einer dunkelgrauen Tunika über dem Gelb, mit schwarzen Handschuhen und Stiefeln.",
+			"Kein Gesicht ist zu sehen.",
+			"Eine Spitzhacke mit dunklem Stahlkopf liegt hinter der Kapuze des Mannes, und ein leerer Holzeimer mit blauem Band steht bei seinen Füßen. Trockene, helle Zweige ragen rings um die Körper aus dem Boden."
+		]
+	},
+	"Infected Mole": {
+		"text": [
+			"Ein riesiger, kranker Maulwurf, dessen vordere Körperhälfte aus einem Loch im Boden ragt und dessen Rücken in der Mitte aufgerissen ist.",
+			"Zwei kräftige Arme ruhen auf beiden Seiten des Lochs und enden in knochigen weißen Händen mit sehr langen Klauen.",
+			"Die Haut ist faltig, blau und violett, und eine leuchtend rote Kruste bedeckt den Buckel des Rückens.",
+			"Die Wunde verläuft entlang der Wirbelsäule von den Schultern bis zum Hals. Darin treffen sich zwei Reihen heller Rippen in der Mitte, mit rohem rotem Fleisch darum.",
+			"Der Kopf hängt tief. Er ist spitz und rot gefleckt, mit einer Gruppe glänzender schwarzer Augen unterschiedlicher Größe und schiefen Zähnen entlang des Kiefers.",
+			"Anstelle einer Nase hat er ein Büschel fleischiger rosa Tentakel.",
+			"Der Rest des Körpers ist im dunklen Loch nicht zu sehen, und ein zerfetzter Ring aus aufgebrochener Erde liegt darum."
+		]
+	},
+	"Infected Tree": {
+		"text": [
+			"Der dicke, geschwollene blaue Stumpf eines Baums, der oben weit gespalten ist.",
+			"Zwei hohe, gewundene Rindenlappen stehen auf beiden Seiten der Öffnung, einer höher als der andere. Ihre Innenseiten sind rosa, feucht aussehendes Fleisch mit gezackten Rändern.",
+			"Dazwischen ist der Stamm hohl und schwarz, und dünne, tote Äste ragen aus dem Loch.",
+			"Weitere kahle, dunkle Zweige ragen direkt unter den Lappen zu beiden Seiten heraus.",
+			"Der Stamm ist kurz, mit leuchtend blauer Rinde, faltig und verdreht, und in seiner Rückseite ist ein tiefes ovales Loch.",
+			"Unten liegen anstelle gewöhnlicher Wurzeln einige dicke, matt blaue Tentakel mit gekringelten Spitzen aufgerollt auf dem Boden."
+		]
+	},
+	"Kelpie": {
+		"text": [
+			"Ein glattes, kräftiges grünes Pferd mit einer Flosse anstelle der Mähne und dem langen Schwanz eines Fisches.",
+			"Es ist am Rücken dunkel blaugrün, an den Beinen leuchtend grün, an der Brust gelbgrün und unter dem Bauch cremefarben.",
+			"Das Gesicht ist lang und schmal, mit hellen Augen unter schweren Lidern. Ein harter gelber Grat läuft von der Stirn bis zur Nase, wo er in einem Schnabel endet.",
+			"Eine hohe, dunkle Flosse mit welligem Rand steht entlang des gewölbten Halses, und schwarze Streifen kreuzen die Seiten des Halses darunter.",
+			"Körper und Hufe sind die eines Pferdes, aber hinter jedem Hinterbein hängt eine zerfranste Flosse.",
+			"Der Schwanz ist dick und stachelig und fast so lang wie der Rest des Tieres. Er biegt sich zu einer Seite herum und endet in einer blauen Flosse mit zwei Spitzen."
+		]
+	},
+	"Leaking Cauldron": {
+		"text": [
+			"Ein dicker blauer Kessel, der auf vier langen mechanischen Beinen steht, voll mit blubbernder grüner Flüssigkeit.",
+			"Der Topf ist überall verbeult und narbig, mit einem dicken, rauen Rand.",
+			"Die Flüssigkeit reicht fast bis zum Rand. Sie ist trüb und leuchtend grün mit orangefarbenen Streifen, und glänzende grüne Blasen steigen davon auf.",
+			"Ein heller, leuchtend grüner Nebel breitet sich vom Topf über alles in der Nähe aus, mit Tropfen grünen Lichts, die darin schweben.",
+			"Die Beine ragen tief unter dem Topf nach außen, steigen zu einem Knie an und kommen zu schmalen Spitzen herunter. Sie sind mit überlappenden blauen Metallplatten mit Bronzekanten bedeckt, mit großen, hellen Bolzen durch die Gelenke.",
+			"Zwischen dem Topf und dem Knie hat jedes Bein ein Paar kleiner, heller Wasserräder, und grüne Flüssigkeit spritzt und tropft von manchen davon."
+		]
+	},
+	"Lightning Catcher": {
+		"text": [
+			"Ein hoher, schlanker Metallturm in drei Teilen: ein runder Eisensockel, darauf ein gewölbter goldener Käfig und eine dünne Säule, die in einer Spitze endet.",
+			"Die Spitze ist ein schlichter, dunkler Kegel.",
+			"Darunter ist die Säule aus blaugrauem Metall, mit drei dicken Ringen darum, der breiteste unten. Jeder Ring besteht aus zwei Stahlscheiben mit einem Kranz aus Messingzähnen dazwischen.",
+			"Der unterste Ring ruht auf dem Käfig. Ein breites goldenes Band läuft um die Oberseite des Käfigs, mit quadratischen Mustern eingeschnitten, und gebogene goldene Rippen führen vom Band zum Sockel. Im dunklen Raum dazwischen befindet sich eine Maschine.",
+			"Der Sockel ist ein schwerer Ring aus schwarzem Eisen um den unteren Teil der Rippen.",
+			"Vier dicke Eisenbalken ragen kreuzförmig daraus hervor, und ihre Oberseiten sind mit gezackten, rostroten Linien gezeichnet."
+		]
+	},
+	"LizardBattleground_T1": {
+		"text": [
+			"Zwei tote Echsen in dunkler Kleidung, die nahe einem hohen roten Banner liegen.",
+			"Das Banner hängt an einem dicken Holzpfosten, an einer Querstange, die an den Enden nach oben gebogen ist, und scharfe weiße Zeichnungen laufen über seine Länge.",
+			"Eine Echse liegt mit dem Gesicht nach unten davor, mit einem rotbraunen Fell über den Schultern. Ein breiter, runder Hut mit Stahlspitze verdeckt ihren Kopf.",
+			"Ihr dicker Schwanz liegt zwischen ihren Beinen, und der Schwanz und die Arme sind in graues Tuch gewickelt.",
+			"Die andere Echse liegt auf dem Rücken, die Arme ausgebreitet, in Dunkelviolett gekleidet. Ihre knochige, goldbraune Schnauze zeigt zum Himmel, und ihr Hut liegt zurückgekippt auf dem Boden hinter ihrem Kopf.",
+			"Ein dritter Hut liegt allein mit einer Axt darüber, und eine zweite Axt liegt nahe dem Banner. Helle, gegabelte Zweige ragen rings um sie aus dem Boden."
+		]
+	},
+	"Merchant Ship Wreck": {
+		"text": [
+			"Die vordere Hälfte eines kleinen Holzschiffs, das auf einem Felsblock liegt, mit dem Bug schräg in die Luft gereckt.",
+			"Der Rumpf besteht aus braunen Brettern mit einer schweren, dunklen Reling, und Schlaufen aus Kette hängen an seinen Seiten.",
+			"Eine lange Stange zeigt von der Spitze des Bugs nach oben. Am anderen, tieferen Ende hört der Rumpf in einer Reihe zerbrochener Bretter auf.",
+			"Der Mast steht an diesem zerbrochenen Ende, nach hinten geneigt, mit einer Querstange nahe der Spitze und einem zerrissenen Segel, das daran hängt.",
+			"Das Segel ist leuchtend orangerot und an den Seiten in lange Streifen zerrissen. Darauf ist eine wütende goldene Maske gemalt, mit schlitzförmigen Augen, Hörnern und scharfen Wangen.",
+			"Auf dem Boden unter dem erhobenen Bug liegt ein weiteres zerbrochenes Stück Rumpf, auf die Seite gekippt, sodass sein hohles Inneres zu sehen ist, mit fehlenden Brettern.",
+			"Graue Felsen liegen um den Felsblock, und ein scharfer Stein ragt durch das Deck."
+		]
+	},
+	"Mistworm_T1": {
+		"text": [
+			"Ein dicker, kurzer weißer Wurm mit einem riesigen, zahnbesetzten Maul, der gerade aus dem Boden ragt.",
+			"Nur der Kopf und ein kleines Stück des Halses sind zu sehen. Der Kopf ist stumpf, und die Haut ist locker und faltig und breitet sich unten in Falten aus.",
+			"Es gibt keine Augen und keine Nase.",
+			"Der Kopf ist zurückgeneigt, mit einem breiten Maul quer über der Oberseite. Darüber ist eine Reihe langer, elfenbeinfarbener Zähne in einem breiten Band nassen roten Zahnfleischs, und darunter ist eine schwere Lippe, die an den Ecken nach unten geht.",
+			"Von hinten ist der Wurm ein glatter, heller, runder Buckel.",
+			"Rings um ihn liegt ein erhöhter Ring aus brauner Erde und zerbrochenen Steinen, mit gezackten Rändern."
+		]
+	},
+	"Mole": {
+		"text": [
+			"Ein riesiger blauer Maulwurf, dessen vordere Körperhälfte aus einem Loch im Boden ragt.",
+			"Zwei große Arme ruhen auf beiden Seiten des Lochs, an der Schulter blau und vom Ellbogen abwärts hell.",
+			"Die Hände sind weiß und knochig, mit sehr langen, gebogenen Klauen, die auf dem Boden ausgebreitet sind.",
+			"Zwischen den Armen ist ein gewölbter Rücken, mit dicker Haut bedeckt, mit tiefen, faltigen Wülsten, die um den Körper laufen.",
+			"Der Kopf ist für seine Größe klein und hängt tief. Er wird zu einer langen, nackten, rosabraunen Schnauze mit einer dunklen, nassen Nase schmaler, und das rote Maul darunter ist offen. Augen sind nicht zu erkennen.",
+			"Der Rest des Körpers ist im dunklen Loch nicht zu sehen, und ein zerfetzter Ring aus brauner Erde und Steinen liegt darum."
+		]
+	},
+	"Monolith": {
+		"text": [
+			"Eine dicke, vierseitige Säule aus türkisfarbenem Stein mit einer scharfen Spitze, die in einem Hügel aus braunem Fels steht.",
+			"Die Spitze ist eine hohe, glatte, helle Pyramide.",
+			"Darunter hat jede Seite der Säule eine hohe, eingelassene Tafel mit spitzem oberem Ende.",
+			"In jeder Tafel leuchtet dasselbe Zeichen hellblau: zwei verbundene Ringe über einer Blattform, die nach unten zeigt.",
+			"Eine Reihe kleiner dunkler Zeichen verläuft unter dem Zeichen.",
+			"Die Säule wird nach unten leicht breiter, wo der braune Fels in schweren, gefalteten Schichten um sie liegt, mit etwas Grün in den Vertiefungen.",
+			"Ein paar zerbrochene Platten liegen um den unteren Teil."
+		]
+	},
+	"Noxious Machinery": {
+		"text": [
+			"Eine Gruppe alter Maschinen, ein hoher Tank und ein dicker Kessel, durch ein Rohr verbunden, mit drei riesigen Blumen, die darauf wachsen.",
+			"Der Tank steht aufrecht, aus blauem Metall mit Messingreifen, und eine der Blumen wächst oben darauf.",
+			"Der Kessel liegt auf kurzen Metallstützen auf der Seite, und die anderen beiden Blumen wachsen oben darauf, eine an jedem Ende.",
+			"Die Mitte des Kessels ist mit Gold bedeckt, das auf jeder Seite zu einem grinsenden Froschgesicht mit leuchtend türkisfarbenen Augen geformt ist.",
+			"Die Blumen sind fast so groß wie der Tank. Ihre hängenden Blütenblätter sind hellviolett, an den Spitzen dunkelblau, mit runden roten und türkisfarbenen Flecken.",
+			"In der Mitte jeder Blume sind weit geöffnete Kiefer mit schiefen gelben Fangzähnen, und lange, dünne Fühler kringeln sich neben den Kiefern heraus und enden in flachen, leuchtend türkisfarbenen Spitzen.",
+			"Vor dem Tank ragen die oberen Hälften zweier Zahnräder aus Metallsockeln. Hinter den Maschinen stehen ein Fass mit hellblauem Wasser, zwei runde Flaschen und einige Kisten."
+		]
+	},
+	"PetrifiedTree_T1": {
+		"text": [
+			"Ein dicker, kahler Baum, der sich weit zu einer Seite neigt, unten bernsteinfarben und rotbraun, mit weißen Ästen.",
+			"Der Stamm ist glatt, auf einer Seite leuchtend bernsteinfarben und auf der anderen tief rotbraun, mit wellenförmiger Maserung.",
+			"Er biegt sich beim Aufsteigen, und an der Biegung wächst ein zweiter, kleinerer Ast in die andere Richtung, sodass der Baum die Form eines schiefen Y hat.",
+			"Ein Stück weit entlang jedes Astes wird das Holz zu weißem Stein. Von dort an sind die Zweige kurz, scharf und gegabelt, ohne ein einziges Blatt.",
+			"Das Weiß läuft in zerfransten Streifen in das Bernstein hinab.",
+			"Unten breiten sich dicke, spitze Wurzeln nach allen Seiten aus, und drei dünne, tote graue Zweige stehen rings um sie im Boden."
+		]
+	},
+	"Rain Totem": {
+		"text": [
+			"Ein vierbeiniges Wesen, gebaut aus Holzstangen und Knochen, mit einem langen Schädel vorn und einem Schwanz aus Rückgrat hinten.",
+			"Der Schädel ist schmal und hell, mit schrägen, hohlen Augen und einem dünnen Unterkiefer, der offen hängt. Er zeigt von der Mitte eines runden grauen Metallschilds nach vorn und unten.",
+			"Der Schild ist in der Mitte einer hölzernen Querstange befestigt, mit einem scharfen Knochendorn an jedem Ende.",
+			"Die Beine sind Stangen, zwei an jedem Ende der Querstange, nahe der Oberseite gekreuzt und unten auseinandergespreizt.",
+			"Die Stangen enden oben in hohen, rissigen Knochenspitzen, die auf beiden Seiten des Schädels aufragen.",
+			"Das Rückgrat beginnt hinter dem Schild, wölbt sich nach oben und rollt sich zum Boden hin ein. Seine Knochen hängen nacheinander mit Lücken dazwischen, und aus jedem ragt ein dünner, gebogener Stachel."
+		]
+	},
+	"Rainpunk Drill - Coal": {
+		"text": [
+			"Ein riesiger Bohrer, nach vorn gekippt, mit der Spitze im Dreck und dem hinteren Ende auf einem niedrigen Holzgestell ruhend.",
+			"Die Vorderseite des Bohrers ist ein großer Kegel aus blaugrauem Stahl. Scharfe Grate laufen von der Spitze an seinen Seiten nach oben und biegen sich am breiten Ende nach außen. Das Metall ist zerkratzt und mit Rost gefleckt.",
+			"Hinter dem Kegel ist die Maschine, die ihn dreht: eine dicke Trommel mit Stahlreifen, einem Ring aus Zähnen mit Messingkanten um die Mitte und einer dunklen Eisenkappe am Ende.",
+			"Das Gestell besteht aus zwei dicken, quadratischen Pfosten, die durch einen schweren Querbalken verbunden sind, alles aus goldenem Holz. Die Pfosten haben dicke Eisenringe, und in die Enden des Holzes ist ein rundes Muster eingeschnitten.",
+			"Dunkle Felsen liegen am Fuß der Pfosten, und eine Spitzhacke liegt hinter ihnen auf dem Boden."
+		]
+	},
+	"RainpunkFactory": {
+		"text": [
+			"Eine hohe, quadratische Holzwerkstatt ohne Dach, aus deren Oberseite Feuer aufsteigt, mit einem großen Kessel, der daneben auf dem Boden liegt.",
+			"Drei große Räder stehen aufrecht in einer Reihe in der offenen Oberseite und ragen über die Wände hinaus. Sie haben Messingzähne und Speichen.",
+			"Eine hohe Säule orangefarbener Flammen steigt zwischen ihnen auf, mit goldenen Funken und einer dünnen Spur grauen Rauchs.",
+			"Die Wände bestehen aus gelben Brettern mit einem grünen Streifen am unteren Rand, in einem schweren Rahmen aus dunklem Eisen, und das ganze Gebäude steht auf kurzen, dicken Pfosten.",
+			"Vorn öffnet sich eine rote Tür mit schwarzen Bändern auf eine schrägen Holzvorbau, und eine kleine Leiter lehnt schief am Rand des Vorbaus.",
+			"Der Kessel liegt auf der Seite. Er hat eine abgerundete blaue Vorderseite mit leuchtenden Schlitzen darin und ein grinsendes goldenes Froschgesicht auf jeder Seite.",
+			"Ein Rohr führt von der Oberseite des Kessels in die Wand der Werkstatt, und ein abgebrochenes Stück eines anderen liegt davor auf dem Boden."
+		]
+	},
+	"RewardChest_T1": {
+		"text": [
+			"Eine große Holzkiste, die schräg auf dem Boden steht, mit zwei Gefäßen dicht daneben.",
+			"Die Kiste ist ein Würfel aus orangebraunen Brettern in einem dicken Rahmen aus angeschlagenem blaugrauem Metall.",
+			"Beide Gefäße sind kurz und rund, olivgrün mit einem türkisfarbenen Band um die Mitte, und ihre weiten Öffnungen sind offen.",
+			"Einer steht aufrecht, und der andere lehnt sich zur Kiste."
+		]
+	},
+	"RewardChest_T2": {
+		"text": [
+			"Ein ordentlicher Haufen Fracht um drei große Kisten, zwei auf dem Boden und eine oben darauf.",
+			"Die Kisten bestehen aus orangebraunen Brettern in dicken Rahmen aus angeschlagenem blaugrauem Metall, und ein Holzhammer liegt auf einer der beiden unteren.",
+			"Davor stehen ein offener brauner Sack und ein rundes grünes Gefäß mit türkisfarbenem Band, und ein weiteres Gefäß derselben Art steht dahinter.",
+			"Seitlich stehen ein dickes Fass mit zwei dunkelblauen Reifen und ein kleiner Haufen flacher weißer Säcke, mit groben braunen Stichen zugenäht und mit Gelb geflickt."
+		]
+	},
+	"RewardChest_T3": {
+		"text": [
+			"Ein großer, unordentlicher Haufen Fracht: Kisten, Fässer, Gefäße und Säcke.",
+			"In der Mitte sind große Kisten zwei hoch gestapelt. Sie bestehen aus orangebraunen Brettern in dicken Rahmen aus angeschlagenem blaugrauem Metall, und ein Holzhammer liegt auf einer von ihnen.",
+			"Vor dem Stapel liegen zwei kleinere Kisten auf der Kante gekippt.",
+			"Eine leere Holzkiste ohne Deckel steht ein Stück entfernt zur Seite.",
+			"Um den Stapel stehen zwei dicke Fässer mit dunkelblauen Reifen, runde grüne Gefäße mit türkisfarbenen Bändern, ein offener brauner Sack und ein kleiner Holzbottich. Außerdem liegt ein Haufen flacher weißer Säcke da, mit groben Stichen zugenäht und mit Gelb geflickt."
+		]
+	},
+	"Sacrifice Totem": {
+		"text": [
+			"Ein riesiger Fischschädel, der auf zwei gekreuzten Holzstangen angebracht ist, mit scharfen Knochendornen, die an allen Seiten herausragen.",
+			"Der Schädel ist gewölbt und elfenbeingelb, mit runden schwarzen Augenhöhlen und einem dünnen Kiefer, der weit offen hängt. Ein Ring aus angeschlagenem grauem Metall umgibt ihn.",
+			"Die Stangen kreuzen sich unter dem Kinn, wo Metallbänder sie zusammenhalten.",
+			"Jedes ihrer Enden ist mit Knochen besetzt. Zwei Dornen ruhen auf dem Boden, und zwei weitere zeigen auf beiden Seiten des Schädels nach oben.",
+			"Eine Querstange hinter dem Schädel endet links und rechts in je einem weiteren Dorn.",
+			"Hinten hängt eine schwere Säule aus Fischrückgrat vom Metallring bis zum Boden. Jedes Stück davon hat auf beiden Seiten einen dicken, kurzen Knochen und einen dünnen, gebogenen Stachel, der nach hinten herausragt."
+		]
+	},
+	"Scorpion 1": {
+		"text": [
+			"Ein breiter Haufen grau-brauner Felsblöcke, aus dem eine riesige Felsplatte ragt, mit einem Ring aus Steindornen am Rand.",
+			"Die Platte neigt sich zu einer Seite und endet in einer scharfen Spitze.",
+			"Runde Felsblöcke sind um ihren unteren Teil gepackt.",
+			"Die Dornen am Rand haben alle Höhen, von kurzen Stummeln bis zu einigen, die hoch und schlank sind.",
+			"Zwischen den Felsblöcken ist der Fels darunter faltig und gewellt, und ein paar dünne Risse darin leuchten rotorange.",
+			"Nirgends sind Knochen zu sehen."
+		]
+	},
+	"Scorpion 2": {
+		"text": [
+			"Eine weite, flache Mulde aus dunklem Fels, über die Knochen verstreut sind, mit einem Ring aus zackigen Steindornen am Rand.",
+			"Die höchsten Dornen stehen an den Ecken, und die übrigen sind kurz, stumpf und uneben.",
+			"Der Fels innerhalb des Rings ist grau-braun und tief gefaltet, mit kurzen Rissen, die rotorange leuchten.",
+			"An einem Hang der Mulde liegt ein großer, heller Schädel mit schwerer Braue, tiefen Augenhöhlen und einer Schnauze voller langer, gebogener Fangzähne.",
+			"Lose Beinknochen liegen um ihn herum. Manche haben knotige Enden, und manche werden zu hakenförmigen Spitzen schmaler."
+		]
+	},
+	"Scorpion 3": {
+		"text": [
+			"Das Skelett eines riesigen Skorpions, das auf dem Bauch in einer weiten Mulde aus dunklem Fels liegt.",
+			"Ein dickes Rückgrat liegt quer durch die Mitte der Mulde.",
+			"An einem Ende geht es in einen langen Schwanz über, der über den Rand herabhängt, mit einem gebogenen weißen Dorn an jedem Gelenk.",
+			"Am anderen Ende ist kein ganzer Schädel, nur ein hohles, gebogenes Stück Knochen mit großen Fangzähnen darum.",
+			"Gegliederte Beine breiten sich auf beiden Seiten des Rückgrats aus, und einige davon enden in großen, gebogenen Klingen aus Knochen, die nach außen zeigen.",
+			"Der Fels unter den Knochen ist grau-braun und faltig, mit Rissen, die rotorange leuchten. Ein Ring aus Steindornen steht um die Mulde, mit den höchsten an den Ecken."
+		]
+	},
+	"SealedTomb_T1": {
+		"text": [
+			"Eine runde Grube im Boden eines kleinen verfallenen Gebäudes, mit ihrem riesigen Deckel halb zur Seite geschoben.",
+			"Die Grube hat einen dicken Rand aus hellen Steinblöcken, mit einer abgenutzten goldenen Stufe darum.",
+			"Der Deckel ist eine schwere goldene Scheibe mit Nieten rings um den Rand. Darauf ist das Gesicht eines Ungeheuers, mit vier schrägen violetten Augen und einem riesigen Grinsen voller gezackter Zähne.",
+			"In der Lücke neben dem Deckel ist die Grube voll mit verschlungenen Strängen in leuchtendem Violett und Magenta.",
+			"Ein Teil einer runden Mauer steht um die Grube, mit Pfeilern mit Kupferkappen und spitzen Fenstern mit Kupferrahmen.",
+			"Bemooste Stücke einer zerbrochenen Kuppel ragen von der Oberseite der Mauer auf und biegen sich nach innen.",
+			"Die Vorderseite ist weit offen, mit zerbrochenen Blöcken auf dem Boden, und hinten biegt sich eine dicke braune Wurzel über die Mauer nach innen."
+		]
+	},
+	"Snake 1": {
+		"text": [
+			"Ein breiter Haufen grau-brauner Felsblöcke, aus dem eine riesige Felsplatte ragt, mit einem Ring aus Steindornen am Rand.",
+			"Die Platte neigt sich zu einer Seite und endet in einer scharfen Spitze.",
+			"Runde Felsblöcke sind um ihren unteren Teil gepackt.",
+			"Die Dornen am Rand haben alle Höhen, von kurzen Stummeln bis zu einigen, die hoch und schlank sind.",
+			"Zwischen den Felsblöcken ist der Fels darunter faltig und gewellt, und ein paar dünne Risse darin leuchten rotorange.",
+			"Nirgends sind Knochen zu sehen."
+		]
+	},
+	"Snake 2": {
+		"text": [
+			"Eine weite, flache Mulde aus dunklem Fels, über die Knochen verstreut sind, mit einem Ring aus zackigen Steindornen am Rand.",
+			"Die höchsten Dornen stehen an den Ecken, und die übrigen sind kurz, stumpf und uneben.",
+			"Der Fels innerhalb des Rings ist grau-braun und tief gefaltet, mit kurzen Rissen, die rotorange leuchten.",
+			"An einem Hang der Mulde liegt ein großer, heller Schädel mit schwerer Braue, tiefen Augenhöhlen und einer Schnauze voller langer, gebogener Fangzähne.",
+			"Lose Beinknochen liegen um ihn herum. Manche haben knotige Enden, und manche werden zu hakenförmigen Spitzen schmaler."
+		]
+	},
+	"Snake 3": {
+		"text": [
+			"Das Skelett einer riesigen Schlange, das teilweise vergraben in einer weiten Mulde aus dunklem Fels liegt, sodass nur der Kopf, ein Stück des Halses und das Schwanzende zu sehen sind.",
+			"Der Schädel liegt an einer Seite der Mulde, zurückgeneigt, mit weit offenem Kiefer. Er hat lange, gebogene Fangzähne, eine tiefe, runde Augenhöhle und einen Kamm aus knöchernen Stacheln am Hinterkopf.",
+			"Neben dem Schädel kommt ein kurzes Stück Hals mit gebogenen Rippen aus dem Fels heraus und geht wieder hinein.",
+			"Auf der anderen Seite der Mulde erhebt sich der Rest des Körpers in einem hohen Bogen aus Rückgrat, mit einem hohen, stumpfen Stachel auf jedem Knochen.",
+			"Die Knochen werden zum Ende hin kleiner, und die Schwanzspitze rollt sich unter dem Bogen ein.",
+			"Der Fels um die Knochen ist grau-braun und faltig, mit Rissen, die rotorange leuchten, und ein Ring aus zackigen Steindornen steht am Rand."
+		]
+	},
+	"Spider 1": {
+		"text": [
+			"Ein breiter Haufen grau-brauner Felsblöcke, aus dem eine riesige Felsplatte ragt, mit einem Ring aus Steindornen am Rand.",
+			"Die Platte neigt sich zu einer Seite und endet in einer scharfen Spitze.",
+			"Runde Felsblöcke sind um ihren unteren Teil gepackt.",
+			"Die Dornen am Rand haben alle Höhen, von kurzen Stummeln bis zu einigen, die hoch und schlank sind.",
+			"Zwischen den Felsblöcken ist der Fels darunter faltig und gewellt, und ein paar dünne Risse darin leuchten rotorange.",
+			"Nirgends sind Knochen zu sehen."
+		]
+	},
+	"Spider 2": {
+		"text": [
+			"Eine weite, flache Mulde aus dunklem Fels, über die Knochen verstreut sind, mit einem Ring aus zackigen Steindornen am Rand.",
+			"Die höchsten Dornen stehen an den Ecken, und die übrigen sind kurz, stumpf und uneben.",
+			"Der Fels innerhalb des Rings ist grau-braun und tief gefaltet, mit kurzen Rissen, die rotorange leuchten.",
+			"An einem Hang der Mulde liegt ein großer, heller Schädel mit schwerer Braue, tiefen Augenhöhlen und einer Schnauze voller langer, gebogener Fangzähne.",
+			"Lose Beinknochen liegen um ihn herum. Manche haben knotige Enden, und manche werden zu hakenförmigen Spitzen schmaler."
+		]
+	},
+	"Spider 3": {
+		"text": [
+			"Das Skelett einer riesigen Spinne, das auf dem Rücken liegt, mit den Beinen in der Luft, in einer weiten Mulde aus dunklem Fels.",
+			"An einem Ende ist der Bauch ein langer, offener Brustkorb, mit hellen Rippen, die sich nach oben biegen, und einer Reihe stumpfer Stacheln darunter.",
+			"Vier lange, gegliederte Beine ragen aus der Mitte des Körpers. Sie knicken an den Knien ab und enden in schweren, hakenförmigen Klauen, die über den Rippen herabhängen.",
+			"Am anderen Ende ist ein kleiner, schmaler Kopf, mit dünnen Stacheln darauf und einem langen Paar spitzer Kiefer.",
+			"Der Fels um die Knochen ist grau-braun und faltig, mit kurzen Rissen, die rotorange leuchten. Ein Ring aus zackigen Steindornen steht um die Mulde, mit den höchsten an den Ecken."
+		]
+	},
+	"Stormforge": {
+		"text": [
+			"Eine kleine, dunkle Schmiede aus schwarzem Stein und Gold, in zwei Teilen: ein niedriges Gebäude mit rundem Dach und ein Turm mit hohem Schornstein, der an seine Seite anschließt.",
+			"Das Dach des Gebäudes ist mit überlappenden, spitzen schwarzen Platten bedeckt. In seine Vorderseite ist ein Eisengitter mit fünf Schlitzen eingesetzt, und helles orangefarbenes Feuer zeigt sich dahinter.",
+			"Unter dem Gitter, in der Vorderwand, rahmt ein schwerer goldener Bogen eine kurze Treppe aus Stein, die zu einem zweiten leuchtenden Gitter hinaufführt.",
+			"Der Turm hat hohe, dünne Streifen leuchtenden Orangetons, die an ihm herablaufen. Sein Schornstein ist tiefrot, wird nach oben schmaler und endet in einem breiten goldenen Rand.",
+			"Ein dickes schwarzes Rohr kommt aus dem Turm, läuft über die Oberseite des runden Dachs und biegt am fernen Ende nach unten.",
+			"Ein eiserner Amboss steht auf dem Boden beim Turm.",
+			"Helles, blaues, geisterhaftes Licht treibt um die Schmiede. Es steigt in Streifen hinter dem Dach und neben dem Amboss auf und hängt als blauer Nebel im Torbogen."
+		]
+	},
+	"Termite Burrow": {
+		"text": [
+			"Ein hoher, steiler Kegel aus brauner Erde, voller runder Löcher.",
+			"Seine Seiten sind von oben bis unten tief gerillt.",
+			"Die Spitze endet in einer Gruppe kleiner, zackiger Gipfel, und weiter unten stehen schmalere Gipfel in verschiedenen Höhen an den Seiten.",
+			"Die Löcher sind schwarz und gehen ringsum, klein nahe der Spitze und weiter nach unten breiter.",
+			"Um den unteren Teil liegt ein Ring aus aufgegrabener, rötlich brauner Erde und Steinen, mit zerfranstem Rand. Keine Insekten sind in Sicht."
+		]
+	},
+	"Toxic Slug": {
+		"text": [
+			"Ein fettes, warziges grünes Ungeheuer, halb Schnecke und halb Kröte, das aus einer kleinen Lache leuchtenden Schleims ragt, mit einem Ring grauer Felsblöcke darum.",
+			"Die Haut des Ungeheuers hängt in dicken, nassen Falten, an den Seiten olivgrün und an Kehle und Bauch cremefarben.",
+			"Sein Maul ist weit offen, mit kleinen Fangzähnen oben und einem Unterkiefer voller langer, dunkelblauer Stacheln, die nach außen ragen.",
+			"Zwei lange, dunkle Fühler mit runden Knöpfen an den Enden wiegen sich über seinen hervorquellenden Augen.",
+			"Eine zerfranste, stachelige, leuchtend blaue Flosse läuft an seinem Rücken hinab.",
+			"Die Lache ist leuchtend gelbgrün, und ihr Licht und ihre Dämpfe steigen über das Ungeheuer und die Felsen auf.",
+			"Einer der Felsblöcke ist eine hohe, spitze Platte, die hoch hinter dem Ungeheuer steht, und belaubte grüne Pflanzen wachsen an der Außenseite des Rings."
+		]
+	},
+	"Traders Cemetery": {
+		"text": [
+			"Sechs Gräber dicht beieinander, in zwei Reihen zu je drei, auf Flecken aus bemoostem, zerbrochenem Pflaster.",
+			"Jedes ist von einer langen weißen Platte bedeckt, quer in Streifen gerissen, mit einem Grabstein an einem Ende.",
+			"Fünf der Grabsteine sind niedrig und oben abgerundet, aus blaugrünem Stein, mit einer dunklen, leeren, eingesenkten Tafel in der Vorderseite. Einer davon ist umgekippt.",
+			"Der sechste, in der Mitte der hinteren Reihe, ist viel höher. Er hat die Form einer schmalen Tür mit einem kleinen spitzen Dach, und zwei grüne Gefäße stehen daneben.",
+			"Ein Strauß blauer Blumen liegt auf einer der Platten, und ein runder Holzschild mit Metallrand lehnt an einer anderen.",
+			"An einem dritten Grab steckt ein Schwert im Boden neben einem riesigen, gelblichen Schädel."
+		]
+	},
+	"War Beast Cage": {
+		"text": [
+			"Ein großer Eisenkäfig, dessen eine Seite aufgerissen ist, mit zwei Körpern und Haufen von Knochen, die um ihn herum liegen.",
+			"Der Käfig ist ein Kasten, etwas länger als breit, groß genug für einen Bären, aus dicken blaugrauen Balken gebaut, mit einem stumpfen Dorn an jeder Ecke. Die langen Balken sind verbogen.",
+			"Eine ganze lange Seite ist offen, und das Tor liegt flach auf dem Boden davor, ein schweres Gitter aus Stäben mit spitzen Enden.",
+			"Die Körper liegen auf beiden Seiten des Tors, mit dem Gesicht nach unten und ausgestreckten Armen.",
+			"Einer ist in einen gelben Mantel mit Kapuze und Stiefel gekleidet, und eine Axt liegt nahe einer Hand.",
+			"Der andere ist eine Echse in dunkler Kleidung, mit einem zottigen, rostfarbenen Fell über den Schultern, einem breiten, runden Strohhut über dem Kopf und einem langen, bandagierten Schwanz.",
+			"Nahe dem Kopf der Echse, zwischen den großen, hellen Knochen, sind ein Schädel, ein runder Holzschild und ein Schwert, das aufrecht im Boden steckt."
+		]
+	},
+	"White Stag": {
+		"text": [
+			"Ein weißer Hirsch mit leuchtend grünem Geweih, der ruhig mit hoch erhobenem Kopf dasteht.",
+			"Das Geweih biegt sich weit zu den Seiten aus und teilt sich dann in schlanke, aufrechte Spitzen. Es ist nahe dem Kopf hellgrün und zu den Enden hin leuchtend grün.",
+			"Eine Wolke aus grünem Licht umgibt es, mit einem goldenen, vierzackigen Stern, der in der Mitte leuchtet.",
+			"Das Gesicht des Hirsches ist lang, schmal und silbern, und seine Augen sind leuchtend grün, ohne Pupillen.",
+			"Das Fell an Hals und Brust ist dick und lockig, mit blaugrauen Schatten darin.",
+			"Der Körper ist kräftig und rein weiß, mit einem kleinen Schwanzbüschel, und die Beine werden vom Knie abwärts grau.",
+			"Bernsteinfarbenes Licht leuchtet auf dem Boden unter dem Hirsch, und kleine goldene Funken steigen durch die Luft. Ein gebogener Streifen gelben Lichts kreist um ihn."
+		]
+	},
+	"Wildfire": {
+		"text": [
+			"Der riesige Schädel eines Ungeheuers, der in der Mitte eines großen Feuers in der Luft schwebt, mit seinem Unterkiefer, der getrennt darunter hängt.",
+			"Der Knochen ist blau und violett, faltig und narbig, mit leuchtenden orangefarbenen Rändern.",
+			"Die Oberseite des Schädels ist eine lange, glatte Kuppel, die sich nach hinten biegt und zum Hinterkopf hin breiter wird.",
+			"Tief im Gesicht sind zwei kleine, schräge, leuchtend orangefarbene Augen, dicht beieinander in einem wütenden Stirnrunzeln.",
+			"Auf beiden Seiten davon biegt sich ein schwerer Wangenknochen nach hinten zu einem hakenförmigen Ende.",
+			"Der Unterkiefer ist mit dem Rest überhaupt nicht verbunden. Er hat die Form eines V, mit zwei hohen Fangzähnen vorn und einigen kürzeren Zähnen dahinter.",
+			"Feuer kommt durch jede Höhlung im Knochen und steigt hoch hinter dem Schädel auf. Es ist in der Mitte hellgelb, dann orange, dann zerfranst rot an den Rändern, und es beleuchtet den Boden darunter."
+		]
+	}
+}

@@ -1,0 +1,378 @@
+{
+	"Modifier_2Races": {
+		"text": [
+			"Un teschio gigante di roccia chiara blu-grigia, con una grotta scura sotto i denti superiori.",
+			"La parte posteriore del teschio poggia a terra come un cumulo ruvido e tondeggiante, e la faccia è sollevata sul davanti.",
+			"Non c'è la mascella inferiore. Una spessa lastra di roccia scende da ogni guancia fino a terra, e la grotta si apre tra le due lastre.",
+			"Sopra la corta fila di denti ci sono il buco del naso, macchiato di rosso scuro, e due profonde orbite rotonde.",
+			"La fronte sopra è coperta di lunghe pieghe.",
+			"Strisce di muschio giallo-verde e di rosso ruggine scendono lungo le guance.",
+			"Il teschio poggia su una piattaforma a gradini a sei lati di pietra chiara e screpolata."
+		]
+	},
+	"Modifier_3Orders": {
+		"text": [
+			"Un piccolo forte senza tetto: un anello a sei lati di muro di pietra intorno a un cortile spoglio, con una torre quadrata a un angolo.",
+			"La torre è bassa e tozza, ma si alza molto sopra il muro.",
+			"La torre è di mattoni blu-grigio scuro, con strette finestre a sesto acuto.",
+			"La sua sommità piatta è più larga della torre stessa e ha un grande blocco di pietra a ogni angolo.",
+			"Il muro è di pietra scura e screpolata, coperto da lastre verde chiaro, e un grosso pilastro lo sostiene a ciascuno degli altri angoli.",
+			"Archi a sesto acuto senza porte si aprono nei suoi lati.",
+			"Il forte poggia su una piattaforma a gradini a sei lati di pietra blu-verde consumata."
+		]
+	},
+	"Modifier_4Races": {
+		"text": [
+			"Il ceppo di un enorme albero vecchio con il volto di un vecchio triste.",
+			"La sommità del ceppo è spezzata in modo obliquo, e muschio verde vivo la copre dove il vecchio avrebbe i capelli.",
+			"Anche le folte sopracciglia sono di muschio. Si inclinano verso l'alto al centro per la preoccupazione, sopra piccoli occhi scuri con pesanti borse sotto.",
+			"Ha un naso lungo e stretto e dei baffi cadenti di muschio verde.",
+			"Sotto i baffi, la corteccia scende in profonde pieghe che formano la barba e si allargano nella base del ceppo.",
+			"La corteccia del volto è di un marrone chiaro e caldo.",
+			"Un sottile ramo spoglio sporge da ogni lato.",
+			"Il ceppo si trova al centro di una piattaforma a gradini a sei lati di pietra azzurro-verde chiaro."
+		]
+	},
+	"Modifier_AbandonedSettlement": {
+		"text": [
+			"Tre minuscole case vuote disposte in un triangolo irregolare, con massi scuri in mezzo.",
+			"Ogni casa ha muri di intonaco grigio-bianco tra pali chiari, e un ripido tetto blu scuro con spessi bordi rialzati.",
+			"Una casa è un po' più grande delle altre, con una corta ala su un lato.",
+			"Le case sono inclinate ad angoli diversi, e una è affondata così in profondità che i suoi muri sporgono appena dal terreno.",
+			"Le case non hanno porte né vere finestre, solo alcuni piccoli buchi neri nell'intonaco.",
+			"I massi hanno bordi taglienti e sono blu-neri, e alcuni sono lunghi come una casa.",
+			"Tutto poggia su una piattaforma a gradini a sei lati di pietra blu-verde con chiazze di muschio giallastro."
+		]
+	},
+	"Modifier_BanditCamp": {
+		"text": [
+			"Una sola tenda sbrindellata con uno stendardo nero su un palo accanto.",
+			"La tenda è lunga e bassa, con due lati inclinati che si incontrano in alto, e pende tra due spessi pali di legno, uno a ciascuna estremità.",
+			"I lati sono di tela chiara e rattoppata.",
+			"Una macchia rosso vivo dai bordi frastagliati scende lungo i lati dall'alto, e le due estremità della tenda sono rosso scuro.",
+			"Corte corde fissano i lati a dei picchetti.",
+			"Lo stendardo pende da una traversa su un grosso palo, che è più alto della tenda. È un semplice drappo nero, tagliato a punta in basso.",
+			"Nient'altro si trova sulla piattaforma, che ha sei lati, è a gradini ed è fatta di pietra blu-verde screpolata."
+		]
+	},
+	"Modifier_BarrenGrounds": {
+		"text": [
+			"Un teschio gigante simile a quello di un uomo, con un'espressione arrabbiata, tra le rocce.",
+			"L'osso è vecchio e ingiallito, e la parte superiore del teschio è ampia, liscia e a cupola.",
+			"Profonde pieghe salgono lungo la fronte tra due sopracciglia molto inclinate, sopra orbite nere e vuote.",
+			"Il naso è un buco scuro triangolare, e sotto una fila di grandi denti superiori poggia a terra.",
+			"La mascella inferiore manca.",
+			"Pezzi di pietra blu-grigio scuro poggiano contro i lati e il retro, e arrivano più o meno all'altezza degli zigomi.",
+			"Il teschio e le rocce stanno su una piattaforma a gradini a sei lati di pietra chiara e screpolata con alcune chiazze di muschio."
+		]
+	},
+	"Modifier_CornerstoneLimit": {
+		"text": [
+			"Una vongola gigante, spalancata, con dentro una perla grande come un masso.",
+			"La conchiglia inferiore è distesa, e aguzze spine sporgono tutt'intorno al suo bordo.",
+			"La conchiglia superiore si alza dietro la perla e si curva in avanti sopra, e il suo bordo ha punte smussate e uncinate.",
+			"All'interno, entrambe le conchiglie sono di un arancione vivo e luminoso.",
+			"La perla è bianco crema e molto lucida.",
+			"L'esterno della vongola è color avorio opaco, più verde sul retro, dove lunghe nervature si aprono verso l'alto dalla cerniera.",
+			"La vongola poggia su una piattaforma a gradini a sei lati di pietra blu-verde."
+		]
+	},
+	"Modifier_DangerousLands": {
+		"text": [
+			"Le costole nude e la spina dorsale spezzata di una grande bestia, per metà sepolte nel terreno.",
+			"La spina dorsale è una fila curva di grosse ossa chiare che giace di traverso nel mezzo, con un vuoto al suo interno.",
+			"Su entrambi i lati, lunghe costole aguzze escono dal terreno e si curvano l'una verso l'altra.",
+			"Alcune sono alte, e altre sono corte o quasi sepolte.",
+			"Non c'è il teschio.",
+			"Rocce blu-nere dai bordi taglienti stanno intorno alle ossa.",
+			"Sotto c'è una piattaforma a gradini a sei lati di pietra blu-verde con chiazze di muschio giallo."
+		]
+	},
+	"Modifier_ForbiddenLands": {
+		"text": [
+			"Una rozza barricata di pali appuntiti, con un cartello vuoto su un palo accanto.",
+			"La barricata è un'unica lunga trave, sollevata da terra da tre coppie di pali incrociati.",
+			"Ogni palo è un grosso tronco di legno tagliato a punta, con una fascia blu sotto la punta.",
+			"In ogni coppia, un palo è più alto e arriva molto sopra la trave.",
+			"Il cartello è una semplice asse fissata al suo palo, senza nulla di scritto.",
+			"Massi scuri e angolosi stanno alla base dei pali e intorno al palo del cartello.",
+			"Tutto poggia su una piattaforma a gradini a sei lati di pietra blu-verde coperta di muschio."
+		]
+	},
+	"Modifier_FretileMeadows": {
+		"text": [
+			"Una sola pianta dorata molto grande, un folto ciuffo di enormi foglie che crescono da un unico punto.",
+			"Le foglie sono larghe e rigide, con profondi denti a punta lungo i bordi, e molte punte si piegano a formare uncini.",
+			"Le più alte stanno dritte al centro.",
+			"Le altre si inclinano verso l'esterno a strati, fino a foglie piccole e accartocciate intorno alla base.",
+			"Le foglie sono di un oro chiaro e caldo, che diventa marrone-arancione all'interno del ciuffo.",
+			"La pianta cresce al centro di una piattaforma a gradini a sei lati di pietra blu-verde."
+		]
+	},
+	"Modifier_Frosts": {
+		"text": [
+			"Un gruppo di alte punte aguzze di ghiaccio, che si alzano dritte da una piattaforma di pietra.",
+			"Sono di un turchese vivo e luminoso, perfettamente lisce, e ognuna si restringe in una punta sottilissima.",
+			"La punta più alta si trova vicino a un bordo della piattaforma ed è molte volte più alta della più piccola.",
+			"Le altre stanno sparse sul resto della piattaforma, di tutte le dimensioni.",
+			"Alla base, le punte più grandi si allargano in un ghiaccio spesso e bitorzoluto che si spande sulla pietra.",
+			"Sotto la punta più alta, questo ghiaccio si estende sopra i gradini della piattaforma.",
+			"La piattaforma ha sei lati ed è fatta di pietra grigio-verde opaco."
+		]
+	},
+	"Modifier_GatheringStorm": {
+		"text": [
+			"Tre grandi anelli di pietra blu scuro, che girano a mezz'aria intorno a una sfera luminosa, con fulmini blu intorno.",
+			"Niente li sostiene né li unisce tra loro.",
+			"Gli anelli stanno uno dentro l'altro, ciascuno inclinato con il proprio angolo.",
+			"I due anelli esterni sono stretti e semplici, in sfumature miste di nero, verde acqua e blu vivo.",
+			"L'anello interno è largo e piatto, fatto di quattro segmenti, con rune curve che brillano di blu vivo.",
+			"La sfera al centro è scolpita con una spirale e brilla dello stesso blu.",
+			"Fulmini biforcuti partono dagli anelli e si stendono sul terreno, una luce blu li circonda, e scintille bianche e tonde passano fluttuando.",
+			"Sotto c'è una piattaforma a gradini a sei lati, spoglia, di pietra chiara e coperta di muschio."
+		]
+	},
+	"Modifier_HostilityPeople": {
+		"text": [
+			"Una grande gobba di roccia grigia e nuda con una bassa grotta scura a un'estremità e una corta piattaforma di legno davanti.",
+			"La roccia è più alta sopra l'ingresso della grotta e scende dietro.",
+			"La sua superficie è segnata da pieghe e grinze, con chiazze di muschio verde e giallastro.",
+			"La piattaforma di legno è fatta di alcune assi marroni e curve.",
+			"La sua estremità interna è incastrata nella grotta, e quella esterna poggia su due spessi pali di legno con fasce blu vicino alla cima.",
+			"Massi più piccoli poggiano contro i lati della roccia.",
+			"Tutto poggia su una piattaforma a gradini a sei lati di pietra blu-verde."
+		]
+	},
+	"Modifier_InitialHostility": {
+		"text": [
+			"Due spade giganti di pietra, conficcate nel terreno con la punta in basso.",
+			"Si inclinano in direzioni diverse, una più grande dell'altra, e la parte bassa di ciascuna lama è sepolta.",
+			"Le impugnature sono di pietra chiara e consumata, con lunghe elsa rotonde, un pomo all'estremità e larghe guardie scheggiate.",
+			"Le lame sono larghe e blu acciaio, con tacche lungo i bordi e un pannello scuro, macchiato di ruggine, al centro.",
+			"Una crepa attraversa tutta la lama più grande vicino al suolo.",
+			"Massi blu-neri stanno intorno alle spade, su una piattaforma a gradini a sei lati di pietra blu-verde coperta di muschio."
+		]
+	},
+	"Modifier_InitialImpatience": {
+		"text": [
+			"Un fitto gruppo di cristalli blu molto grandi, inclinati verso l'esterno dal centro in tutte le direzioni.",
+			"Due di essi sono molto più alti degli altri, spessi alla base e sempre più stretti fino a una punta aguzza.",
+			"Quelli più piccoli crescono intorno alla base di questi due.",
+			"I cristalli sono di un blu vivo e trasparente con una rete di linee più chiare su tutta la superficie, e diventano blu marino sulle punte.",
+			"I loro lati sono piatti, con spigoli vivi tra l'uno e l'altro.",
+			"Crescono dal centro di una piattaforma a gradini a sei lati di pietra grigio-verde opaco."
+		]
+	},
+	"Modifier_LandOfGreed": {
+		"text": [
+			"Un enorme rospo dorato e grasso, seduto con le zampe piegate e un'espressione soddisfatta sul muso.",
+			"Il mento gonfio sporge in avanti e occupa quasi metà del corpo.",
+			"Sopra il mento c'è una bocca molto larga, con le labbra serrate e rivolte verso il basso agli angoli.",
+			"Sopra ancora ci sono due occhi tondi e chiari con pupille scure a fessura, per metà coperti da palpebre pesanti.",
+			"La schiena scende liscia dietro, e le zampe sono semplici rigonfiamenti arrotondati ai lati del corpo.",
+			"L'oro è intenso e lucido, con ombre marroni nelle pieghe, chiazze bluastre e una rete di linee più brillanti sul mento.",
+			"Il rospo siede al centro di una piattaforma a gradini a sei lati di pietra blu-verde."
+		]
+	},
+	"Modifier_Move": {
+		"text": [
+			"Un'alta pietra verde in piedi che fluttua a mezz'aria, tenuta giù da catene.",
+			"La pietra è più larga un po' sopra la metà. Si restringe in una alta cima sopra e in una punta smussata sotto, e quella punta in basso rimane sospesa appena sopra il terreno.",
+			"È verde smeraldo con tocchi di turchese.",
+			"Il lato anteriore è scolpito con linee curve: un piccolo occhio a forma di rombo in alto, due steli che si arricciano verso il basso da esso e una larga mezzaluna con le estremità rivolte verso l'alto.",
+			"Sotto la mezzaluna, un grosso collare di ferro scuro circonda la pietra.",
+			"Tre pesanti catene blu-nere scendono in diagonale dal collare fino a corti picchetti di legno.",
+			"I picchetti si trovano sul bordo di una piattaforma a gradini a sei lati, spoglia, di pietra azzurro-verde chiaro."
+		]
+	},
+	"Modifier_NoControl": {
+		"text": [
+			"Un piccolo monastero solido, alto due piani, con grandi massi ammucchiati intorno ai suoi muri.",
+			"Il piano superiore è molto più piccolo di quello inferiore e si trova al centro del suo tetto.",
+			"Ogni piano ha un ripido tetto blu scuro a due falde.",
+			"I muri sono di intonaco liscio grigio-lilla chiaro, e spessi pilastri che si allargano verso il suolo sostengono gli angoli del piano inferiore.",
+			"Non si vedono porte, e non ci sono finestre, tranne alcuni minuscoli buchi scuri.",
+			"I massi sono grigio scuro e blu-verde, e nascondono la parte bassa dei muri.",
+			"Sotto c'è una piattaforma a gradini a sei lati di pietra blu-verde."
+		]
+	},
+	"Modifier_NoGeysers": {
+		"text": [
+			"Un avvoltoio gigante, in piedi con il collo alzato e le ali mezze aperte.",
+			"La testa calva è rosso vivo, con piccoli occhi neri e un grosso becco uncinato blu-nero.",
+			"Il lungo collo nudo è rugoso e di un rosso più opaco.",
+			"Il petto è coperto di piume azzurro chiaro, che diventano nere verso la coda.",
+			"Le ali sono tenute aperte dalle spalle, nere e blu, con le punte arrotondate e il bordo posteriore sfrangiato.",
+			"L'avvoltoio sta su due zampe rosa con artigli e guarda dritto davanti a sé.",
+			"Non c'è nient'altro sulla piattaforma a gradini a sei lati di pietra verde chiaro e screpolata."
+		]
+	},
+	"Modifier_NoGladeInfo": {
+		"text": [
+			"Quattro lapidi scure, vicine tra loro, tra massi grigi e frastagliati.",
+			"Una sta sul retro, molto più alta delle altre, con la sommità triangolare.",
+			"Le tre lì davanti sono spesse lastre con la sommità arrotondata, su pesanti basi, e ciascuna è inclinata con un angolo diverso.",
+			"Tutte sono di pietra blu-verde, scheggiata ai bordi, con un profondo pannello scuro inserito sul davanti.",
+			"Sui pannelli non ci sono nomi, solo deboli macchie di rosso ruggine.",
+			"La piattaforma sotto ha sei lati ed è a gradini, della stessa pietra fredda e coperta di muschio."
+		]
+	},
+	"Modifier_NoGoodsRefund": {
+		"text": [
+			"Un turbine chiaro, che gira sopra una piattaforma di pietra spoglia ed è abbastanza largo da coprirla quasi tutta.",
+			"Il vento è mezzo trasparente, di un bianco lattiginoso e polveroso.",
+			"Visto dall'alto, forma anelli dentro anelli, con uno spazio vuoto al centro.",
+			"Sottili linee luminose attraversano gli anelli, e pallide scaglie volano intorno al bordo esterno.",
+			"Sotto il vento, alcuni massi blu-grigi dai bordi taglienti stanno vicino al bordo della piattaforma.",
+			"La piattaforma ha sei lati, è a gradini e blu-verde, con una cavità poco profonda al centro e alcune macchie gialle."
+		]
+	},
+	"Modifier_NoHostility": {
+		"text": [
+			"Una spessa torre di guardia quadrata di pietra, con un tetto blu vivo sopra un posto di osservazione aperto in cima.",
+			"I muri sono di mattoni grigio scuro, e a ogni angolo un grosso sostegno di mattoni si allarga a gradini verso il suolo.",
+			"Tra questi sostegni, ogni lato ha una stretta finestra a sesto acuto, nera all'interno.",
+			"In cima i muri si allargano per reggere il pavimento del posto di osservazione, che ha un grande blocco di pietra chiara a ogni angolo.",
+			"Un corto palo di legno sta su ogni blocco, e i quattro pali reggono il tetto, una piramide di ardesie blu.",
+			"Il posto di osservazione è vuoto.",
+			"Alcuni massi angolosi stanno intorno alla base della torre, su una piattaforma a gradini a sei lati di pietra blu-verde."
+		]
+	},
+	"Modifier_NoLeaving": {
+		"text": [
+			"Una piramide a gradoni di pietra chiara, a forma di stella vista dall'alto.",
+			"Sale a livelli, ciascuno più piccolo di quello sotto, e il bordo di ogni livello fa degli zigzag in dentro e in fuori con angoli netti.",
+			"Un canale d'acqua turchese corre intorno al ripiano di ogni livello.",
+			"I muri tra i canali sono bianco crema, con piccoli buchi scuri, e rampicanti verde vivo scendono lungo i muri in alcuni punti.",
+			"In cima c'è una piramide liscia e appuntita, quasi bianca, con una sottile fascia scura intorno e una fila di strette fessure sotto la fascia.",
+			"Il tempio poggia su una piattaforma a gradini a sei lati di pietra blu-verde."
+		]
+	},
+	"Modifier_NoOrders": {
+		"text": [
+			"Un piccolo cerchio di rozze pietre erette, con lunghe lastre appoggiate sulla loro sommità.",
+			"Le pietre erette sono pilastri bassi e spessi di roccia blu-grigio scuro, screpolati e squadrati in modo grossolano.",
+			"Le lastre sono di un grigio più chiaro, con le estremità consumate e arrotondate, e ognuna poggia su due pilastri.",
+			"Il cerchio è quasi completo, ma ci sono dei vuoti senza lastra sopra.",
+			"All'interno ci sono solo alcuni massi scuri sparsi e un po' di muschio giallo sul terreno.",
+			"Il cerchio sta su una piattaforma a gradini a sei lati di pietra blu-verde."
+		]
+	},
+	"Modifier_OminousPresence": {
+		"text": [
+			"Un gruppo di enormi tentacoli, che escono da una pozza di nebbia nera.",
+			"I più spessi stanno al centro, e si piegano in punta.",
+			"Sono quasi neri in basso e verde acqua lucido in alto.",
+			"Un motivo di punte di freccia sale lungo il loro dorso, e c'è una chiazza di magenta vivo sotto le punte.",
+			"Lì intorno si arricciano tentacoli più sottili e più semplici, con buchi tondi neri vicino alle estremità.",
+			"La nebbia in basso è nera con una sfumatura di viola, e dentro non si vede alcun corpo.",
+			"I tentacoli e la nebbia coprono quasi tutta una piattaforma a gradini a sei lati di pietra chiara e screpolata."
+		]
+	},
+	"Modifier_OneInitialVillagerPerRace": {
+		"text": [
+			"Un forziere del tesoro gigante con un alto stendardo arancione appoggiato dietro.",
+			"Il forziere è di legno rosso-marrone con un alto coperchio arrotondato, e spesse fasce di acciaio argentato passano sopra il coperchio.",
+			"Sul davanti del coperchio c'è una placca rotonda di metallo con il volto di un leone arrabbiato, che ha occhi arancioni luminosi.",
+			"Due pesanti serrature, una per lato sotto il volto, tengono chiuso il coperchio.",
+			"Lo stendardo si alza da dietro un angolo, su un palo di ferro nero con una punta di lancia in cima.",
+			"Il suo tessuto è semplice, arancione scuro, appeso a una traversa in morbide pieghe e tagliato in due lunghe punte in basso.",
+			"Entrambi poggiano su una piattaforma a gradini a sei lati di pietra blu-verde."
+		]
+	},
+	"Modifier_OnePerk": {
+		"text": [
+			"Una statua gigante di pietra di una figura incappucciata, di cui sopra il terreno si vedono solo la testa, le spalle e il petto.",
+			"Il cappuccio è alto e stretto, con un'ampia apertura sul davanti.",
+			"Dentro non c'è nessun volto, solo nero pieno, con due piccoli occhi inclinati che brillano di arancione.",
+			"Sotto il cappuccio, un mantello copre le spalle tonde e pesanti e si raccoglie in profonde pieghe lungo il petto.",
+			"La pietra è blu-grigia, liscia dietro e screpolata davanti, e non si vedono né braccia né mani.",
+			"Pezzi di roccia stanno intorno alla statua, su una piattaforma a gradini a sei lati di pietra blu-verde coperta di muschio."
+		]
+	},
+	"Modifier_OvergrownLibrary": {
+		"text": [
+			"Un piccolo edificio di pietra a forma di tempio antico: un tetto lungo e ripido su quattro pilastri d'angolo, con una stanza chiusa arretrata sotto.",
+			"Il tetto è coperto di spesse ardesie irregolari verde acqua scuro, con puntini di muschio giallo-verde tra l'una e l'altra.",
+			"I pilastri poggiano su una solida base di blocchi grigi, e i muri della stanza si vedono in mezzo.",
+			"Sul davanti, ampi gradini salgono lungo la base tra due muri inclinati.",
+			"In cima ai gradini c'è la porta della stanza. È scura, con sbarre verticali, in un telaio blu-grigio con una piccola sommità a punta.",
+			"L'edificio poggia su una piattaforma a gradini a sei lati di pietra chiara con chiazze di muschio."
+		]
+	},
+	"Modifier_PauseBlock": {
+		"text": [
+			"Quattro alte lastre spezzate di pietra chiara, quasi bianca, una accanto all'altra in una fila irregolare.",
+			"Le due al centro hanno un grande pezzo rotondo mancante tra di loro.",
+			"La più alta di queste due è tagliata con una profonda curva, e la sua sommità sporge sopra il vuoto.",
+			"Quella accanto è tagliata con una curva corrispondente, così insieme formano una parte di cerchio.",
+			"Rune angolose sono scolpite lungo la curva su entrambe.",
+			"Le due lastre esterne sono più basse, screpolate e senza segni, con la sommità inclinata e spezzata.",
+			"Massi blu scuro stanno intorno alla base, su una piattaforma a gradini a sei lati di pietra blu-verde con una chiazza di muschio giallo."
+		]
+	},
+	"Modifier_PetrifiedNecropolis": {
+		"text": [
+			"Uno scudo gigante d'oro e turchese, a forma di bara, che fluttua sopra una piattaforma di pietra spoglia.",
+			"Sta in posizione verticale, un po' inclinato, e si restringe in basso fino a una punta appena sopra il terreno.",
+			"La cornice è di oro spesso e consumato, con una tacca a ogni angolo superiore.",
+			"Dentro la cornice, lo scudo è turchese vivo con scure crepe arricciate.",
+			"La testa di un mostro dorato sporge dal centro, con folte sopracciglia arrabbiate, occhi blu vivo e un lungo muso stretto che punta dritto verso il basso.",
+			"L'altro lato dello scudo ha una testa identica.",
+			"La piattaforma sotto ha sei lati, è a gradini ed è fatta di pietra blu-verde."
+		]
+	},
+	"Modifier_RandomizeSeasonsDuration": {
+		"text": [
+			"Una stretta torre di pietra blu acciaio, con quattro alte punte in cima e un anello di punte più corte intorno alla base.",
+			"La torre è rotonda, con pesanti fasce di pietra intorno, e coperta di solchi scolpiti a spirale.",
+			"Più o meno a metà altezza, alcune strette finestre brillano di rosso vivo.",
+			"La sommità si allarga in un tetto piatto, scolpito con un segno a forma di stella.",
+			"Le quattro punte stanno intorno al bordo di questo tetto, sottili e frastagliate, con macchie di rosso ruggine.",
+			"Alla base, l'anello di punte di pietra si inclina verso l'esterno, lontano dalla torre.",
+			"Tutto poggia su una piattaforma a gradini a sei lati di pietra verde chiaro."
+		]
+	},
+	"Modifier_Ruins": {
+		"text": [
+			"La rovina di una casa di pietra, con un solo angolo ancora in piedi e una bandiera rossa che sventola sopra.",
+			"Due muri di grandi blocchi blu-grigio scuro si incontrano nell'angolo. Sono più alti lì e diventano più bassi ai due lati.",
+			"In cima all'angolo, un sottile palo regge una lunga bandiera rossa con l'estremità biforcuta.",
+			"Dentro l'angolo, travi spezzate arancio-marroni si inclinano ad angoli strani, e due storti gradini di legno salgono a un basso blocco di pietra.",
+			"Davanti sta una lampada intatta: un sottile palo blu con una piccola lanterna arancione in cima, sotto un ampio tetto con gli angoli rivolti verso l'alto.",
+			"Tutto poggia su una piattaforma a gradini a sei lati di pietra azzurro-verde chiaro."
+		]
+	},
+	"Modifier_SmallMap": {
+		"text": [
+			"Uno strumento di rilevamento gigante di ottone: un telescopio sostenuto da quattro lunghe gambe, con una bussola sotto.",
+			"Le gambe poggiano su un'ampia base di ottone, due per lato, e una traversa le unisce in alto.",
+			"Il telescopio poggia di traverso su questa barra.",
+			"Il telescopio è un grosso tubo dorato con una lente di vetro scuro all'estremità anteriore, e un tubo più sottile è fissato lungo la sua parte superiore.",
+			"Accanto al telescopio, un arco di ottone curvo per misurare gli angoli è appeso alla barra.",
+			"La bussola si trova sulla base tra le gambe. Ha un quadrante rotondo bianco e un grosso ago rosso a forma di rombo.",
+			"La base poggia su una piattaforma a gradini a sei lati di pietra blu-verde."
+		]
+	},
+	"Modifier_TraderAttack": {
+		"text": [
+			"Un piccolo forte di pietra in due parti: un blocco largo e basso, e una torre quadrata più piccola sul suo tetto.",
+			"Merli di blocchi di pietra quadrati corrono intorno alla sommità di entrambe le parti.",
+			"La torre si trova verso un'estremità del tetto e ha in cima un pavimento di assi marroni.",
+			"I muri sono grigio-azzurro chiaro con piccoli buchi scuri, macchiati di verde e di giallo vicino al suolo.",
+			"Un grosso blocco di pietra scura con lati inclinati sostiene ogni angolo della parte bassa.",
+			"Una semplice porta di legno in uno dei suoi muri lunghi è chiusa.",
+			"Grandi massi dai bordi taglienti poggiano contro i muri, su una piattaforma a gradini a sei lati di pietra blu-verde."
+		]
+	},
+	"Modifier_UntamedWilds": {
+		"text": [
+			"Un'enorme radice verde che esce dal terreno, con un anello di radici più piccole intorno alla base.",
+			"La radice grande è spessa come un tronco d'albero alla base.",
+			"Si alza, si piega del tutto in cima e si protende di lato, restringendosi in una punta aguzza e curva.",
+			"È verde oliva con profonde nervature e nodi, e diventa verde acqua vivo verso la punta.",
+			"Alcune delle radici più piccole stanno lungo la pietra, e altre sollevano le estremità e le avvolgono a spirale.",
+			"Tutte crescono da un unico punto al centro di una piattaforma a gradini a sei lati di pietra blu-verde chiaro."
+		]
+	}
+}

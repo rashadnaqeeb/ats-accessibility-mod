@@ -1,0 +1,163 @@
+{
+	"Bat female": {
+		"text": [
+			"Una murciélaga alta y esbelta que se mantiene sobre dos patas, vestida de azul oscuro, con alas en lugar de brazos y un segundo par de brazos de latón.",
+			"Dos orejas cortas y puntiagudas se alzan en su capucha, que tiene el borde azul pálido.",
+			"Dentro de la capucha hay dos ojos rojos, una pieza puntiaguda de plata en la frente y una máscara de metal gris con dos largos colmillos que le cubre la nariz y la boca.",
+			"Tiene los hombros descubiertos, y de ahí parten las alas: largos brazos grises con garras en forma de gancho y piel de color rojo oscuro estirada entre los huesos de los dedos.",
+			"Una placa de latón le rodea la cintura, sujeta con correas, con una lente roja y redonda que brilla en el centro.",
+			"Los brazos de latón están unidos a los lados de la placa y tienen puños gruesos y cuadrados y pinzas curvas por manos.",
+			"Sus pantalones son azules, y sus botas altas y negras terminan en garras."
+		]
+	},
+	"Bat male": {
+		"text": [
+			"Un murciélago delgado que se mantiene sobre dos patas, con largas alas en lugar de brazos y un segundo par de brazos de latón.",
+			"Lleva una capucha roja que se ensancha en una capa corta con el borde de un dorado apagado, y dos orejas altas, estrechas y grises sobresalen por la parte superior.",
+			"Dentro de la capucha, una máscara de metal gris con agujeros para respirar y dos largos colmillos blancos le cubre la cara.",
+			"Las alas salen por debajo de la capa: largos brazos de color gris pálido con garras de color azul pizarra y piel de color rojo oscuro estirada entre los huesos de los dedos.",
+			"Una placa de latón le cubre la parte delantera del cuerpo, con una lente roja y redonda que brilla en el centro.",
+			"Los brazos de latón están unidos a los lados de la placa y tienen puños gruesos y cuadrados y pinzas curvas por manos.",
+			"Sus pantalones son marrones, y sus botas oscuras terminan en garras."
+		]
+	},
+	"Beaver female": {
+		"text": [
+			"Una castora baja y robusta que se mantiene sobre dos patas, con una capucha de un verde vivo.",
+			"Su cara redonda y peluda es de color naranja dorado en las mejillas y blanca alrededor de los ojos y encima de la boca.",
+			"Tiene ojos marrones con pestañas oscuras, una nariz estrecha de color gris azulado y una boca pequeña que se tuerce hacia abajo en las comisuras.",
+			"La capucha se extiende en una capa corta y deshilachada sobre los hombros, y debajo hay mangas verdes y largos guantes marrones.",
+			"Lleva una prenda azul acolchada y, sobre el estómago, un corsé de cuero marrón con cordones por delante.",
+			"Debajo hay un cinturón ancho con una hebilla de plata, pantalones de cuero marrón y botas de color gris embarrado.",
+			"Una larga falda verde cuelga de la parte trasera del cinturón, abierta por delante, y una cola gris, ancha y plana, marcada con escamas, sobresale bajo el dobladillo."
+		]
+	},
+	"Beaver male": {
+		"text": [
+			"Un castor viejo, bajo y muy ancho que se mantiene sobre dos patas, con un abrigo largo y verde de capucha profunda.",
+			"Su cara está cubierta de pelo marrón anaranjado, con ojos pequeños, una nariz brillante de color gris azulado y el ceño fruncido.",
+			"Tiene un bigote blanco y espeso, y una larga barba de color crema que termina en punta bajo el pecho.",
+			"El abrigo cuelga abierto sobre una camisa de color marrón oscuro, y un cinturón de cuero marrón lo sujeta en la cintura.",
+			"Las mangas están cosidas con puntadas toscas, y unos pesados guantes de cuero le cubren las manos y los antebrazos.",
+			"Sus piernas son cortas y gruesas, con pantalones negros y grandes botas marrones de punta redonda.",
+			"Una cola gris, ancha y plana, sobresale por debajo de la parte trasera del abrigo."
+		]
+	},
+	"Foxes female": {
+		"text": [
+			"Una zorra esbelta que se mantiene sobre dos patas, vestida de verde, con largas espinas curvas que le crecen en los antebrazos y las pantorrillas.",
+			"Su cara es naranja arriba y blanca abajo, con ojos oblicuos, brillantes y de color azul pálido, y una mancha azul bajo cada uno.",
+			"Sus orejas de color verde azulado son largas, rígidas y apuntan hacia atrás.",
+			"Su pelo está hecho de grandes hojas naranjas con las puntas blancas, en capas que llegan hasta los omóplatos.",
+			"Lleva una prenda corta y verde con dibujo de hojas, que deja descubierta su cintura de color marrón rojizo, y una placa en el hombro derecho.",
+			"Debajo del cinturón hay placas marrones en las caderas y mallas verdes ajustadas.",
+			"Sus brazos tienen un pelo pálido y desgreñado que se oscurece hasta el negro en las manos, y sus pies descalzos son negros.",
+			"Una cola naranja y gruesa cuelga hasta el suelo detrás de ella, con puntas de flecha verdes por el centro y la punta blanca."
+		]
+	},
+	"Foxes male": {
+		"text": [
+			"Un zorro delgado que se mantiene sobre dos patas, vestido con armadura de color verde azulado y cobre, con largas espinas curvas que le crecen en los antebrazos y las pantorrillas.",
+			"Su cara es naranja arriba y blanca abajo, con una nariz de color negro azulado y ojos oblicuos, brillantes y de color azul pálido.",
+			"Sus orejas de color verde azulado son largas, rígidas y apuntan hacia atrás, y debajo de ellas le crecen del cuello dos cuernos grises y curvados.",
+			"Anchas placas puntiagudas le cubren los hombros, con plumas de color verde azulado que cuelgan de debajo de la derecha, y su peto de color verde azulado tiene un dibujo de hojas.",
+			"Lleva unos pantalones holgados de color verde azulado y marrón, recogidos en la rodilla.",
+			"Sus brazos tienen pelo blanco que se oscurece hasta el negro en las manos, y sus espinillas son de color rojo óxido, sobre unos pies descalzos y negros.",
+			"Una larga cola naranja cuelga hasta el suelo detrás de él, con puntas de flecha de color verde azulado por el centro y la punta blanca."
+		]
+	},
+	"Frog female": {
+		"text": [
+			"Una rana robusta de caderas anchas que se mantiene sobre dos patas, con un cuerno rojo y afilado sobre cada ojo, con un vestido corto de color azul pálido.",
+			"Su cabeza es lisa y verde, con una boca ancha y pálida que se tuerce un poco hacia abajo, y ojos rojos de párpados pesados y bordes negros.",
+			"Los cuernos son delgados y se curvan hacia arriba y hacia fuera.",
+			"Pequeñas manchas amarillas le salpican las mejillas, y rayas rojas le recorren la parte posterior de la cabeza.",
+			"El vestido no tiene mangas.",
+			"Tiene un cuello ancho y dorado que termina en punta por delante, y un cinturón dorado con un cierre redondo en forma de hoja de nenúfar.",
+			"Bandas doradas y marrones le rodean la parte superior de los brazos, las muñecas y los tobillos.",
+			"Sus antebrazos son gruesos y fuertes, con grandes manos azules, y sus piernas musculosas son de color verde apagado, con pies largos, planos y descalzos."
+		]
+	},
+	"Frog male": {
+		"text": [
+			"Una rana enorme y corpulenta que se mantiene sobre dos patas, con un cuerno sobre cada ojo, una gran barriga redonda y brazos muy musculosos.",
+			"Su cabeza es ancha y plana, sin cuello, y su boca ancha se tuerce hacia abajo sobre una papada doble.",
+			"Sus ojos son de un rojo vivo, sus cuernos son gruesos y verdes con las puntas de color negro azulado, y en cada lado de la cabeza tiene un disco pálido que hace de oreja.",
+			"Su espalda y sus brazos son de un verde vivo, y el pecho y la barriga están descubiertos, pálidos y lisos.",
+			"Lleva solo un kilt blanco, corto y plisado, del que cuelgan tiras de color rojo oscuro con el borde dorado, protectores de color rojo oscuro con cordones en los antebrazos y vendas de color rojo oscuro alrededor de las espinillas.",
+			"Sus manos grandes son azules, con dedos gruesos y romos.",
+			"Sus pies descalzos son de color verde azulado, largos y planos, y anchos en los dedos."
+		]
+	},
+	"Harpy female": {
+		"text": [
+			"Una mujer alta y esbelta de piel azul, con brazos cubiertos de plumas y las piernas largas y delgadas de un ave, con capucha y abrigo blancos.",
+			"La capucha sobresale sobre su frente en una larga punta, con forma de pico, con una pequeña cresta azul encima y un forro dorado.",
+			"Dentro, el pelo blanco enmarca una delicada cara humana con cejas oscuras y arqueadas, ojos ámbar y una boca pequeña y oscura.",
+			"Lleva un corpiño violeta ajustado con ribetes dorados, y mallas de color violeta oscuro con bandas doradas.",
+			"El abrigo blanco está abierto por delante y se ensancha detrás de ella.",
+			"Plumas blancas le cubren los brazos hasta las manos azules.",
+			"Plumas más largas cuelgan desde detrás de las manos hasta debajo de las rodillas, de color azul pizarra en las puntas.",
+			"Debajo de las mallas, sus piernas son negras y muy delgadas, con grandes pies de ave de color gris azulado."
+		]
+	},
+	"Harpy male": {
+		"text": [
+			"Un hombre alto y delgado de piel azul, con brazos cubiertos de plumas y las piernas de un ave, con capucha y frac blancos.",
+			"La capucha sobresale sobre su frente en una larga punta, con forma de pico, con una pequeña cresta azul encima.",
+			"Dentro hay una cara humana delgada con cejas oscuras, ojos hundidos de color marrón rojizo y una boca seria, y un largo mechón de pelo blanco cuelga a cada lado.",
+			"El frac pálido tiene solapas oscuras con ribetes dorados y está abierto sobre un chaleco rojo.",
+			"Plumas blancas y espesas le cubren los brazos hasta las manos de color marrón rojizo.",
+			"Plumas más largas cuelgan desde detrás de las manos hasta debajo de las rodillas, de blanco que se vuelve azul pizarra.",
+			"Sus pantalones de color azul violáceo están recogidos bajo la rodilla.",
+			"Desde ahí hacia abajo, sus piernas son negras y muy delgadas, con grandes pies de ave de color gris azulado."
+		]
+	},
+	"Human female": {
+		"text": [
+			"Una mujer joven con un abrigo largo y amarillo, con una concha de madera a la espalda que casi llega a su propia altura.",
+			"La concha tiene forma de medio huevo, con la punta arriba y el lado hueco hacia ella.",
+			"Está hecha de tablones desgastados y tiras de madera entrecruzadas.",
+			"La parte superior se extiende hacia delante sobre su cabeza y los lados la rodean en curva, de modo que por detrás solo se ven el dobladillo y las botas.",
+			"Bajo la capucha amarilla, un flequillo oscuro cae sobre una cara pálida y estrecha con ojos marrones y la barbilla puntiaguda.",
+			"El cuero oscuro cubre gran parte del abrigo: un chaleco con tachuelas en el pecho, un corsé con cierres de acero, un cinturón marrón y grueso y paneles a los lados de la falda.",
+			"Las mangas terminan en puños anchos, y el dobladillo está embarrado.",
+			"Sus guantes y sus botas son negros."
+		]
+	},
+	"Human male": {
+		"text": [
+			"Un hombre corpulento con un largo impermeable amarillo, con una enorme concha de madera sujeta con correas a la espalda.",
+			"La concha tiene forma de medio huevo, con la punta arriba y el lado hueco hacia él.",
+			"La parte superior se extiende hacia delante sobre su cabeza, los lados lo rodean en curva y baja casi hasta las botas.",
+			"El exterior está hecho de tablones desgastados y tiras de madera entrecruzadas, de modo que por detrás queda casi completamente oculto.",
+			"Bajo la capucha amarilla hay una cara pálida, delgada y cansada, con cejas marrones bajas, barba gris de unos días y una boca que se tuerce hacia abajo.",
+			"Las correas oscuras de la concha pasan sobre la capa corta y abotonada del abrigo.",
+			"El abrigo tiene costuras toscas en las mangas, puños anchos, un cinturón de color marrón rojizo y el dobladillo embarrado.",
+			"Lleva guantes marrones y botas grises de goma."
+		]
+	},
+	"Lizard female": {
+		"text": [
+			"Una lagarta robusta que se mantiene sobre dos patas, con un sombrero de paja ancho y poco profundo con la punta de acero.",
+			"Tiene el hocico liso y de color tostado, la mandíbula inferior pálida y los ojos dorados.",
+			"Un pelo largo, liso y rojo le cae por la espalda desde debajo del sombrero.",
+			"Lleva una chaqueta corta y negra con ribetes de pelo blanco, sobre una prenda de un rojo vivo atada con cordones en la cintura.",
+			"Sus mallas son rojas por delante y oscuras a los lados, con el borde del mismo pelo blanco.",
+			"Sus manos son oscuras, y sus botas altas y oscuras tienen una placa pálida sobre los dedos.",
+			"Una cola gruesa de color tostado se curva hacia abajo detrás de ella, casi hasta el suelo."
+		]
+	},
+	"Lizard male": {
+		"text": [
+			"Un lagarto robusto que se mantiene sobre dos patas, con un sombrero de paja ancho, con la espalda encorvada y las rodillas dobladas.",
+			"El sombrero es un cono ancho y poco profundo con la punta de acero, y está tan bajo que le oculta los ojos.",
+			"Bajo el ala hay un hocico pesado y romo, de color marrón anaranjado arriba y crema abajo, con una boca larga, ondulada y cerrada.",
+			"Una piel desgreñada de color marrón rojizo se levanta alrededor de su cuello grueso y le cuelga por la espalda hasta terminar en una punta irregular.",
+			"Lleva una túnica de color azul violáceo oscuro, cruzada sobre el pecho y atada con un cinturón marrón, con puntas dentadas en los hombros y mangas cortas de color tostado.",
+			"Vendas grises le envuelven los antebrazos y las manos.",
+			"Sus pantalones holgados van metidos en unas botas altas y negras.",
+			"Una cola larga y gruesa cuelga detrás de él, envuelta en vendas grises de un extremo a otro."
+		]
+	}
+}

@@ -1,0 +1,63 @@
+{
+	"Lake - Algae - Big 1": {
+		"text": [
+			"Une mare d'eau vert vif à l'intérieur d'un cercle de gros rochers gris.",
+			"Les rochers sont de hauteurs inégales, et d'un côté un rocher pointu et dentelé atteint environ deux fois la hauteur des autres.",
+			"Des remous de lumière vert plus pâle se déplacent sur l'eau et teintent les rochers autour de la mare.",
+			"Trois touffes de roseaux poussent au bord de l'eau, avec des épis bruns épais, des tiges vert-bleu et des feuilles qui jaunissent.",
+			"Des plantes basses vert feuillu poussent le long de l'extérieur des rochers."
+		]
+	},
+	"Lake - Algae - Small 1": {
+		"text": [
+			"Une petite mare d'eau vert vif à l'intérieur d'un cercle bas de roches grises rugueuses.",
+			"Le cercle est le plus bas à l'avant et monte jusqu'à un gros rocher large et bosselé à l'arrière.",
+			"Des remous de lumière vert plus pâle se déplacent sur l'eau, et les pierres à côté de la mare ont une teinte verte.",
+			"Deux touffes piquantes de feuilles vert foncé, avec un peu de bleu et d'orange, poussent au bord de l'eau."
+		]
+	},
+	"Lake - Fish - Big 1": {
+		"text": [
+			"Une mare d'eau bleu vif à l'intérieur d'un cercle de gros rochers gris.",
+			"Les rochers sont de hauteurs inégales, et d'un côté un rocher pointu et dentelé atteint environ deux fois la hauteur des autres.",
+			"Des remous de lumière bleu pâle se déplacent sur l'eau et teintent les rochers autour de la mare.",
+			"Trois touffes de roseaux poussent au bord de l'eau, avec des épis bruns épais, des tiges vert-bleu et des feuilles qui jaunissent.",
+			"Des plantes basses vert feuillu poussent le long de l'extérieur des rochers."
+		]
+	},
+	"Lake - Fish - Small 1": {
+		"text": [
+			"Une petite mare d'eau bleu vif à l'intérieur d'un cercle bas de gros rochers gris-brun.",
+			"Le cercle est le plus bas à l'avant et monte jusqu'à un gros rocher large et bosselé à l'arrière.",
+			"Des remous de lumière bleu plus pâle se déplacent sur l'eau, et les pierres à côté de la mare ont une teinte bleue.",
+			"Aucune plante ne pousse dans la mare ni autour d'elle."
+		]
+	},
+	"Lake - Scales - Big 1": {
+		"text": [
+			"Une mare d'eau orange et or lumineuse à l'intérieur d'un cercle de gros rochers gris.",
+			"Les rochers sont de hauteurs inégales, et d'un côté un rocher pointu et dentelé atteint environ deux fois la hauteur des autres.",
+			"Des remous jaune vif se déplacent sur l'eau, et les rochers autour de la mare sont striés d'or et de rouille.",
+			"De minuscules étincelles orange s'élèvent de la surface.",
+			"Trois touffes de roseaux poussent au bord de l'eau, avec des épis épais brun doré et des tiges vert-bleu, et des plantes basses vert feuillu poussent le long de l'extérieur des rochers."
+		]
+	},
+	"Lake - Scales - Small 1": {
+		"text": [
+			"Une petite mare d'eau orange et or lumineuse à l'intérieur d'un cercle bas de roches grises.",
+			"Le cercle est le plus bas à l'avant et monte jusqu'à un gros rocher large et bosselé à l'arrière.",
+			"Des remous jaune vif se déplacent sur l'eau, et les pierres à côté de la mare sont tachées d'or et d'orange.",
+			"De minuscules étincelles orange s'élèvent de la surface.",
+			"Aucune plante ne pousse dans la mare ni autour d'elle."
+		]
+	},
+	"Lake - Toxic Slug - Big 1": {
+		"text": [
+			"Une mare d'eau bleu vif à l'intérieur d'un cercle de gros rochers gris.",
+			"Les rochers sont de hauteurs inégales, et d'un côté un rocher pointu et dentelé atteint environ deux fois la hauteur des autres.",
+			"Des remous de lumière bleu pâle se déplacent sur l'eau et teintent les rochers autour de la mare.",
+			"Trois touffes de roseaux poussent au bord de l'eau, avec des épis bruns épais, des tiges vert-bleu et des feuilles qui jaunissent.",
+			"Des plantes basses vert feuillu poussent le long de l'extérieur des rochers."
+		]
+	}
+}

@@ -1,0 +1,446 @@
+{
+	"Blight Fuel": {
+		"text": [
+			"Proud ohně vystřelující z konce ocelové trysky.",
+			"Plameny jsou tam, kde začínají, téměř bílé, pak se široce rozevírají do žluté, oranžové a červené a kolem trysky se táhnou jasně modré pásy s tenkými zlatými okraji."
+		]
+	},
+	"Hearth Parts": {
+		"text": [
+			"Kulatá skleněná baňka, zazátkovaná korkem a ovázaná zlatým drátem, plná vířícího oranžového ohně.",
+			"Mezi plameny uvnitř je jediné velké, bledé oko s jasně červenou duhovkou."
+		]
+	},
+	"[Crafting] Coal": {
+		"text": [
+			"Malá pyramida černých kusů, která hoří zevnitř.",
+			"Žluté světlo prosvítá štěrbinami mezi nimi a kolem celé hromady je červenooranžová záře."
+		]
+	},
+	"[Crafting] Dye": {
+		"text": [
+			"Tři strmé hromádky barevného prášku na pomačkaných listech krémového papíru nebo látky.",
+			"Přední hromádka je uhlově černá a za ní je jasně modrá a sytě červená."
+		]
+	},
+	"[Crafting] Flour": {
+		"text": [
+			"Plný pytel ze zlatohnědé látky, nahoře rozhrnutý, takže je vidět kopeček měkkého bílého prášku.",
+			"Vpředu je vytištěný tmavě hnědý kruh a uvnitř něj zakřivené, listnaté stonky."
+		]
+	},
+	"[Crafting] Oil": {
+		"text": [
+			"Skleněná láhev s korkem, nakloněná, téměř plná čiré zlaté tekutiny.",
+			"Její široký krémový štítek je lemovaný tenkou červenou čárou a potištěný zubatým, zkrouceným červeným znakem."
+		]
+	},
+	"[Crafting] Salt": {
+		"text": [
+			"Dva hrubé kusy modrého kamene, malý opřený o mnohem větší.",
+			"Tam, kde na ně dopadá světlo, jsou světle modré, a na stinných stranách sytě modré."
+		]
+	},
+	"[Crafting] Sea Marrow": {
+		"text": [
+			"Lebka šelmy s mohutnými čelistmi, ze žlutavé kosti, s ústy dokořán.",
+			"Čelo je hladké a klenuté nad malou, šikmou očnicí a vpředu v obou čelistech jsou háčkovité tesáky."
+		]
+	},
+	"[Food Processed] Biscuits": {
+		"text": [
+			"Tři tlusté, kulaté sušenky, nahoře upečené do oranžovozlatá.",
+			"Na jejich světlých bocích je vidět mnoho tenkých, křehkých vrstev a jedna sušenka se opírá o ostatní dvě."
+		]
+	},
+	"[Food Processed] Jerky": {
+		"text": [
+			"Dva dlouhé, ploché pruhy sušeného masa, mírně stočené.",
+			"Jsou cihlově červené, s tmavými hřebeny, které je šikmo přecházejí."
+		]
+	},
+	"[Food Processed] Paste": {
+		"text": [
+			"Obyčejná šedohnědá miska hustě lesklé, žlutooranžové pasty, navršené do měkkého vrcholku.",
+			"Kolem jejích okrajů je olej a na jedné straně je zastrčená větvička jasně zelených, špičatých listů."
+		]
+	},
+	"[Food Processed] Pickled Goods": {
+		"text": [
+			"Tlustá sklenice naplněná dlouhými, zakřivenými, oranžovočervenými proužky, které prosvítají stěnou.",
+			"Víčko je zakryté jasně modrou látkou s volánovým okrajem a přivázané hnědým provázkem."
+		]
+	},
+	"[Food Processed] Pie": {
+		"text": [
+			"Tlustý klín zlatého koláče, odtažený od zbytku, aby byla vidět výplň.",
+			"Výplň je tmavě červenohnědá a lesklá a kůrka má nahoře zářezy a je posypaná nasekanými zelenými bylinkami."
+		]
+	},
+	"[Food Processed] Porridge": {
+		"text": [
+			"Sytě zelená miska krémové kaše se třemi ozdobami vedle sebe: plátky jasně růžového ovoce, posyp hnědých semínek a malá hromádka oranžových proužků.",
+			"Z kaše vyčnívá modrošedá rukojeť lžíce."
+		]
+	},
+	"[Food Processed] Skewers": {
+		"text": [
+			"Dva špičaté dřevěné klacíky nabodnuté kousky grilovaného oranžového jídla.",
+			"Přes kousky vedou tmavé stopy po grilu a mezi nimi je několik kulatých houbových klobouků, každý s vyříznutou světlou hvězdou nahoře."
+		]
+	},
+	"[Food Raw] Berries": {
+		"text": [
+			"Jedna baculatá, lesklá červená bobule, téměř ve tvaru srdce, visící pod dvěma zelenými listy.",
+			"Její jasně zelená stopka je pokrytá trny a v širokém oblouku se stáčí kolem a nahoře je vidět část druhé bobule."
+		]
+	},
+	"[Food Raw] Eggs": {
+		"text": [
+			"Dvě velká vejce vedle sebe.",
+			"To bližší stojí na špičce, je krémové s hnědými skvrnkami a plně hnědým spodkem a to za ním je většinou pokryté hnědými flíčky."
+		]
+	},
+	"[Food Raw] Fish": {
+		"text": [
+			"Hlava velké, jasně modré ryby, viděná z boku.",
+			"Má kulaté, tmavé oko s jantarovým okrajem a tlusté tyrkysové rty, ohnuté dolů v koutku, a za obočím začínají překrývající se šupiny."
+		]
+	},
+	"[Food Raw] Grain": {
+		"text": [
+			"Svazek zralých zlatých klasů, těsně svázaný u stébel a visící klasy dolů.",
+			"Plná zrna jsou těsně nasázená podél každého klasu a kolem uzlu vyčnívají suché, zkroucené listy."
+		]
+	},
+	"[Food Raw] Herbs": {
+		"text": [
+			"Tři druhy čerstvých zelených bylinek, svázané dohromady.",
+			"Na jedné straně jsou dlouhé, měkké listy se světlými okraji, na druhé shluk lesklých, kulatých listů a nad nimi se klene větvička s krátkými, tenkými jehlicemi."
+		]
+	},
+	"[Food Raw] Insects": {
+		"text": [
+			"Tlustá, lesklá larva, stočená téměř do kruhu.",
+			"Její tělo je z jantarových a oranžových článků a zužuje se do tenkého ocasu a její malá, světlá hlava končí párem tupých klepet."
+		]
+	},
+	"[Food Raw] Meat": {
+		"text": [
+			"Tlustý plát syrového masa, jasně červený a protkaný bílými žilkami.",
+			"Jedna strana je odříznutá v hladkém vnitřním oblouku a podél spodního okraje vede pás krémového tuku nad tmavou, nafialovělou kůží."
+		]
+	},
+	"[Food Raw] Mushrooms": {
+		"text": [
+			"Čtyři houby různých velikostí, rostoucí těsně u sebe, s hladkými oranžovými klobouky.",
+			"Spodní strany jsou jemně žebrované lupeny, které přecházejí do tlustých krémových třenů, každý s roztřepenými kruhy kůže kolem."
+		]
+	},
+	"[Food Raw] Roots": {
+		"text": [
+			"Jeden tlustý, oranžovohnědý kořínek, zakřivený do háčku.",
+			"Nahoře je tupý a zužuje se do tenké, zkroucené špičky, s jemnými tmavými rýhami, které tvoří na jeho boku spirálu."
+		]
+	},
+	"[Food Raw] Vegetables": {
+		"text": [
+			"Tlustá zelená zelenina se zaoblenou, hrbolatou hlavou, tvarem blízká květáku.",
+			"Hlava je limetkově zelená a sedí mezi velkými, tmavými listy s řasenými okraji, na světle zeleném stonku."
+		]
+	},
+	"[Mat Processed] Bricks": {
+		"text": [
+			"Jeden roh tlusté světle hnědé cihly, viděný zblízka.",
+			"Skrz její plochý vrch vedou kulaté otvory, její hrany jsou mírně otřené a povrch je skvrnitý s tmavšími hnědými místy."
+		]
+	},
+	"[Mat Processed] Fabric": {
+		"text": [
+			"Jasně modrá látka, ležící v širokých, hladkých záhybech.",
+			"Vrch každého záhybu je na světle bledě modrý a prohlubně mezi nimi jsou tmavě modré."
+		]
+	},
+	"[Mat Processed] Parts": {
+		"text": [
+			"Těžké ocelové ozubené kolo, nakloněné tak, aby byla vidět jeho čelní strana.",
+			"Kolem obvodu vyčnívají tlusté, široce rozmístěné zuby a kolem otvoru uprostřed jsou vystouplé kruhy, vše z hladkého šedého kovu."
+		]
+	},
+	"[Mat Processed] Pipe": {
+		"text": [
+			"Leštěný, oranžovohnědý kus měděné roury s ostrým ohybem.",
+			"Jeho otevřený konec míří na jednu stranu, s modrým světlem uvnitř, a z okraje padají zářící modré kapky vody."
+		]
+	},
+	"[Mat Processed] Planks": {
+		"text": [
+			"Dvě tlusté desky ze světle žlutého dřeva, jedna položená na druhé.",
+			"Na koncích jsou seříznuté rovně, ale jejich dlouhé hrany jsou pokryté hrubou, tmavou kůrou."
+		]
+	},
+	"[Mat Raw] Algae": {
+		"text": [
+			"Slizká vlákna jasně zelené barvy, stočená do spirály.",
+			"Střed je nejjasnější část a na okrajích se táhnou tmavší, roztřepená vlákna."
+		]
+	},
+	"[Mat Raw] Clay": {
+		"text": [
+			"Hrubě tvarovaný, zlatooranžový blok s měkkými hranami.",
+			"Jeho povrch je nerovný a mírně vydlabaný a nejbližší roh je hladký, světlý a lesklý."
+		]
+	},
+	"[Mat Raw] Leather": {
+		"text": [
+			"Kus měkké, kaštanově hnědé kůže, s jednou částí přeloženou přes zbytek.",
+			"Povrch je pokrytý světlými záhyby a oděrkami a okraje jsou tlusté a nerovně odříznuté."
+		]
+	},
+	"[Mat Raw] Plant Fibre": {
+		"text": [
+			"Tlustý svazek dlouhých vláken barvy slámy.",
+			"Světle šedozelený pásek ho těsně stahuje poblíž vrchu a pod ním se rozšiřuje, s volnými prameny, které vyčnívají."
+		]
+	},
+	"[Mat Raw] Reeds": {
+		"text": [
+			"Těsný svazek jasně zelených, kloubovitých stébel, ležící našikmo.",
+			"Pruh bílé látky je uvázán kolem nich poblíž seříznutých konců a podél stran vyčnívá několik úzkých listů."
+		]
+	},
+	"[Mat Raw] Resin": {
+		"text": [
+			"Mělká, kulatá, krémově zbarvená nádoba plná tmavého, červenohnědého sirupu.",
+			"Její klenuté víko je odklopené na jednu stranu a mezi víkem a okrajem se táhnou světlá, lepkavá vlákna."
+		]
+	},
+	"[Mat Raw] Scales": {
+		"text": [
+			"Velké, modrozelené šupiny, na jednom konci zaoblené a na druhém špičaté, ležící jedna přes druhou.",
+			"Jemné zakřivené žebra je křižují a lesknou se od tyrkysové po jasně modrou, s náznaky růžové a zlaté poblíž okrajů."
+		]
+	},
+	"[Mat Raw] Sparkdew": {
+		"text": [
+			"Skleněná láhev ve tvaru slzy se zářící modrou tekutinou a s červeným provázkem omotaným a uvázaným kolem krku.",
+			"Uvnitř se vznášejí drobné jasné tečky a v tmavší tekutině poblíž vrchu je slabý závit světlejší modři."
+		]
+	},
+	"[Mat Raw] Stone": {
+		"text": [
+			"Velký, hranatý šedý balvan s plochým vrchem a slabým nádechem fialové.",
+			"Po jeho bocích vedou praskliny a římsy a kolem dolní části leží menší kusy skály."
+		]
+	},
+	"[Mat Raw] Wood": {
+		"text": [
+			"Čerstvě pokácené klády, naskládané na boku s konci směřujícími ven.",
+			"Řezané konce jsou světle žluté s jasnými letokruhy a hnědá kůra se na místech odloupla a ukazuje světlé dřevo pod ní."
+		]
+	},
+	"[Metal] Copper Bar": {
+		"text": [
+			"Tlustý, jasně oranžový kovový ingot, tvarem jako cihla se zaoblenými rohy.",
+			"Nahoře má hlubokou obdélníkovou prohlubeň a hrany se lesknou tam, kde na ně dopadá světlo."
+		]
+	},
+	"[Metal] Copper Ore": {
+		"text": [
+			"Zubatý kus jasně oranžové rudy, na jedné straně se zvedající do tupého hrotu.",
+			"Jeho hrubé, tříštivé plochy jsou na světle bledě broskvové a ve stínu tmavě rezavé."
+		]
+	},
+	"[Metal] Crystalized Dew": {
+		"text": [
+			"Hladký, jasně modrý kovový ingot s plochým vrchem a šikmými stranami.",
+			"Vlnité čáry jím víří, hrany se lesknou ledově bíle a po něm jsou rozeseté malé modré jiskry."
+		]
+	},
+	"[Needs] Ale": {
+		"text": [
+			"Statný dřevěný korbel z postavených prken, se dvěma tmavými kovovými obručemi a silným kovovým uchem.",
+			"Krémová pěna přetéká přes okraj a stéká po jedné straně a uprostřed je vidět trochu načervenalého nápoje."
+		]
+	},
+	"[Needs] Boots": {
+		"text": [
+			"Pár pevných hnědých kožených kotníkových bot, jedna na světle a druhá ve stínu za ní.",
+			"Bližší bota má hladkou světle hnědou špičku, křížové šněrování po boku a široký, světlý lem ohnutý dolů do špičky."
+		]
+	},
+	"[Needs] Coats": {
+		"text": [
+			"Horní část jasně zeleného pláště s kapucí, stojící vzpřímeně, aniž by v něm kdo byl.",
+			"Otevřená kapuce je uvnitř tmavá, žlutý lem vede kolem ní a dolů po přední straně a přes hruď se táhne široký žlutý pruh."
+		]
+	},
+	"[Needs] Incense": {
+		"text": [
+			"Kulatá zlatohnědá krabice plná jasně modrých krystalů.",
+			"Víko je nad nimi podepřeno napůl otevřené a krabice i víko jsou vyřezané dokola spirálami a závitky."
+		]
+	},
+	"[Needs] Scrolls": {
+		"text": [
+			"Jeden dlouhý pruh zažloutlého pergamenu, dole svinutý a ležící ve volných záhybech.",
+			"Pokrývá ho velké, plynulé modročerné písmo nečitelného písma a jeho okraje jsou potrhané a roztřepené."
+		]
+	},
+	"[Needs] Scrolls - tutorial": {
+		"text": [
+			"Jeden dlouhý pruh zažloutlého pergamenu, dole svinutý a ležící ve volných záhybech.",
+			"Pokrývá ho velké, plynulé modročerné písmo nečitelného písma a jeho okraje jsou potrhané a roztřepené."
+		]
+	},
+	"[Needs] Tea": {
+		"text": [
+			"Modrošedý šálek na stejném podšálku, plný zářícího zeleného čaje.",
+			"Vlákna světla tvoří na jeho hladině síť, zelené jiskry z něj stoupají nahoru a u okraje stojí čerstvé listy se zubatými okraji."
+		]
+	},
+	"[Needs] Training Gear": {
+		"text": [
+			"Cvičný meč z bambusových pásků.",
+			"Bílá látka obtáčí dlouhou rukojeť a stahuje čepel kousek pod ní a pod kulatým dřevěným krytem rukojeti je uvázaná červená šňůra s roztřepeným koncem visícím volně."
+		]
+	},
+	"[Needs] Wine": {
+		"text": [
+			"Široká, kulatá skleněná láhev jasně fialového vína, s dolní polovinou v pleteném proutěném koši.",
+			"Víno se zvedá ke korkem zazátkovanému hrdlu a proutěné ucho spojuje hrdlo s košem."
+		]
+	},
+	"[Other] Fertilizer": {
+		"text": [
+			"Plný, čtvercový pytel ze světle hnědé látky, na každém ze čtyř rohů vytažený do malého hrotu.",
+			"Vpředu je vytištěný bílý kruh s listnatou větvičkou uvnitř a jedna strana je zavřená hrubými křížovými stehy."
+		]
+	},
+	"[Other] Fishing Bait": {
+		"text": [
+			"Čtvercová, modrošedá káď navršená vysoko měkkými hrudkami drobivé, oranžovohnědé moučky.",
+			"Do jedné strany hromady je zabořená dřevěná lopatka a její držadlo vyčnívá nahoru."
+		]
+	},
+	"[Other] Fuel Rod": {
+		"text": [
+			"Štíhlá kovová tyč s ostrým, světle modrým hrotem na špičce.",
+			"Stříbřitý dřík zdobí tmavé, zkroucené čáry, límec pod hrotem je lesklý modrý a kolem celé tyče září modré světlo."
+		]
+	},
+	"[Packs] Pack of Building Materials": {
+		"text": [
+			"Pevná, zavřená dřevěná bedna s plochým vrchem.",
+			"Odřené šedé kovové pásy pokrývají každou hranu a další vedou šikmo přes prkna vpředu a nahoře."
+		]
+	},
+	"[Packs] Pack of Crops": {
+		"text": [
+			"Plný, krémově zbarvený pytel, vtěsnaný do kulatého dřevěného koše.",
+			"Hrdlo pytle je zavázané hnědou šňůrou, s nařaseným vrškem otevřeným nad uzlem, a světlá látka prosvítá mezerami mezi latěmi koše."
+		]
+	},
+	"[Packs] Pack of Luxury Goods": {
+		"text": [
+			"Roh truhly z leštěného, červenohnědého dřeva, zasazený do stříbřitého kovu.",
+			"Vpředu je zasazená čtvercová zámková destička s klíčovou dírkou ve tvaru T vedle stříbrného cvočku ve tvaru kosočtverce a na horním rohu bliká bílá jiskra."
+		]
+	},
+	"[Packs] Pack of Provisions": {
+		"text": [
+			"Plný batoh z jasně červené látky, s poutkem k nošení nahoře.",
+			"Velkou chlopeň lemuje střapaté, krémově zbarvené rouno a hnědý kožený popruh ji vpředu zapíná sponou."
+		]
+	},
+	"[Packs] Pack of Trade Goods": {
+		"text": [
+			"Zavřená fialová truhla se zaobleným víkem.",
+			"Její hrany rámuje tlustý stříbrošedý kov, na fialových panelech jsou tmavé cvočky a vpředu je zámek ve tvaru štítu."
+		]
+	},
+	"[Tools] Simple Tools": {
+		"text": [
+			"Zahnutý konec ocelového páčidla, ohnutý do tvaru písmene U, s plochou, vroubkovanou špičkou.",
+			"Kov má modrý lesk a kolem dříku je omotaná světlá látka."
+		]
+	},
+	"[Valuable] Amber": {
+		"text": [
+			"Tlustý, kulatý kus jantaru, vybroušený plochými plochami kolem okraje.",
+			"Jeho boky jsou tmavě oranžové a plochá přední strana je zlatá, s tmavším závitem hluboko uvnitř, a na jeho okraji bliká bílá jiskra."
+		]
+	},
+	"[Valuable] Ancient Tablet": {
+		"text": [
+			"Deska ze světle zeleného kamene, na okrajích naštíplá a ulomená.",
+			"Její líc je pokrytý vyřezanými kruhy, velkými i malými, s řadami drobných symbolů uvnitř a mezi nimi vedou přes kámen hluboké, rovné rýhy."
+		]
+	},
+	"[Valuable] Thunderblight Shard": {
+		"text": [
+			"Velké, ostré čepele krystalu, uvnitř jasně modré a fialové, šikmo vzhůru vedle sebe.",
+			"Každá hrana září světle modře a tmavomodrým vzduchem kolem nich probíhají zubaté blesky."
+		]
+	},
+	"[Vessel] Barrels": {
+		"text": [
+			"Tlustý dřevěný sud, nakloněný, aby bylo vidět jeho ploché dno.",
+			"Je ze zlatohnědých prken, která se uprostřed vypínají, stažených pevně dvěma černými kovovými obručemi."
+		]
+	},
+	"[Vessel] Pottery": {
+		"text": [
+			"Kulatá hliněná sklenice v obyčejné, světle béžové barvě, nenatřená a hladká.",
+			"Má krátké hrdlo, silný okraj a na každé straně hrdla smyčkové ucho."
+		]
+	},
+	"[Vessel] Waterskin": {
+		"text": [
+			"Hnědá kožená láhev, na konci zahnutá nahoru, s korkem v úzkém hrdle.",
+			"Silná, světlá šňůra šněruje šev podél vnitřního oblouku a z hrdla visí dlouhý kožený popruh."
+		]
+	},
+	"[WE] Fuel Core": {
+		"text": [
+			"Skleněná láhev ve tvaru slzy se zářící modrou tekutinou a s červeným provázkem omotaným a uvázaným kolem krku.",
+			"Uvnitř se vznášejí drobné jasné tečky a v tmavší tekutině poblíž vrchu je slabý závit světlejší modři."
+		]
+	},
+	"[Water] Clearance Water": {
+		"text": [
+			"Velká vlna zlaté tekutiny, stáčející se kolem hluboké, tmavé prohlubně.",
+			"Teče v tlustých žlutých a oranžových pruzích a dole se láme do jasných vlnek a cákanců."
+		]
+	},
+	"[Water] Drizzle Water": {
+		"text": [
+			"Široký zelený list, mokrý od deště, s druhým ve stínu za ním.",
+			"Na jeho lesklém povrchu sedí kulaté kapky a voda stéká po dolním okraji a padá v jasných kapkách se zeleným nádechem."
+		]
+	},
+	"[Water] Storm Water": {
+		"text": [
+			"Zářící koule modré vody, visící uprostřed tmavého větrného víru.",
+			"Tmavě fialové pruhy se kolem ní stáčejí do spirály a nesou malé jasné kapky a bílé světlo se leskne na její zvlněném povrchu."
+		]
+	},
+	"_Meta Artifacts": {
+		"text": [
+			"Hladký modrý drahokam, špičatý nahoře i dole, hluboko zasazený v těžkém rámu ve tvaru kosočtverce.",
+			"Rám má vrstvy zlata a stříbra, s krátkým hrotem na každé straně, a drahokam přechází od světle modré do černé."
+		]
+	},
+	"_Meta Food Stockpiles": {
+		"text": [
+			"Mísa kulatých, zlatohnědých housek, vyložená červenobíle kostkovanou látkou.",
+			"Každá houska má do kůrky hluboce vyříznutý kříž, který se při pečení rozevřel a ukazuje světle žlutou vnitřní část."
+		]
+	},
+	"_Meta Machinery": {
+		"text": [
+			"Tři těžká ocelová ozubená kola různých velikostí, postavená těsně vedle sebe.",
+			"Jsou plná a modrošedá, s tlustými, hranatými zuby a s vystouplým knoflíkem uprostřed každého, a ve stínu za nimi je tmavá kovová konstrukce."
+		]
+	}
+}

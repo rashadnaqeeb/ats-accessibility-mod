@@ -1,0 +1,50 @@
+{
+	"0 Normal Seal": {
+		"text": [
+			"Egy csipkézett rúna élénk lime-zöld színben, halvány zöld fénnyel.",
+			"A fő része egy vastag, szögletes gyűrű, amely jobbra lent nyitott. A résben egy kis különálló rombusz van, a jobb felső részből pedig egy ívelt, hegyes horog emelkedik fel."
+		]
+	},
+	"1 Hard Seal": {
+		"text": [
+			"Egy szabálytalan, tüskés rúna égszínkék színben, kék fénnyel.",
+			"Horgas hegyek állnak ki minden oldalán, és a jobb alsó oldalán egy mély, kerek bemélyedés van."
+		]
+	},
+	"13 Ascension X Seal": {
+		"text": [
+			"Egy éles sarkú gyűrű mély kobaltkék színben, ibolyaszínű fényben.",
+			"A gyűrű nem zárul be egészen: jobb oldalon a két hosszú, hegyes vége egymás felé nyúlik."
+		]
+	},
+	"18 Ascension XV Seal": {
+		"text": [
+			"Egy nehéz, élénkpiros, U alakú rúna vastag, csipkézett, hegyes karokkal.",
+			"Két kis piros pont lebeg egymás felett a karok között, és egy különálló, ívelt szilánk fekszik jobbra lent."
+		]
+	},
+	"2 Very Hard Seal": {
+		"text": [
+			"Egy magas, élénk lila rúna, amelynek tetején két hosszú tüske mutat felfelé.",
+			"Alul két ágra szakad: balra egy hosszú, jobbra egy rövid ágra, közöttük pedig egy különálló, vessző alakú kunkor áll."
+		]
+	},
+	"23 Ascension XX Seal": {
+		"text": [
+			"Egy szögletes gyűrű halvány ezüst színben, felül nyitva, mélyrózsaszín fényben.",
+			"Alul hegyben végződik, felül pedig a két éles vége egymás felé hajlik."
+		]
+	},
+	"3 Impossible Seal": {
+		"text": [
+			"Egy vastag, aranyszínű, boltív alakú rúna narancssárga fénnyel.",
+			"A boltív bal oldala vékony és hegyes, a jobb oldala széles és ívelt, balra fent pedig egy kis különálló darab van."
+		]
+	},
+	"8 Ascension V Seal": {
+		"text": [
+			"Egy jégfehér rúna éles hegyekkel, hideg kék fényben.",
+			"Két hosszú függőleges szár alul hegyesre keskenyedik, a felül összekötő rúd pedig középen lesüllyed, mindkét végén hegyben emelkedik."
+		]
+	}
+}

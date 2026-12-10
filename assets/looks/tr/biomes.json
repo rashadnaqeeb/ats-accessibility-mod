@@ -1,0 +1,231 @@
+{
+	"Bay": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Kum ve karayosunu üzerinde dev deniz yosunlarından ve dev sürahi bitkilerinden oluşan bir orman.",
+			"Deniz yosunu parlak yeşildir ve ağaçlar kadar uzundur; yaprakları uzun, geniş ve dalgalıdır; o kadar sık büyür ki birbirine dolaşmış tek bir yığın oluşturur.",
+			"Sürahi bitkileri deniz yosunlarının arasında ve kendi büyük gruplarında yetişir.",
+			"Her biri şişman, içi boş bir keseye benzer; geniş ve açık bir ağzı çevreleyen kalın, kırmızımsı kahverengi dudakları vardır.",
+			"Uzun yeşil bir yaprak ağzın üstüne kapak gibi kıvrılır; yaprağın ortasından aşağı kırmızımsı turuncu bir şerit iner.",
+			"Açıklıkları zeytin yeşili otlar ve karayosunu kaplar; turuncu kum şeritleri ve daha koyu, mavimsi yeşil lekeler de vardır.",
+			{
+				"season=Drizzle": "Hafif yağmur yağar, ışık yumuşak ve grimsidir, yeşiller daha koyudur.",
+				"season=Clearance": "Hava açıktır ve sıcak, sarımsı ışık yeşil yaprakları ve turuncu kumu aydınlatır.",
+				"season=Storm": "Şiddetli yağmur soğuk, mavi bir kasvet içinde yağar, deniz yosunu koyu petrol yeşilidir ve sürahi bitkilerinin kırmızı dudakları öne çıkar."
+			}
+		]
+	},
+	"Cave": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Yaprakların olması gereken yerde büyük kayaları tutan çıplak ağaçlardan oluşan bir orman.",
+			"Gövdeler ve kökler bükülmüş ve gri kahverengidir; mavimsi gri kayaları kavrar ve yerden yukarıda tutar.",
+			"Kayaların çoğu sivri bir uca doğru yükselir; bu yüzden orman, kalabalık bir sivri ve sert kenarlı taşlar topluluğudur.",
+			"Diğer gövdeler taşların arasından uzun, yapraksız dikenler gibi yukarı çıkar.",
+			"Hiç yaprak yoktur; kayaların çatlaklarında sadece parlak sarımsı yeşil karayosunu vardır.",
+			"Açıklıklarda kahverengi toprağın arasından koyu arduvaz parçaları görünür.",
+			"Geri kalan yeri zeytin ve sarımsı yeşil renkte, ince, yosunlu ot kaplar.",
+			{
+				"season=Drizzle": "Hafif yağmur yağar ve donuk gri ışıkta kayalar soğuk, mavimsi gridir; kenarlarında ıslak bir parlaklık vardır.",
+				"season=Clearance": "Açık, sıcak ışık taşın her kenarını gösterir, kayalar daha açık bir griye döner ve çıplak zemin açık kahverengidir.",
+				"season=Storm": "Şiddetli yağmur yağar ve her şey koyu, soğuk bir mavidir."
+			}
+		]
+	},
+	"Coral Forest": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Kuru toprakta büyüyen, parlak renkli mercanlardan, deniz kabuklarından ve dev yapraklardan oluşan bir orman.",
+			"Burada üç tür ağaç yetişir ve her biri kendi koruluğunda durur.",
+			"Birincisi parlak eflatun mercanlardır; her birinin kalın, koyu petrol yeşili bir gövdesi ve dik, sivri dallardan oluşan bir tacı vardır.",
+			"İkincisi, gri, mor ve mavi renkte çizgili deniz tarağı kabuklarından ve spiral şeklinde salyangoz kabuklarından yapılmış dev yığınlardır.",
+			"Bu kabuklardan bazıları açıktır ve içleri koyu mordur; kabukların içinden çatallı dalları olan soluk leylak rengi mercan çıkar.",
+			"Üçüncü ağaçların kavisli mavi saplarında çok büyük, sarkan yapraklar vardır; yapraklar parlak yeşildir ve mor lekeleri vardır.",
+			"Ağaçların dibinde koyu petrol yeşili deniz yosunu büyür.",
+			"Açık zemin, kahverengi çamurun, yeşil karayosununun ve petrol yeşili lekelerin girdap gibi karışımıdır.",
+			{
+				"season=Drizzle": "Hafif yağmur yağar ve yumuşak, loş ışıkta mercanların eflatun rengi biraz daha koyudur.",
+				"season=Clearance": "Işık parlak ve açıktır, pembe, mor ve yeşil en canlı hallerindedir.",
+				"season=Storm": "Şiddetli yağmur mavi bir karanlıkta yağar ve renkler soğuk ve soluk olur."
+			}
+		]
+	},
+	"Cursed Royal Woodlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Koyu renkli zeminli açıklıkların çevresinde, tek yaprağı olmayan, bükülmüş ağaçlardan oluşan ölü, soluk gri bir orman.",
+			"Ağaçlar eğri ve kıvrıktır; çıplak, kavisli dallarının uçları keskin, kanca gibi sivri uçlarla biter.",
+			"O kadar sık büyürler ki orman, soluk renkli dallardan oluşan tek bir yoğun yumaktır.",
+			"Bazı gövdelerde donuk sarı bir leke vardır; ormandaki tek sıcak renk budur.",
+			"Açıklıkların kenarlarında buz gibi mavi eğrelti otları büyür.",
+			"Açık zemin çok koyu arduvaz mavisidir, neredeyse siyahtır.",
+			"Bazı yerlerde, kavisli sıralar halinde döşenmiş eski bir kaldırımın arnavut kaldırımı taşları görünür.",
+			{
+				"season=Drizzle": "Hafif yağmur yağar ve gri ışıkta soluk dallar derin gölgenin önünde belirgin durur.",
+				"season=Clearance": "Işık açık ama soğuktur ve ormanın tamamı soluk mavimsi yeşile döner.",
+				"season=Storm": "Şiddetli yağmur yağar, her şey derin gece mavisidir ve çıplak dallarda soluk bir parlaklık vardır."
+			},
+			"Orman kederli ve düşmanca görünür."
+		]
+	},
+	"Moorlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Pas rengi toprak açıklıklarının çevresinde, koyu kırmızı ve soluk gri dev çiçeklerden oluşan bir orman.",
+			"Her çiçek bir ağacın tepesi kadar büyüktür ve çiçekler o kadar sık büyür ki yukarıdan bakınca altlarındaki her şeyi gizler.",
+			"Kırmızı ve soluk çiçekler kümeler halinde karışık büyür.",
+			"Kırmızı çiçeklerin taç yaprakları sivridir; kenarlarda parlak kırmızı, ortaya doğru daha koyudur.",
+			"Soluk çiçekler gümüşi, grimsi leylak rengindedir ve her taç yaprağın kenarları daha açıktır.",
+			"Açıklıkların kenarlarında kalın, gri, dikenli saplar yerde kıvrılır.",
+			"Açık zemin, mavimsi gri çizgili, pas kırmızısı ve turuncu renkte engebeli topraktır.",
+			{
+				"season=Drizzle": "Hafif yağmur yağar ve donuk ışık hem kırmızı çiçekleri hem soluk çiçekleri sönükleştirir.",
+				"season=Clearance": "Sıcak, altın rengi ışık araziyi aydınlatır, kırmızı çiçekler canlıdır ve soluk çiçekler krem rengi görünür.",
+				"season=Storm": "Şiddetli yağmur koyu, mor-mavi bir kasvet içinde yağar, soluk çiçekler arduvaz mavisidir ve kırmızı çiçekler derin, koyu kırmızıdır."
+			}
+		]
+	},
+	"Poro Biome": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Göz alabildiğine uzanan, sık, yeşil bir bambu ormanı.",
+			"Her ağaç, uzun, dar, sarkan yapraklardan oluşan uzun bir öbektir ve uca doğru sivrilir; üstte parlak yeşil, altta koyu yeşildir.",
+			"Ormanın kenarlarında şurada burada ince, boğumlu kamışlar görünür.",
+			"Ağaçlar birbirine yakın büyür ve aralarındaki boşluklar koyu yeşil gölgededir.",
+			"Açık zemin, açık ve koyu lekeler halinde yumuşak yeşil karayosunudur; turuncu kahverengi toprak çizgileri ve birkaç mavimsi gri taş levha da vardır.",
+			"Orman sessiz ve korunaklı görünür.",
+			{
+				"season=Drizzle": "Hafif yağmur yağar ve yumuşak ışıkta yapraklar serin ve ıslak görünür.",
+				"season=Clearance": "Hava açıktır ve sıcak ışık, derin mavi gölgelerin üstünde ağaç tepelerine hafif bir sarılık verir.",
+				"season=Storm": "Şiddetli yağmur yağar, ormanın kenarları siyahtır ve yalnızca en yakın yapraklar soğuk, mavimsi yeşil bir ışık alır."
+			}
+		]
+	},
+	"Royal Woodlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Büyük, tepesi yuvarlak ağaçların ve sivri köknarların yan yana büyüdüğü sık, koyu yeşil bir orman.",
+			"Yuvarlak ağaçların gövdeleri kalın, gri ve budaklıdır; taçları dolgun ve düzgündür, neredeyse mükemmel birer kubbedir.",
+			"Aralarındaki köknarların dalları düzensiz katmanlar halindedir. Bazıları yere kadar iner, bazıları çıplak, kızılımsı bir gövdenin yüksek bir yerinden başlar.",
+			"Köklerin çevresindeki gölgede geniş yapraklı bitkiler ve çıplak küçük fidanlar büyür.",
+			"Orman her açıklığın etrafında sık durur.",
+			"Açık zeminde kısa, gür ot, aşınmış kahverengi toprak lekeleri ve küçük mavi çiçek lekeleri vardır.",
+			"Şurada burada eski bir yolun arnavut kaldırımı taşları, yosunlu ve düzensiz biçimde otların arasından görünür ve ağaçların altında kaybolur.",
+			{
+				"season=Drizzle": "Hafif yağmur yağar ve ışık yumuşak ve gridir, ormanın kenarları gölgededir.",
+				"season=Clearance": "Ilık, altın rengi ışık ağaç tepelerini ısıtır ve otların yeşilini aydınlatır.",
+				"season=Storm": "Şiddetli yağmur yağar, ağaçlar mavimsi siyah şekillerdir ve açıklıklar soğuk, loş mavi bir ışık içindedir."
+			}
+		]
+	},
+	"Sealed Biome": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Gözleri ve dişleri olan, mavimsi siyah ağaçlardan oluşan kâbus gibi bir orman.",
+			"Ağaçlar birbirine sıkışık, kaygan ve koyu durur ve üzerlerinden uzun, ince dikenler çıkar.",
+			"Çoğu, yüzü başlığın altında olan uzun, sivri başlıklara benzer; yüzde yuvarlak, soluk mavi gözlerden oluşan kümeler ve ya açık duran ya da uzun sivri dişlerle dolu bir ağız vardır.",
+			"Diğerleri, aynı soluk gözlerden oluşan kümelerle kaplı eğri kamburlardır.",
+			"Bazı yerlerde koyu ağaçların arasında, içi kırmızı büyük beyaz bitkiler açar ve gövdelerin arasında küçük koyu kırmızı bitkiler büyür.",
+			"Açıklıklardaki zemin koyu mavi ve gridir; ince, soluk kökler zemini kat eder; tüy gibi mavimsi gri eğrelti şekilleri ve pas rengi yaprak lekeleri vardır.",
+			{
+				"season=Drizzle": "Hafif yağmur yağar ve ıslak ağaçların üzerinde soğuk, mavi bir ışık parlar.",
+				"season=Clearance": "Işık açıktır ve mora çalar, zemin koyu mora döner ve ağaçların siyah şekilleri kolayca görülür.",
+				"season=Storm": "Şiddetli yağmur yağar ve orman neredeyse tamamen siyahtır, açıklıklarda soğuk, mavi bir ışık vardır."
+			}
+		]
+	},
+	"The Marshlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Soğuk, soluk bir zemin üzerinde dev mavi mantarlardan oluşan bir orman.",
+			"Mantarlar ağaçlar kadar büyüktür ve şapkaları yuvarlak, siyah deliklerle noktalıdır.",
+			"Bazılarının şapkası geniş ve düzensizdir, bazılarının üstü düzdür, bazıları da yukarı doğru huni gibi açılır ve içinde parlak mavi, yuvarlak başlı küçük mantar kümeleri büyür.",
+			"Birçok şapkanın üzerinde, uzun kehribar rengi kanatları kalkık, iri, soluk renkli böcekler oturur.",
+			"Mantarların arasında şurada burada, üstünde uzun, ince dikenler olan soluk mavi kabuklar durur.",
+			"Açıklıklardaki zemin sert ve düzdür; beyaz, gri ve turkuaz çizgilidir ve bazı yerlerde yan yana dizilmiş taşlardan daireler vardır.",
+			"Zeminin üzerinde altın turuncu likenler ve küçük yeşil lekeler büyür.",
+			{
+				"season=Drizzle": "Hafif yağmur, loş, mavimsi yeşil bir ışıkta yağar ve her şey ıslak görünür.",
+				"season=Clearance": "Açık, ılık ışık açık zemini krem renkli, soluk bir turkuaza ve likenleri altın rengine boyar.",
+				"season=Storm": "Şiddetli yağmur yağar, mantarlar gece mavisidir ve çıplak zeminde soğuk, soluk bir parlaklık vardır."
+			},
+			"Orman soğuk, nemli ve tuhaf görünür."
+		]
+	},
+	"Wasteland": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Zeytin sarısı ağaçların dev, kırık kütüklerin arasında durduğu, yarı yıkık bir orman.",
+			"Yaşayan ağaçlar, katmanlar halinde uzun, sarkan yapraklardan oluşan konilerdir; üstte hardal ve zeytin rengi, altta daha koyudur.",
+			"Kütükler soluk gri ve içi boştur, üst uçları uzun kıymıklardan oluşan bir halka halinde kırılmıştır.",
+			"Bazı kütüklerin yanlarındaki çatlaklarda bir şey parlak kırmızımsı turuncu parlar.",
+			"Açıklıklarda zeytin yeşili ot, daha koyu karayosunu lekeleri ve kahverengi çamur izleri vardır.",
+			{
+				"season=Drizzle": "Hafif yağmur düz, loş bir ışıkta yağar ve zeytin rengi yapraklar donuk görünür.",
+				"season=Clearance": "Hava açık ve ılıktır ve yapraklar parlak sarımsı altın rengidir.",
+				"season=Storm": "Şiddetli yağmur yağar, yapraklar neredeyse siyahtır, ölü odun morumsu gridir ve kırmızımsı turuncu parıltı karanlıkta öne çıkar."
+			},
+			"Orman yanmış ve hüzünlü görünür."
+		]
+	}
+}

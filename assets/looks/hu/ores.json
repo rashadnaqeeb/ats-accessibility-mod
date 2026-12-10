@@ -1,0 +1,26 @@
+{
+	"Coal Ore": {
+		"text": [
+			"Sötét sziklatömbök alacsony halma, némelyik majdnem fekete, némelyik tompa szürkészöld.",
+			"A fekete tömbök a szén. Fényesek és hullámosak, és sötétkéken csillognak, ahol a fény éri őket.",
+			"A szürkészöld tömbök sima kőzet, kerekek, sötétebb vonalakkal rajtuk.",
+			"Néhány keskeny, hegyes kő mindkét fajtából függőlegesen áll a halomban."
+		]
+	},
+	"Copper Ore": {
+		"text": [
+			"Sziklatömbök alacsony halma, részben sötétkék kő, részben élénk narancssárga réz.",
+			"Réz borítja a legnagyobb sziklatömbök tetejét, hullámosan és fényesen, alul sötét kősávok látszanak.",
+			"Közöttük vastag, hegyes, tömör rézkristályok állnak, némelyiken zöld patinacsíkokkal.",
+			"Kisebb, sima kék kövek töltik ki a hézagokat, és a szélén is fekszenek."
+		]
+	},
+	"Salt Ore": {
+		"text": [
+			"Sziklatömbök alacsony halma, részben sötétkék kő, részben fehér só.",
+			"Só borítja a legnagyobb sziklatömbök tetejét, krétafehéren, szürke árnyékokkal és halvány sárga erekkel, alul sötétkék kősávok látszanak.",
+			"Közöttük vastag, sima, hegyes fehér sókristályok állnak.",
+			"Kisebb, sima kék kövek töltik ki a hézagokat, és a szélén is fekszenek."
+		]
+	}
+}

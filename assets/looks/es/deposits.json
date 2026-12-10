@@ -1,0 +1,372 @@
+{
+	"Marsh Infinite Node Grain 1": {
+		"text": [
+			"Una única espiga gigante de trigo, tan gruesa como el tronco de un árbol, con un enorme grano colgando de la punta.",
+			"El tallo está retorcido y acanalado, de color verde azulado oscuro abajo, luego marrón y luego amarillo paja pálido, con una raya ámbar brillante a lo largo de un lado.",
+			"Se estrecha hacia arriba y se dobla en forma de gancho.",
+			"El grano es liso y con forma de huevo, marrón por arriba y amarillo dorado por abajo, y alrededor de su mitad superior cuelgan hojas desgarradas de color paja.",
+			"Más hojas dentadas de este tipo, amarillas y marrones, crecen espesas alrededor de la base del tallo."
+		]
+	},
+	"Marsh Infinite Node Meat 1": {
+		"text": [
+			"Un monstruo marino muerto, con forma de ballena, tumbado y doblado en curva en un charco de limo.",
+			"Su piel es de color verde azulado oscuro, lisa y brillante a lo largo del lomo y muy arrugada alrededor de la cabeza.",
+			"La cabeza es roma, y en la parte delantera hay un ojo enorme, blanco turbio y con venas rojas, bajo un párpado grueso.",
+			"Debajo del ojo, la boca cuelga muy abierta, con dientes cortos, afilados y amarillentos.",
+			"Detrás de la boca hay una aleta pequeña, y el cuerpo se curva hasta una cola ancha y oscura que descansa en el suelo.",
+			"Un limo pálido y fibroso cubre el vientre y parte del lomo, y se extiende por el suelo en una capa irregular. Del limo y del lomo sobresalen unas ramificaciones finas y sin hojas."
+		]
+	},
+	"Marsh Infinite Node Mushrooms 1": {
+		"text": [
+			"Una seta gigante gris sobre un tallo torcido, con una espiral azul brillante encima del sombrero.",
+			"El sombrero es una cúpula ancha y pesada de carne gris rugosa en capas, y las bandas azul vivo de la espiral se enroscan alrededor de su centro.",
+			"El tallo está doblado en zigzag. Desde una base muy gruesa se inclina hacia un lado, vuelve hacia atrás y luego sube hasta el sombrero.",
+			"Del tallo crecen, sobre tallos finos y enroscados, pequeñas setas azules, cada una con un suave resplandor azul alrededor.",
+			"Alrededor de la base, en el suelo, hay un anillo de lóbulos gruesos y redondeados de color turquesa, con manchas brillantes."
+		]
+	},
+	"Marsh Node Big Reptile Nest - Big 1": {
+		"text": [
+			"Una sanguijuela enorme y gorda, con aletas como las de una foca, tumbada muerta boca abajo.",
+			"Su piel es verde azulada y brillante, con arrugas profundas que rodean el cuerpo y manchas marrones en el lomo hinchado.",
+			"Las dos aletas anchas están extendidas a los lados, y la parte trasera se divide en un par de aletas de cola puntiagudas.",
+			"En la parte delantera hay un cuello grueso y arrugado, doblado hacia un lado, que se vuelve rojo carne hacia el extremo.",
+			"El cuello no tiene cabeza ni cara. Termina en una boca redonda y abierta, bordeada de pequeños colmillos blancos."
+		]
+	},
+	"Marsh Node Big Reptile Nest - Small 1": {
+		"text": [
+			"Una sanguijuela grande y gorda, con aletas como las de una foca, tumbada muerta con el cuello largo estirado por el suelo.",
+			"El cuerpo es una joroba lisa verde azulada cubierta de arrugas finas, parduzca hacia la cola y marcada con unas pocas manchas oscuras.",
+			"Las dos aletas anchas están a los lados, y la cola es un par de aletas puntiagudas.",
+			"El cuello es grueso y tiene pliegues profundos en toda su longitud, y se vuelve rojo carne hacia el extremo.",
+			"No tiene cara, solo una boca redonda y abierta con un anillo de dientes pequeños y afilados en el interior."
+		]
+	},
+	"Marsh Node Insect Nest - Big 1": {
+		"text": [
+			"Una vaina gigante sobre un montículo de barro marrón, abierta por arriba en tres cáscaras gruesas y puntiagudas.",
+			"Las cáscaras se alzan en un círculo, con huecos profundos entre ellas.",
+			"Por fuera tienen rayas naranjas, crema y moradas, con pequeños agujeros oscuros y bultos redondos y pálidos. Por dentro son de color rojo oscuro y carnosas.",
+			"Unas larvas amarillas, gordas y brillantes llenan el fondo de la vaina, y más larvas están en hileras en el suelo, alrededor del pie del montículo.",
+			"Del barro sobresalen espinas largas, rectas y de color verde pálido."
+		]
+	},
+	"Marsh Node Insect Nest - Small 1": {
+		"text": [
+			"Una vaina grande, hundida en un montón de barro marrón, abierta por arriba en tres cáscaras gruesas y puntiagudas.",
+			"Las cáscaras se alzan en un círculo, con huecos profundos entre ellas.",
+			"Por fuera tienen rayas naranjas, crema y moradas, con pequeños agujeros oscuros y bultos redondos y pálidos. Por dentro son de color rojo oscuro y carnosas.",
+			"Un pequeño montón de larvas amarillas, gordas y brillantes está en el fondo de la vaina."
+		]
+	},
+	"Marsh Node Mushroom Deposit - Big 1": {
+		"text": [
+			"Un parche ancho de unas veinte setas de sombrero naranja, grandes y pequeñas, que crecen muy juntas.",
+			"Los sombreros son brillantes, con anillos ondulados de un naranja vivo y marrón rojizo oscuro, y cada uno tiene un borde blanco desigual.",
+			"Algunos sombreros son cúpulas anchas y bajas, y otros suben hasta una punta doblada.",
+			"Los tallos son gruesos, acanalados y de color blanco grisáceo, con manchas verdes, y muchos se inclinan hacia fuera."
+		]
+	},
+	"Marsh Node Mushroom Deposit - Small 1": {
+		"text": [
+			"Un grupo de unas diez setas gruesas con sombreros naranjas y brillantes.",
+			"Anillos ondulados de marrón rojizo oscuro rodean los sombreros, que son de un naranja liso en la parte más alta y tienen un borde blanco desigual.",
+			"Algunos sombreros son cúpulas anchas y bajas. Los demás son altos y puntiagudos, y se inclinan en distintas direcciones.",
+			"Los tallos son acanalados y de color gris pálido con manchas verdes, y se ensanchan en la parte de abajo."
+		]
+	},
+	"Marsh Node Small Reptile Nest - Big 1": {
+		"text": [
+			"Un nido bajo y redondo de barro oscuro, lleno de decenas de huevos pequeños.",
+			"Los huevos están de pie, muy apretados entre sí, en tonos suaves de rosa, crema y gris azulado.",
+			"Un borde irregular de tierra marrón los rodea.",
+			"Fuera del borde, el barro se extiende plano, con guijarros y un límite desigual.",
+			"Aquí no hay ninguna serpiente."
+		]
+	},
+	"Marsh Node Small Reptile Nest - Small 1": {
+		"text": [
+			"Un nido bajo y redondo de barro oscuro, con un montón de una docena de huevos grandes en el centro.",
+			"Los huevos son lisos y ovalados, de color rosa pálido y gris azulado, y el más grande está de pie por encima de los demás.",
+			"Un borde irregular de tierra marrón los rodea.",
+			"Fuera del borde, el barro se extiende plano, con guijarros grises y un límite desigual.",
+			"Aquí no hay ninguna serpiente."
+		]
+	},
+	"Marsh Node Stone Deposit - Big 1": {
+		"text": [
+			"Un grupo grande de rocas gris oscuro, en parte cubiertas de plantas verdes.",
+			"La más grande es un peñasco irregular de parte superior redondeada, con musgo y hojas de un verde vivo por encima y por un lado.",
+			"Varias piedras altas y puntiagudas se alzan muy cerca a su alrededor, y la más alta sobresale por encima del peñasco.",
+			"A su lado hay una roca más baja y plana con hojas frondosas de color verde azulado encima, y alrededor de la base hay piedras pequeñas y lisas."
+		]
+	},
+	"Marsh Node Stone Deposit - Small 1": {
+		"text": [
+			"Un peñasco grande y áspero con plantas verdes que crecen por encima.",
+			"Musgo verde vivo y hojas pequeñas cubren la parte superior y cuelgan por detrás, y por los lados sobresalen ramitas de hojas más oscuras.",
+			"La roca desnuda de abajo es de color gris oscuro, con grietas profundas.",
+			"Dos piedras altas y puntiagudas se apoyan contra él, una a cada lado, y alrededor de la base hay piedras más pequeñas y planas."
+		]
+	},
+	"Moor Node Herbs - Big 1": {
+		"text": [
+			"Un parche espeso de campanillas azules gigantes, con sus grandes flores colgando hacia abajo.",
+			"Cada flor es una campana de color azul violeta intenso, más pálida en la parte de arriba, con pétalos puntiagudos que se vuelven hacia fuera por abajo y un pequeño cuello verde donde se une al tallo.",
+			"Los tallos son muy gruesos, de color verde oscuro abajo y verde vivo donde se curvan por arriba, y algunos se bifurcan para sostener dos flores.",
+			"De los tallos salen hojas verdes, anchas y puntiagudas que llenan el espacio bajo las flores."
+		]
+	},
+	"Moor Node Herbs - Small 1": {
+		"text": [
+			"Unas pocas campanillas azules gigantes sobre tallos verdes y gruesos, con sus grandes flores colgando hacia abajo.",
+			"Los tallos suben rectos, algunos se bifurcan en dos, y cada uno se curva en la parte de arriba formando un gancho suave.",
+			"De cada gancho cuelga una flor grande con forma de campana, azul oscuro y violeta, con un cuello verde arriba y largas puntas de pétalo que se vuelven hacia fuera.",
+			"De cada tallo salen unas pocas hojas anchas y con nervios, algunas puntiagudas y otras casi redondas."
+		]
+	},
+	"Moor Node Reed Deposit - Big 1": {
+		"text": [
+			"Un parche grande y espeso de espadañas, juncos altos con largas puntas marrones.",
+			"Las puntas son gruesas, redondeadas y aterciopeladas, y de la punta de cada una se enrosca una hebra larga y fina.",
+			"Hay decenas, inclinadas en todas las direcciones sobre tallos de color verde azulado oscuro.",
+			"Hojas largas y planas crecen a poca altura entre los tallos, unas de color verde grisáceo y otras de un amarillo vivo."
+		]
+	},
+	"Moor Node Reed Deposit - Small 1": {
+		"text": [
+			"Unas pocas matas de espadañas, juncos altos con largas puntas marrones.",
+			"Las puntas son gruesas y redondeadas, y cada una se estrecha en una punta larga y fina.",
+			"Se inclinan hacia fuera en todos los ángulos sobre tallos lisos de color verde azulado oscuro, que crecen muy juntos por la parte de abajo.",
+			"Hojas largas y planas se curvan hacia fuera a su alrededor, casi todas de un verde apagado, con algunas de amarillo dorado."
+		]
+	},
+	"Moor Node Swamp Wheat - Big 1": {
+		"text": [
+			"Un parche denso y desordenado de plantas de color paja, con hojas anchas y dentadas.",
+			"Crecen en matas espesas, una al lado de otra, y las matas más altas están en el centro.",
+			"En cada mata, unas hojas largas de bordes aserrados salen de la raíz y se curvan hacia abajo.",
+			"Las hojas son de color marrón oscuro en la base y dorado pálido en las puntas.",
+			"Entre ellas sobresalen, en todas direcciones, espigas doradas, finas y rígidas."
+		]
+	},
+	"Moor Node Swamp Wheat - Small 1": {
+		"text": [
+			"Unas pocas matas espesas de cereal silvestre, del color de la paja seca.",
+			"Hojas largas y anchas de bordes aserrados crecen desde el suelo y se doblan hacia fuera.",
+			"Son de color marrón oscuro abajo y dorado pálido hacia las puntas.",
+			"Entre ellas sobresalen, en todas direcciones, espigas doradas, finas y rígidas."
+		]
+	},
+	"Universal Node Clay Deposit - Big 1": {
+		"text": [
+			"Cuatro grandes montículos de arcilla naranja, muy juntos.",
+			"Tres de ellos son altos y uno es bajo. Son lisos y redondeados, con arrugas y pliegues, y las crestas brillan en un amarillo suave.",
+			"El color se oscurece hasta el marrón en los costados y hasta el gris oscuro a ras del suelo.",
+			"Pequeñas piedras de color gris azulado están alrededor de los bordes."
+		]
+	},
+	"Universal Node Clay Deposit - Small 1": {
+		"text": [
+			"Un único montículo grande de arcilla naranja, con rocas de color gris azulado a su alrededor.",
+			"El montículo es alto y redondo por un extremo y baja en pendiente por el otro, con pliegues suaves y abolladuras por todas partes.",
+			"Es de un naranja vivo arriba, luego marrón rojizo y luego gris en la base.",
+			"Las rocas de alrededor son lisas, de bordes ásperos y con vetas más oscuras."
+		]
+	},
+	"Universal Node Dewberries - Big 1": {
+		"text": [
+			"Cinco arbustos redondos y frondosos que crecen muy juntos, cubiertos de bayas rojas.",
+			"Cada arbusto es una cúpula espesa de hojas verdes en capas superpuestas, de verde claro por arriba y de verde azulado oscuro en la sombra.",
+			"Las bayas son de un rojo vivo, brillantes y muy grandes, y cuelgan por todos los arbustos en racimos de tres o cuatro.",
+			"Entre las hojas sobresalen algunas ramitas grises sin hojas, con más bayas."
+		]
+	},
+	"Universal Node Dewberries - Small 1": {
+		"text": [
+			"Un único arbusto redondo y frondoso, cubierto de bayas rojas y brillantes.",
+			"Sus hojas cuelgan en tres capas irregulares, de verde claro arriba y verde azulado oscuro hacia abajo.",
+			"Las bayas son muy grandes y perfectamente redondas, y crecen en racimos de dos, tres o cuatro.",
+			"A los lados sobresalen unas pocas ramitas grises y torcidas, y abajo se ve un trozo corto de tronco."
+		]
+	},
+	"Universal Node Leather - Big 1": {
+		"text": [
+			"La piel vacía de un insecto enorme, de pie sobre seis patas largas y finas.",
+			"El cuerpo es un caparazón hueco y abultado, sostenido en alto sobre el suelo y cubierto de placas de color hueso con líneas marrón oscuro entre ellas.",
+			"En la parte trasera está abierto en dos aletas rígidas, muy separadas, y el interior es negro.",
+			"En la parte delantera cuelga la cabeza pequeña, con un hocico fino entre dos largas antenas en forma de gancho.",
+			"Las patas son verdes y marrones. Se doblan bruscamente justo debajo del cuerpo y luego bajan hasta unos pies largos y finos que descansan planos en el suelo."
+		]
+	},
+	"Universal Node Leather - Big 2": {
+		"text": [
+			"La piel vacía de un insecto enorme, erguido sobre seis patas largas y finas.",
+			"El cuerpo está muy inclinado, con la cabeza arriba y el extremo de la cola colgando abajo.",
+			"Dos largas antenas en forma de gancho se alzan desde la cabeza.",
+			"El lomo está cubierto de placas de color hueso, con un tinte verde azulado, y líneas marrón oscuro entre ellas.",
+			"En el extremo bajo, el caparazón se abre en dos aletas largas, y el interior es negro.",
+			"Las patas son verdes y nudosas, con pies largos y finos estirados por el suelo."
+		]
+	},
+	"Universal Node Leather - Big 3": {
+		"text": [
+			"La piel vacía de un insecto enorme, agachado sobre seis patas largas y dobladas.",
+			"Las patas son finas y de color marrón verdoso. Las rodillas están a la altura del lomo, y más altas por un lado que por el otro.",
+			"El cuerpo cuelga entre ellas, un caparazón hueco cubierto de placas de color hueso con líneas marrón oscuro entre ellas.",
+			"En la parte trasera está abierto en dos aletas gruesas y curvas, y el interior es negro.",
+			"En la parte delantera, la cabeza pequeña está inclinada hacia el suelo, con un hocico fino y dos antenas pálidas en forma de gancho que cuelgan de ella."
+		]
+	},
+	"Universal Node Leather - Small 1": {
+		"text": [
+			"La piel vacía de un insecto grande, agachado sobre seis patas largas y dobladas.",
+			"Las patas son finas y de color marrón verdoso. Las rodillas están a la altura del lomo, y más altas por un lado que por el otro.",
+			"El cuerpo cuelga entre ellas, un caparazón hueco cubierto de placas de color hueso con líneas marrón oscuro entre ellas.",
+			"En la parte trasera está abierto en dos aletas gruesas y curvas, y el interior es negro.",
+			"En la parte delantera, la cabeza pequeña está inclinada hacia el suelo, con un hocico fino y dos antenas pálidas en forma de gancho que cuelgan de ella."
+		]
+	},
+	"Universal Node Leather - Small 2": {
+		"text": [
+			"La piel vacía de un insecto grande, de pie sobre seis patas largas y finas.",
+			"El cuerpo es un caparazón hueco y abultado, sostenido en alto sobre el suelo y cubierto de placas de color hueso con líneas marrón oscuro entre ellas.",
+			"En la parte trasera está abierto en dos solapas rígidas, muy separadas, y el interior es negro.",
+			"En la parte delantera cuelga la cabeza pequeña, con un hocico fino entre dos largas antenas en forma de gancho.",
+			"Las patas son verdes y marrones. Se doblan bruscamente justo debajo del cuerpo y luego bajan hasta unos pies largos y finos que descansan planos en el suelo."
+		]
+	},
+	"Universal Node Mushroom Deposit - Big 1": {
+		"text": [
+			"Un grupo grande de setas blancas, con brillantes manchas negras por todo el sombrero.",
+			"Las manchas son redondas y parecen húmedas, y entre ellas corren finas líneas de color naranja óxido.",
+			"Son más densas cerca de la parte alta de cada sombrero, alrededor de una pequeña estrella blanca, y los bordes tienen vetas grises.",
+			"Algunos sombreros son cúpulas lisas y otros son puntiagudos.",
+			"Los tallos son gruesos, acanalados y grises, con manchas verdes, y están muy juntos."
+		]
+	},
+	"Universal Node Mushroom Deposit - Small 1": {
+		"text": [
+			"Un grupo pequeño de setas blancas, con brillantes manchas negras en la parte alta de cada sombrero.",
+			"Líneas de color naranja óxido corren entre las manchas, y el blanco se vuelve vetas de gris oscuro en el borde.",
+			"Una seta ancha de parte superior redondeada está en el centro. Las que la rodean son en su mayoría más pequeñas, y muchas son puntiagudas y se inclinan alejándose de ella.",
+			"Los tallos son acanalados y grises, gruesos en la base y manchados de verde."
+		]
+	},
+	"Universal Node Root Deposit - Big 1": {
+		"text": [
+			"Una gran maraña de raíces gruesas y pálidas, que salen del suelo formando lazos.",
+			"La raíz más grande, que es muy gruesa, se arquea en el centro, y otras más pequeñas se retuercen a su alrededor.",
+			"De ellas crecen muchos brotes finos y enroscados, cada uno con una punta afilada.",
+			"La piel es lisa y de color beige cremoso, con vetas marrones y manchas de un verde vivo cerca de la tierra, y algunos extremos de las raíces son de color verde oscuro o rojo óxido."
+		]
+	},
+	"Universal Node Root Deposit - Small 1": {
+		"text": [
+			"Una maraña compacta de raíces gruesas y amarillentas sobre el suelo.",
+			"Una raíz grande se arquea en el centro, y las otras se enroscan a su alrededor en lazos apretados.",
+			"De todas ellas crecen brotes finos, curvos y con la punta afilada.",
+			"Las raíces son de color marrón arena con manchas de un verde vivo, y sus extremos son de color verde oscuro o marrón rojizo."
+		]
+	},
+	"Universal Node Sea Marrow Deposit - Big 1": {
+		"text": [
+			"Tres peñascos de color verde azulado, con esqueletos de peces espinosos encima.",
+			"Las rocas tienen vetas de bandas gris oscuro y amarillo apagado.",
+			"Sobre cada una de las dos más grandes hay una columna vertebral gris y nudosa, con costillas cortas y una hilera de espinas largas y erguidas. En un extremo hay un cráneo liso con las cuencas huecas y una boca abierta con forma de pico.",
+			"La roca más pequeña solo tiene un trozo de columna vertebral encima, y más huesos y un cráneo suelto están en el suelo entre las rocas."
+		]
+	},
+	"Universal Node Sea Marrow Deposit - Small 1": {
+		"text": [
+			"Una roca grande de color verde azulado, con el esqueleto de un pez espinoso colocado a lo largo de su parte superior.",
+			"La columna vertebral es gruesa y gris, con costillas cortas y nudosas a ambos lados y una hilera de espinas altas y finas que se alzan sobre ella.",
+			"En un extremo, un cráneo liso y pálido cuelga sobre el borde de la roca, con las cuencas huecas y una boca en forma de pico, muy abierta.",
+			"La roca tiene grietas oscuras y manchas de amarillo óxido."
+		]
+	},
+	"Universal Node Stone Deposit - Big 1": {
+		"text": [
+			"Un grupo grande de rocas desnudas de color gris azulado, unas redondeadas y otras puntiagudas.",
+			"En el centro hay un peñasco enorme e irregular, redondo por arriba y con profundas grietas, con una roca baja de parte superior plana a su lado.",
+			"Varias piedras altas y puntiagudas se alzan muy cerca a su alrededor, y la más alta sobresale por encima del peñasco.",
+			"Rocas más pequeñas y lisas, con vetas oscuras y tenues manchas amarillas, están alrededor de la base."
+		]
+	},
+	"Universal Node Stone Deposit - Small - Petrified Necropolis 1": {
+		"text": [
+			"Un peñasco grande y desnudo de piedra gris azulado oscuro, con dos piedras altas y puntiagudas a su lado.",
+			"El peñasco es irregular por un extremo y baja en pendiente suave por el otro, con unas pocas manchas de color óxido.",
+			"Una de las piedras puntiagudas está erguida, y la otra se apoya contra el costado del peñasco.",
+			"Piedras más pequeñas y redondeadas, con vetas oscuras y manchas de amarillo apagado, están alrededor de la base."
+		]
+	},
+	"Universal Node Stormbird Nest - Big 1": {
+		"text": [
+			"Un nido ancho, hondo y redondo, tejido con fuerza con ramitas de color verde oliva y lleno de huevos.",
+			"Hay una docena de huevos, los grandes de pie y los pequeños metidos entre ellos.",
+			"Son azules, verde azulados y verde suave, con manchas más oscuras y más claras.",
+			"Palos gruesos y torcidos sobresalen por los lados y por encima del borde, y ramas grises sin hojas están planas en el suelo, debajo. Aquí no hay ningún pájaro."
+		]
+	},
+	"Universal Node Stormbird Nest - Small 1": {
+		"text": [
+			"Un nido redondo, tejido con fuerza con ramitas de color verde oliva, con unos pocos huevos grandes dentro.",
+			"Los huevos están de pie, y los más grandes sobresalen bastante por encima del borde. Unos son azules y otros de un verde suave, todos con manchas más oscuras y más claras.",
+			"Palos gruesos y torcidos sobresalen por los lados en todos los ángulos.",
+			"Debajo, ramas grises, finas y sin hojas están planas en el suelo. Aquí no hay ningún pájaro."
+		]
+	},
+	"Wood Node Flax - Big 1": {
+		"text": [
+			"Un parche denso de plantas altas con flores azules y suaves.",
+			"Las flores crecen en racimos redondos en la parte alta de los tallos. Cada una tiene cinco pétalos anchos de color azul grisáceo, más oscuros hacia el centro, alrededor de un pequeño punto verde amarillento.",
+			"Los tallos son de color verde oscuro y robustos, y se bifurcan justo debajo de las flores.",
+			"Entre ellos crecen hojas largas y estrechas de un verde vivo."
+		]
+	},
+	"Wood Node Flax - Small 1": {
+		"text": [
+			"Unas pocas plantas altas, cada una con un racimo de flores azules en la parte de arriba.",
+			"Las flores están muy abiertas, con cinco pétalos redondeados de color azul grisáceo que se vuelven azul oscuro alrededor de un punto verde amarillento vivo.",
+			"Los tallos son de color verde oscuro y gruesos, y se ramifican debajo de las flores.",
+			"Hojas largas, lisas y de un verde vivo crecen a su alrededor, unas rectas y otras curvadas hacia fuera."
+		]
+	},
+	"Wood Node Moss Broccoli - Big 1": {
+		"text": [
+			"Un parche de cinco plantas de brócoli, cada una con forma de árbol pequeño.",
+			"Arriba hay un conjunto de cabezas redondas de color verde oscuro y superficie arrugada, muy apretadas entre sí.",
+			"Debajo, un tallo corto de color beige se bifurca en ramas gruesas que sostienen las cabezas.",
+			"Hojas grandes de extremos redondeados se extienden en círculo alrededor de la base de cada tallo, de color verde azulado oscuro en el centro y verde vivo en los bordes."
+		]
+	},
+	"Wood Node Moss Broccoli - Small 1": {
+		"text": [
+			"Tres plantas gruesas de brócoli que crecen muy juntas, cada una con forma de árbol pequeño.",
+			"Cada una tiene un tallo corto de color marrón pálido que se ramifica bajo un conjunto de cabezas redondas de color verde oscuro y superficie arrugada.",
+			"Una planta es más alta que las otras dos.",
+			"Hojas anchas de bordes verde claro se extienden alrededor de la base de los tallos, algunas casi tan anchas como los conjuntos de arriba."
+		]
+	},
+	"Wood Node Snail Broodmother - Big 1": {
+		"text": [
+			"Una concha de caracol gigante, sobre una base ancha en forma de estrella hecha de carne azul.",
+			"La concha es alta y abombada, con bandas de color crema, verde grisáceo y amarillo apagado, y una espiral a cada lado.",
+			"En la parte superior y trasera sobresalen varias aberturas cortas y cuadradas, negras por dentro.",
+			"La carne de debajo es el propio cuerpo del caracol, arrugada, brillante y de color turquesa. Se extiende por todos lados en puntas gruesas con extremos rojo oscuro.",
+			"Espinas largas y pálidas sobresalen de la carne alrededor de la concha. No se ve ninguna cabeza."
+		]
+	},
+	"Wood Node Snail Broodmother - Small 1": {
+		"text": [
+			"Una concha de caracol grande, sobre una base ancha en forma de estrella hecha de carne azul.",
+			"La concha es alta, abombada y cerrada, de color verde pálido, crema y amarillo apagado.",
+			"Una banda ancha con surcos cruza la parte superior, y a cada lado hay una espiral con unas pocas abolladuras al lado.",
+			"La carne de debajo es el propio cuerpo del caracol, arrugada, brillante y de color turquesa. Se extiende por todos lados en puntas gruesas con extremos rojo óxido. No se ve ninguna cabeza."
+		]
+	}
+}

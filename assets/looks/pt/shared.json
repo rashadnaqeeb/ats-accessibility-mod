@@ -1,0 +1,85 @@
+{
+	"construction": {
+		"text": [
+			{
+				"site=early": "Um andaime de madeira vazio, com plataformas de tábuas sobre postes, presas por juntas de metal, com poeira levantando ao redor.",
+				"site=middle": "Um andaime de madeira alto, com plataformas de tábuas sobre postes, presas por juntas de metal, com uma construção meio enterrada saindo do chão dentro dele.",
+				"site=late": "Um andaime baixo de madeira fica em volta das paredes."
+			}
+		]
+	},
+	"cysts": {
+		"text": [
+			{
+				"cysts=one&storm=no": "Um botão fechado, azul-acinzentado, cercado por um anel de folhas verde-vivas, está crescendo na construção.",
+				"cysts=many&storm=no": "Botões fechados, azul-acinzentados, cada um cercado por um anel de folhas verde-vivas, estão crescendo na construção.",
+				"cysts=one&storm=yes": "Uma flor enorme e aberta está crescendo na construção, com pétalas violeta-claras, azul-escuras nas pontas e marcadas com manchas vermelhas e turquesa.",
+				"cysts=many&storm=yes": "Flores enormes e abertas estão crescendo na construção, com pétalas violeta-claras, azul-escuras nas pontas e marcadas com manchas vermelhas e turquesa."
+			}
+		]
+	},
+	"fog": {
+		"text": [
+			{
+				"biome=Bay&season=Drizzle": "Uma névoa espessa, verde-azulado escuro, cobre toda a clareira, até as árvores ao redor da borda.",
+				"biome=Bay&season=Clearance": "Uma névoa espessa, verde-azulado claro, cobre toda a clareira, até as árvores ao redor da borda.",
+				"biome=Bay&season=Storm": "Uma névoa espessa, azul-marinho escuro, cobre toda a clareira, até as árvores ao redor da borda.",
+				"biome=Cave&season=Drizzle": "Uma névoa espessa, azul-aço, cobre toda a clareira, até as árvores ao redor da borda.",
+				"biome=Cave&season=Clearance": "Uma névoa espessa, azul-acinzentado claro, quase branca, cobre toda a clareira, até as árvores ao redor da borda.",
+				"biome=Cave&season=Storm": "Uma névoa espessa, azul-escuro, cobre toda a clareira, até as árvores ao redor da borda.",
+				"biome=Coral Forest&season=Drizzle": "Uma névoa espessa, azul-violeta, com manchas de azul mais claro, cobre toda a clareira, até as árvores ao redor da borda.",
+				"biome=Coral Forest&season=Clearance": "Uma névoa espessa, roxa, quase magenta, cobre toda a clareira, até as árvores ao redor da borda.",
+				"biome=Coral Forest&season=Storm": "Uma névoa espessa, azul-violeta-escuro, cobre toda a clareira, até as árvores ao redor da borda.",
+				"biome=Cursed Royal Woodlands&season=Drizzle": "Uma névoa espessa, azul-marinho escuro, cobre toda a clareira, até as árvores ao redor da borda.",
+				"biome=Cursed Royal Woodlands&season=Clearance": "Uma névoa espessa, azul-esverdeado claro, cobre toda a clareira, até as árvores ao redor da borda.",
+				"biome=Cursed Royal Woodlands&season=Storm": "Uma névoa espessa, azul-royal escuro, cobre toda a clareira, até as árvores ao redor da borda.",
+				"biome=Moorlands&season=Drizzle": "Uma névoa espessa, azul-celeste claro, cobre toda a clareira, até as árvores ao redor da borda.",
+				"biome=Moorlands&season=Clearance": "Uma névoa espessa, azul bem claro, esbranquiçado, cobre toda a clareira, até as árvores ao redor da borda.",
+				"biome=Moorlands&season=Storm": "Uma névoa espessa, azul médio, cobre toda a clareira, até as árvores ao redor da borda.",
+				"biome=Poro Biome&season=Drizzle": "Uma névoa espessa, verde-mar, cobre toda a clareira, até as árvores ao redor da borda.",
+				"biome=Poro Biome&season=Clearance": "Uma névoa espessa, verde-azulado vivo, cobre toda a clareira, até as árvores ao redor da borda.",
+				"biome=Poro Biome&season=Storm": "Uma névoa espessa, verde-azulado escuro, que vai ficando azul-marinho nas bordas, cobre toda a clareira, até as árvores ao redor da borda.",
+				"biome=Royal Woodlands&season=Drizzle": "Uma névoa espessa, azul-acinzentado, cobre toda a clareira, até as árvores ao redor da borda.",
+				"biome=Royal Woodlands&season=Clearance": "Uma névoa espessa, cinza-claro, com um leve tom de lilás, cobre toda a clareira, até as árvores ao redor da borda.",
+				"biome=Royal Woodlands&season=Storm": "Uma névoa espessa, azul-escuro, com um leve tom de violeta, cobre toda a clareira, até as árvores ao redor da borda.",
+				"biome=Sealed Biome&season=Drizzle": "Uma névoa espessa, azul-vivo, com faixas mais claras, cobre toda a clareira, até as árvores ao redor da borda.",
+				"biome=Sealed Biome&season=Clearance": "Uma névoa espessa, violeta-escuro e opaco, cobre toda a clareira, até as árvores ao redor da borda.",
+				"biome=Sealed Biome&season=Storm": "Uma névoa espessa, azul-marinho muito escuro, quase preta, cobre toda a clareira, até as árvores ao redor da borda.",
+				"biome=Wasteland&season=Drizzle": "Uma névoa espessa, bege empoeirado, cobre toda a clareira, até as árvores ao redor da borda.",
+				"biome=Wasteland&season=Clearance": "Uma névoa espessa, ocre dourado, quase amarelo-mostarda, cobre toda a clareira, até as árvores ao redor da borda.",
+				"biome=Wasteland&season=Storm": "Uma névoa espessa, marrom-escuro e opaco, com um leve tom de malva, cobre toda a clareira, até as árvores ao redor da borda.",
+				"biome=The Marshlands&season=Drizzle": "Uma rede de fios azul-acinzentado claro cobre toda a clareira, até as árvores ao redor da borda. Embaixo dela o chão é de um azul-escuro, quase preto, com laranja-ferrugem aparecendo pelas aberturas.",
+				"biome=The Marshlands&season=Clearance": "Uma rede de fios claros cobre toda a clareira, até as árvores ao redor da borda. Embaixo dela o chão é azul-índigo, com laranja-ferrugem fraco aparecendo pelas aberturas.",
+				"biome=The Marshlands&season=Storm": "Uma rede de fios azul-acinzentado claro cobre toda a clareira, até as árvores ao redor da borda. Embaixo dela o chão é azul-marinho escuro, e só um pouco de laranja-ferrugem aparece pelas aberturas.",
+				"biome=other": "Uma névoa espessa cobre toda a clareira, até as árvores ao redor da borda."
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "A superfície da névoa é lisa, com listras escuras fracas que a cruzam em faixas longas e inclinadas.",
+				"biome=Cursed Royal Woodlands": "Muitas listras escuras, quase pretas, cruzam a superfície da névoa em faixas longas e inclinadas.",
+				"biome=Moorlands": "A superfície da névoa é lisa, com manchas escuras e suaves de nuvem passando por ela."
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Cursed Royal Woodlands,Moorlands,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "Não se vê nada do chão por baixo."
+			},
+			{
+				"marker=dangerous": "Acima do meio da clareira flutua o crânio claro, cor de osso, de um animal com focinho longo e estreito e dentes à mostra, visto de frente. Dois chifres grandes, marrom-escuro, saem da cabeça para cada lado, curvam-se e terminam em espirais fechadas, com pequenos espinhos ao longo deles.",
+				"marker=forbidden": "Acima do meio da clareira flutua um escudo preto e cheio de pontas, em forma de cabeça de lobo com orelhas pontudas, com um brilho vermelho ao redor da borda. Sobre ele está o crânio claro, cor de osso, de um animal rosnando, com olhos vermelhos brilhantes, uma rachadura escura descendo pela testa e mandíbulas bem abertas, cheias de presas longas.",
+				"marker=none&info=yes": "Acima do meio da clareira flutua um pequeno losango laranja com borda escura e a letra i preta."
+			},
+			{
+				"marker=dangerous&info=yes": "Ao lado da ponta do chifre direito há um pequeno losango laranja com borda escura e a letra i preta.",
+				"marker=forbidden&info=yes": "Na parte superior direita do escudo há um pequeno losango laranja com borda escura e a letra i preta."
+			}
+		]
+	},
+	"worldfog": {
+		"text": [
+			"Nuvens de tempestade azul-escura cobrem a terra, em camadas pesadas e rodopiantes de azul-marinho e cinza-ardósia.",
+			"Riscos finos de chuva caem através delas, e algumas poucas linhas escuras fracas, em zigue-zague, cruzam as nuvens.",
+			"Não se vê nada da terra abaixo.",
+			{
+				"marker=object": "Um ponto de interrogação dourado flutua acima das nuvens."
+			}
+		]
+	}
+}

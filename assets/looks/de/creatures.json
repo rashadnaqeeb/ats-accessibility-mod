@@ -1,0 +1,79 @@
+{
+	"Blight Cyst": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"storm=no": "Eine dicke, runde Blütenknospe, graublau und fest geschlossen, mit einem Ring aus dunkelblauen Spitzen oben und fünf grünen Blättern, die sich darunter ausbreiten.",
+				"storm=yes": "Eine riesige blaue und violette Blume, weit geöffnet, mit einem Maul voller Reißzähne in der Mitte."
+			},
+			{
+				"storm=no": "Die Knospe ist in überlappende Blütenblätter gehüllt, die mit Reihen heller, erhabener, V-förmiger Rippen bedeckt sind.",
+				"storm=yes": "Die Blütenblätter sind lang und spitz, und ihre dunkelblauen Spitzen biegen sich nach außen."
+			},
+			{
+				"storm=no": "Die dunklen Spitzen oben sind die Enden der Blütenblätter, die sich nach außen biegen.",
+				"storm=yes": "Außen sind die Blütenblätter graviolett, mit Reihen heller, erhabener, V-förmiger Rippen."
+			},
+			{
+				"storm=no": "Zwischen den Spitzen ist ein kleiner Spalt, durch den innen ein wenig Rot und Türkis zu sehen ist.",
+				"storm=yes": "Innen sind die Blütenblätter violett, und jedes hat eine Gruppe türkisfarbener Flecken mit rotem Rand."
+			},
+			{
+				"storm=yes": "Das Maul hat dicke violette Lippen um einen dunklen Schlund, mit gebogenen elfenbeinfarbenen Reißzähnen, die in alle Richtungen abstehen, und etwas Glänzendes, Blaues ist zwischen ihnen zusammengerollt."
+			},
+			{
+				"storm=no": "Die Blätter sind breit und spitz, in der Mitte grün und an den Rändern gelb.",
+				"storm=yes": "Nur die Spitze eines grünen Blattes ist unter der Blume zu sehen."
+			}
+		]
+	},
+	"Blight Fighter Automaton": {
+		"text": [
+			"Ein großer, dünner Metallmann in zerbeulter blaugrüner Rüstung, mit einer kurzen Kanone, die mitten aus der Brust gerade nach vorn ragt.",
+			"Auf dem Kopf sitzt ein offener Metalltrichter, oben weit und voll mit leuchtend türkisfarbenem Wasser.",
+			"Das Gesicht darunter ist eine schmale Eisenmaske mit zwei runden, leuchtend grünen Augen.",
+			"Zu beiden Seiten des Halses sind zerbrochene Bretter befestigt, und aus jeder Schulter ragt eine gezackte Metallplatte nach oben.",
+			"Die Arme sind dünn, mit weiteren Brettern um die Unterarme gebunden, und sie enden in dicken, gegliederten Metallfingern.",
+			"Die Beine sind bis zum Knie dünn, mit breiten, vernieteten Schienbeinschützern.",
+			"Auf dem Rücken sitzt ein großer runder Kessel aus blauem und kupferfarbenem Metall, mit gebogenen Rohren, die ringsum abstehen."
+		]
+	},
+	"Cat": {
+		"text": [
+			"Halb Kätzchen, halb Hai: ein kräftiges, haarloses Tier auf vier dicken Beinen, mit einer Haifischflosse auf dem Rücken und einem Haifischschwanz.",
+			"Seine glatte Haut ist goldorange mit dunkleren rostfarbenen Flecken, und Kinn, Kehle und Bauch sind weiß.",
+			"Der Kopf ist breit, mit zwei kleinen Ohren in Form von Flossen und großen hellblauen Augen mit dunklen Linien darum.",
+			"Braune Sommersprossen sprenkeln die Wangen, hinter jeder eine Reihe gebogener Kiemenschlitze, und das breite Maul ist zu einem Lächeln nach oben gezogen.",
+			"Die Flosse ragt zwischen den Schultern auf, hoch und spitz.",
+			"Die Beine werden nach unten hin dunkelbraun und enden in großen runden Pfoten.",
+			"Der dicke Schwanz schwingt nach hinten aus und endet in zwei spitzen Lappen."
+		]
+	},
+	"Hauler Cart": {
+		"text": [
+			"Ein kleiner, tiefer Karren auf vier Rädern, oben und vorn offen, mit vier dünnen Metallarmen, die aus der Vorderseite ragen.",
+			"Sein Rahmen besteht aus verbeultem blaugrauem Metall, mit einem dicken Rand oben und einem stabilen Pfosten an jeder Ecke.",
+			"Die Seiten bestehen aus unebenen orangebraunen Brettern mit ausgefransten Enden und einer Lücke dazwischen, und ordentliche senkrechte Bretter schließen die Rückseite.",
+			"Das Innere ist dunkel, und zwei gebogene Metallbänder verlaufen oben über die offene Vorderseite.",
+			"Jeder Arm hat mehrere Gelenke und endet in einer einzelnen langen, gebogenen Kralle. Ein Arm reicht über den Rand hinaus nach oben, und die anderen drei hängen tief vor dem Karren.",
+			"Die Räder sind dick und achteckig und stehen weit vom Wagenkörper ab."
+		]
+	},
+	"Large Woodcutter Automaton": {
+		"text": [
+			"Ein großer, dünner Metallmann in zerkratzter blaugrüner Rüstung, mit einer riesigen Kreissäge anstelle der linken Hand.",
+			"Auf dem Kopf sitzt ein offener Metalltrichter, oben weit und voll mit türkisfarbenem Wasser.",
+			"Das Gesicht darunter ist eine schmale Eisenmaske mit zwei runden, leuchtend grünen Augen.",
+			"Die Brust ist ein runder Eisentopf mit einer Reihe senkrechter Schlitze, und aus jeder Schulter ragt eine gezackte Metallplatte nach oben.",
+			"Die Säge hängt fast bis zum Boden, eine helle Stahlscheibe mit langen, hakenförmigen Zähnen und einem schweren, runden Schutz über der oberen Hälfte.",
+			"Der rechte Arm endet in dicken Metallfingern, und sein Handgelenk ist mit zersplitterten Brettern umwickelt.",
+			"Die Beine sind dünn, mit vernieteten Schienbeinschützern.",
+			"Auf dem Rücken sitzt ein großer runder Kessel aus blauem und kupferfarbenem Metall, mit kurzen, spitzen Rohren, die ringsum abstehen."
+		]
+	}
+}

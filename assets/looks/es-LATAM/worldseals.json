@@ -1,0 +1,161 @@
+{
+	"0 Normal Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Una runa enorme de verde vivo, que flota en posición vertical sobre un marco negro de seis lados con bordes delgados de bronce dorado, con tierra que se ve en su interior.",
+				"fog=yes": "Una runa enorme de verde vivo, que flota en posición vertical sobre las nubes."
+			},
+			"La mitad izquierda de la runa es una media luna gruesa de bordes dentados, abierta hacia la derecha.",
+			"La media luna tiene una punta roma en la parte superior, y su extremo inferior se angosta hacia la derecha.",
+			"Desde la parte superior de la media luna, un brazo se extiende hacia la derecha y baja un poco en el camino.",
+			"En su extremo, el brazo se vuelve hacia arriba en un gancho delgado y curvo.",
+			"Un pequeño rombo separado flota debajo del brazo, a la derecha del extremo inferior de la media luna.",
+			"Una luz verde brilla alrededor de la runa.",
+			"Un círculo mágico de líneas delgadas y verdes se encuentra detrás de la runa.",
+			"Pequeñas chispas verdes flotan a su alrededor, y un tenue haz de luz de verde pálido sube desde la runa en línea recta hacia arriba."
+		]
+	},
+	"1 Hard Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Una runa enorme de cian vivo, que flota en posición vertical sobre un marco negro de seis lados con bordes delgados de bronce dorado, con tierra que se ve en su interior.",
+				"fog=yes": "Una runa enorme de cian vivo, que flota en posición vertical sobre las nubes."
+			},
+			"La runa es una forma ancha e irregular con puntas en forma de gancho alrededor de su borde.",
+			"En el lado izquierdo, un gancho grande se curva hacia abajo en la parte superior, uno más pequeño sobresale debajo de él, y una punta ancha sobresale en la parte inferior.",
+			"A la derecha, un brazo grueso termina en dos puntas que se vuelven hacia abajo.",
+			"Una muesca grande y redonda está cortada en el lado inferior derecho.",
+			"Debajo de la muesca, la runa termina en una esquina afilada en la parte inferior y una punta larga hacia la derecha.",
+			"El resplandor a su alrededor es de azul intenso.",
+			"Un círculo mágico de líneas delgadas y azules se encuentra detrás de la runa."
+		]
+	},
+	"13 Ascension X Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Una runa enorme de azul vivo con la forma de un anillo grueso e interrumpido, que flota en posición vertical sobre un marco negro de seis lados con bordes delgados de bronce dorado, con tierra que se ve en su interior.",
+				"fog=yes": "Una runa enorme de azul vivo con la forma de un anillo grueso e interrumpido, que flota en posición vertical sobre las nubes."
+			},
+			"El exterior del anillo tiene cinco esquinas, y la mayoría sobresale en puntas afiladas.",
+			"El anillo está abierto a la derecha, donde sus dos extremos se angostan hasta formar puntas delgadas y casi se tocan.",
+			"El espacio del medio tiene un borde irregular y está lleno de luz violeta.",
+			"La runa es cian en la parte superior y se vuelve hacia el violeta en el punto más bajo, y el resplandor a su alrededor es morado.",
+			"Un círculo mágico de líneas delgadas y azules se encuentra detrás de la runa."
+		]
+	},
+	"18 Ascension XV Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Una runa enorme de rojo vivo con la forma de una copa con dos brazos levantados, que flota en posición vertical sobre un marco negro de seis lados con bordes delgados de bronce dorado, con tierra que se ve en su interior.",
+				"fog=yes": "Una runa enorme de rojo vivo con la forma de una copa con dos brazos levantados, que flota en posición vertical sobre las nubes."
+			},
+			"La copa es ancha y pesada, con puntas afiladas a lo largo del exterior.",
+			"El brazo izquierdo termina en un cuerno curvo, y el derecho en una hoja ancha y puntiaguda.",
+			"Tres puntos pequeños flotan en el espacio entre los brazos, y una pieza separada y puntiaguda se encuentra en la parte inferior derecha de la copa.",
+			"El cuerno y la hoja son de rojo sólido, mientras que la copa es transparente, con contornos de rojo vivo.",
+			"Una neblina tenue de color rojo rodea la runa.",
+			"Un círculo mágico de líneas delgadas y rojas se encuentra detrás de la runa."
+		]
+	},
+	"2 Very Hard Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Una runa enorme de magenta vivo con la forma de un arco grueso con dos cuernos, que flota en posición vertical sobre un marco negro de seis lados con bordes delgados de bronce dorado, con tierra que se ve en su interior.",
+				"fog=yes": "Una runa enorme de magenta vivo con la forma de un arco grueso con dos cuernos, que flota en posición vertical sobre las nubes."
+			},
+			"Los cuernos son afilados y apuntan directamente hacia arriba, uno desde cada lado del arco, y el izquierdo es más alto.",
+			"La pata izquierda del arco es larga, con un pie ancho y puntiagudo. La pata derecha es corta y se angosta hasta terminar en punta.",
+			"En el espacio bajo el arco flota un rizo separado, delgado en la parte superior y grueso y redondo en la inferior.",
+			"A lo largo de sus bordes la runa tiene un segundo contorno más tenue, y el resplandor a su alrededor es de azul violáceo intenso.",
+			"Un círculo mágico de líneas delgadas y moradas se encuentra detrás de la runa."
+		]
+	},
+	"23 Ascension XX Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Una runa enorme de blanco plateado con la forma de un corazón irregular, que flota en posición vertical sobre un marco negro de seis lados con bordes delgados de bronce dorado, con tierra que se ve en su interior.",
+				"fog=yes": "Una runa enorme de blanco plateado con la forma de un corazón irregular, que flota en posición vertical sobre las nubes."
+			},
+			"El corazón es una banda gruesa, puntiaguda en la parte inferior y abierta en la superior.",
+			"Sus dos esquinas superiores sobresalen en puntas afiladas, y la derecha es más alta que la izquierda.",
+			"Desde esas esquinas, los extremos de la banda se vuelven hacia adentro, se angostan hasta formar puntas largas y delgadas y se inclinan uno hacia el otro, con un pequeño espacio entre ellos.",
+			"El resplandor alrededor de la runa es de un rosa carmesí intenso, y es más brillante dentro del corazón.",
+			"Un círculo mágico de líneas delgadas y de rosa pálido se encuentra detrás de la runa."
+		]
+	},
+	"3 Impossible Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Una runa enorme de amarillo vivo con la forma de un arco grueso, que flota en posición vertical sobre un marco negro de seis lados con bordes delgados de bronce dorado, con tierra que se ve en su interior.",
+				"fog=yes": "Una runa enorme de amarillo vivo con la forma de un arco grueso, que flota en posición vertical sobre las nubes."
+			},
+			"Puntas grandes y afiladas sobresalen a lo largo de la parte superior y del lado derecho del arco.",
+			"La pata izquierda es delgada y dentada, y termina en punta.",
+			"La pata derecha es ancha y redondeada, y se curva hasta una punta afilada en la parte inferior derecha.",
+			"Una pequeña pieza separada, con tres esquinas, flota en la parte superior izquierda.",
+			"El aire alrededor de la runa brilla de naranja y rojo oscuro.",
+			"Un círculo mágico de líneas delgadas y doradas se encuentra detrás de la runa."
+		]
+	},
+	"8 Ascension V Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Una runa enorme de blanco vivo con la forma de un portal, que flota en posición vertical sobre un marco negro de seis lados con bordes delgados de bronce dorado, con tierra que se ve en su interior.",
+				"fog=yes": "Una runa enorme de blanco vivo con la forma de un portal, que flota en posición vertical sobre las nubes."
+			},
+			"Tiene dos patas largas, y cada una se angosta hasta terminar en una punta afilada en la parte inferior.",
+			"Una viga gruesa las une en la parte superior y se hunde un poco en el medio.",
+			"Los extremos de la viga se extienden más allá de las patas y se vuelven hacia arriba en cuernos, y el derecho es más alto y más grueso que el izquierdo.",
+			"La runa tiene bordes de azul pálido, y un resplandor de azul verdoso la rodea.",
+			"Un círculo mágico de líneas delgadas y de gris blanquecino se encuentra detrás de la runa."
+		]
+	}
+}

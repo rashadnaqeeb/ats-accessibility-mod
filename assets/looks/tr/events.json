@@ -1,0 +1,775 @@
+{
+	"AncientBurrialGrounds": {
+		"text": [
+			"Harabe halinde küçük, kare bir mezarlık; üstü açık; çevresinde alçak, kırık bir duvar ve içinde dört mezar taşı var.",
+			"Duvarın her köşesinde kısa, kalın bir sütun duruyor; üstünde, tırtıklı bir yıldız biçiminde, düz, turuncu bakır bir başlık var.",
+			"Her kenarın ortasında bir kemer var; kemerler sütunlardan daha yüksek, soluk mavi-yeşil taştan yapılmış ve altın bir kenarlığı var. İki kemer sağlam. Diğer ikisi yarıda kırılmış ve yalnızca kavisli bir yarısı kalmış.",
+			"Mezar taşları çatlak döşemenin üstünde duruyor; her biri küçük bir kaya yığınının içinde. Soluk krem taştan yapılmışlar ve üstleri yuvarlak; her birine, uzun bir siyah çizginin üstünde dikenli siyah bir güneş oyulmuş.",
+			"Yerden iki kalın kahverengi kök çıkıyor. Biri kırık bir kemerin üstüne eğiliyor, diğeri bir köşede duvarın üzerinden uzanıyor."
+		]
+	},
+	"AncientGate": {
+		"text": [
+			"Parlak ışıkla dolu büyük bir taş kemer; daha küçük kemerlerden oluşan bir halkanın ortasında duruyor.",
+			"Büyük kemer iki ağır sütunun üstünde tek başına duruyor. Mavi-yeşil ve kırmızımsı kahverengi bloklardan yapılmış ve tepesinde altın bir bant var.",
+			"Işık açıklığı bir yandan diğerine dolduruyor; ortası firuze, kenarları koyu menekşe-mavi.",
+			"Daha küçük kemerler aynı taştan ve altından yapılmış. Yan yana duruyorlar ve her biri sütunlarını yanındakiyle paylaşıyor; halka içeri girmek için önden açık.",
+			"Halkanın içindeki zemin, soluk yeşil taştan geniş bir disk; içine kıvrımlı bakır çizgilerden halkalar yerleştirilmiş.",
+			"Halkanın arkasında, kırık döşemeden kocaman kahverengi bir kök yükseliyor ve ucu kemerlerin üzerine eğiliyor."
+		]
+	},
+	"AncientShrine_T1": {
+		"text": [
+			"Biri diğerinin arkasında duran üç büyük taş kemer; kavisli çatısının çoğunu yitirmiş kısa bir geçidin kalıntısı.",
+			"İlk ve son kemer sağlam. Mavi-yeşil ve kırmızımsı kahverengi bloklardan yapılmış, kenarları aşınmış altınla çevrili kalın yarım daireler; paslı kırmızı bantlı kare sütunlar üzerinde duruyorlar.",
+			"Ortadaki kemer tepesine yakın bir yerden kırık; altın kenarlığının ucu havaya doğru çıkıyor.",
+			"Bir yanda, ortadaki kemerle son kemer arasında çatının kavisli bir parçası kalmış. Soluk blokları sarı-yeşil yosunla lekeli.",
+			"Sütunları yanlarda birbirine bağlayan duvarlar çoğunlukla dökülmüş; alçak ve tırtıklılar.",
+			"Geçidin zemininde, içine bakır halkalar yerleştirilmiş küçük, yuvarlak bir plaka var; plakanın üstünde ve çevresinde mavi taştan keskin parçalar dik duruyor."
+		]
+	},
+	"AncientTemple": {
+		"text": [
+			"Kabaca kare bir tapınağın kalıntısı; üstü açık ve yanları boyunca kırık kemerler var.",
+			"Giriş, yan yana iki yuvarlak kemerden geçiyor.",
+			"Tam karşılarında, arka duvarın ortasında daha büyük bir kemer duruyor; kemer, krem ve turuncu kayadan yapılmış kocaman, dik bir levhayla kapatılmış.",
+			"Levhaya dalgalı ışınları olan siyah bir güneş oyulmuş. Güneşin ortasında turuncu bir ateş noktası parlıyor ve ondan aşağı uzun bir siyah yarık iniyor. Levhanın arkasında da aynı güneş var.",
+			"İki yan boyunca kemerler yarıda kırılmış; aralarında çatının kavisli, yosunlu parçaları kalmış.",
+			"Bütün kemerler altın kenarlıklı, mavi-yeşil ve kırmızımsı kahverengi taştan.",
+			"Ortadaki zemin, içine bakır halkalar yerleştirilmiş geniş, soluk bir disk; diskin her yanında kalın kahverengi bir kök duvarın üzerine eğiliyor."
+		]
+	},
+	"AngryGhostChest_T1": {
+		"text": [
+			"Büyük bir hazine sandığı; kapağı yüksek ve yuvarlak; ön yüzünde bir aslan yüzü var.",
+			"Yüz, gümüşi taştan oyulmuş; yuvarlak bir plakanın üstünde ve plaka kapaktan neredeyse yere kadar uzanıyor.",
+			"Kızgın görünüyor; kaşı ağır, burnu geniş ve düz, gözleri dar ve turuncu; ağzı kalın bıyıkların altında açık duruyor.",
+			"Kapak kırmızımsı kahverengi ahşap; içine koyu, köşeli, kancalı çizgiler işlenmiş.",
+			"Üzerinden öne arkaya kalın mavi-gri metal çemberler geçiyor; ikisi ortada, daha fazlası da her uçta birbirine yakın.",
+			"Kapağın altındaki kutu alçak; ağır bir metal tabana oturan kırmızı kalaslardan yapılmış. Anahtar delikli kare kilitler, dış çemberleri ön ve arkada kutuya sabitliyor."
+		]
+	},
+	"BatBattleground_T1": {
+		"text": [
+			"İnsan boyunda iki ölü yarasa; sırtüstü yatıyorlar; ayakları bitişik ve kanatları yerde açık.",
+			"Kanatlarında uzun, kemikli beyaz parmaklar ve aralarında gerilmiş canlı kırmızı deri var. Yüzlerinde uzun burun var ve yüzler koyu renkli, beyaz işaretli.",
+			"Bir yarasa, altınla süslenmiş kısa kırmızı bir pelerin ve başlık ile kahverengi pantolon giyiyor. Başı gri bir kayaya dayanmış.",
+			"Diğeri başlıktan botlara kadar koyu mor giyinmiş.",
+			"Her yarasanın göğsüne pirinçten bir makine bağlanmış; makinenin yuvarlak, parlayan kırmızı bir merceği var. Eklemli iki metal kolu var; kolların ucunda pençeler var ve yarasanın yanlarında yatıyorlar.",
+			"İki gövdenin arasında uzun çelik uçlu bir kazma yatıyor; kayanın yanında kısa saplı bir kürek yatıyor; yerden her yanda çıplak, çatallı dallar çıkıyor."
+		]
+	},
+	"BeaverBattleground_T1": {
+		"text": [
+			"Soluk yeşil başlıklı kabanlar giyen iki tıknaz, ölü kunduz; yerde yatıyorlar ve baltaları yanlarında.",
+			"Biri sırtüstü yatıyor; kolları ve bacakları geniş açık. Açık başlığının içinde turuncu tüy, koyu bir burun ve göğsünü örten uzun, soluk bir sakal var.",
+			"Diğeri yüzüstü yatıyor; kabanın çevresinde kahverengi deri bir kemer var ve büyük kahverengi eldivenler takıyor. Kabanın eteğinin altından yassı, yuvarlak, gri bir kuyruk çıkıyor.",
+			"İki baltanın da başı koyu mavi çelikten ve sapları kalın, kırmızımsı kahverengi.",
+			"Gövdelerin çevresinde yerden birkaç soluk, yapraksız dal çıkıyor."
+		]
+	},
+	"Black Stag": {
+		"text": [
+			"Koyu mavi-gri bir geyik; boynuzları parlayan kırmızı ve yüzü çıplak kemik; başı yukarıda duruyor.",
+			"Boynuzlar baştan çıktıkları yerde koyu, sonra canlı kırmızıya dönüyor. Yanlara doğru uzağa kıvrılıyor ve yukarı doğru dallanarak sivri uçlara ulaşıyor.",
+			"Boynuzların arasında, çevresinde kırmızı bir parıltı olan, dört köşeli altın ışıktan bir yıldız asılı duruyor.",
+			"Yüz, soluk ve çatlak bir kafatası; burnu koyu ve gözleri büyük, canlı kırmızı; gözlerin çevresinde gölge halkaları var.",
+			"Kalın, kabarık, mavi-gri bir yele boynu ve göğsü kaplıyor.",
+			"Gövde güçlü ve pürüzsüz; bacaklar toynaklara doğru koyulaşıp neredeyse siyaha dönüyor.",
+			"Geyiğin altında yerde sarı ışık parlıyor ve altın ile turuncu kıvılcımlar yukarı doğru uçuşuyor. Geniş, kavisli sarı ışık çizgileri hayvanın bütün çevresinde daire çiziyor."
+		]
+	},
+	"Blight Bomb": {
+		"text": [
+			"Yan yatmış kocaman bir fıçı; dört kısa ahşap direkle iplerle çevrilmiş küçük bir karenin içinde duruyor.",
+			"Fıçı ağır, altın kahverengi ahşaptan yapılmış; iki geniş mavi-gri metal çemberi var; büyük cıvatalarla sabitlenmiş kaba bir metal levhanın üstünde duruyor.",
+			"Bir ucunun ortasında, üstünde canlı kırmızı bir vana çarkı olan pirinç bir yaka var.",
+			"Diğer ucunda pürüzsüz, soluk sarı bir kapak var ve kapak dışa doğru kabarıyor.",
+			"Direkler arasındaki ip koyu renkli ve gevşek; çarkın önünde küçük, boş bir ahşap tabela duruyor."
+		]
+	},
+	"Blightrot - Clone": {
+		"text": [
+			"Kısa, kalın bir sap üzerinde büyük kırmızı bir çiçek; uzun taç yaprakları çevresinde aşağı sarkıyor ve neredeyse yere ulaşıyor.",
+			"Tam tepede parlak siyah ve kırmızı bir topuz var; çevresinde bir halka biçiminde parlak kırmızı boncuklar var.",
+			"Geniş, canlı kırmızı taç yaprakları topuzun altından yayılıyor ve her yanda aşağı kıvrılıyor. Koyu damarlılar ve uçlarında siyaha dönüyorlar.",
+			"Aralarında daha uzun, daha ince taç yaprakları sarkıyor; yarıya kadar aşağı eğiliyor ve sivri uçlarla bitiyor.",
+			"Sap koyu, burgulu bir odun; altta, birkaç kalın köke ayrılıyor ve kökler yerde duruyor."
+		]
+	},
+	"Blightrot Cauldron": {
+		"text": [
+			"Dört uzun mekanik bacak üzerinde duran şişman bir demir kazan; üstünden beş dokunaç çıkıyor.",
+			"Bacaklar kazanın altından geniş açılıyor, diz hizasına yükseliyor ve keskin biçimde aşağı bükülerek sivri ayaklara ulaşıyor. Kenarları soluk altın renkli mavi metal plakalarla kaplılar ve eklemlerde büyük, yuvarlak cıvatalar var.",
+			"Kazan mavi-gri; çizik, çökük ve pas lekeli; kalın, yuvarlak bir kenarı var.",
+			"İçinde parlak eflatun bir şey parlıyor ve dokunaçlar parıltının içinden yukarı çıkıyor.",
+			"Dokunaçlar soluk mor ve üstleri çatlak; alt yüzleri soluk renkli ve oluklu; koyu, kıvrımlı uçlara doğru daralıyorlar. Biri dümdüz yukarı çıkıyor, diğerleri kenarın üzerinden dışa kıvrılıp yere doğru sarkıyor.",
+			"Kalın eflatun bir sis uzun, titreyen çizgiler halinde yükseliyor ve her yanda yerin üzerine yayılıyor; içinde parlayan pembe benekler uçuşuyor."
+		]
+	},
+	"Camp_T1": {
+		"text": [
+			"Küçük, basit bir kamp; ortada bir taş halkası, arkasında alçak bir çadır ve çevrede duran birkaç köylü var.",
+			"Halka gri-mavi kayalardan yapılmış ve düzgün, koni biçiminde bir odun yığını taşıyor. Alev yok ama odundan göğe uzun gri bir duman izi yükseliyor.",
+			"Köylüler farklı türlerden ve dumanlı odunun yakınında duruyorlar.",
+			"Çadır, kaba ahşap bir iskeletin üstüne asılmış bir bez; iki ucu açık ve ortası sarkıyor. Bez krem ve hardal sarısı; üstünde canlı yeşil ve firuze bir şerit var.",
+			"Taşların bir yanında çit direkleri ve çıtalarından oluşan bir çit köşesi var; içinde kalaslardan bir bank ve bankın üstünde ahşap bir kova duruyor.",
+			"Diğer yanında küçük bir tomruk yığını yatıyor."
+		]
+	},
+	"Camp_T2": {
+		"text": [
+			"Ortasında ateş olan basit bir kamp; bir yanında iki alçak çadır, diğer yanında iki bank var.",
+			"Ateş, gri-mavi kayalardan bir halkanın içinde sarı ve turuncu yanıyor. Kıvılcımlar yukarı uçuyor ve yüksekte soluk gri bir duman izi yükseliyor. Farklı türlerden birkaç köylü alevlerin çevresinde duruyor.",
+			"Banklar düz kalaslardan yapılmış ve ateşe yakın duruyor.",
+			"Çadırlar, ahşap iskeletlerin üstünde sarkan bezlerden oluşuyor; iki uçları açık. Bez krem ve hardal sarısı, üstünde canlı yeşil ve firuze şeritler var; çadırlardan birinin arkasında ahşap bir kova duruyor.",
+			"O çadırın yanında bir tomruk yığını var; tomrukların yanında, tepesine bir balta saplanmış büyük bir ağaç kütüğü duruyor.",
+			"Kalın ahşap çitler kampın karşılıklı iki köşesinin çevresinde duruyor; biri çadırların arkasında, biri bankların arkasında."
+		]
+	},
+	"Caravan_T1": {
+		"text": [
+			"Çatısı yuvarlak, kapalı bir yük arabası; bir tekerleği çıktığı için bir köşesi aşağı eğik.",
+			"Çatı, mavi metal kenarlı, canlı kırmızı tahtalardan yapılmış.",
+			"Her yanın ortasında yeşil ve altın renkli sivri bir flama asılı; flamanın arkasındaki koyu mavi duvarlar, birbirini kesen beyaz bantlarla boyanmış.",
+			"Arabanın altında, ağır bir mavi çerçevenin üstünde, sarı kalaslardan alçak bir çit çevreyi dolaşıyor.",
+			"Tekerleklerin üçü yerinde; büyük, parmaklıklı ve mavi jantlı. Dördüncüsü çıktığı köşeye yaslanıyor.",
+			"Yük, arabanın iki yanında yerde yatıyor; metal kenarlı küçük kasalar, yan yatmış bir fıçı ve açık çuvallar var. Kasalardan birine bir balta yaslanıyor ve toprakta bir kazma yatıyor."
+		]
+	},
+	"Caravan_T2": {
+		"text": [
+			"Çatıları yuvarlak, kapalı iki yük arabası; biri diğerinin arkasında duruyor ve ikincisi açılı çevrilmiş.",
+			"Çatılar, mavi metal kenarlı, canlı kırmızı tahtalardan yapılmış.",
+			"Her yanın ortasında yeşil ve altın renkli sivri bir flama asılı; flamanın arkasındaki koyu mavi duvarlar, birbirini kesen beyaz bantlarla boyanmış.",
+			"Her arabanın altında sarı kalaslardan alçak bir çit çevreyi dolaşıyor.",
+			"İki araba da ağır mavi çerçeveleri üzerinde yerde düz duruyor; altlarında tekerlek yok.",
+			"Büyük parmaklıklı tekerlekler yakında; bazıları yarıya kadar toprağa gömülmüş, bazıları yatıyor.",
+			"Küçük kemerli bir ahşap kapı arabalardan birinin ucuna yaslanıyor.",
+			"Yük iki yan boyunca yatıyor; fıçılar, metal kenarlı küçük kasalar, kahverengi çuvallar ve yuvarlak yeşil kavanozlar var. Yerde bir kazma var ve düz yatan tekerleklerden birinin üstünde bir balta yatıyor."
+		]
+	},
+	"Corrupted Caravan": {
+		"text": [
+			"Birbirine yakın iki harap yük arabası; her birinin çatısında dev bir çiçek bitiyor ve arkalarındaki kasaların üstünde üçüncü bir çiçek var.",
+			"Çiçekler neredeyse arabalar kadar geniş. Sarkık taç yaprakları soluk menekşe renkli, uçları koyu mavi; üzerlerinde yuvarlak kırmızı ve firuze benekler var.",
+			"Her çiçeğin ortasında, eğri sarımsı dişleri olan koyu, açık çeneler ve parlayan firuze uçlara kadar kıvrılan uzun, ince anten benzeri uzantılar var.",
+			"Arabalar, mavi metal eklemli, sarımsı kahverengi ahşaptan açık iskeletler.",
+			"Biri dik duruyor; yuvarlak tepesinde, mavi zikzaklı desenli yırtık turuncu bez var.",
+			"Diğeri öne doğru yatmış; çatısında yırtık kırmızı bez var ve masif tekerleklerinden biri yanında yerde düz yatıyor.",
+			"Arabaların yanında yerde, yeşil kabanlı sakallı bir kunduz bir baltanın yanında sırtüstü ölü yatıyor. Sarı giyen bir kişi uzak yanda yüzüstü yatıyor."
+		]
+	},
+	"Decay Altar": {
+		"text": [
+			"Başlıklı bir figürün uzun taş heykeli; parlak pembe ışıktan bir kasenin üstünde duruyor ve sırtından taş dokunaçlar çıkıyor.",
+			"Her şey mavi-yeşil taştan oyulmuş; yuvarlak, basamaklı bir taban üzerinde duruyor ve tabanda küçük sarmallar oyulmuş.",
+			"Derin başlığın içinde yalnızca karanlık var; göz yerine iki ince pembe yarık var.",
+			"Cüppe başlığın altında açık; içerideki göğüs kavisli, etli mor çıkıntılarla kaplı.",
+			"Figürün önünde, tabandan kalın bir sap yükseliyor ve kıvrımlı dokunaçlara ayrılıyor; dokunaçlar kaseyi her yandan tutuyor. Kenarın çevresinde keskin taş dikenler yukarı çıkıyor.",
+			"Kasede bir ışık topu yanıyor; ortası beyaz, çevresi canlı pembe ve ondan ince menekşe ve mavi alevler yükseliyor.",
+			"Figürün sırtındaki dokunaçlar kalın ve her yöne kıvrılıyor; küt uçları koyu vantuzlarla noktalı."
+		]
+	},
+	"Escaped Convicts": {
+		"text": [
+			"Bir ateşin çevresinde küçük bir kamp; arkasında iki uzun demir kafes boş duruyor ve önünde iki alçak çadır var.",
+			"Kafesler bir kişinin içinde durabileceği kadar büyük ve kalın mavi-siyah çubuklardan yapılmış; her üst köşede bir diken var. Birinin kapısı yarı açık, diğerinin ön tarafı tamamen açık.",
+			"Farklı türlerden kaçak mahkumlar ateşin yakınında duruyor. Ateş, bir kaya halkasının içinde sarı ve turuncu yanıyor; kıvılcımlar ve gri bir duman sütunu yükseliyor.",
+			"Çadırlar, yeşil ve firuze şeritli krem ve hardal sarısı bezden sarkan örtüler; iki uçları açık.",
+			"Kafeslerin bir yanında bir kasa ve fıçı yığını var; diğer yanında bir kalkan ve bir kılıç duruyor.",
+			"Kampın her köşesinde, köşeyi dolanacak biçimde bükülmüş bir sıra kalın ahşap kazık var. Soluk renkli uçlara kadar sivriltilmişler ve her birinde dikenli demir bir yaka var."
+		]
+	},
+	"Feast Hall - Funeral Event 1": {
+		"text": [
+			"Uzun, alçak bir salon; köşeleri yuvarlak, duvarları beyaz ve çatısı mor; üstünde mor bezden büyük bir gölgelik açılmış.",
+			"Gölgelik bir yarım daire ve çatının arkasındaki kalın bir direkle tutuluyor. Direğin tepesinden beş uzun pirinç ve mavi çubuk yayılıyor ve bez aralarında sarkıyor.",
+			"Gölgeliğin altında çatının ortası gökyüzüne açık.",
+			"Açıklığın önü ve arkası boyunca, mavi, menekşe, firuze ve yeşil renkli yuvarlak vitray pencerelerden oluşan bir sıra uzanıyor.",
+			"İki uçta çatı, mor basamaklar halinde aşağı eğimli; kenar boyunca mavi ve pirinç borular var.",
+			"Ön duvar, kavisli altın sütunlar arasında dar kemerli kapılardan oluşan bir sıra; açık mor bezden bir şerit üstüne gölge yapıyor. Her ön köşede beyaz bir saksıda sivri bir herdem yeşil ağaç duruyor."
+		]
+	},
+	"Fishmen Cave": {
+		"text": [
+			"Gri-mavi kayadan bir yığın; ön tarafında küçük bir ahşap kapı, kapının üstünde bir balık kafatası ve iki yanında dikenler var.",
+			"Kaya buruşuk ve kıvrımlı; küt bir tepeye yükseliyor ve arkasında yeşil yosun lekeleri var.",
+			"Kapı düz, koyu kahverengi kalaslardan yapılmış ve iki kaya çıkıntısı arasında derine yerleştirilmiş.",
+			"Kafatası, yuvarlak bir metal çerçeve içinde kapının üstünde asılı; o kadar büyük ki kapı aralığının üstünü kapatıyor. Soluk renkli; yuvarlak siyah göz çukurları ve açık sarkan ince bir alt çenesi var.",
+			"Dikenler kapının her yanında, düzensiz bir demet halinde yerden çıkıyor ve dışa doğru eğik duruyor. Her biri gri metalle bağlanmış ahşap bir sap ve uç olarak uzun, sivri bir kemik.",
+			"Yan tarafta, kayanın dibinde yuvarlak bir kafatası ve tek bir kemik yatıyor."
+		]
+	},
+	"Fishmen Lighthouse": {
+		"text": [
+			"Kemiklerle ve uzun dişlerle kaplı, uzun, ince bir ahşap kule; koyu kayalardan bir yığının üstünde duruyor ve tepesine yakın yeşil bir ışık parlıyor.",
+			"Çatı, pullu, altın kahverengi deriden sivri bir başlık; alt kenarı boyunca düzensiz sivri uçlara kesilmiş.",
+			"Sekiz soluk renkli uzun diş deriyi aşağı tutuyor. Tepede metal bir yakayla birleşiyorlar ve oradan başlığın üzerinden aşağı, keskin uçlara doğru kıvrılıyorlar.",
+			"Başlığın hemen altında kule her yandan açık; aradan canlı yeşil ışık ve yeşil kıvılcımlar çıkıyor.",
+			"Altındaki gövde kahverengi ahşap ve çevresinde üç adet çivili demir halka var. Uzun, ince kemikler ahşabın üzerinden çapraz bağlanmış; çevresinde üç sıra dev, kavisli köpek dişi yukarı doğru duruyor; sıralar biri diğerinin üstünde.",
+			"Kayaların çevresinde yerde, uçları kemikle bitmiş ahşap kazık demetleri dışa doğru eğik duruyor."
+		]
+	},
+	"Fishmen Outpost": {
+		"text": [
+			"Küçük, kalabalık bir savaş kampı; uzun kazıklardan bir çitin içinde iki çadır var ve her uçta bir geçit var.",
+			"Kazıklar kalın ahşap; gri metal bantlı ve uçları soluk kemikten uzun, çatlak dikenlerle bitiyor.",
+			"Her geçit iki yüksek direk ve bir çapraz kirişten oluşuyor. Direklerden yukarı, kirişin uçlarından dışa doğru kemik dikenler çıkıyor.",
+			"Her çapraz kirişin ortasında, yuvarlak bir metal çerçeve içinde, dışa bakan büyük bir balık kafatası var; ince çenesi açık sarkıyor.",
+			"İçerideki çadırlar, ahşap iskeletlerin üstünde eğimli postlar. Post altta tuğla kırmızısı, sonra boyalı bir sıra sivri uçla saman sarısı, üstte kenar boyunca canlı yeşil.",
+			"Bir geçidin yanında bir yığın beyaz çuval ve iki yeşil kavanoz var. Diğerinin yanında, üst üste dizilmiş kemiklerden kısa bir direk yuvarlak bir kalkanı tutuyor."
+		]
+	},
+	"Fishmen Soothsayer": {
+		"states": {
+			"working": [
+				"no",
+				"Blue",
+				"Red"
+			]
+		},
+		"text": [
+			"Büyük, kambur bir yaratık; yarı adam yarı yılan balığı; parlak mavi derisi ve kocaman bir kuyruğu var.",
+			"Başı uzun ve küt; kalın bir boyun üzerinde öne uzanıyor; küçük kehribar renkli gözleri ve eğri köpek dişleriyle dolu geniş bir ağzı var.",
+			"Alt çenesi ve boğazının yanları canlı kırmızı.",
+			"Başının arkasından kemerli omurgası boyunca aşağı uzun kırmızı bir yüzgeç iniyor.",
+			"Bir adamın geniş, kaslı göğsü var; karnı soluk renkli; ön kolları kırmızı ve elleri pençeli ve kırmızı. Ayakları perdeli ve parmakların arası eflatun.",
+			"Kuyruğu bacaklarından daha kalın ve boyundan daha uzun. Arkasında kıvrılıyor ve boyunca kırmızı bir yüzgeç uzanıyor.",
+			{
+				"working=no": "Falcı alçak eğilmiş duruyor ve elleri önünde yakın tutuluyor.",
+				"working=Blue": "Falcının gövdesinin ve kuyruğunun çevresinde ince mavi ışık tabakaları dönüyor ve elleri önüne doğru uzanıyor.",
+				"working=Red": "Falcının elleri kalkık ve kırmızı ışıkla parlıyor. Gövdesinin çevresinde ince kırmızı ışık tabakaları dönüyor ve üstünde havada düzensiz, koyu kırmızı biçimler yükseliyor."
+			}
+		]
+	},
+	"Fishmen Totem": {
+		"text": [
+			"Kemiklerden yapılmış kısa bir direk; ön tarafında büyük bir balık kafatası ve tepesinde büyük bir diken var.",
+			"Diken, çatlak, fildişi renginde kemikten uzun bir koni; tırtıklı ahşap bir yakaya oturuyor ve dümdüz yukarı bakıyor.",
+			"Hemen altında yuvarlak bir metal kalkan var ve kafatası kalkanın ortasından öne çıkıyor.",
+			"Kafatası pürüzsüz ve kubbeli; derin, koyu göz çukurları, küçük, küt bir burnu ve açık sarkan ince bir çenesi var.",
+			"Kalkanın altında direk, biri diğerinin üstünde üç kalın, budaklı omurga parçasıyla kaplı. Her birinde iki yanda yukarı kıvrılan kalın, kısa bir kemik ve arkasından çıkan ince, kavisli bir diken var.",
+			"Direğin alt ucu düz bir metal kılıf."
+		]
+	},
+	"ForsakenCrypt": {
+		"text": [
+			"Bir kaide üzerinde büyük bir taş büst; üstü yuvarlak, dolu bir duvarın önünde duruyor.",
+			"Büst kaidesinden daha uzun ve pürüzsüz gri taştan oyulmuş. Derin başlıklı bir figürü gösteriyor; altta, bir pelerin ağır kıvrımlar halinde toplanmış.",
+			"Başlığın altında yüz yok; yalnızca karanlık ve iki küçük, eğik, turuncu göz var.",
+			"Arkadaki duvar mavi-yeşil ve kırmızımsı kahverengi bloklardan yapılmış; kavisli tepesinde altın bir kenarlık var.",
+			"Duvarın ortasında, yukarıda, kenarında perçinler olan büyük bir altın disk var. Diskin üstünde bir canavar yüzü var; dört dar mor gözü ve uzun, sivri dişlerle dolu geniş bir sırıtışı var. Duvarın arkasında da aynı yüz var.",
+			"İki yandaki duvarlardan yalnızca kütükler kalmış; önündeki çıplak zeminin çevresinde soluk mavi taştan tırtıklı parçalar duruyor."
+		]
+	},
+	"FoxBattleground_T1": {
+		"text": [
+			"İnce ve uzun uzuvlu iki ölü tilki; birkaç adım arayla yatıyorlar ve çevrelerinde tuzaklar ve silahlar var.",
+			"Biri sırtüstü yatıyor ve siyah elleri başının üstünde. Yaprak yeşili giyiyor, kırmızımsı kahverengi bir kemeri var; yelesi canlı turuncu ve kulakları mavi.",
+			"Diğeri, yaprak desenli deniz mavisi bir tunik içinde yüzüstü yatıyor. Başının çevresinde koyu, sivri dikenler duruyor ve dar, turuncu ve beyaz burnu yana dönük.",
+			"İkisinin de uzun, kalın kuyrukları var; kuyruklarda turuncu ve gri çizgiler var ve uçları beyaz.",
+			"İkinci tilkinin burnunun hemen yanında açık bir çelik tuzak var; sivri dişlerden bir halka; tuzağın arkasında üç kalın, sivriltilmiş kazık duruyor.",
+			"Tilkilerin ellerinin yakınında, geniş çelik kenarlı yuvarlak bir ahşap kalkan ve kısa saplı bir orak yatıyor. Yerden şurada burada kuru, çatallı dallar çıkıyor."
+		]
+	},
+	"FrogBattleground_T1": {
+		"text": [
+			"İnsan boyunda iki ölü kurbağa; yapı taşları ve düşmüş aletler arasında yan yana yatıyorlar.",
+			"Biri çok şişman; çıplak, soluk yeşil bedeni ağır kıvrımlı. Beyaz ve vişne kırmızısı bir etek ve bağcıklı deri manşetler giyiyor.",
+			"Geniş başının yan tarafında kırmızı bir göz açık ve bir kolu büyük bir tahta tokmağa doğru uzanıyor.",
+			"Diğer kurbağa daha ince; sivri bir kırmızı ibiği ve gözlerinin çevresinde kırmızı işaretler var. Geniş altın yakalı beyaz bir tunik ve altın pazubentler giyiyor; kolları yanlara dümdüz açık.",
+			"İkisinin de elleri mavi ve ayakları uzun, yassı ve mavi.",
+			"Gövdelerin bir yanında, biri diğerinin üstünde, düzgün kesilmiş iki gri blok ve yanlarında bir kürek var. Diğer yanında üçüncü bir blok, kalın, çatlak bir kalasın yanında duruyor."
+		]
+	},
+	"Fuming Machinery": {
+		"text": [
+			"Dik duran büyük bir metal tank; ondan bükülmüş borular çıkıyor ve iki yanında beyaz buhar bulutları var.",
+			"Tank yuvarlak ve kalın, tozlu mavi; üç ağır pirinç çemberi ve pürüzsüz, kubbeli bir kapağı var.",
+			"Her yandan kalın bir boru yere doğru bükülüyor; borunun yarısında küçük kırmızı bir vana çarkı var. Her çarkın yanından dışa doğru güçlü bir beyaz buhar püskürüyor ve kalın bir buluta dönüşüyor.",
+			"Üçüncü bir boru tankın önünden aşağı kıvrılıp alçak, yuvarlak bir ocağın üstüne giriyor; birleştikleri yerde daha fazla buhar yükseliyor.",
+			"Ocağın üst kısmı mavi metal, alt kısmı koyu, kavrulmuş tahtalar; düzensiz bir pirinç levhanın üstünde duruyor ve üst kısmının çevresinde soluk kırmızı bir parıltı var.",
+			"Çevresinde kısa ağızlıklar dışarı çıkıyor; içleri turuncu parlıyor."
+		]
+	},
+	"Gargoyle": {
+		"text": [
+			"Uzun boylu, geniş elbiseli bir hanımın taş heykeli; başı yarasa başı, elleri yerine kanatları var.",
+			"Kulakları çok büyük ve dümdüz yukarı duruyor. Altlarında yüzü baştan sona burun ve ağızdan ibaret, kırışık ve gözleri görünmüyor; çeneleri açık, sivri köpek dişleri görünüyor.",
+			"Çok dik duruyor; ince bir beli, yuvarlak, şişkin omuzları ve derin V biçiminde kesilmiş, vücuda oturan bir üstü var.",
+			"Kolları eteğinin önüne iniyor ve orada elleri kanada dönüşüyor. Uzun, kemikli parmaklar neredeyse yere uzanıyor; aralarında taştan bir deri var ve eteğin iki yanını da örtüyor.",
+			"Arkasında etek, uzun, sivri parçalardan oluşan katmanlar halinde, alçak, yuvarlak, düzensiz bir tabana kadar sarkıyor.",
+			"Taş mavi-gri ve ince çatlaklı. Çukurlarda ve kanatların kenarları boyunca koyu kırmızı renk, omuzlarının arasında ise büyük, canlı kırmızı bir leke var."
+		]
+	},
+	"Ghost Treasure Stag": {
+		"text": [
+			"Bir geyiğin hayaleti; canlı mavi ışıktan yapılmış ve başı yukarıda, sakin duruyor.",
+			"Parıltı en çok dış çizgisi boyunca güçlü; gövdenin içi daha yumuşak ve daha koyu.",
+			"Boynuzlar yanlara doğru kıvrılıyor ve yukarı doğru ince, sivri uçlara çatallanıyor; uçlara doğru kırmızıya dönüyorlar.",
+			"Aralarında altın bir yıldız parlıyor; çevresinde yuvarlak, sıcak bir parıltı var.",
+			"Geyiğin yüzü uzun ve kemikli ve her yeri çatlak; koyu göz çukurları ve içlerinde soluk bir kırmızı parıltı var.",
+			"Boyun ve göğüs boyunca kabarık tüyler seçilebiliyor.",
+			"Bacakları altta beyaza dönüyor; orada yerde altın ışık parlıyor. Çevresinde havaya doğru soluk mavi ışıktan ince çizgiler yükseliyor ve aralarında küçük altın ve mavi noktalar uçuşuyor."
+		]
+	},
+	"Giant Stormbird": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Yumurtalarının üstünde duran dev mavi bir kuş; soluk bir kayanın üstündeki geniş bir yuvada duruyor.",
+			"Yarı kuzgun yarı ejderha; düzensiz, koyu mavi tüyleri, dikenli bir ibiği ve ağır, kancalı gümüş bir gagası var.",
+			{
+				"working=no": "Kuşun başı kalkık ve gagası kapalı; küçük, canlı mavi gözleri çevresindeki araziyi izliyor.",
+				"working=yes": "Kuş yuvanın üstüne alçak çömelmiş; boynu uzanmış ve gagası öfkeli bir çığlıkla sonuna kadar açık; küçük gözleri canlı mavi parlıyor."
+			},
+			"Kanatları çıplak, kösele gibi bir deri; kol boyunca menekşe renkli, altında soluk mavi-gri. İki yana kıvrılıyorlar ve yuvanın kenarından aşağı sarkıyorlar.",
+			"Arkasından sivri tüylerden uzun bir kuyruk çıkıyor.",
+			"Koyu, pençeli ayaklarının önünde üç benekli, soluk firuze yumurta yatıyor.",
+			"Yuva, sıkıştırılmış kahverengi dallardan yapılmış sığ bir kase; kenarının çevresinden eğri kökler çıkıyor.",
+			"Altındaki kaya yuvadan daha dar. Sarı ve yeşil lekeli beyazımsı bir kaya; dibinin çevresinde daha küçük taşlar var."
+		]
+	},
+	"Glade Trader - The Hermit": {
+		"text": [
+			"İnce, boynuzlu bir tilki; güzel deniz mavisi bir zırh giyiyor ve ağır ahşap bir arabanın yanında duruyor.",
+			"Yüzü canlı turuncu, çenesi beyaz ve gözleri canlı mavi; iki uzun deniz mavisi boynuz başından yukarı ve geriye kıvrılıyor.",
+			"Vücuda oturan bir göğüslük ve parlak deniz mavisi geniş omuzluklar giyiyor; kenarları kıvrımlı bakırla çevrili; omuzlarından yaprak biçimli plakalar sarkıyor.",
+			"Kahverengi kemerin altındaki bol deniz mavisi pantolonu deri yamalı ve dizde toplanıyor; her uyluğunda dönen siyah ve altın bir amblem var.",
+			"Kolları beyaz tüyle kaplı; elleri uzun ve siyah; ayakları siyah ve çıplak.",
+			"Yanındaki arabanın üstü açık; demirle bağlanmış dört büyük tekerleği, kalın, kare köşe direkleri ve kavisli ahşap yanları var. Bir ucundan aşağı kalas bir rampa iniyor.",
+			"Kasalar, kazanlar ve çuvallarla dolu; ayrıca bir kazma, bir kürek ve bir top mavi kumaş var.",
+			"Arabanın yanında, üstünde metal bir kazan olan kaba bir tomruk bank var."
+		]
+	},
+	"Glade Trader - The Seer": {
+		"text": [
+			"İnce, boynuzlu bir tilki kadın; kazanlar ve çuvallarla dolu açık bir arabanın yanında duruyor.",
+			"Yüzü dar, turuncu ve beyaz; burnu koyu ve gözleri canlı mavi; iki uzun mavi-gri boynuz kaşından geriye kıvrılıyor.",
+			"Turuncu saçı arkasında üst üste binen sivri tutamlar halinde sarkıyor.",
+			"Yapraklı omuzluklu açık yeşil bir üst, kırmızımsı kahverengi bir bel bandı ve koyu yaprak damarı desenli dar yeşil bir pantolon giyiyor.",
+			"Kolları beyaz; dirseklerinde sivri tutamlar var, elleri uzun ve siyah; arkasında turuncu ve beyaz çizgili kalın bir kuyruk var.",
+			"Araba, demir jantlı dört parmaklıklı tekerlek üzerinde, altın rengi ahşaptan alçak, açık bir kutu; her yan boyunca koyu yeşil kumaş sarkıyor.",
+			"İçinde büyük gümüşi kazanlar, kasalar, yamalı çuvallar ve bir top mavi kumaş var.",
+			"Önde, iki kalın kiriş dışarı çıkıyor ve aralarında dikenli bir demir zincir sarkıyor; arkada eski kalaslardan eğik bir arka kapak var."
+		]
+	},
+	"Glade Trader - The Shaman": {
+		"text": [
+			"Geniş saman şapkalı, eğilmiş bir kertenkele; kapalı bir arabanın yanında parlayan bir fener uzatıyor.",
+			"Şapka yuvarlak ve ortasında metal bir uç var; altında yalnızca uzun, kancalı kahverengi burnunun ucu ve soluk alt çenesi görünüyor.",
+			"Göğüste çaprazlanmış koyu mor bir tunik giyiyor; omuzlarında düzensiz sivri uçlar var; sırtında kabarık, pas renginde bir post var. Pantolonu bol ve botları uzun ve koyu.",
+			"Kolları ve elleri gri bandajlarla sarılı; arkasından çıkan uzun kuyruğu da öyle.",
+			"Fener sıcak turuncu bir ışık veriyor.",
+			"Arabası uzun ve yanları açık; mavi-yeşil metal jantlı dört masif ahşap tekerlek üzerinde duruyor. Çatısının kavisli kaburgalarının üstüne canlı mor bez gerilmiş.",
+			"İçi kasalar, kazanlar ve çuvallarla dolu; bir ucundan yukarı kalas bir rampa çıkıyor.",
+			"Yanında, üstünde kil bir kavanoz olan küçük bir tomruk bank var."
+		]
+	},
+	"Gold Stag": {
+		"text": [
+			"Parlayan boynuzlu altın rengi bir geyik; başı yukarıda duruyor.",
+			"Boynuzlar soluk, canlı sarı. Yanlara doğru uzağa kıvrılıyor ve yukarı doğru uzun, sivri uçlara dallanıyor.",
+			"Aralarında dört uzun uçlu bir yıldız parlıyor; çevresinde parlak bir altın ışıltı var.",
+			"Geyiğin yüzü koyu ve pürüzsüz; dumanlı bir mavi ve ince çatlaklı; kaşının çevresinde kahverengi işaretler ve dar, canlı mavi gözler var.",
+			"Kalın, kıvırcık, beyaz bir yele boynu ve göğsü kaplıyor.",
+			"Tüyü güçlü, geniş bir gövde üzerinde sıcak altın rengi ve bacaklara doğru kahverengiye dönüyor; kuyruğu kısa ve tüylü.",
+			"Geyiğin altında yerde altın ışık parlıyor ve çevresinde küçük sarı ışıklar süzülüyor. İki yanında havada geniş, kavisli sarı ışık çizgileri daire çiziyor."
+		]
+	},
+	"Harmony Spirit Altar": {
+		"text": [
+			"Büyük altın boynuzlu bir geyiğin taş heykeli; alçak, yuvarlak bir platformun üstünde, boş bir ateş kasesinin üzerine başını eğiyor.",
+			"Boynuzlar heykelin geri kalanı kadar uzun. Geniş ve burgulu; yukarı ve dışa doğru kıvrılıp kancalı uçlara ulaşıyor.",
+			"Baş küçük; kaşında sivri altın bir süs ve boynunun çevresinde basamaklı altın bir yaka var.",
+			"Yakanın altında hayvan gövdesi yok; yalnızca pürüzsüz mavi-yeşil taştan, önü açık, içi boş bir pelerin var. İki kenarı kasenin iki yanında öne ve aşağı kıvrılıyor.",
+			"Kase geniş ve yuvarlak; kenarının çevresinde sivri, kavisli taşlar yukarı duruyor.",
+			"Platform basamaklar halinde yükseliyor; sarmallar ve daireler oyulmuş ve sarı-yeşil yosunla lekeli.",
+			"Pelerinin arkasında siyah bir ağaç boyanmış; dalları ve kökleri sarmallar halinde kıvrılıyor."
+		]
+	},
+	"HarpyBattleground_T1": {
+		"text": [
+			"Sırtüstü yatan iki ölü harpi; ayak ayağa yatıyorlar ve beyaz kanatları yerde açık.",
+			"Uzun ve çok zayıflar; yarı insan yarı kuş. Kolları yerine kanatları var; kanatlar omuzda beyaz, uçlarda mavi; uzun siyah kuş bacakları pençeli mavi-gri ayaklarla bitiyor.",
+			"Her biri kuş gagası biçiminde derin bir beyaz başlık giyiyor ve içindeki yüzler soluk mavi.",
+			"Giysileri altın kenarlı, vücuda oturan mor tulumlar ve üstlerinde soluk, açık kabanlar; birinin göğsünden geçen canlı kırmızı bir bant var.",
+			"Bir yanlarında çelik çerçeveli bir ahşap kasa duruyor, diğer yanda büyük bir fıçı yan yatıyor.",
+			"Çevrelerinde yerden çıplak dallar çıkıyor."
+		]
+	},
+	"HumanBattleground_T1": {
+		"text": [
+			"Canlı sarı kabanlar giyen iki ölü insan; yüzüstü yatıyorlar ve başlıkları başlarında.",
+			"Büyük olan, kolları iki yana açık, geniş yapılı bir adam; elleri çıplak. Uzun kabanında kahverengi deri bir kemer var ve kaban bacaklarının çevresine, koyu pantolonun ve ağır kahverengi botların üstüne yayılıyor.",
+			"Küçük olan birkaç adım ötede, iki kolu bükülü yatıyor; sarının üstünde koyu gri bir tunik, siyah eldivenler ve botlar giyiyor.",
+			"İkisinin de yüzü görünmüyor.",
+			"Adamın başlığının ötesinde koyu çelik başlı bir kazma yatıyor; ayaklarının yanında mavi bantlı boş bir ahşap kova duruyor. Cesetlerin çevresinde yerden kuru, soluk dallar çıkıyor."
+		]
+	},
+	"Infected Mole": {
+		"text": [
+			"Dev, hastalıklı bir köstebek; gövdesinin ön yarısı yerdeki bir delikten dışarıda ve sırtı ortadan yarılmış.",
+			"İki güçlü kol deliğin iki yanında duruyor ve çok uzun pençeli, kemikli beyaz ellerle bitiyor.",
+			"Deri kırışık ve mavi ile menekşe renkli; sırtın kamburunu canlı kırmızı bir kabuk kaplıyor.",
+			"Yara omurga boyunca omuzlardan boyna kadar uzanıyor. İçinde iki sıra soluk kaburga ortada birleşiyor ve çevrelerinde çiğ kırmızı et var.",
+			"Baş aşağıda sarkıyor. Sivri ve kırmızı lekeli; farklı boylarda parlak siyah gözlerden bir grup ve çene boyunca eğri dişler var.",
+			"Burun yerine bir demet etli pembe dokunaç var.",
+			"Gövdenin geri kalanı koyu deliğin içinde görünmüyor ve çevresinde kırık topraktan düzensiz bir halka yatıyor."
+		]
+	},
+	"Infected Tree": {
+		"text": [
+			"Bir ağacın kalın, şişmiş mavi kütüğü; tepesinden geniş yarılmış.",
+			"Açıklığın iki yanında kabuktan iki uzun, kıvrımlı parça yukarı duruyor; biri diğerinden daha uzun. İçleri pembe, ıslak görünen et ve kenarları tırtıklı.",
+			"Aralarında gövde içi boş ve siyah; delikten ince, ölü dallar yukarı çıkıyor.",
+			"Parçaların hemen altında iki yana daha fazla çıplak, koyu dal çıkıyor.",
+			"Gövde kısa; kabuğu canlı mavi, kırışık ve burgulu; arkasında derin, oval bir delik var.",
+			"Altta, sıradan kökler yerine birkaç şişman, soluk mavi dokunaç yerde kıvrılmış yatıyor; uçları kıvrık."
+		]
+	},
+	"Kelpie": {
+		"text": [
+			"Düzgün, güçlü, yeşil bir at; yelesi yerine bir yüzgeci ve bir balığın uzun kuyruğu var.",
+			"Sırtı koyu deniz mavisi, bacakları canlı yeşil, göğsü sarımsı yeşil ve karnının altı krem.",
+			"Yüz uzun ve dar; ağır göz kapaklarının altında soluk gözler var. Kaşından burna sert, sarı bir çıkıntı uzanıyor ve burunda bir gaga ile bitiyor.",
+			"Kemerli boyun boyunca dalgalı kenarlı, uzun, koyu bir yüzgeç duruyor; altında boynun yanlarını siyah çizgiler kesiyor.",
+			"Gövde ve toynaklar at gibi ama her arka bacağın arkasında düzensiz bir yüzgeç sarkıyor.",
+			"Kuyruk kalın ve dikenli ve hayvanın geri kalanı kadar uzun. Bir yana doğru kıvrılıyor ve iki uçlu mavi bir yüzgeçle bitiyor."
+		]
+	},
+	"Leaking Cauldron": {
+		"text": [
+			"Dört uzun mekanik bacak üzerinde duran şişman mavi bir kazan; kabarcıklanan yeşil sıvıyla dolu.",
+			"Kazan her yerinde çökük ve çukurlu; kalın, kaba bir kenarı var.",
+			"Sıvı neredeyse tepeye kadar geliyor. Bulanık, canlı yeşil ve turuncu çizgili; üzerinden parlak yeşil kabarcıklar yükseliyor.",
+			"Parlayan canlı yeşil bir sis kazandan yakındaki her şeyin üstüne yayılıyor; içinde yeşil ışık damlaları süzülüyor.",
+			"Bacaklar kazanın altından alçaktan dışa açılıyor, diz hizasına yükseliyor ve dar uçlara iniyor. Bronz kenarlı, üst üste binen mavi metal plakalarla kaplılar ve eklemlerden soluk büyük cıvatalar geçiyor.",
+			"Kazanla diz arasında, her bacağın bir çift küçük, soluk su çarkı var; bazılarından yeşil sıvı sıçrıyor ve damlıyor."
+		]
+	},
+	"Lightning Catcher": {
+		"text": [
+			"Üç parçalı uzun, ince bir metal kule; yuvarlak bir demir taban, onun üstünde kubbeli altın bir kafes ve ucunda diken olan ince bir sütun.",
+			"Diken düz, koyu bir koni.",
+			"Altında sütun mavi-gri metal; çevresinde üç kalın yaka var ve en genişi altta. Her yaka, aralarında bir halka pirinç diş bulunan bir çift çelik diskten oluşuyor.",
+			"En alttaki yaka kafesin üstünde duruyor. Kafesin tepesinin çevresinde kare desenlerle kesilmiş geniş bir altın bant uzanıyor ve banttan tabana kavisli altın kaburgalar iniyor. Aralarındaki koyu boşlukta makine var.",
+			"Taban, kaburgaların altının çevresinde ağır, siyah bir demir halka.",
+			"Ondan bir haç biçiminde dört kalın demir kiriş dışarı çıkıyor ve üstleri tırtıklı, paslı kırmızı çizgilerle işaretli."
+		]
+	},
+	"LizardBattleground_T1": {
+		"text": [
+			"Koyu giysili iki ölü kertenkele; uzun kırmızı bir sancağın yakınında yatıyorlar.",
+			"Sancak, kalın bir ahşap direkten, uçları yukarı kıvrılan bir çapraz çubuktan asılı ve boyunca keskin beyaz işaretler iniyor.",
+			"Bir kertenkele onun önünde yüzüstü yatıyor; omuzlarında kırmızımsı kahverengi bir post var. Çelik uçlu geniş, yuvarlak bir şapka başını gizliyor.",
+			"Kalın kuyruğu bacaklarının arasında yatıyor; kuyruğu ve kolları gri bezle sarılı.",
+			"Diğer kertenkele sırtüstü yatıyor; kolları açık ve koyu mor giyiyor. Kemikli, altın kahverengi burnu gökyüzüne bakıyor ve şapkası başının arkasında yerde geriye devrilmiş.",
+			"Üçüncü bir şapka tek başına yatıyor ve üstünde bir balta var; ikinci bir balta sancağın yakınında yatıyor. Çevrelerinde yerden soluk, çatallı dallar çıkıyor."
+		]
+	},
+	"Merchant Ship Wreck": {
+		"text": [
+			"Küçük bir ahşap geminin ön yarısı; bir kayanın üstünde yatıyor ve pruvası havada yukarı eğik.",
+			"Gövde kahverengi kalaslardan yapılmış ve ağır, koyu korkulukları var; yanları boyunca zincir halkaları sarkıyor.",
+			"Pruvanın ucundan yukarı uzun bir direk uzanıyor. Diğer, alçak ucunda gövde bir sıra kırık tahtayla bitiyor.",
+			"Ana direk o kırık uçta geriye yaslanmış duruyor; tepesine yakın bir çapraz çubuk ve ondan sarkan yırtık bir yelken var.",
+			"Yelken canlı turuncu-kırmızı ve yanlarda uzun şeritler halinde yırtılmış. Üzerine yarık gözlü, boynuzlu, sivri yanaklı öfkeli bir altın maske boyanmış.",
+			"Kalkık pruvanın altında yerde gövdenin bir kırık parçası daha yatıyor; yana devrilmiş ve boş içi görünüyor; kalasları eksik.",
+			"Kayanın çevresinde gri taşlar yatıyor ve bir keskin taş güverteden yukarı çıkıyor."
+		]
+	},
+	"Mistworm_T1": {
+		"text": [
+			"Dişlerle dolu kocaman bir ağzı olan kalın, kısa, beyaz bir solucan; yerden dümdüz yukarı çıkıyor.",
+			"Yalnızca baş ve boynun küçük bir kısmı görünüyor. Baş küt ve deri gevşek, kırışık ve altta kıvrımlar halinde yayılıyor.",
+			"Göz yok ve burun yok.",
+			"Baş geriye yatık ve üstünde tek bir geniş ağız var. Yukarıda, geniş bir ıslak kırmızı diş eti bandı içinde bir sıra uzun fildişi dişler, aşağıda köşelerde aşağı dönen ağır bir dudak var.",
+			"Arkadan solucan, pürüzsüz, soluk, yuvarlak bir kambur.",
+			"Çevresinde kahverengi topraktan ve kırık taşlardan yükselmiş, kenarları tırtıklı bir halka var."
+		]
+	},
+	"Mole": {
+		"text": [
+			"Dev mavi bir köstebek; gövdesinin ön yarısı yerdeki bir delikten dışarıda.",
+			"İki büyük kol deliğin iki yanında duruyor; omuzda mavi, dirsekten aşağı soluk renkli.",
+			"Eller beyaz ve kemikli; çok uzun, kavisli pençeleri yerde açık duruyor.",
+			"Kolların arasında kambur bir sırt var; kalın deriyle kaplı ve gövdenin çevresinde derin, kırışık çıkıntılar uzanıyor.",
+			"Baş büyüklüğüne göre küçük ve aşağıda sarkıyor. Uzun, çıplak, pembemsi bej bir buruna doğru daralıyor; burun koyu ve ıslak, altındaki kırmızı ağız açık. Göz seçilemiyor.",
+			"Gövdenin geri kalanı koyu deliğin içinde görünmüyor ve çevresinde kahverengi topraktan ve taşlardan düzensiz bir halka yatıyor."
+		]
+	},
+	"Monolith": {
+		"text": [
+			"Firuze taştan, kalın, dört yüzlü ve sivri uçlu bir sütun; kahverengi kayadan bir yığının içinde duruyor.",
+			"Uç, uzun, pürüzsüz, soluk bir piramit.",
+			"Altında sütunun her yüzünde, üstü sivri, uzun, çökük bir panel var.",
+			"Her panelde aynı işaret canlı mavi parlıyor; birbirine bağlı iki halka ve altında aşağıyı gösteren bir yaprak biçimi.",
+			"İşaretin altında bir sıra küçük koyu işaret uzanıyor.",
+			"Sütun aşağıya doğru biraz genişliyor; orada kahverengi kaya çevresinde ağır, kıvrımlı katmanlar halinde yatıyor ve çukurlarda biraz yeşil var.",
+			"Dibinin çevresinde birkaç kırık levha yatıyor."
+		]
+	},
+	"Noxious Machinery": {
+		"text": [
+			"Bir grup eski makine; uzun bir tank ve bir boruyla bağlanmış şişman bir kazan var; üstlerinde üç dev çiçek bitiyor.",
+			"Tank dik duruyor; mavi metal ve pirinç çemberli; çiçeklerden biri üstünde bitiyor.",
+			"Kazan kısa metal desteklerin üstünde yan yatıyor; diğer iki çiçek onun üstünde bitiyor, her uçta bir tane.",
+			"Kazanın ortası altınla kaplı; her yanda, canlı firuze gözlü, sırıtan bir kurbağa yüzü biçiminde.",
+			"Çiçekler neredeyse tank kadar büyük. Sarkık taç yaprakları soluk menekşe renkli, uçları koyu mavi; üzerlerinde yuvarlak kırmızı ve firuze benekler var.",
+			"Her çiçeğin ortasında eğri sarı köpek dişleri olan sonuna kadar açık çeneler var; çenelerin yanında uzun, ince anten benzeri uzantılar kıvrılıyor ve yassı, parlayan firuze uçlarla bitiyor.",
+			"Tankın önünde, iki dişli çarkın üst yarıları metal tabanlardan yukarı çıkıyor. Makinelerin arkasında canlı mavi su dolu bir fıçı, iki yuvarlak şişe ve birkaç kasa var."
+		]
+	},
+	"PetrifiedTree_T1": {
+		"text": [
+			"Bir yana doğru çok eğilen, kalın, çıplak bir ağaç; altı kehribar ve kırmızımsı kahverengi, dalları beyaz.",
+			"Gövde pürüzsüz; bir yanı canlı kehribar, diğer yanı koyu kırmızımsı kahverengi; damarları dalgalı.",
+			"Yükselirken kıvrılıyor ve kıvrımda ikinci, daha küçük bir dal diğer yöne çıkıyor; ağaç, bir yana yatık bir Y biçiminde.",
+			"Her dalın bir yerinden sonra odun beyaz taşa dönüyor. Oradan sonra dallar kısa, sivri ve çatallı; tek bir yaprak yok.",
+			"Beyaz renk düzensiz çizgiler halinde kehribarın içine iniyor.",
+			"Altta, kalın, sivri kökler her yana yayılıyor ve çevrelerinde üç ince, ölü gri dal yerde duruyor."
+		]
+	},
+	"Rain Totem": {
+		"text": [
+			"Ahşap direklerden ve kemiklerden yapılmış dört bacaklı bir canavar; önünde uzun bir kafatası ve arkasında omurgadan bir kuyruk var.",
+			"Kafatası dar ve soluk renkli; gözleri eğik ve boş, ince alt çenesi açık sarkıyor. Yuvarlak, gri metal bir kalkanın ortasından öne ve aşağı doğru bakıyor.",
+			"Kalkan, ahşap bir çapraz çubuğun ortasına sabitlenmiş; çubuğun her ucunda keskin bir kemik diken var.",
+			"Bacaklar direkler; çubuğun her ucunda iki tane, üst kısımlarına yakın çaprazlanıyor ve altta birbirinden ayrılıyor.",
+			"Direkler üstte, kafatasının iki yanında yukarı duran uzun, çatlak kemik dikenlerle bitiyor.",
+			"Omurga kalkanın arkasından başlıyor, kemer yapıyor ve yere doğru kıvrılıyor. Kemikleri aralarında boşluklarla art arda sarkıyor ve her birinden ince, kavisli bir diken çıkıyor."
+		]
+	},
+	"Rainpunk Drill - Coal": {
+		"text": [
+			"Dev bir matkap; öne eğik, ucu toprağın içinde ve arka ucu alçak bir ahşap çerçeveye dayanıyor.",
+			"Matkabın önü, mavi-gri çelikten büyük bir koni. Uçtan yanları boyunca yukarı keskin çıkıntılar uzanıyor ve geniş uçta dışa kıvrılıyor. Metal çizik ve pas lekeli.",
+			"Koninin arkasında onu döndüren makine var; çelik çemberli şişman bir davul, ortasında pirinç kenarlı dişlerden bir halka ve uçta koyu bir demir kapak.",
+			"Çerçeve, tek bir ağır çapraz kirişle birleşen iki kalın, kare direkten oluşuyor. Hepsi altın rengi ahşap; direklerde kalın demir yakalar var ve ahşabın uçlarına yuvarlak bir desen oyulmuş.",
+			"Direklerin dibinin çevresinde koyu kayalar yatıyor ve arkalarında yerde bir kazma yatıyor."
+		]
+	},
+	"RainpunkFactory": {
+		"text": [
+			"Uzun, kare, çatısız bir ahşap atölye; tepesinden ateş yükseliyor ve yanında yerde büyük bir kazan yatıyor.",
+			"Açık tepenin içinde sıra halinde üç büyük çark dik duruyor ve duvarların üstüne çıkıyor. Pirinç dişleri ve kolları var.",
+			"Aralarından turuncu alevden uzun bir sütun yükseliyor; altın kıvılcımlar ve ince gri bir duman izi var.",
+			"Duvarlar sarı kalaslardan ve altta yeşil bir şerit var; koyu demirden ağır bir çerçevenin içinde; bütün bina kısa, kalın direkler üzerinde duruyor.",
+			"Önde, siyah bantlı kırmızı bir kapı eğik bir ahşap sundurmaya açılıyor; küçük bir merdiven sundurmanın kenarına eğri yaslanıyor.",
+			"Kazan yan yatıyor. Önü yuvarlak ve mavi, içinde parlayan yuvalar var; her yanında sırıtan altın bir kurbağa yüzü var.",
+			"Bir boru kazanın tepesinden atölyenin duvarına uzanıyor; başka bir borunun kırık bir parçası önünde yerde yatıyor."
+		]
+	},
+	"RewardChest_T1": {
+		"text": [
+			"Yerde eğik duran büyük bir ahşap kasa; yanında birbirine yakın iki kavanoz var.",
+			"Kasa, kalın, kırık dökük mavi-gri metal bir çerçeve içinde turuncumsu kahverengi kalaslardan yapılmış bir küp.",
+			"İki kavanoz da kısa ve yuvarlak; zeytin yeşili ve ortalarında firuze bir bant var; geniş ağızları açık.",
+			"Biri dik duruyor, diğeri kasaya doğru eğik."
+		]
+	},
+	"RewardChest_T2": {
+		"text": [
+			"Üç büyük kasanın çevresinde düzenli bir yük yığını; ikisi yerde, biri onların üstünde.",
+			"Kasalar, kalın, kırık dökük mavi-gri metal çerçeveler içinde turuncumsu kahverengi kalaslar; alttaki ikisinden birinin üstünde ahşap bir tokmak yatıyor.",
+			"Önde açık kahverengi bir çuval ve firuze bantlı yuvarlak yeşil bir kavanoz duruyor; arkada da aynı türden başka bir kavanoz duruyor.",
+			"Yanda, iki koyu mavi çemberli kalın bir fıçı ve küçük bir yığın yassı beyaz çuval var; çuvallar kaba kahverengi dikişlerle dikilmiş ve sarı yamalı."
+		]
+	},
+	"RewardChest_T3": {
+		"text": [
+			"Büyük, dağınık bir yük yığını; kasalar, fıçılar, kavanozlar ve çuvallar var.",
+			"Ortada büyük kasalar iki kat üst üste yığılmış. Kalın, kırık dökük mavi-gri metal çerçeveler içinde turuncumsu kahverengi kalaslar; birinin üstünde ahşap bir tokmak yatıyor.",
+			"Yığının önünde iki küçük kasa kenarları üstüne devrilmiş yatıyor.",
+			"Yan tarafta biraz ötede kapaksız, boş bir ahşap kutu duruyor.",
+			"Yığının çevresinde koyu mavi çemberli iki kalın fıçı, firuze bantlı yuvarlak yeşil kavanozlar, açık kahverengi bir çuval ve küçük bir ahşap küvet var. Ayrıca kaba dikişlerle dikilmiş ve sarı yamalı yassı beyaz çuvallardan bir yığın var."
+		]
+	},
+	"Sacrifice Totem": {
+		"text": [
+			"Çaprazlanmış iki ahşap direğe monte edilmiş dev bir balık kafatası; her yana keskin kemik dikenler çıkıyor.",
+			"Kafatası kubbeli ve fildişi sarısı; yuvarlak siyah göz çukurları ve sonuna kadar açık sarkan ince bir çenesi var. Çevresini kırık dökük gri metalden bir halka sarıyor.",
+			"Direkler çenenin altında çaprazlanıyor ve metal bantlar onları bir arada tutuyor.",
+			"Uçlarının hepsi kemikle bitiyor. İki diken yerde duruyor ve iki diken daha kafatasının iki yanında yukarı bakıyor.",
+			"Kafatasının arkasındaki bir çapraz çubuk sola ve sağa birer dikenle bitiyor.",
+			"Arkada, balık omurgasından ağır bir sütun metal halkadan yere kadar sarkıyor. Her parçasının iki yanında kalın, kısa bir kemik ve arkadan çıkan ince, kavisli bir diken var."
+		]
+	},
+	"Scorpion 1": {
+		"text": [
+			"Gri-kahverengi kayalardan geniş bir yığın; içinden tek bir dev kaya levhası yükseliyor ve kenarda bir halka taş diken var.",
+			"Levha bir yana eğik ve sivri bir uçla bitiyor.",
+			"Altında yuvarlak kayalar sıkıca yığılmış.",
+			"Kenardaki dikenler her boyda; kısa kütüklerden birkaç uzun ve ince olana kadar.",
+			"Kayaların arasında alttaki kaya kırışık ve kıvrımlı; içindeki birkaç ince çatlak kırmızımsı turuncu parlıyor.",
+			"Hiçbir yerde kemik görünmüyor."
+		]
+	},
+	"Scorpion 2": {
+		"text": [
+			"Koyu kayadan geniş, sığ bir çukur; üstüne kemikler saçılmış ve kenarda bir halka tırtıklı taş diken var.",
+			"En uzun dikenler köşelerde duruyor; geri kalanı kısa, küt ve düzensiz.",
+			"Halkanın içindeki kaya gri-kahverengi ve derin kırışık; kırmızımsı turuncu parlayan kısa çatlaklar var.",
+			"Çukurun bir yamacında büyük, soluk renkli bir kafatası yatıyor; ağır bir kaşı, derin göz çukurları ve uzun, kavisli köpek dişleriyle dolu bir burnu var.",
+			"Çevresinde ayrı bacak kemikleri yatıyor. Bazılarının uçları budaklı, bazıları kancalı uçlara doğru daralıyor."
+		]
+	},
+	"Scorpion 3": {
+		"text": [
+			"Dev bir akrebin iskeleti; koyu kayadan geniş bir çukurda karnının üstünde yatıyor.",
+			"Kalın bir omurga çukurun ortasından uzanıyor.",
+			"Bir ucunda, kenarın üzerinden aşağı sarkan uzun bir kuyruğa devam ediyor; her eklemde kavisli beyaz bir diken var.",
+			"Diğer ucunda tam bir kafatası yok; yalnızca içi boş, kavisli bir kemik parçası ve çevresinde büyük köpek dişleri var.",
+			"Eklemli bacaklar omurganın iki yanında yayılıyor; bazıları dışa bakan büyük, kavisli kemik bıçaklarla bitiyor.",
+			"Kemiklerin altındaki kaya gri-kahverengi ve kırışık; kırmızımsı turuncu parlayan çatlakları var. Çukurun çevresinde bir halka taş diken duruyor ve en uzunları köşelerde."
+		]
+	},
+	"SealedTomb_T1": {
+		"text": [
+			"Küçük, harap bir binanın zemininde yuvarlak bir çukur; kocaman kapağı yarıya kadar kenara itilmiş.",
+			"Çukurun çevresinde soluk taş bloklardan kalın bir kenar ve etrafında aşınmış altından bir basamak var.",
+			"Kapak, kenarında perçinler olan ağır bir altın disk. Üstünde bir canavar yüzü var; dört eğik mor gözü ve tırtıklı dişlerle dolu kocaman bir sırıtışı var.",
+			"Kapağın yanındaki aralıkta çukur, canlı mor ve eflatun, birbirine dolanmış ipliklerle dolu.",
+			"Yuvarlak bir duvarın bir kısmı çukurun çevresinde duruyor; bakır başlıklı sütunlar ve bakır çerçeveli sivri kemerli pencereler var.",
+			"Kırık bir kubbenin yosunlu parçaları duvarın tepesinden yükseliyor ve içe doğru kıvrılıyor.",
+			"Ön taraf tamamen açık; yerde kırık bloklar yatıyor; arkada kalın kahverengi bir kök duvarın üzerinden içeri eğiliyor."
+		]
+	},
+	"Snake 1": {
+		"text": [
+			"Gri-kahverengi kayalardan geniş bir yığın; içinden tek bir dev kaya levhası yükseliyor ve kenarda bir halka taş diken var.",
+			"Levha bir yana eğik ve sivri bir uçla bitiyor.",
+			"Altında yuvarlak kayalar sıkıca yığılmış.",
+			"Kenardaki dikenler her boyda; kısa kütüklerden birkaç uzun ve ince olana kadar.",
+			"Kayaların arasında alttaki kaya kırışık ve kıvrımlı; içindeki birkaç ince çatlak kırmızımsı turuncu parlıyor.",
+			"Hiçbir yerde kemik görünmüyor."
+		]
+	},
+	"Snake 2": {
+		"text": [
+			"Koyu kayadan geniş, sığ bir çukur; üstüne kemikler saçılmış ve kenarda bir halka tırtıklı taş diken var.",
+			"En uzun dikenler köşelerde duruyor; geri kalanı kısa, küt ve düzensiz.",
+			"Halkanın içindeki kaya gri-kahverengi ve derin kırışık; kırmızımsı turuncu parlayan kısa çatlaklar var.",
+			"Çukurun bir yamacında büyük, soluk renkli bir kafatası yatıyor; ağır bir kaşı, derin göz çukurları ve uzun, kavisli köpek dişleriyle dolu bir burnu var.",
+			"Çevresinde ayrı bacak kemikleri yatıyor. Bazılarının uçları budaklı, bazıları kancalı uçlara doğru daralıyor."
+		]
+	},
+	"Snake 3": {
+		"text": [
+			"Dev bir yılanın iskeleti; koyu kayadan geniş bir çukurda kısmen gömülü yatıyor; yalnızca baş, boynun bir parçası ve kuyruk ucu görünüyor.",
+			"Kafatası çukurun bir yanında yatıyor; geriye yatık ve çeneleri sonuna kadar açık. Uzun, kavisli köpek dişleri, derin, yuvarlak bir göz çukuru ve arkasında kemikli dikenlerden bir ibik var.",
+			"Kafatasının yanında, kavisli kaburgalı kısa bir boyun parçası kayadan çıkıyor ve geri giriyor.",
+			"Çukurun karşısında vücudun geri kalanı tek bir yüksek omurga kemeri halinde yükseliyor; her kemikte uzun, küt bir diken var.",
+			"Kemikler uca doğru küçülüyor ve kuyruğun ucu kemerin altında kıvrılıyor.",
+			"Kemiklerin çevresindeki kaya gri-kahverengi ve kırışık; kırmızımsı turuncu parlayan çatlakları var ve kenarın çevresinde bir halka tırtıklı taş diken duruyor."
+		]
+	},
+	"Spider 1": {
+		"text": [
+			"Gri-kahverengi kayalardan geniş bir yığın; içinden tek bir dev kaya levhası yükseliyor ve kenarda bir halka taş diken var.",
+			"Levha bir yana eğik ve sivri bir uçla bitiyor.",
+			"Altında yuvarlak kayalar sıkıca yığılmış.",
+			"Kenardaki dikenler her boyda; kısa kütüklerden birkaç uzun ve ince olana kadar.",
+			"Kayaların arasında alttaki kaya kırışık ve kıvrımlı; içindeki birkaç ince çatlak kırmızımsı turuncu parlıyor.",
+			"Hiçbir yerde kemik görünmüyor."
+		]
+	},
+	"Spider 2": {
+		"text": [
+			"Koyu kayadan geniş, sığ bir çukur; üstüne kemikler saçılmış ve kenarda bir halka tırtıklı taş diken var.",
+			"En uzun dikenler köşelerde duruyor; geri kalanı kısa, küt ve düzensiz.",
+			"Halkanın içindeki kaya gri-kahverengi ve derin kırışık; kırmızımsı turuncu parlayan kısa çatlaklar var.",
+			"Çukurun bir yamacında büyük, soluk renkli bir kafatası yatıyor; ağır bir kaşı, derin göz çukurları ve uzun, kavisli köpek dişleriyle dolu bir burnu var.",
+			"Çevresinde ayrı bacak kemikleri yatıyor. Bazılarının uçları budaklı, bazıları kancalı uçlara doğru daralıyor."
+		]
+	},
+	"Spider 3": {
+		"text": [
+			"Dev bir örümceğin iskeleti; koyu kayadan geniş bir çukurda sırtüstü yatıyor ve bacakları havada.",
+			"Bir ucunda karın, uzun, açık bir kaburga kafesi; soluk kaburgalar yukarı doğru kıvrılıyor ve altında bir sıra küt diken var.",
+			"Dört uzun, eklemli bacak gövdenin ortasından yükseliyor. Dizlerde bükülüyor ve kaburgaların üstüne aşağı sarkan ağır, kancalı pençelerle bitiyor.",
+			"Diğer uçta küçük, dar bir baş var; üzerinde ince dikenler ve bir çift uzun, sivri çene var.",
+			"Kemiklerin çevresindeki kaya gri-kahverengi ve kırışık; kırmızımsı turuncu parlayan kısa çatlakları var. Çukurun çevresinde bir halka tırtıklı taş diken duruyor ve en uzunları köşelerde."
+		]
+	},
+	"Stormforge": {
+		"text": [
+			"Siyah taştan ve altından yapılmış küçük, koyu bir demirci ocağı; iki parçalı; çatısı yuvarlak alçak bir bina ve yanına bitişik, uzun bir bacası olan bir kule.",
+			"Binanın çatısı üst üste binen sivri siyah plakalarla kaplı. Ön tarafına beş yuvalı demir bir ızgara yerleştirilmiş ve yuvalardan canlı turuncu ateş görünüyor.",
+			"Izgaranın altında, ön duvarda ağır bir altın kemer, ikinci bir parlayan ızgaraya çıkan kısa bir taş merdiveni çerçeveliyor.",
+			"Kulenin boyunca aşağı inen uzun, ince, parlayan turuncu şeritler var. Bacası koyu kırmızı, tepeye doğru daralıyor ve geniş bir altın kenarla bitiyor.",
+			"Kuleden şişman siyah bir boru çıkıyor, yuvarlak çatının tepesi boyunca uzanıyor ve uzak uçta aşağı bükülüyor.",
+			"Kulenin yanında yerde bir demir örs duruyor.",
+			"Soluk mavi, hayalet gibi bir ışık demirci ocağının çevresinde süzülüyor. Çatının arkasında ve örsün yanında çizgiler halinde yükseliyor ve kemerde mavi bir sis olarak duruyor."
+		]
+	},
+	"Termite Burrow": {
+		"text": [
+			"Kahverengi topraktan uzun, dik bir koni; yuvarlak deliklerle dolu.",
+			"Yanları tepeden dibe kadar derin oluklu.",
+			"Tepesi, küçük, tırtıklı zirvelerden bir grupla bitiyor; daha aşağıda, daha dar zirveler yanlara dayanarak farklı yüksekliklerde duruyor.",
+			"Delikler siyah ve çevresini tamamen dolanıyor; tepeye yakın küçük, aşağıya doğru daha geniş.",
+			"Dibinin çevresinde kazılmış, kırmızımsı kahverengi toprak ve taşlardan bir halka yatıyor; kenarı düzensiz. Hiçbir böcek görünmüyor."
+		]
+	},
+	"Toxic Slug": {
+		"text": [
+			"Şişman, siğilli, yeşil bir canavar; yarı sümüklü böcek yarı kurbağa; parlayan sümükten küçük bir gölcüğün içinden yükseliyor ve çevresinde gri kayalardan bir halka var.",
+			"Canavarın derisi kalın, ıslak kıvrımlar halinde sarkıyor; yanlarda zeytin yeşili, boğazında ve karnında krem.",
+			"Ağzı sonuna kadar açık; üstte küçük köpek dişleri ve alt çenesi dışa doğru çıkan uzun, koyu mavi dikenlerle dolu.",
+			"Uçlarında yuvarlak topuzlar olan iki uzun, koyu anten, dışarı fırlamış gözlerinin üstünde sallanıyor.",
+			"Sırtından aşağı düzensiz, dikenli, canlı mavi bir yüzgeç iniyor.",
+			"Gölcük canlı sarı-yeşil ve ışığı ile dumanı canavarın ve kayaların üstüne yükseliyor.",
+			"Kayalardan biri, canavarın arkasında yüksekte duran uzun, sivri bir levha; yapraklı yeşil bitkiler halkanın dış yanı boyunca bitiyor."
+		]
+	},
+	"Traders Cemetery": {
+		"text": [
+			"Birbirine yakın altı mezar; üçerli iki sıra halinde, yosunlu, kırık döşeme parçalarının üstünde.",
+			"Her birini, çapraz çatlamış şeritlere ayrılmış uzun beyaz bir levha örtüyor ve bir ucunda bir mezar taşı var.",
+			"Mezar taşlarından beşi alçak ve üstü yuvarlak; mavi-yeşil taştan yapılmışlar ve önlerinde koyu, boş, çökük bir panel var. Bunlardan biri yana devrilmiş.",
+			"Arka sıranın ortasındaki altıncısı çok daha uzun. Küçük sivri çatılı dar bir kapı biçiminde ve yanında iki yeşil kavanoz duruyor.",
+			"Levhalardan birinin üstünde bir demet mavi çiçek yatıyor ve başka birine metal kenarlı yuvarlak bir ahşap kalkan yaslanıyor.",
+			"Üçüncü bir mezarda, kocaman, sarımsı bir kafatasının yanında yere bir kılıç saplanmış."
+		]
+	},
+	"War Beast Cage": {
+		"text": [
+			"Bir yanı yırtılıp açılmış büyük bir demir kafes; çevresinde iki ceset ve kemik yığınları yatıyor.",
+			"Kafes, eninden biraz daha uzun bir kutu; bir ayı sığacak kadar büyük ve kalın mavi-gri kirişlerden yapılmış; her köşede küt bir diken var. Uzun kirişler biçimini yitirecek kadar bükülmüş.",
+			"Uzun bir yanın tamamı açık ve kapı önünde yerde düz yatıyor; ağır, uçları sivri bir çubuk ızgarası.",
+			"Cesetler kapının iki yanında, kolları açık, yüzüstü yatıyor.",
+			"Biri başlıklı sarı bir kaban ve bot giyiyor ve bir elinin yakınında bir balta yatıyor.",
+			"Diğeri koyu giysili bir kertenkele; omuzlarında kabarık, pas renginde bir post, başında geniş, yuvarlak bir saman şapka ve uzun, bandajlı bir kuyruğu var.",
+			"Kertenkelenin başının yakınında, büyük, soluk kemiklerin arasında bir kafatası, yuvarlak bir ahşap kalkan ve yere dik saplanmış bir kılıç var."
+		]
+	},
+	"White Stag": {
+		"text": [
+			"Parlayan yeşil boynuzlu beyaz bir geyik; başı yukarıda, sakin duruyor.",
+			"Boynuzlar yanlara doğru uzağa kıvrılıyor ve sonra ince, dik uçlara ayrılıyor. Başa yakın yerde soluk yeşil, uçlara doğru canlı yeşil.",
+			"Çevrelerini yeşil bir ışık bulutu sarıyor ve ortada altın, dört uçlu bir yıldız parlıyor.",
+			"Geyiğin yüzü uzun, dar ve gümüş renkli; gözleri canlı yeşil ve gözbebeksiz.",
+			"Boynundaki ve göğsündeki tüyler kalın ve kıvırcık; içinde mavi-gri gölgeler var.",
+			"Gövde sağlam ve tam beyaz; küçük bir tutam kuyruğu var ve bacakları dizden aşağı griye dönüyor.",
+			"Geyiğin altında yerde kehribar rengi ışık parlıyor ve havada küçük altın kıvılcımlar yükseliyor. Kavisli sarı bir ışık çizgisi çevresinde daire çiziyor."
+		]
+	},
+	"Wildfire": {
+		"text": [
+			"Dev bir canavar kafatası; büyük bir ateşin ortasında havada süzülüyor ve alt çenesi altında ayrı sarkıyor.",
+			"Kemik mavi ve menekşe renkli, kırışık ve çukurlu; kenarları parlayan turuncu.",
+			"Kafatasının tepesi uzun, pürüzsüz bir kubbe; geriye kıvrılıyor ve arkaya doğru genişliyor.",
+			"Yüzün alt kısmında iki küçük, eğik, parlayan turuncu göz var; öfkeli bir kaş çatışla birbirine yakın.",
+			"Gözlerin iki yanında ağır birer elmacık kemiği geriye kıvrılıp kancalı bir uca ulaşıyor.",
+			"Alt çene geri kalanıyla hiç bağlı değil. V biçiminde; önde iki uzun köpek dişi ve arkasında birkaç daha kısa diş var.",
+			"Ateş kemiğin her boşluğundan geçiyor ve kafatasının arkasında yükseğe çıkıyor. Ortada canlı sarı, sonra turuncu, kenarlarda ise düzensiz kırmızı; aşağıdaki zemini aydınlatıyor."
+		]
+	}
+}

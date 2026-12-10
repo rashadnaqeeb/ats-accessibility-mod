@@ -1,0 +1,103 @@
+{
+	"ST_HEAD_ANGRY 1": {
+		"text": [
+			"Baş hafifçe yana dönük ve kadın soğuk bir bakışla yan yan bakıyor; kaşları çatık, dudakları sıkıca kapalı."
+		]
+	},
+	"ST_HEAD_ANGRY 2": {
+		"text": [
+			"Kadın dümdüz karşıya kaşlarını çatarak bakıyor; kaşı açık mavi sol gözünün üstüne sertçe inmiş, dudakları sert bir söz söylerken aralık."
+		]
+	},
+	"ST_HEAD_ANGRY 3": {
+		"text": [
+			"Kadın öfkeyle bağırıyor; ağzı iyice açık, sol gözü derin bir kaş çatmanın altında parlıyor."
+		]
+	},
+	"ST_HEAD_ANGRY 4": {
+		"text": [
+			"Kadın dişlerini sıkıp göstererek yan yan bakıyor; bütün yüzü öfkeyle gergin."
+		]
+	},
+	"ST_HEAD_HAPPY": {
+		"text": [
+			"Kadın yüksek sesle gülüyor; sol gözü de sıkıca kapalı, ağzı açık ve geniş, memnun bir gülümsemesi var."
+		]
+	},
+	"ST_HEAD_NEUTRAL 1": {
+		"text": [
+			"Kadının açık mavi sol gözü size sakin sakin bakıyor; dudakları kapalı, küçük ve anlamlı bir gülümsemesi var."
+		]
+	},
+	"ST_HEAD_NEUTRAL 2": {
+		"text": [
+			"Kadın rahat ve samimi bir biçimde gülümsüyor; dudakları biraz aralık."
+		]
+	},
+	"ST_HEAD_NEUTRAL 3": {
+		"text": [
+			"Kadının başı yana dönük; silik, sessiz bir gülümsemeyle ve bir kaşı havada, karşıya doğru bakıyor."
+		]
+	},
+	"ST_HEAD_NEUTRAL 4": {
+		"text": [
+			"Kadın başını yana eğip sıcak bir şekilde gülümsüyor; sol gözü biraz kısık."
+		]
+	},
+	"ST_HEAD_PROUD 1": {
+		"text": [
+			"Kadın indirdiği sol göz kapağının altından size bakıyor; kendinden emin, memnun bir gülümsemesi var."
+		]
+	},
+	"ST_HEAD_PROUD 2": {
+		"text": [
+			"Kadın gururla gülümsüyor; sol gözü de kapalı, gülümsemesi geniş ve başının çevresinde küçük altın yıldızlar parlıyor."
+		]
+	},
+	"ST_HEAD_SAD 1": {
+		"text": [
+			"Kadının kaşları endişeyle kırışmış, sol göz kapağı düşük ve ağzının köşeleri aşağı dönük."
+		]
+	},
+	"ST_HEAD_SAD 2": {
+		"text": [
+			"Kadın acı çekiyor gibi ve üzgün görünüyor; kaşları yukarı doğru sıkışmış, dudakları aralık."
+		]
+	},
+	"ST_HEAD_SHOCK": {
+		"text": [
+			"Kadının sol gözü yüksek bir kaşın altında iri iri açık ve kadın mutlu bir şaşkınlıkla gülümsüyor."
+		]
+	},
+	"ST_HEAD_SHOCK 2": {
+		"text": [
+			"Kadın korkuyla bakıyor; sol gözü iri açık, bir kaşı havada, dudakları aralık."
+		]
+	},
+	"ST_HEAD_THINKING": {
+		"text": [
+			"Kadının başı yana dönük ve hafifçe öne eğik; aşağı bakıyor, ciddi ve derin düşüncede."
+		]
+	},
+	"ST_HEAD_THINKING 2": {
+		"text": [
+			"Kadının başı yana dönük ve hafifçe öne eğik; sol gözü de kapalı, sessizce düşünüyor."
+		]
+	},
+	"ST_HEAD_THINKING 3": {
+		"text": [
+			"Kadının başı yana dönük ve hafifçe öne eğik, ama bir kaşı havada, yukarı doğru bakıyor; düşünceli ve biraz üzgün."
+		]
+	},
+	"body": {
+		"text": [
+			"Parlak kırmızı pelerinli, güçlü ve dik duran bir kadın; sağ omzunda zırh olarak bir canavarın kafatası var.",
+			"Uzun, dalgalı saçları mavi-yeşil; omuzlarının aşağısına sarkıyor ve yüzünün bir kısmını örtüyor.",
+			"Saçların altında, kapalı olan sağ gözünün çevresini pürüzlü, kırmızı, pullu yara izleri sarıyor.",
+			"Omzundaki kafatası çok büyük ve çelik mavisi; yuvarlak siyah göz çukurları ve sivri bir burnu var.",
+			"Kafatasıyla boynu arasında kalın bir tüy yaka var; tüyler uçlarında koyu kırmızı, boğazında parlak turuncu.",
+			"Pelerin kafatasının altından belin aşağısına kadar sarkıyor ve o kolu gizliyor.",
+			"Sol tarafında vücuda oturan koyu mavi bir tunik, altın kenarlı kahverengi deri ve uzun kahverengi bir eldiven giyiyor; o elini avuç içi yukarı bakacak şekilde yanında kaldırmış."
+		]
+	}
+}

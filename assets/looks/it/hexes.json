@@ -1,0 +1,113 @@
+{
+	"Bay": {
+		"text": [
+			"Pianura giallo senape e verde oliva, striata di verde acqua e verde scuro.",
+			"Il terreno è basso e leggermente segnato da pieghe, con creste verde acqua più scure e alcune piccole cime appuntite verde acqua in mezzo al giallo.",
+			"In alcuni punti il verde acqua si raccoglie in una sola macchia vicino al centro, e in altri è sparso in strisce sul giallo.",
+			"Molti tratti sono attraversati da un fiume blu vivo che si divide in sottili rami."
+		]
+	},
+	"Cave": {
+		"text": [
+			"Un ammasso di roccia nuda, grigio chiaro.",
+			"La roccia è spezzata in blocchi grezzi e angolosi, grigio argento con luce bianca sulla parte superiore e una lieve sfumatura blu.",
+			"Profonde crepe nere corrono tra i blocchi, e alcune crepe contengono un po' di verde scuro.",
+			"In alcuni punti i blocchi stanno in lunghe file ripiegate, e in altri una cavità rotonda e scura si affonda nella roccia."
+		]
+	},
+	"Citadel": {
+		"text": [
+			"Un vulcano alto e scuro con una fortezza di pietra chiara su una terrazza rotonda a metà del fianco.",
+			"Il cratere in cima è pieno di lava luminosa rosso-arancione, e strisce dello stesso rosso scendono lungo i pendii, tra pieghe di roccia nera, grigia e verde-azzurro.",
+			"Una colonna di fumo nero sale dal cratere, con scintille arancioni al suo interno.",
+			"La terrazza sporge dal fianco della montagna e ha un muro basso di pietra chiara lungo il suo bordo.",
+			"Terreno giallo-verde vivo si trova subito sotto.",
+			"La Cittadella sta al centro della terrazza, con due torri alte, dritte e strette, affiancate.",
+			"Tra le torri c'è un portone a sesto acuto, e sopra il portone c'è un emblema rosso di un ramo con foglie.",
+			"Edifici quadrati più bassi stanno ai due lati delle torri, e una strada lastricata parte dal portone e si allarga verso il muro.",
+			"Intorno alla base del vulcano ci sono colline più piccole di roccia nuda e segnata da pieghe, con terreno verde ai bordi."
+		]
+	},
+	"Coral Forest": {
+		"text": [
+			"Colline viola e blu.",
+			"Basse creste nude coprono il centro del terreno, grigio-blu con i bordi più chiari.",
+			"Intorno alle creste il terreno scende dolcemente, in morbide chiazze di colore che si fondono l'una nell'altra.",
+			"Alcuni punti sono per lo più viola spento, altri per lo più di un blu intenso e profondo, e in altri ancora i due colori sono mescolati in parti uguali.",
+			"La luce è fioca."
+		]
+	},
+	"Cursed Royal Woodlands": {
+		"text": [
+			"Colline blu intenso con chiazze di terra marrone spento.",
+			"Il terreno alto è un ammasso di creste basse e aguzze di un blu così intenso da essere quasi viola, con una luce più chiara lungo la sommità.",
+			"In mezzo ci sono morbide chiazze color cachi e marrone chiaro.",
+			"Alcuni tratti sono quasi tutti blu, e in altri il marrone copre la maggior parte del terreno.",
+			"Sottili ruscelli blu serpeggiano in molti di essi.",
+			"Non c'è quasi nessun verde, e il paesaggio è scuro e cupo."
+		]
+	},
+	"Moorlands": {
+		"text": [
+			"Terreno rosso mattone con creste grigio ardesia e viola grigiastro.",
+			"Il terreno rosso è ripiegato in pendii bassi e segnati da pieghe.",
+			"Le creste si alzano da esso in roccia nuda, alcune in piccole cime aguzze, con verde acqua scuro in alcuni canaloni.",
+			"Le creste possono formare una lunga catena, un solo gruppo compatto di cime o diversi piccoli gruppi con terra rossa in mezzo.",
+			"Stretti ruscelli blu-viola spento serpeggiano su una parte del terreno rosso."
+		]
+	},
+	"Poro Biome": {
+		"text": [
+			"Terreno verde oliva e giallo-verde, punteggiato di macchie rotonde, quasi nere.",
+			"Il terreno è basso e dall'aspetto morbido, color cachi, verde oliva e oro.",
+			"Una parte di esso si alza in un altopiano rialzato e bitorzoluto senza acqua.",
+			"Altrove un fiume blu vivo serpeggia attraverso di esso, girando intorno a una sponda rialzata o dividendosi in molti rami che tagliano il terreno in isole."
+		]
+	},
+	"Royal Woodlands": {
+		"text": [
+			"Pendii verdi che salgono verso basse montagne verde acqua nel mezzo.",
+			"I bordi sono lisci ed erbosi, in molti verdi dal verde lime allo smeraldo, e il terreno sale dolcemente da lì.",
+			"Al centro la roccia è nuda, in basse cime segnate da pieghe di grigio-blu e verde acqua.",
+			"Le cime possono stare in un solo gruppo, in due gruppi sparsi o formare una lunga cresta.",
+			"In alcuni punti un ruscello blu vivo serpeggia tra il verde.",
+			"Il paesaggio sembra tranquillo."
+		]
+	},
+	"Sealed Biome": {
+		"states": {
+			"veins": [
+				"red",
+				"lavender"
+			]
+		},
+		"text": [
+			"Colline blu intenso sotto una rete di vene luminose.",
+			"Il terreno è un ammasso di creste basse e aguzze di un blu così intenso da essere quasi viola, con chiazze di marrone spento in mezzo.",
+			{
+				"veins=red": "Una luce rosso vivo corre su tutto il terreno in vene spesse e contorte, e una linea rossa dritta corre lungo ogni bordo.",
+				"veins=lavender": "Una luce lavanda vivo corre su tutto il terreno in vene spesse e contorte, e una linea lavanda dritta corre lungo ogni bordo."
+			},
+			"Sottili ruscelli blu si vedono in alcuni punti.",
+			"Il paesaggio è scuro e cupo."
+		]
+	},
+	"The Marshlands": {
+		"text": [
+			"Colline blu-grigio chiaro, fredde e nebbiose.",
+			"I colori restano vicini tra loro, dal blu ardesia a un grigio chiaro con una lieve sfumatura verde acqua, e la luce bianca colpisce la sommità segnata da pieghe.",
+			"Basse creste ripiegate coprono la maggior parte del terreno.",
+			"In molti punti ruscelli blu vivo si ramificano sopra, dividendosi in sottili bracci."
+		]
+	},
+	"Wasteland": {
+		"text": [
+			"Terreno color ruggine intorno a un centro di roccia grigio cenere.",
+			"Il terreno basso è un mosaico di arancione bruciato, ocra e marrone rossiccio scuro.",
+			"Verso il centro diventa grigio, e lì si alzano colline nude e frastagliate.",
+			"Alcuni tratti sono per lo più grigio carbone, con arancione lungo un lato.",
+			"Altri sono più frammentati, con una sfumatura verde nella pietra.",
+			"In alcuni, una sola cresta chiara si alza tra spirali di arancione, con un ruscello blu vivo ramificato accanto."
+		]
+	}
+}

@@ -1,0 +1,20 @@
+{
+	"BlueFaction": {
+		"text": [
+			"Una fiamma scolpita in pietra chiara e venata, su uno sfondo blu vivo.",
+			"Il suo bordo inferiore è tagliato lungo una linea frastagliata, e fulmini a zigzag corrono sotto e lungo il lato."
+		]
+	},
+	"GreenFaction": {
+		"text": [
+			"Una fiamma scolpita in pietra chiara e venata, su uno sfondo verde vivo.",
+			"Il suo centro è ritagliato a forma di pianta spinosa, e spine curve e steli si arricciano intorno."
+		]
+	},
+	"OrangeFaction": {
+		"text": [
+			"Una fiamma scolpita in pietra chiara e venata, su uno sfondo arancione scuro.",
+			"Tre fessure aguzze e strette si aprono nella fiamma dal basso verso l'alto, quella di mezzo molto più alta delle altre, e la punta di una piramide di pietra sta sotto."
+		]
+	}
+}

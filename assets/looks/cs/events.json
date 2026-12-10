@@ -1,0 +1,775 @@
+{
+	"AncientBurrialGrounds": {
+		"text": [
+			"Malý, čtvercový hřbitov v ruinách, otevřený k nebi, s nízkou, rozbitou zdí kolem a čtyřmi náhrobky uvnitř.",
+			"V každém rohu zdi stojí nízký, tlustý pilíř s plochou, oranžovou měděnou stříškou ve tvaru zubaté hvězdy.",
+			"Uprostřed každé strany je oblouk, vyšší než pilíře, postavený ze světle modrozeleného kamene se zlatým lemem. Dva oblouky jsou celé. Ostatní dva jsou ulomené v půli, takže zbyla jen jedna zakřivená polovina.",
+			"Náhrobky stojí na popraskané dlažbě, každý v malé hromadě kamení. Jsou ze světle krémového kamene, nahoře zaoblené, a každý má vytesané ostré černé slunce nad dlouhou černou čárou.",
+			"Ze země vychází dva tlusté hnědé kořeny. Jeden se ohýbá přes rozbitý oblouk a druhý leží přes zeď v rohu."
+		]
+	},
+	"AncientGate": {
+		"text": [
+			"Velký kamenný oblouk, vyplněný jasným světlem, který stojí uprostřed kruhu menších oblouků.",
+			"Velký oblouk stojí osamoceně na dvou těžkých pilířích. Je postavený z modrozelených a červenohnědých kvádrů, se zlatým pásem kolem vrcholu.",
+			"Světlo vyplňuje otvor od jedné strany ke druhé, uprostřed tyrkysové a na okrajích sytě fialovomodré.",
+			"Menší oblouky jsou ze stejného kamene a zlata. Stojí vedle sebe, každý sdílí své pilíře s dalším, a kruh je vpředu otevřený, aby zbyl průchod.",
+			"Podlaha uvnitř kruhu je široký kotouč ze světle zeleného kamene, s kruhy stočených měděných linek zasazenými do něj.",
+			"Za kruhem vystupuje z rozbité dlažby obrovský hnědý kořen a jeho špička se ohýbá přes oblouky."
+		]
+	},
+	"AncientShrine_T1": {
+		"text": [
+			"Tři velké kamenné oblouky, jeden za druhým, zbylé z krátkého průchodu, který přišel o většinu své klenuté střechy.",
+			"První a poslední oblouk jsou celé. Jsou to tlusté půlkruhy z modrozelených a červenohnědých kvádrů, lemované ošoupaným zlatem, a stojí na čtvercových pilířích s rezavě červenými pásy.",
+			"Prostřední oblouk je u vrcholu ulomený a konec jeho zlatého lemu vyčnívá do vzduchu.",
+			"Na jedné straně zbyl mezi prostředním a posledním obloukem zakřivený kus střechy. Jeho světlé kvádry jsou skvrnité od žlutozeleného mechu.",
+			"Zdi, které po stranách spojují pilíře, jsou většinou rozpadlé, nízké a zubaté.",
+			"Na podlaze průchodu je malá kulatá deska se zasazenými měděnými kruhy a na ní i kolem ní stojí vzpřímeně ostré kusy modrého kamene."
+		]
+	},
+	"AncientTemple": {
+		"text": [
+			"Ruiny přibližně čtvercového chrámu, otevřeného k nebi, s rozbitými oblouky podél stran.",
+			"Dovnitř se vchází dvěma kulatými oblouky vedle sebe.",
+			"Přímo naproti nim, uprostřed zadní zdi, stojí větší oblouk, uzavřený obrovskou svislou deskou z krémové a oranžové skály.",
+			"Do desky je vytesáno černé slunce s vlnitými paprsky. Uprostřed slunce září oranžový plamen a dlouhá černá štěrbina z něj vede dolů. Zadní strana desky má na sobě totéž slunce.",
+			"Po obou stranách jsou oblouky ulomené v půli a mezi nimi zbyly kusy zakřivené, zarostlé mechem střechy.",
+			"Všechny oblouky jsou z modrozeleného a červenohnědého kamene se zlatými lemy.",
+			"Podlaha uprostřed je široký, světlý kotouč se zasazenými měděnými kruhy a po každé jeho straně se přes zeď ohýbá tlustý hnědý kořen."
+		]
+	},
+	"AngryGhostChest_T1": {
+		"text": [
+			"Velká truhla s pokladem s vysokým, zaobleným víkem a lvím obličejem na přední straně.",
+			"Obličej je vytesaný ze stříbřitého kamene na kulaté desce, která sahá od víka téměř k zemi.",
+			"Vypadá rozzlobeně, s těžkým obočím, širokým, plochým nosem a úzkýma oranžovýma očima, a tlama visí otevřená pod hustými vousy.",
+			"Víko je z červenohnědého dřeva s tmavými, hranatými, zahnutými liniemi zasazenými do něj.",
+			"Tlusté obruče z modrošedého kovu vedou přes něj zepředu dozadu, dvě kolem středu a další těsně u sebe na obou koncích.",
+			"Schránka pod víkem je nízká, z červených prken v těžkém kovovém podstavci. Čtvercové zámky s klíčovými dírkami přidržují vnější obruče k ní, vpředu i vzadu."
+		]
+	},
+	"BatBattleground_T1": {
+		"text": [
+			"Dva mrtví netopýři velcí jako lidé, kteří leží na zádech s nohama u sebe a s křídly rozloženými na zemi.",
+			"Jejich křídla mají dlouhé, kostnaté bílé prsty s jasně červenou kůží napjatou mezi nimi. Jejich tváře mají dlouhé čenichy a jsou tmavé s bílými znaky.",
+			"Jeden netopýr nosí krátký červený plášť s kapucí lemovaný zlatem a hnědé kalhoty. Hlavu má opřenou o šedý balvan.",
+			"Druhý je oblečený do tmavě fialové od kapuce až po boty.",
+			"Každému netopýrovi je na hrudi připevněn mosazný stroj s kulatou, zářivě červenou čočkou. Má dvě kloubová kovová ramena zakončená drápy, která leží netopýrovi po bocích.",
+			"Mezi oběma těly leží krumpáč s dlouhou ocelovou hlavou, vedle balvanu leží lopata s krátkou násadou a po celém okolí trčí ze země holé, rozvětvené větvičky."
+		]
+	},
+	"BeaverBattleground_T1": {
+		"text": [
+			"Dva statní, mrtví bobři ve světle zelených pláštích s kapucí, kteří leží na zemi se sekerami vedle sebe.",
+			"Jeden leží na zádech s rukama a nohama doširoka rozhozenýma. Uvnitř jeho otevřené kapuce je oranžová srst, tmavý nos a dlouhý, světlý vous, který mu zakrývá hruď.",
+			"Druhý leží obličejem dolů, s hnědým koženým pásem kolem pláště a velkými hnědými rukavicemi. Zpod lemu mu trčí plochý, kulatý šedý ocas.",
+			"Obě sekery mají hlavy z tmavě modré oceli a tlusté, červenohnědé násady.",
+			"Kolem těl trčí ze země několik světlých větviček bez listí."
+		]
+	},
+	"Black Stag": {
+		"text": [
+			"Tmavě modrošedý jelen se zářivě červeným parohem a obličejem z holé kosti, který stojí s hlavou vztyčenou.",
+			"Paroh je tmavý tam, kde vychází z hlavy, a pak se mění v jasně červený. Zakřivuje se daleko do stran a větví se vzhůru do ostrých hrotů.",
+			"Mezi parohy visí čtyřcípá hvězda ze zlatého světla s červenou září kolem.",
+			"Obličej je světlá, popraskaná lebka s tmavým nosem a velkýma, jasně červenýma očima obklopenýma stínem.",
+			"Hustá, huňatá modrošedá hříva pokrývá krk a hruď.",
+			"Tělo je silné a hladké a nohy tmavnou u kopyt téměř do černa.",
+			"Pod jelenem září na zemi žluté světlo a stoupají zlaté a oranžové jiskry. Široké, zakřivené pruhy žlutého světla krouží kolem celého zvířete."
+		]
+	},
+	"Blight Bomb": {
+		"text": [
+			"Obrovský sud ležící na boku, uvnitř malého čtverce ohrazeného lanem mezi čtyřmi krátkými dřevěnými kůly.",
+			"Sud je z těžkého, zlatohnědého dřeva se dvěma širokými obručemi z modrošedého kovu a spočívá na hrubé kovové desce, přidržované velkými šrouby.",
+			"Uprostřed jednoho konce je mosazný límec s jasně červeným ventilovým kolem.",
+			"Druhý konec má hladké, matně žluté víko, které se vypíná ven.",
+			"Lano mezi kůly je tmavé a povolené a před kolem stojí malá, prázdná dřevěná cedule."
+		]
+	},
+	"Blightrot - Clone": {
+		"text": [
+			"Velký červený květ na krátkém, tlustém stonku, s dlouhými plátky, které visí dolů kolem dokola, téměř až k zemi.",
+			"Úplně nahoře je lesklý černý a červený knoflík s kruhem lesklých červených korálků kolem.",
+			"Široké, jasně červené plátky se rozbíhají zpod knoflíku a ohýbají se dolů na všechny strany. Mají tmavé žilky a na špičkách blednou do černa.",
+			"Mezi nimi visí delší, tenčí plátky, které se ohýbají jen zčásti dolů a končí ostrými špičkami.",
+			"Stonek je z tmavého, zkrouceného dřeva a dole se dělí na několik tlustých kořenů, které stojí na zemi."
+		]
+	},
+	"Blightrot Cauldron": {
+		"text": [
+			"Tlustý železný kotel, který stojí na čtyřech dlouhých mechanických nohách, s pěti chapadly rostoucími z jeho vrcholu.",
+			"Nohy se rozevírají široko zpod hrnce, zvedají se ke kolenu a ostře se ohýbají dolů ke špičatým chodidlům. Jsou pokryté modrými kovovými deskami lemovanými matným zlatem, s velkými kulatými šrouby v kloubech.",
+			"Hrnec je modrošedý, poškrábaný, pohmožděný a zašpiněný rzí, s tlustým, zaobleným okrajem.",
+			"Uvnitř něj září cosi jasně purpurového a chapadla z té záře vyrůstají.",
+			"Jsou matně fialová a nahoře popraskaná, se světlou, žebrovanou spodní stranou, a zužují se do tmavých, stočených konců. Jedno se zvedá přímo vzhůru a ostatní se ohýbají přes okraj a visí dolů k zemi.",
+			"Hustá purpurová mlha stoupá ve vysokých, mihotavých pruzích a rozlévá se po zemi na všechny strany a prostupují ji zářící růžové tečky."
+		]
+	},
+	"Camp_T1": {
+		"text": [
+			"Malý, jednoduchý tábor s kruhem kamenů uprostřed, jedním nízkým stanem za ním a několika vesničany, kteří stojí kolem.",
+			"Kruh je ze šedomodrých kamenů a obsahuje úhledný kužel z palivového dříví. Nejsou tam žádné plameny, ale z dříví stoupá do nebe dlouhý pruh šedého kouře.",
+			"Vesničané jsou různých druhů a stojí těsně u doutnajícího dříví.",
+			"Stan je plachta z látky přehozená přes hrubou dřevěnou kostru, na obou koncích otevřená a uprostřed prověšená. Látka je krémová a hořčicově žlutá, s jasně zeleným a tyrkysovým pruhem.",
+			"Na jedné straně kamenů je roh plotu ze sloupků a příčných tyčí, s lavicí z prken uvnitř a dřevěným kbelíkem na lavici.",
+			"Na druhé straně leží malá hromádka polen."
+		]
+	},
+	"Camp_T2": {
+		"text": [
+			"Jednoduchý tábor s ohněm uprostřed, dvěma nízkými stany na jedné straně a dvěma lavicemi na druhé.",
+			"Oheň hoří žlutě a oranžově v kruhu šedomodrých kamenů. Vyletují z něj jiskry a vysoko nahoru stoupá pruh světle šedého kouře. Kolem plamenů stojí několik vesničanů různých druhů.",
+			"Lavice jsou prostá prkna, umístěné těsně u ohně.",
+			"Stany jsou prověšené plachty z látky přes dřevěné kostry, na obou koncích otevřené. Látka je krémová a hořčicově žlutá, s jasně zelenými a tyrkysovými pruhy, a za jedním ze stanů stojí dřevěný kbelík.",
+			"Vedle tohoto stanu je hromada polen a vedle polen je velký pařez se sekerou zaraženou nahoře.",
+			"Tlusté dřevěné ploty stojí kolem dvou protilehlých rohů tábora, jeden za stany a jeden za lavicemi."
+		]
+	},
+	"Caravan_T1": {
+		"text": [
+			"Krytý vůz se zaoblenou střechou, naklopený dolů na jednom rohu, kde mu upadlo kolo.",
+			"Střecha je z jasně červených prken s modrými kovovými okraji.",
+			"Uprostřed každé strany visí špičatý zelený a zlatý praporek a tmavě modré stěny za ním jsou pomalované bílými pásy, které se kříží.",
+			"Nízký plot ze žlutých prken vede kolem spodní části vozu, na těžkém modrém rámu.",
+			"Tři kola jsou na místě, velká, s paprsky, s modrými ráfky. Čtvrté se opírá o roh, od kterého upadlo.",
+			"Náklad leží na zemi po obou stranách vozu: malé bedny s kovovými okraji, sud na boku a otevřené pytle. O jednu z beden je opřená sekera a v hlíně leží krumpáč."
+		]
+	},
+	"Caravan_T2": {
+		"text": [
+			"Dva kryté vozy se zaoblenými střechami, které stojí jeden za druhým, přičemž druhý je natočený šikmo.",
+			"Střechy jsou z jasně červených prken s modrými kovovými okraji.",
+			"Uprostřed každé strany visí špičatý zelený a zlatý praporek a tmavě modré stěny za ním jsou pomalované bílými pásy, které se kříží.",
+			"Nízký plot ze žlutých prken vede kolem spodní části každého vozu.",
+			"Oba vozy sedí rovně na zemi na svých těžkých modrých rámech, bez kol pod sebou.",
+			"Velká kola s paprsky jsou poblíž, některá zapadlá do poloviny do země a jiná ležící naplocho.",
+			"O konec jednoho vozu je opřené malé obloukové dřevěné dveře.",
+			"Náklad leží podél obou stran: sudy, malé bedny s kovovými okraji, hnědé pytle a kulaté zelené sklenice. Na zemi je krumpáč a přes jedno z plochých kol leží sekera."
+		]
+	},
+	"Corrupted Caravan": {
+		"text": [
+			"Dva zničené vozy těsně u sebe, s obrovským květem rostoucím na střeše každého z nich a třetím květem na bednách za nimi.",
+			"Květy jsou téměř tak široké jako vozy. Jejich svěšené plátky jsou světle fialové, na špičkách tmavě modré, s kulatými červenými a tyrkysovými skvrnami.",
+			"Uprostřed každého květu jsou tmavé, otevřené čelisti s křivými nažloutlými zuby a dlouhá, tenká tykadla, která se stáčejí nahoru k zářivě tyrkysovým koncům.",
+			"Vozy jsou otevřené kostry ze žlutohnědého dřeva s modrými kovovými spoji.",
+			"Jeden stojí vzpřímeně, s roztrhanou oranžovou látkou přes zaoblený vrch, vzorovanou modrými cikcaky.",
+			"Druhý je překlopený dopředu, s roztrhanou červenou látkou na střeše, a jedno z jeho plných kol leží naplocho na zemi vedle něj.",
+			"Na zemi vedle vozů leží na zádech mrtvý vousatý bobr v zeleném plášti vedle sekery. Člověk ve žlutém leží obličejem dolů na vzdálenější straně."
+		]
+	},
+	"Decay Altar": {
+		"text": [
+			"Vysoká kamenná socha postavy s kapucí, která stojí nad mísou jasně růžového světla, s kamennými chapadly rostoucími z jejích zad.",
+			"Všechno je vytesáno z modrozeleného kamene, na kulatém, stupňovitém podstavci s malými spirálami vytesanými do něj.",
+			"Uvnitř hluboké kapuce je jen temnota se dvěma tenkými růžovými štěrbinami místo očí.",
+			"Roucho je pod kapucí rozevřené a hruď uvnitř je pokrytá zakřivenými, masitými fialovými hřebeny.",
+			"Před postavou vystupuje z podstavce tlustý stonek a dělí se na stočená chapadla, která drží mísu ze všech stran. Kolem okraje stojí ostré kamenné hroty.",
+			"V míse hoří koule světla, uprostřed bílá a kolem jasně růžová, z níž stoupají tenké fialové a modré plameny.",
+			"Chapadla na zádech postavy jsou tlustá a stáčejí se na všechny strany a jejich tupé konce jsou posetá tmavými přísavkami."
+		]
+	},
+	"Escaped Convicts": {
+		"text": [
+			"Malý tábor kolem ohně, se dvěma vysokými železnými klecemi, které stojí prázdné za ním, a dvěma nízkými stany vpředu.",
+			"Klece jsou dost velké, aby se v nich člověk mohl postavit, z tlustých modročerných mříží, s hrotem na každém horním rohu. Dvířka jedné jsou částečně otevřená a přední strana druhé je dokořán otevřená.",
+			"Uprchlí vězni různých druhů stojí poblíž ohně. Hoří žlutě a oranžově v kruhu kamenů, s jiskrami a sloupem šedého kouře, který z něj stoupá.",
+			"Stany jsou prověšené plachty z krémové a hořčicově žluté látky se zelenými a tyrkysovými pruhy, na obou koncích otevřené.",
+			"Na jedné straně klecí je hromada beden a sudů a na druhé stojí štít a meč.",
+			"V každém rohu tábora je řada tlustých dřevěných kůlů, ohnutá kolem rohu. Jsou nabroušené do světlých špiček a každý má železný obojek s hroty."
+		]
+	},
+	"Feast Hall - Funeral Event 1": {
+		"text": [
+			"Dlouhá, nízká síň se zaoblenými rohy, bílými stěnami a fialovou střechou, s velkým baldachýnem z fialové látky rozepjatým nad ní.",
+			"Baldachýn je půlkruh, držený tlustým sloupem v zadní části střechy. Pět dlouhých mosazných a modrých tyčí se rozbíhá z vrcholu sloupu a látka se mezi nimi prověšuje.",
+			"Pod baldachýnem je střed střechy otevřený k nebi.",
+			"Podél přední a zadní strany otvoru vede řada zaoblených vitrážových oken v modré, fialové, tyrkysové a zelené barvě.",
+			"Na obou koncích se střecha svažuje dolů ve fialových stupních, s modrými a mosaznými rourami podél okraje.",
+			"Přední stěna je řada úzkých obloukových dveří mezi zakřivenými zlatými sloupky, zastíněná pruhem světle fialové látky. V každém předním rohu stojí špičatý jehličnan v bílém květináči."
+		]
+	},
+	"Fishmen Cave": {
+		"text": [
+			"Pahorek ze šedomodré skály s malými dřevěnými dveřmi vpředu, rybí lebkou nad dveřmi a hroty po obou jejich stranách.",
+			"Skála je svraštělá a přeložená a zvedá se do tupého vrcholu, se skvrnami zeleného mechu po zadní straně.",
+			"Dveře jsou jednoduché, tmavě hnědá prkna, hluboko zasazené mezi dvě boule skály.",
+			"Lebka visí nad nimi v kulatém kovovém rámu, tak velká, že zakrývá horní část vchodu. Je světlá, s kulatými černými očnicemi a tenkou dolní čelistí, která visí otevřená.",
+			"Hroty trčí ze země v nerovném svazku na každé straně dveří a naklánějí se ven. Každý je dřevěná násada obmotaná šedým kovem, s dlouhou, ostrou kostí jako špičkou.",
+			"Po straně, dole u skály, leží kulatá lebka a volná kost."
+		]
+	},
+	"Fishmen Lighthouse": {
+		"text": [
+			"Vysoká, štíhlá dřevěná věž pokrytá kostmi a kly, která stojí na hromadě tmavých balvanů, se zeleným světlem svítícím blízko vrcholu.",
+			"Střecha je špičatá čepice ze šupinaté, zlatohnědé kůže, podél spodního okraje vystřižená do roztřepených špiček.",
+			"Osm dlouhých, světlých klů drží kůži dole. Na vrcholu jsou spojeny kovovým límcem a odtud se ohýbají dolů přes čepici a ven do ostrých hrotů.",
+			"Těsně pod čepicí je věž dokola otevřená a z mezery vychází jasně zelené světlo a zelené jiskry.",
+			"Dřík pod ní je z hnědého dřeva se třemi železnými, cvočkovanými kruhy kolem. Přes dřevo jsou přivázané dlouhé, tenké kosti a tři řady obrovských, zakřivených tesáků stojí kolem, jedna řada nad druhou.",
+			"Na zemi kolem balvanů se naklánějí ven svazky dřevěných kůlů zakončených kostí."
+		]
+	},
+	"Fishmen Outpost": {
+		"text": [
+			"Malý, stísněný válečný tábor se dvěma stany uvnitř plotu z vysokých kůlů, s bránou na každém konci.",
+			"Kůly jsou z tlustého dřeva, převázané šedým kovem a zakončené dlouhými, popraskanými hroty ze světlé kosti.",
+			"Každá brána jsou dva vysoké sloupky a příčný trám. Hroty z kosti míří vzhůru ze sloupků a ven z konců trámu.",
+			"Uprostřed každého příčného trámu je velká rybí lebka v kulatém kovovém rámu, obrácená ven, s tenkou čelistí visící otevřenou.",
+			"Stany uvnitř jsou šikmé plachty z kůže přes dřevěné kostry. Kůže je dole cihlově červená, pak slámově žlutá s řadou malovaných špiček a nahoře jasně zelená.",
+			"Vedle jedné brány je hromada bílých pytlů a dvě zelené sklenice. Vedle druhé drží krátký sloupek z naskládaných kostí kulatý štít."
+		]
+	},
+	"Fishmen Soothsayer": {
+		"states": {
+			"working": [
+				"no",
+				"Blue",
+				"Red"
+			]
+		},
+		"text": [
+			"Velké, shrbené stvoření, napůl člověk a napůl úhoř, s lesklou modrou kůží a obrovským ocasem.",
+			"Jeho hlava je dlouhá a tupá a vyčnívá dopředu na tlustém krku, s malýma jantarovýma očima a širokou tlamou plnou křivých tesáků.",
+			"Jeho dolní čelist a boky hrdla jsou jasně červené.",
+			"Vysoká červená ploutev vede od zadní části jeho hlavy dolů po jeho prohnuté páteři.",
+			"Má široký, svalnatý lidský hrudník, se světlým břichem, červenými předloktími a červenýma rukama s drápy. Jeho chodidla jsou plovací, s purpurovou barvou mezi prsty.",
+			"Jeho ocas je tlustší než jeho nohy a delší, než je on vysoký. Stáčí se za ním a po celé délce má červenou ploutev.",
+			{
+				"working=no": "Věštec se hluboce hrbí a ruce drží těsně před sebou.",
+				"working=Blue": "Tenké závoje modrého světla se víří kolem těla a ocasu věštce a jeho ruce se natahují před něj.",
+				"working=Red": "Ruce věštce jsou zvednuté a září červeným světlem. Tenké závoje červeného světla se víří kolem jeho těla a nad ním stoupají vzduchem roztřepené, tmavě červené tvary."
+			}
+		]
+	},
+	"Fishmen Totem": {
+		"text": [
+			"Nízký sloupek z kostí, s velkou rybí lebkou vpředu a jedním velkým hrotem nahoře.",
+			"Hrot je dlouhý kužel z popraskané kosti barvy slonoviny, zasazený do zubatého dřevěného límce a mířící přímo vzhůru.",
+			"Těsně pod ním je kulatý kovový štít a lebka vyčnívá ze středu štítu.",
+			"Lebka je hladká a klenutá, s hlubokými, tmavými očnicemi, malým, tupým čenichem a tenkou čelistí, která visí otevřená.",
+			"Pod štítem je sloupek pokrytý třemi tlustými, hrbolatými kusy páteře, jeden nad druhým. Každý má tlustou, krátkou kost zakřivenou vzhůru po obou stranách a tenký, zakřivený osten vyčnívající dozadu.",
+			"Spodek sloupku je prosté kovové pouzdro."
+		]
+	},
+	"ForsakenCrypt": {
+		"text": [
+			"Velká kamenná busta na podstavci, která stojí před pevnou zdí se zaobleným vrcholem.",
+			"Busta je vyšší než její podstavec a je vytesaná z hladkého šedého kamene. Zobrazuje postavu v hluboké kapuci s pláštěm, který je dole stažený do těžkých záhybů.",
+			"Pod kapucí není obličej, jen temnota a dvě malé, šikmé oranžové oči.",
+			"Zeď za ní je postavená z modrozelených a červenohnědých kvádrů, se zlatým lemem kolem zakřiveného vrcholu.",
+			"Vysoko uprostřed zdi je velký zlatý kotouč s nýty kolem okraje. Je na něm obličej netvora se čtyřmi úzkými fialovými očima a širokým úsměvem plným dlouhých, špičatých zubů. Zadní strana zdi má tentýž obličej.",
+			"Ze zdí po obou stranách zbyly jen pahýly a kolem holé země vpředu stojí zubaté kusy světle modrého kamene."
+		]
+	},
+	"FoxBattleground_T1": {
+		"text": [
+			"Dvě mrtvé lišky, štíhlé a dlouhonohé, které leží pár kroků od sebe s pastmi a zbraněmi kolem sebe.",
+			"Jedna leží na zádech s černýma rukama zvednutýma přes hlavu. Je oblečená v listově zelené, s červenohnědým pásem, a má jasně oranžovou hřívu a modré uši.",
+			"Druhá leží obličejem dolů v tyrkysové tunice se vzorem listů. Kolem její hlavy stojí tmavé, špičaté hroty a její úzký oranžový a bílý čenich je otočený na stranu.",
+			"Obě mají dlouhé, husté ocasy s oranžovými a šedými pruhy a bílými špičkami.",
+			"Hned u čenichu druhé lišky je otevřená ocelová past, kruh špičatých zubů, a za pastí stojí tři tlusté, nabroušené kůly.",
+			"U rukou lišek leží kulatý dřevěný štít se širokým ocelovým okrajem a srp s krátkou násadou. Tu a tam trčí ze země suché, rozvětvené větvičky."
+		]
+	},
+	"FrogBattleground_T1": {
+		"text": [
+			"Dvě mrtvé žáby velké jako lidé, které leží těsně u sebe mezi stavebními kameny a pohozenými nástroji.",
+			"Jedna je velmi tlustá, s holým, světle zeleným tělem v těžkých záhybech. Nosí bílou a kaštanově hnědou sukni a šněrované kožené manžety.",
+			"Na boku její široké hlavy je otevřené červené oko a jedna ruka se natahuje k velké dřevěné palici.",
+			"Druhá žába je štíhlejší, se špičatým červeným hřebenem a červenými znaky kolem očí. Je oblečená v bílé tunice se širokým zlatým límcem a zlatými náramky na pažích a ruce má natažené přímo do stran.",
+			"Obě mají modré ruce a dlouhá, plochá modrá chodidla.",
+			"Po jedné straně těl jsou dva úhledně otesané šedé kvádry, jeden na druhém, a vedle nich lopata. Na druhé straně stojí třetí kvádr vedle tlustého, popraskaného prkna."
+		]
+	},
+	"Fuming Machinery": {
+		"text": [
+			"Velká kovová nádrž, která stojí svisle, s ohnutou rourou vycházející z ní a mraky bílé páry na obou stranách.",
+			"Nádrž je kulatá a tlustá, zaprášeně modrá, se třemi těžkými mosaznými obručemi a hladkým klenutým víkem.",
+			"Z každé strany se ohýbá dolů k zemi tlustá roura s malým červeným ventilovým kolem v polovině. Vedle každého kola šlehá ven silný proud bílé páry a rozptyluje se v hustý mrak.",
+			"Třetí roura se zakřivuje dolů z přední strany nádrže do vrcholu nízkého, kulatého hořáku a další pára stoupá tam, kde se setkávají.",
+			"Hořák je nahoře z modrého kovu a dole z tmavých, ožehlých prken, na potrhané mosazné desce, s matnou červenou září kolem svého vrcholu.",
+			"Kolem dokola z něj vyčnívají krátké trubky a uvnitř svítí oranžově."
+		]
+	},
+	"Gargoyle": {
+		"text": [
+			"Vysoká kamenná socha dámy v dlouhých, širokých šatech, s hlavou netopýra a křídly místo rukou.",
+			"Její uši jsou velmi velké a stojí přímo vzhůru. Pod nimi je její obličej celý jen čenich a tlama, svraštělý a bez viditelných očí, a čelisti má otevřené, takže jsou vidět ostré tesáky.",
+			"Stojí velmi vzpřímeně, s úzkým pasem, zaoblenými, nafouklými rameny a přiléhavým živůtkem s hlubokým výstřihem do V.",
+			"Paže jí sestupují po přední straně sukně a tam se její ruce mění v křídla. Dlouhé, kostnaté prsty sahají téměř k zemi, s kamennou kůží mezi nimi, která pokrývá obě strany sukně.",
+			"Za ní visí sukně ve vrstvách dlouhých, špičatých pásů až k nízkému, kulatému, nerovnému podstavci.",
+			"Kámen je modrošedý a jemně popraskaný. V prohlubních a podél okrajů křídel je tmavě červená a velká jasně červená skvrna je mezi jejími rameny."
+		]
+	},
+	"Ghost Treasure Stag": {
+		"text": [
+			"Duch jelena z jasně modrého světla, který klidně stojí se zdviženou hlavou.",
+			"Záře je nejsilnější podél jeho obrysu a vnitřek těla je měkčí a tmavší.",
+			"Paroh se zakřivuje do stran a rozvětvuje se nahoru do tenkých, ostrých hrotů a směrem ke špičkám rudne.",
+			"Mezi parohy svítí zlatá hvězda v kulaté, teplé záři.",
+			"Obličej jelena je dlouhý a kostnatý a celý popraskaný, s tmavými očnicemi a slabým červeným třpytem v nich.",
+			"Podél krku a hrudi je znát huňatá srst.",
+			"Nohy dole bělají, kde na zemi září zlaté světlo. Kolem dokola stoupají vzduchem tenké pruhy světle modrého světla s drobnými zlatými a modrými body, které mezi nimi plují."
+		]
+	},
+	"Giant Stormbird": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Obrovský modrý pták, který stojí nad svými vejci v širokém hnízdě na vrcholu světlého balvanu.",
+			"Je zčásti havran a zčásti drak, s potrhanými, tmavě modrými pery, ostnatým hřebenem a těžkým, zahnutým stříbrným zobákem.",
+			{
+				"working=no": "Hlava ptáka je zvednutá a zobák zavřený a její malé, jasně modré oči sledují krajinu kolem.",
+				"working=yes": "Pták se krčí nízko nad hnízdem s nataženým krkem a dokořán otevřeným zobákem v rozzlobeném křiku a jeho malé oči svítí jasně modře."
+			},
+			"Její křídla jsou holá, kožnatá kůže, podél paže fialová a pod ní světle modrošedá. Zakřivují se na obě strany a visí dolů přes okraj hnízda.",
+			"Dlouhý ocas ze špičatých per vyčnívá za ní.",
+			"Před jejími tmavými chodidly s drápy leží tři skvrnitá, světle tyrkysová vejce.",
+			"Hnízdo je mělká mísa z natěsnaných hnědých větviček, s křivými kořeny vyčnívajícími kolem jeho okraje.",
+			"Balvan pod ním je užší než hnízdo. Je z bělavé skály zašpiněné žlutou a zelenou, s menšími kameny kolem paty."
+		]
+	},
+	"Glade Trader - The Hermit": {
+		"text": [
+			"Štíhlý rohatý liščí muž v jemné tyrkysové zbroji, který stojí vedle těžkého dřevěného vozíku.",
+			"Jeho obličej je jasně oranžový, s bílou čelistí a jasně modrýma očima, a dva dlouhé tyrkysové rohy se zakřivují z jeho hlavy vzhůru a dozadu.",
+			"Nosí přiléhavý lesklý tyrkysový náprsník a široké lesklé tyrkysové ramenní chrániče, lemované stočenou mědí, s plechy ve tvaru listů visícími z ramen.",
+			"Pod hnědým pásem jsou jeho volné tyrkysové kalhoty záplatované kůží a stažené u kolen, s kroucenou černou a zlatou ozdobou na každém stehně.",
+			"Jeho paže jsou pokryté bílou srstí, s dlouhýma černýma rukama, a nohy má černé a bosé.",
+			"Vozík vedle něj je nahoře otevřený, se čtyřmi velkými koly pobitými železem, tlustými, hranatými rohovými sloupky a zakřivenými dřevěnými bočnicemi. Z jednoho konce vede dolů rampa z prken.",
+			"Je plný beden, hrnců a pytlů, s krumpáčem, lopatou a svitkem modré látky.",
+			"Vedle vozíku je hrubá lavice z klád s kovovým hrncem na ní."
+		]
+	},
+	"Glade Trader - The Seer": {
+		"text": [
+			"Štíhlá rohatá liščí žena, která stojí vedle otevřeného vozu plného hrnců a pytlů.",
+			"Má úzký oranžový a bílý obličej, tmavý nos a jasně modré oči a dva dlouhé modrošedé rohy se jí zakřivují dozadu od čela.",
+			"Její oranžové vlasy jí visí dolů za zády v překrývajících se, špičatých pramenech.",
+			"Nosí světle zelený top s listovým ramenním chráničem, červenohnědý pásek a těsné zelené legíny se vzorem tmavých listových žilek.",
+			"Její paže jsou bílé, se špičatými chomáči na loktech a dlouhýma černýma rukama, a za ní je tlustý ocas s oranžovými a bílými pruhy.",
+			"Vůz je nízká, otevřená bedna ze zlatého dřeva na čtyřech kolech s paprsky a železnými ráfky a sytě zelená látka visí podél každé strany.",
+			"Uvnitř jsou velké stříbřité hrnce, bedny, záplatované pytle a svitek modré látky.",
+			"Vpředu vyčnívají dva tlusté trámy s ostnatým železným řetězem visícím mezi nimi a vzadu je nakloněné čelo vozu ze starých prken."
+		]
+	},
+	"Glade Trader - The Shaman": {
+		"text": [
+			"Shrbený ještěr v širokém slaměném klobouku, který drží zářící lucernu vedle krytého vozu.",
+			"Klobouk je kulatý, s kovovým hrotem uprostřed, a pod ním je vidět jen špička jeho dlouhého, zahnutého hnědého rypáku a jeho světlá dolní čelist.",
+			"Nosí tmavě fialovou tuniku zkříženou na hrudi, s potrhanými špičkami na ramenou, a huňatou, rezavou kožešinu přes záda. Jeho kalhoty jsou volné a jeho boty vysoké a tmavé.",
+			"Jeho paže a ruce jsou obvázané šedými obvazy, stejně jako dlouhý ocas, který mu vyčnívá za zády.",
+			"Lucerna vydává teplé oranžové světlo.",
+			"Jeho vůz je vysoký a po stranách otevřený, na čtyřech plných dřevěných kolech s modrozelenými kovovými ráfky. Jasně fialová látka je napnutá přes zakřivená žebra jeho střechy.",
+			"Uvnitř jsou nacpané bedny, hrnce a pytle a na jednom konci vede nahoru rampa z prken.",
+			"Vedle něj je malá lavice z klád s hliněnou nádobou na ní."
+		]
+	},
+	"Gold Stag": {
+		"text": [
+			"Zlatý jelen se zářícím parohem, který stojí s hlavou vztyčenou.",
+			"Paroh je světle, jasně žlutý. Zakřivuje se daleko do stran a větví se vzhůru do dlouhých, ostrých hrotů.",
+			"Mezi parohy svítí hvězda se čtyřmi dlouhými cípy, s jasnou zlatou září kolem.",
+			"Obličej jelena je tmavý a hladký, kouřově modrý s jemnými prasklinami, s hnědými znaky kolem čela a úzkýma, jasně modrýma očima.",
+			"Hustá, kudrnatá bílá hříva pokrývá krk a hruď.",
+			"Srst je teple zlatá na silném, širokém těle a podél nohou hnědne a ocas je krátký a chlupatý.",
+			"Zlaté světlo září na zemi pod jelenem a kolem něj se vznášejí drobná žlutá světélka. Široké, zakřivené pruhy žlutého světla krouží vzduchem na obou stranách."
+		]
+	},
+	"Harmony Spirit Altar": {
+		"text": [
+			"Kamenná socha jelena s velkým zlatým parohem, který sklání hlavu nad prázdnou ohňovou mísou, na nízké, kulaté plošině.",
+			"Paroh je téměř tak vysoký jako zbytek sochy. Je široký a zkroucený a zakřivuje se vzhůru a ven do zahnutých hrotů.",
+			"Hlava je malá, se špičatou zlatou ozdobou na čele, a kolem krku je stupňovitý zlatý límec.",
+			"Pod límcem není tělo zvířete, jen dutý plášť z hladkého modrozeleného kamene, vpředu otevřený. Jeho dva okraje se zakřivují dopředu a dolů po obou stranách mísy.",
+			"Mísa je široká a kulatá, se špičatými, zakřivenými kameny stojícími kolem jejího okraje.",
+			"Plošina stoupá ve stupních, vytesaných spirálami a kruhy a skvrnitá žlutozeleným mechem.",
+			"Na zadní straně pláště je namalovaný černý strom, s větvemi a kořeny, které se stáčejí do spirál."
+		]
+	},
+	"HarpyBattleground_T1": {
+		"text": [
+			"Dvě mrtvé harpyje, které leží na zádech, chodidly k sobě, s bílými křídly rozloženými na zemi.",
+			"Jsou vysoké a velmi hubené, zčásti člověk a zčásti pták. Místo paží mají křídla, u ramen bílá a na špičkách modrá, a jejich dlouhé černé ptačí nohy končí modrošedými chodidly s drápy.",
+			"Každá má hlubokou bílou kapuci ve tvaru ptačího zobáku a tváře uvnitř jsou světle modré.",
+			"Jejich oblečení jsou přiléhavé fialové obleky lemované zlatem pod světlými, rozevřenými plášti a jedna má přes hruď jasně červený pás.",
+			"Na jedné straně od nich stojí dřevěná bedna s ocelovým rámem a na druhé leží na boku velký sud.",
+			"Kolem nich trčí ze země holé větvičky."
+		]
+	},
+	"HumanBattleground_T1": {
+		"text": [
+			"Dva mrtví lidé v jasně žlutých pláštích, kteří leží obličejem dolů se zvednutými kapucemi.",
+			"Větší je široký muž s rukama nataženýma na obě strany a holýma rukama. Jeho dlouhý plášť má hnědý kožený pás a rozprostírá se kolem jeho nohou, přes tmavé kalhoty a těžké hnědé boty.",
+			"Menší osoba leží pár kroků od něj s oběma pažemi ohnutýma, v tmavě šedé tunice přes žlutou, s černými rukavicemi a botami.",
+			"Žádný obličej není vidět.",
+			"Za kapucí muže leží krumpáč s tmavou ocelovou hlavou a u jeho nohou stojí prázdný dřevěný kbelík s modrým pásem. Kolem těl trčí ze země suché, světlé větvičky."
+		]
+	},
+	"Infected Mole": {
+		"text": [
+			"Obří, nemocný krtek, jehož přední polovina těla vyčnívá z díry v zemi a jehož záda jsou rozpůlená uprostřed.",
+			"Dvě mocné paže spočívají po obou stranách díry a končí kostnatýma bílýma rukama s velmi dlouhými drápy.",
+			"Kůže je svraštělá a modrá a fialová a jasně červená kůra pokrývá hrb zad.",
+			"Rána vede podél páteře od ramen ke krku. Uvnitř ní se uprostřed setkávají dvě řady světlých žeber, se syrovým červeným masem kolem nich.",
+			"Hlava visí nízko. Je špičatá a pokrytá červenými skvrnami, se skupinou lesklých černých očí různých velikostí a křivými zuby podél čelisti.",
+			"Místo nosu má svazek masitých růžových chapadel.",
+			"Zbytek těla není vidět v tmavé díře a kolem ní leží potrhaný kruh rozbité zeminy."
+		]
+	},
+	"Infected Tree": {
+		"text": [
+			"Tlustý, oteklý modrý pařez stromu, nahoře dokořán rozpůlený.",
+			"Dva vysoké, stočené cípy kůry stojí vzhůru po obou stranách otvoru, jeden vyšší než druhý. Jejich vnitřek je růžové, vlhce vypadající maso se zubatými okraji.",
+			"Mezi nimi je kmen dutý a černý a z díry trčí tenké, mrtvé větve.",
+			"Další holé, tmavé větvičky vyčnívají na obě strany, těsně pod cípy.",
+			"Kmen je krátký, s jasně modrou kůrou, svraštělou a zkroucenou, a vzadu je v něm hluboká oválná díra.",
+			"Dole, místo obyčejných kořenů, leží na zemi několik tlustých, matně modrých chapadel se zakroucenými konci."
+		]
+	},
+	"Kelpie": {
+		"text": [
+			"Hladký, silný zelený kůň s ploutví místo hřívy a dlouhým rybím ocasem.",
+			"Je tmavě tyrkysový podél hřbetu, jasně zelený na nohou, žlutozelený na hrudi a krémový pod břichem.",
+			"Obličej je dlouhý a úzký, se světlýma očima pod těžkými víčky. Tvrdý žlutý hřeben vede od čela k nosu, kde končí zobákem.",
+			"Vysoká, tmavá ploutev s vlnitým okrajem stojí podél klenutého krku a pod ní procházejí černé pruhy přes boky krku.",
+			"Tělo a kopyta jsou koňská, ale za každou zadní nohou visí potrhaná ploutev.",
+			"Ocas je tlustý a ostnatý a téměř tak dlouhý jako zbytek zvířete. Zakřivuje se na jednu stranu a končí modrou ploutví se dvěma hroty."
+		]
+	},
+	"Leaking Cauldron": {
+		"text": [
+			"Tlustý modrý kotel, který stojí na čtyřech dlouhých mechanických nohách, plný bublající zelené tekutiny.",
+			"Hrnec je celý pohmožděný a důlkovaný, s tlustým, drsným okrajem.",
+			"Tekutina sahá téměř až nahoru. Je kalná a jasně zelená s oranžovými pruhy a lesklé zelené bubliny z ní stoupají.",
+			"Jasná, zářící zelená mlha se šíří z hrnce na všechno v okolí a vznášejí se v ní kapky zeleného světla.",
+			"Nohy se nízko rozevírají zpod hrnce, zvedají se ke kolenu a klesají do úzkých hrotů. Jsou pokryté překrývajícími se modrými kovovými deskami s bronzovými okraji, s velkými, světlými šrouby v kloubech.",
+			"Mezi hrncem a kolenem má každá noha dvojici malých, světlých vodních kol a z některých z nich stříká a kape zelená tekutina."
+		]
+	},
+	"Lightning Catcher": {
+		"text": [
+			"Vysoká, štíhlá kovová věž o třech částech: kulatý železný podstavec, na něm klenutá zlatá klec a tenký sloup zakončený hrotem.",
+			"Hrot je prostý, tmavý kužel.",
+			"Pod ním je sloup z modrošedého kovu, se třemi tlustými límci kolem, z nichž nejširší je dole. Každý límec je dvojice ocelových kotoučů s kruhem mosazných zubů mezi nimi.",
+			"Nejnižší límec spočívá na kleci. Široký zlatý pás vede kolem horní části klece, vyřezaný čtvercovými vzory, a zakřivená zlatá žebra z něj vedou dolů k podstavci. V tmavém prostoru mezi nimi je soustrojí.",
+			"Podstavec je těžký prsten z černého železa kolem spodku žeber.",
+			"Čtyři tlusté železné trámy z něj vyčnívají do kříže a jejich vrcholy jsou označené zubatými, rezavě červenými liniemi."
+		]
+	},
+	"LizardBattleground_T1": {
+		"text": [
+			"Dva mrtví ještěři v tmavém oblečení, kteří leží poblíž vysokého červeného praporu.",
+			"Prapor visí z tlustého dřevěného sloupu, na příčné tyči, která se na koncích zakřivuje vzhůru, a po celé jeho délce vedou ostré bílé znaky.",
+			"Jeden ještěr leží před ním obličejem dolů, s červenohnědou kožešinou přes ramena. Široký, kulatý klobouk s ocelovým hrotem mu skrývá hlavu.",
+			"Jeho tlustý ocas leží mezi jeho nohama a ocas i paže jsou obvázané šedou látkou.",
+			"Druhý ještěr leží na zádech s rozpaženýma rukama, oblečený v tmavě fialové. Jeho kostnatý, zlatohnědý rypák míří k nebi a jeho klobouk je převrácený na zemi za jeho hlavou.",
+			"Třetí klobouk leží sám se sekerou přes sebe a druhá sekera leží poblíž praporu. Kolem nich trčí ze země světlé, rozvětvené větvičky."
+		]
+	},
+	"Merchant Ship Wreck": {
+		"text": [
+			"Přední polovina malé dřevěné lodi, která leží na vrcholu balvanu s přídí zvednutou do vzduchu.",
+			"Trup je z hnědých prken s těžkými, tmavými zábradlími a smyčky řetězu visí podél jeho boků.",
+			"Dlouhá tyč míří vzhůru ze špičky přídě. Na druhém, nižším konci trup končí řadou rozbitých prken.",
+			"Stožár stojí na tom rozbitém konci, nakloněný dozadu, s příčným břevnem poblíž vrcholu a roztrženou plachtou, která z něj visí.",
+			"Plachta je jasně oranžově červená a po stranách roztržená na dlouhé pásy. Je na ní namalovaná rozzlobená zlatá maska se štěrbinovýma očima, rohy a ostrými lícními kostmi.",
+			"Na zemi pod zvednutou přídí leží další rozbitý kus trupu, překlopený na bok, takže je vidět jeho dutý vnitřek, s chybějícími prkny.",
+			"Šedé skály leží kolem balvanu a jeden ostrý kámen trčí skrz palubu."
+		]
+	},
+	"Mistworm_T1": {
+		"text": [
+			"Tlustý, krátký bílý červ s obrovskou tlamou plnou zubů, který trčí přímo vzhůru ze země.",
+			"Vidět je jen hlava a trochu krku. Hlava je tupá a kůže je volná a svraštělá a dole se rozprostírá v záhybech.",
+			"Nemá oči ani nos.",
+			"Hlava je zakloněná, s jednou širokou tlamou přes vrch. Nahoře je řada dlouhých zubů barvy slonoviny v širokém pruhu vlhkých červených dásní a dole je těžký ret, který se v koutcích stáčí dolů.",
+			"Zezadu je červ hladký, světlý, zaoblený hrb.",
+			"Kolem dokola je vyvýšený kruh hnědé zeminy a rozbitých kamenů se zubatými okraji."
+		]
+	},
+	"Mole": {
+		"text": [
+			"Obří modrý krtek, jehož přední polovina těla vyčnívá z díry v zemi.",
+			"Dvě velké paže spočívají po obou stranách díry, u ramene modré a od lokte dolů světlé.",
+			"Ruce jsou bílé a kostnaté, s velmi dlouhými, zakřivenými drápy rozloženými na zemi.",
+			"Mezi pažemi jsou hrbatá záda, pokrytá tlustou kůží s hlubokými, svraštělými hřebeny, které vedou kolem těla.",
+			"Hlava je na svou velikost malá a visí nízko. Zužuje se do dlouhého, holého, růžovohnědého rypáku s tmavým, vlhkým nosem a červená tlama pod ním je otevřená. Oči nejsou vidět.",
+			"Zbytek těla není vidět v tmavé díře a kolem ní leží potrhaný kruh hnědé zeminy a kamenů."
+		]
+	},
+	"Monolith": {
+		"text": [
+			"Tlustý čtyřboký pilíř z tyrkysového kamene s ostrým hrotem, který stojí v hromadě hnědé skály.",
+			"Hrot je vysoká, hladká, světlá jehlanová špice.",
+			"Pod ním má každá strana pilíře vysoký, zapuštěný panel se špičatým vrcholem.",
+			"V každém panelu jasně modře září tentýž znak: dva spojené kruhy nad tvarem listu, který míří dolů.",
+			"Pod znakem vede řada malých tmavých značek.",
+			"Pilíř se směrem dolů mírně rozšiřuje a tam kolem něj leží hnědá skála v těžkých, přeložených vrstvách, s trochou zeleně v prohlubních.",
+			"Kolem spodku leží několik rozbitých desek."
+		]
+	},
+	"Noxious Machinery": {
+		"text": [
+			"Skupina starých strojů, vysoká nádrž a tlustý kotel spojené rourami, s třemi obrovskými květy rostoucími na nich.",
+			"Nádrž stojí svisle, z modrého kovu s mosaznými obručemi, a jeden z květů roste na ní.",
+			"Kotel leží na boku na krátkých kovových podpěrách a další dva květy rostou na něm, jeden na každém konci.",
+			"Střed kotle je pokrytý zlatem, na každé straně vytvarovaným do usmívajícího se žabího obličeje s jasně tyrkysovýma očima.",
+			"Květy jsou téměř tak velké jako nádrž. Jejich svěšené plátky jsou světle fialové, na špičkách tmavě modré, s kulatými červenými a tyrkysovými skvrnami.",
+			"Uprostřed každého květu jsou dokořán otevřené čelisti s křivými žlutými tesáky a dlouhá, tenká tykadla se stáčejí ven vedle čelistí a končí plochými, zářivě tyrkysovými konci.",
+			"Před nádrží vyčnívají horní poloviny dvou ozubených kol z kovových podstavců. Za stroji je sud jasně modré vody, dvě kulaté lahve a několik beden."
+		]
+	},
+	"PetrifiedTree_T1": {
+		"text": [
+			"Tlustý, holý strom, který se daleko naklání na jednu stranu, dole jantarový a červenohnědý, s bílými větvemi.",
+			"Kmen je hladký, na jedné straně jasně jantarový a na druhé sytě červenohnědý, s vlnitou kresbou.",
+			"Při stoupání se zakřivuje a v ohybu z něj roste na druhou stranu druhá, menší větev, takže strom má tvar nesouměrného Y.",
+			"Kus od začátku každé větve se dřevo mění v bílý kámen. Odtud jsou větvičky krátké, ostré a rozvětvené, bez jediného listu.",
+			"Bílá barva stéká dolů do jantaru v potrhaných pruzích.",
+			"Dole se na všechny strany rozbíhají tlusté, špičaté kořeny a kolem nich stojí v zemi tři tenké, mrtvé šedé větvičky."
+		]
+	},
+	"Rain Totem": {
+		"text": [
+			"Čtyřnohá bestie postavená z dřevěných tyčí a kostí, s dlouhou lebkou vpředu a ocasem z páteře vzadu.",
+			"Lebka je úzká a světlá, se šikmými, prázdnými očnicemi a tenkou dolní čelistí, která visí otevřená. Míří dopředu a dolů ze středu kulatého šedého kovového štítu.",
+			"Štít je připevněn uprostřed dřevěného příčného trámu, s ostrým hrotem z kosti na každém konci.",
+			"Nohy jsou tyče, dvě na každém konci trámu, u vrcholu zkřížené a dole rozepřené od sebe.",
+			"Tyče nahoře končí vysokými, popraskanými hroty z kosti, které stojí vzhůru po obou stranách lebky.",
+			"Páteř začíná za štítem, klene se přes něj a stáčí se dolů k zemi. Její kosti visí jedna za druhou s mezerami mezi nimi a z každé vyčnívá tenký, zakřivený osten."
+		]
+	},
+	"Rainpunk Drill - Coal": {
+		"text": [
+			"Obří vrták, sklopený dopředu se špičkou v hlíně a zadním koncem opřeným o nízký dřevěný rám.",
+			"Přední část vrtáku je velký kužel z modrošedé oceli. Ostré hřebeny vedou po jeho bocích od špičky vzhůru a na širokém konci se zakřivují ven. Kov je poškrábaný a posetý rzí.",
+			"Za kuželem je soustrojí, které jej otáčí: tlustý buben s ocelovými obručemi, kruh zubů s mosaznými okraji kolem středu a tmavé železné víko na konci.",
+			"Rám tvoří dva tlusté, hranaté sloupky spojené jedním těžkým příčným trámem, všechno ze zlatého dřeva. Sloupky mají tlusté železné límce a na koncích dřeva je vyřezaný kruhový vzor.",
+			"Tmavé skály leží kolem spodku sloupků a za nimi leží na zemi krumpáč."
+		]
+	},
+	"RainpunkFactory": {
+		"text": [
+			"Vysoká, čtvercová dřevěná dílna bez střechy, s ohněm stoupajícím z vrcholu a velkým kotlem ležícím na zemi vedle ní.",
+			"Tři velká kola stojí vzpřímeně v řadě uvnitř otevřeného vrcholu a vyčnívají nad stěny. Mají mosazné zuby a paprsky.",
+			"Mezi nimi stoupá vysoký sloup oranžového plamene se zlatými jiskrami a tenkým pruhem šedého kouře.",
+			"Stěny jsou ze žlutých prken se zeleným pruhem dole, uvnitř těžkého rámu z tmavého železa, a celá budova stojí na krátkých, tlustých sloupcích.",
+			"Vpředu se červené dveře s černými pásy otevírají na nakloněnou dřevěnou verandu a malý žebřík je křivě opřený o okraj verandy.",
+			"Kotel leží na boku. Má zaoblenou modrou přední stranu se zářícími štěrbinami a na každé straně usmívající se zlatý žabí obličej.",
+			"Jedna roura vede z vrcholu kotle do stěny dílny a rozbitý kus dalšího leží na zemi před ní."
+		]
+	},
+	"RewardChest_T1": {
+		"text": [
+			"Jedna velká dřevěná bedna, nakloněná na zemi, se dvěma sklenicemi těsně vedle ní.",
+			"Bedna je krychle z oranžovohnědých prken v tlustém rámu z oprýskaného modrošedého kovu.",
+			"Obě sklenice jsou nízké a kulaté, olivově zelené s tyrkysovým pásem kolem středu, a jejich široká ústí jsou otevřená.",
+			"Jedna stojí vzpřímeně a druhá se naklání k bedně."
+		]
+	},
+	"RewardChest_T2": {
+		"text": [
+			"Úhledná hromada nákladu kolem tří velkých beden, dvou na zemi a jedné na nich.",
+			"Bedny jsou z oranžovohnědých prken v tlustých rámech z oprýskaného modrošedého kovu a na jedné z obou spodních leží dřevěná palice.",
+			"Vpředu stojí otevřený hnědý pytel a kulatá zelená sklenice s tyrkysovým pásem a za nimi stojí další sklenice stejného druhu.",
+			"Po straně je tlustý sud se dvěma tmavě modrými obručemi a malá hromádka plochých bílých pytlů, zašitých hrubými hnědými stehy a záplatovaných žlutou."
+		]
+	},
+	"RewardChest_T3": {
+		"text": [
+			"Velká, neuspořádaná hromada nákladu: bedny, sudy, sklenice a pytle.",
+			"Uprostřed jsou velké bedny naskládané ve dvou vrstvách. Jsou z oranžovohnědých prken v tlustých rámech z oprýskaného modrošedého kovu a na jedné z nich leží dřevěná palice.",
+			"Před hromadou leží dvě menší bedny převrácené na hranu.",
+			"Kousek stranou stojí prázdná dřevěná bedýnka bez víka.",
+			"Kolem hromady jsou dva tlusté sudy s tmavě modrými obručemi, kulaté zelené sklenice s tyrkysovými pásy, otevřený hnědý pytel a malá dřevěná káď. Je tam také hromada plochých bílých pytlů, zašitých hrubými stehy a záplatovaných žlutou."
+		]
+	},
+	"Sacrifice Totem": {
+		"text": [
+			"Obrovská rybí lebka připevněná na dvou zkřížených dřevěných tyčích, s ostrými hroty z kosti vyčnívajícími na všechny strany.",
+			"Lebka je klenutá a barvy slonoviny, s kulatými černými očnicemi a tenkou čelistí visící dokořán. Obklopuje ji kruh oprýskaného šedého kovu.",
+			"Tyče se kříží pod bradou, kde je drží pohromadě kovové pásy.",
+			"Každý jejich konec je zakončen kostí. Dva hroty spočívají na zemi a další dva míří vzhůru po obou stranách lebky.",
+			"Příčný trám za lebkou končí dalším hrotem vlevo a vpravo.",
+			"Vzadu visí z kovového kruhu k zemi těžký sloup z rybí páteře. Každý jeho kus má na obou stranách tlustou, krátkou kost a vzadu vyčnívá tenký, zakřivený osten."
+		]
+	},
+	"Scorpion 1": {
+		"text": [
+			"Široká hromada šedohnědých balvanů, z níž vyčnívá jedna obrovská skalní deska, s kruhem kamenných hrotů kolem okraje.",
+			"Deska se naklání na jednu stranu a končí ostrým hrotem.",
+			"Zaoblené balvany jsou natěsnané kolem jejího spodku.",
+			"Hroty kolem okraje jsou všech výšek, od krátkých pahýlů po několik vysokých a štíhlých.",
+			"Mezi balvany je skála pod nimi svraštělá a přeložená a několik tenkých prasklin v ní září červenooranžově.",
+			"Nikde nejsou vidět žádné kosti."
+		]
+	},
+	"Scorpion 2": {
+		"text": [
+			"Široká, mělká prohlubeň z tmavé skály s rozházenými kostmi a kruhem zubatých kamenných hrotů kolem okraje.",
+			"Nejvyšší hroty stojí v rozích a ostatní jsou krátké, tupé a nestejné.",
+			"Skála uvnitř kruhu je šedohnědá a hluboce svraštělá, s krátkými prasklinami, které září červenooranžově.",
+			"Na jednom svahu prohlubně leží velká, světlá lebka s těžkým obočím, hlubokými očnicemi a čenichem plným dlouhých, zakřivených tesáků.",
+			"Kolem ní leží volné kosti nohou. Některé mají hrbolaté konce a některé se zužují do zahnutých hrotů."
+		]
+	},
+	"Scorpion 3": {
+		"text": [
+			"Kostra obřího štíra, která leží na břiše v široké prohlubni z tmavé skály.",
+			"Tlustá páteř leží přes střed prohlubně.",
+			"Na jednom konci pokračuje v dlouhý ocas, který visí dolů přes okraj, se zakřiveným bílým hrotem na každém kloubu.",
+			"Na druhém konci není celá lebka, jen dutý, zakřivený kus kosti s velkými tesáky kolem.",
+			"Článkované nohy se rozbíhají po obou stranách páteře a některé z nich končí velkými, zakřivenými čepelemi z kosti, které míří ven.",
+			"Skála pod kostmi je šedohnědá a svraštělá, s prasklinami, které září červenooranžově. Kolem prohlubně stojí kruh kamenných hrotů, nejvyšší v rozích."
+		]
+	},
+	"SealedTomb_T1": {
+		"text": [
+			"Kulatá jáma v podlaze malé zničené budovy, s obrovským víkem odsunutým do poloviny.",
+			"Jáma má tlustý okraj ze světlých kamenných kvádrů se stupněm z ošoupaného zlata kolem.",
+			"Víko je těžký zlatý kotouč s nýty kolem okraje. Je na něm obličej netvora se čtyřmi šikmými fialovými očima a obrovským úsměvem plným zubatých zubů.",
+			"V mezeře vedle víka je jáma plná zapletených pramenů jasně fialové a purpurové barvy.",
+			"Kolem jámy stojí část kulaté zdi, s pilíři zakončenými měděnými stříškami a špičatými okny orámovanými mědí.",
+			"Mechem porostlé kusy rozbité kupole vystupují z vrcholu zdi a zakřivují se dovnitř.",
+			"Přední strana je dokořán otevřená, s rozbitými kvádry na zemi, a vzadu se přes zeď dovnitř ohýbá tlustý hnědý kořen."
+		]
+	},
+	"Snake 1": {
+		"text": [
+			"Široká hromada šedohnědých balvanů, z níž vyčnívá jedna obrovská skalní deska, s kruhem kamenných hrotů kolem okraje.",
+			"Deska se naklání na jednu stranu a končí ostrým hrotem.",
+			"Zaoblené balvany jsou natěsnané kolem jejího spodku.",
+			"Hroty kolem okraje jsou všech výšek, od krátkých pahýlů po několik vysokých a štíhlých.",
+			"Mezi balvany je skála pod nimi svraštělá a přeložená a několik tenkých prasklin v ní září červenooranžově.",
+			"Nikde nejsou vidět žádné kosti."
+		]
+	},
+	"Snake 2": {
+		"text": [
+			"Široká, mělká prohlubeň z tmavé skály s rozházenými kostmi a kruhem zubatých kamenných hrotů kolem okraje.",
+			"Nejvyšší hroty stojí v rozích a ostatní jsou krátké, tupé a nestejné.",
+			"Skála uvnitř kruhu je šedohnědá a hluboce svraštělá, s krátkými prasklinami, které září červenooranžově.",
+			"Na jednom svahu prohlubně leží velká, světlá lebka s těžkým obočím, hlubokými očnicemi a čenichem plným dlouhých, zakřivených tesáků.",
+			"Kolem ní leží volné kosti nohou. Některé mají hrbolaté konce a některé se zužují do zahnutých hrotů."
+		]
+	},
+	"Snake 3": {
+		"text": [
+			"Kostra obřího hada, která leží částečně zasypaná v široké prohlubni z tmavé skály, takže je vidět jen hlava, kus krku a konec ocasu.",
+			"Lebka leží na jedné straně prohlubně, zakloněná s dokořán otevřenými čelistmi. Má dlouhé, zakřivené tesáky, hlubokou, kulatou očnici a hřeben z kostěných ostnů vzadu.",
+			"Vedle lebky vystupuje ze skály krátký kus krku se zakřivenými žebry a zase v ní mizí.",
+			"Na druhé straně prohlubně se zbytek těla zvedá v jednom vysokém oblouku páteře, s vysokým, tupým ostnem na každé kosti.",
+			"Kosti se směrem ke konci zmenšují a špička ocasu se stáčí pod oblouk.",
+			"Skála kolem kostí je šedohnědá a svraštělá, s prasklinami, které září červenooranžově, a kolem okraje stojí kruh zubatých kamenných hrotů."
+		]
+	},
+	"Spider 1": {
+		"text": [
+			"Široká hromada šedohnědých balvanů, z níž vyčnívá jedna obrovská skalní deska, s kruhem kamenných hrotů kolem okraje.",
+			"Deska se naklání na jednu stranu a končí ostrým hrotem.",
+			"Zaoblené balvany jsou natěsnané kolem jejího spodku.",
+			"Hroty kolem okraje jsou všech výšek, od krátkých pahýlů po několik vysokých a štíhlých.",
+			"Mezi balvany je skála pod nimi svraštělá a přeložená a několik tenkých prasklin v ní září červenooranžově.",
+			"Nikde nejsou vidět žádné kosti."
+		]
+	},
+	"Spider 2": {
+		"text": [
+			"Široká, mělká prohlubeň z tmavé skály s rozházenými kostmi a kruhem zubatých kamenných hrotů kolem okraje.",
+			"Nejvyšší hroty stojí v rozích a ostatní jsou krátké, tupé a nestejné.",
+			"Skála uvnitř kruhu je šedohnědá a hluboce svraštělá, s krátkými prasklinami, které září červenooranžově.",
+			"Na jednom svahu prohlubně leží velká, světlá lebka s těžkým obočím, hlubokými očnicemi a čenichem plným dlouhých, zakřivených tesáků.",
+			"Kolem ní leží volné kosti nohou. Některé mají hrbolaté konce a některé se zužují do zahnutých hrotů."
+		]
+	},
+	"Spider 3": {
+		"text": [
+			"Kostra obřího pavouka, která leží na zádech s nohama ve vzduchu v široké prohlubni z tmavé skály.",
+			"Na jednom konci je břicho dlouhá, otevřená hrudní klec, se světlými žebry zakřivenými vzhůru a řadou tupých ostnů pod nimi.",
+			"Čtyři dlouhé, článkované nohy vystupují ze středu těla. Ohýbají se v kolenou a končí těžkými, zahnutými drápy, které visí dolů přes žebra.",
+			"Na druhém konci je malá, úzká hlava s tenkými ostny a dlouhým párem špičatých čelistí.",
+			"Skála kolem kostí je šedohnědá a svraštělá, s krátkými prasklinami, které září červenooranžově. Kolem prohlubně stojí kruh zubatých kamenných hrotů, nejvyšší v rozích."
+		]
+	},
+	"Stormforge": {
+		"text": [
+			"Malá, tmavá kovárna z černého kamene a zlata, o dvou částech: nízká budova se zaoblenou střechou a věž s vysokým komínem připojená k její straně.",
+			"Střecha budovy je pokrytá překrývajícími se, špičatými černými deskami. Do jejího předku je zasazena železná mříž s pěti štěrbinami a jasně oranžový oheň prosvítá skrz ně.",
+			"Pod mříží, v přední stěně, rámuje těžký zlatý oblouk krátké kamenné schodiště, které vede nahoru k druhé zářící mříži.",
+			"Věž má vysoké, tenké pruhy zářivé oranžové, které vedou po ní dolů. Její komín je sytě červený, směrem nahoru se zužuje a končí širokým zlatým okrajem.",
+			"Z věže vychází tlustá černá roura, vede po vrcholu zaoblené střechy a na vzdáleném konci se ohýbá dolů.",
+			"U věže stojí na zemi železná kovadlina.",
+			"Světle modré, přízračné světlo se vznáší kolem kovárny. Stoupá v pruzích za střechou a vedle kovadliny a visí jako modrá mlha v průchodu oblouku."
+		]
+	},
+	"Termite Burrow": {
+		"text": [
+			"Vysoký, strmý kužel z hnědé zeminy, plný kulatých děr.",
+			"Jeho strany jsou hluboce rýhované od vrcholu až dolů.",
+			"Vrchol končí skupinou malých, zubatých štítů a níže stojí podél stran v různých výškách užší štíty.",
+			"Díry jsou černé a vedou celým kolem dokola, u vrcholu malé a směrem dolů širší.",
+			"Kolem spodku leží kruh vykopané, červenohnědé půdy a kamenů s potrhaným okrajem. Nikde není vidět žádný hmyz."
+		]
+	},
+	"Toxic Slug": {
+		"text": [
+			"Tlustý, bradavičnatý zelený netvor, napůl slimák a napůl ropucha, který vystupuje z malé kaluže zářícího slizu s kruhem šedých balvanů kolem.",
+			"Kůže netvora visí v tlustých, vlhkých záhybech, po stranách olivově zelená a na hrdle a břiše krémová.",
+			"Jeho tlama je dokořán otevřená, s malými tesáky nahoře a dolní čelistí plnou dlouhých, tmavě modrých hrotů, které vyčnívají ven.",
+			"Dvě dlouhá, tmavá tykadla s kulatými knoflíky na koncích se komíhají nad jeho vypoulenýma očima.",
+			"Po jeho hřbetě vede potrhaná, ostnitá, jasně modrá ploutev.",
+			"Kaluž je jasně žlutozelená a její světlo a výpary stoupají nad netvora a skály.",
+			"Jeden z balvanů je vysoká, špičatá deska, která vysoko stojí za netvorem, a listnaté zelené rostliny rostou podél vnější strany kruhu."
+		]
+	},
+	"Traders Cemetery": {
+		"text": [
+			"Šest hrobů těsně u sebe, ve dvou řadách po třech, na kusech mechem porostlé, rozbité dlažby.",
+			"Každý je přikrytý dlouhou bílou deskou, napříč popraskanou na pruhy, s náhrobkem na jednom konci.",
+			"Pět náhrobků je nízkých a nahoře zaoblených, z modrozeleného kamene, s tmavým, prázdným, zapuštěným panelem vpředu. Jeden z nich je nakloněný.",
+			"Šestý, uprostřed zadní řady, je mnohem vyšší. Má tvar úzkých dveří s malou špičatou stříškou a vedle stojí dvě zelené sklenice.",
+			"Na jedné z desek leží svazek modrých květů a o další je opřený kulatý dřevěný štít s kovovým okrajem.",
+			"U třetího hrobu je v zemi zapíchnutý meč vedle obrovské, nažloutlé lebky."
+		]
+	},
+	"War Beast Cage": {
+		"text": [
+			"Velká železná klec s jednou stranou roztrženou dokořán a dvěma těly a hromadami kostí, které leží kolem ní.",
+			"Klec je bedna o něco delší než široká, dost velká pro medvěda, postavená z tlustých modrošedých trámů s tupým hrotem na každém rohu. Dlouhé trámy jsou pokřivené.",
+			"Celá jedna dlouhá strana je otevřená a před ní leží naplocho na zemi brána, těžká mříž z tyčí se špičatými konci.",
+			"Těla leží po obou stranách brány, obličejem dolů s rozpaženýma rukama.",
+			"Jedno je oblečené do žlutého pláště s kapucí a bot a u jedné ruky leží sekera.",
+			"Druhé je ještěr v tmavém oblečení, s huňatou, rezavou kožešinou přes ramena, širokým, kulatým slaměným kloboukem na hlavě a dlouhým, obvázaným ocasem.",
+			"U hlavy ještěra, mezi velkými, světlými kostmi, je lebka, kulatý dřevěný štít a meč zapíchnutý svisle do země."
+		]
+	},
+	"White Stag": {
+		"text": [
+			"Bílý jelen se zářícím zeleným parohem, který klidně stojí se vztyčenou hlavou.",
+			"Paroh se daleko zakřivuje do stran a pak se dělí do štíhlých, vzpřímených hrotů. Je světle zelený u hlavy a jasně zelený směrem ke špičkám.",
+			"Obklopuje jej oblak zeleného světla, se zlatou čtyřcípou hvězdou zářící uprostřed.",
+			"Obličej jelena je dlouhý, úzký a stříbrný a jeho oči jsou jasně zelené, bez zornic.",
+			"Srst na jeho krku a hrudi je hustá a kudrnatá, s modrošedými stíny v ní.",
+			"Tělo je statné a čistě bílé, s malým chocholkem místo ocasu, a nohy od kolen dolů šednou.",
+			"Jantarové světlo září na zemi pod jelenem a malé zlaté jiskry stoupají vzduchem. Zakřivený pruh žlutého světla kolem něj krouží."
+		]
+	},
+	"Wildfire": {
+		"text": [
+			"Obrovská lebka netvora, která se vznáší ve vzduchu uprostřed velkého ohně, s dolní čelistí visící zvlášť pod ní.",
+			"Kost je modrá a fialová, svraštělá a důlkovaná, se zářícími oranžovými okraji.",
+			"Vrchol lebky je dlouhá, hladká klenba, která se zakřivuje dozadu a směrem dozadu se rozšiřuje.",
+			"Nízko na obličeji jsou dvě malé, šikmé, zářící oranžové oči, těsně u sebe v rozzlobeném zamračení.",
+			"Po obou stranách od nich se těžká lícní kost zakřivuje dozadu do zahnutého konce.",
+			"Dolní čelist není s ostatními částmi spojená vůbec. Má tvar V, se dvěma vysokými tesáky vpředu a několika kratšími zuby za nimi.",
+			"Oheň prochází každou dutinou v kosti a vysoko stoupá za lebkou. Je jasně žlutý uprostřed, pak oranžový a na okrajích potrhaně červený a osvětluje zem pod sebou."
+		]
+	}
+}

@@ -1,0 +1,125 @@
+{
+	"Abyssal Tree": {
+		"text": [
+			"Un monstre marin brillant, noir bleuté, enraciné dans le sol à la place d'un arbre.",
+			"Chacun se tient sur un cercle de racines épaisses et pointues, étalées en étoile. Ce qui s'élève du milieu du cercle prend plusieurs formes.",
+			"Certains sont une paire d'énormes mâchoires longues, pointées droit vers le haut et grandes ouvertes, avec de longues épines minces à la place des dents.",
+			"Certains sont de hauts cônes pointus au bord inférieur dentelé. Sur un côté du cône, il y a soit une fente pleine de dents, soit un visage de poisson aux yeux globuleux et à la large bouche qui gémit.",
+			"D'autres sont de larges têtes à capuchon sur de gros cous, avec une large bouche à crocs devant et un groupe d'yeux brillants et globuleux derrière.",
+			"Quelques-uns sont de grosses tiges écailleuses qui s'ouvrent en haut en une fleur rouge, dont les pétales sont bordés de dents."
+		]
+	},
+	"Ashen Tree": {
+		"text": [
+			"Un arbre à l'écorce pâle, blanc cendré, le plus souvent sous une cime pointue de grandes feuilles qui se chevauchent.",
+			"Les feuilles sont jaune terne ou vert olive foncé sur le dessus, et bleu-vert foncé autour du bas de la cime.",
+			"Certaines cimes sont si larges et si basses qu'elles cachent presque le tronc. D'autres sont posées haut sur un tronc nu avec quelques courtes branches blanches, et certaines ont une seconde pointe plus petite à côté de la première.",
+			"Quelques-uns de ces arbres n'ont pas de cime du tout, et ne sont que des souches brisées, creuses et éclatées au sommet.",
+			"Des fissures dentelées, lumineuses, rouges et orange, descendent le long des souches et de certains troncs.",
+			"Des plantes vertes, déchirées et coriaces, poussent autour des racines."
+		]
+	},
+	"Basalt Tree": {
+		"text": [
+			"Un arbre étrange, mi-bois gris nu, mi-roche bleue, le plus souvent avec un gros rocher sur le dessus à la place des feuilles.",
+			"Le rocher est bleu vif et bosselé, avec un ou plusieurs pics aigus et de la mousse vert-jaune dans les fissures.",
+			"Certains de ces arbres ont un tronc épais et tordu sous le rocher, avec de longues racines qui pendent autour.",
+			"D'autres n'ont pas de tronc du tout, et le rocher est tenu en l'air par plusieurs racines minces et tordues.",
+			"Chez quelques-uns, le rocher est posé sur le sol, et des branches grises nues poussent droit vers le haut à partir de lui.",
+			"Des pierres bleues lisses sont empilées autour du bas."
+		]
+	},
+	"Coppervein Tree": {
+		"text": [
+			"Un arbre épineux à l'écorce bleu-vert, avec de larges feuilles disposées en forme de grandes fleurs.",
+			"La plupart ont un tronc épais et tordu qui se courbe le long du sol puis se redresse vers le haut, couvert de grosses épines.",
+			"Les feuilles sont larges et pointues, et poussent en cercles superposés au bout des branches. Elles sont soit rouge vif avec des pointes violettes, soit lilas grisâtre avec des bords jaune pâle.",
+			"D'autres ont un tronc droit et raide, avec des anneaux dentelés sur toute la hauteur, et une seule grosse boule de feuilles gris-violet qui se chevauchent sur le dessus.",
+			"Autour du bas, il y a des racines nues et noueuses, souvent avec de fines tiges de feuilles couleur rouille, ou des fougères rouges ou bleu vif."
+		]
+	},
+	"Crimsonreach Tree": {
+		"text": [
+			"Un énorme corail rose au sommet d'un épais tronc vert, en forme de main en coupe dont les doigts pointent vers le haut.",
+			"Le corail est une cuvette déchiquetée, ouverte en haut, avec de hautes pointes émoussées qui s'élèvent de son bord, plus longues d'un côté.",
+			"Il est rose foncé et rouge, devenant violet en dessous, et l'intérieur est strié de lilas pâle.",
+			"Une cuvette plus petite du même corail sort d'un côté.",
+			"Le tronc est court et lisse, large en bas, vert mer foncé, devenant violet là où il rejoint le corail.",
+			"Des tiges dressées d'algues vert foncé aux feuilles froncées se tiennent autour."
+		]
+	},
+	"Dying Tree": {
+		"text": [
+			"Un arbre gris-bleu, d'aspect mort, sans feuilles, avec seulement du bois nu et des pointes aiguës.",
+			"Certains ont un seul tronc mince qui se rétrécit en pointe au sommet, avec deux ou trois courtes branches épineuses et une plage jaune doré sur l'écorce, bas sur le tronc.",
+			"D'autres ont un tronc épais et profondément cannelé qui penche d'un côté et se divise en quelques courtes branches recourbées.",
+			"Des fougères hérissées poussent autour du bas, violet foncé avec des pointes bleu vif, parmi un enchevêtrement de racines pâles et noueuses."
+		]
+	},
+	"Kelpwood": {
+		"text": [
+			"Une plante marine aussi grande qu'un arbre, qui pousse au milieu d'un large cercle de longues feuilles bleu foncé posées sur le sol.",
+			"Le bois de varech existe en deux sortes assez différentes.",
+			"Certaines plantes sont de hautes touffes de varech, avec de longues feuilles vertes ondulées autour d'une tige centrale. Les feuilles peuvent être lâches et étroites, courtes et hérissées avec quelques-unes jaune doré, ou épaisses et pendantes.",
+			"D'autres sont des plantes à urne, en forme de grosse cruche.",
+			"La cruche est ouverte en haut, avec une épaisse lèvre côtelée brune ou rouge vif et un liquide turquoise à l'intérieur, et une seule feuille s'arque au-dessus de l'ouverture.",
+			"Sa peau est vert vif, ou brun orangé avec des taches gris-bleu."
+		]
+	},
+	"Lush Tree": {
+		"text": [
+			"Un arbre de forêt vert foncé, le plus souvent un grand sapin très pointu.",
+			"Les branches des sapins pendent en couches déchiquetées, vert plus clair en haut et plus foncé en dessous.",
+			"Certains sapins sont droits et fournis, avec des branches qui descendent presque jusqu'au sol. D'autres n'ont qu'une petite cime pointue sur un long tronc nu, qui peut pencher ou se courber d'un côté à l'autre, avec de courtes branches aiguës et cassées.",
+			"Leur écorce est brun foncé, devenant orange aux racines et aux nœuds.",
+			"Quelques-uns des arbres ne sont pas des sapins, mais de massifs vieux arbres avec une large cime de feuilles en dôme et un épais tronc gris, aux plis profonds.",
+			"Des plantes vertes à larges feuilles et de petits arbrisseaux nus poussent autour du bas."
+		]
+	},
+	"Mushwood": {
+		"text": [
+			"Le plus souvent un champignon bleu de la taille d'un arbre, tacheté de trous sombres.",
+			"Presque tous se tiennent dans un cercle de lobes plats et arrondis, bleu-vert, posés sur le sol et marqués des mêmes taches sombres.",
+			"Certains ont un chapeau tombant au bord déchiqueté, sur un épais pied gris entouré d'une collerette froncée. Sur beaucoup d'entre eux, un insecte géant gris-bleu aux ailes orange nervurées est posé sur le dessus du chapeau.",
+			"Certains ont un chapeau très large et plat sur un pied mince.",
+			"D'autres s'ouvrent vers le haut en une large cuvette côtelée, d'où sortent de petits champignons bleu vif sur de longues tiges courbes.",
+			"Et certains ne sont pas des champignons du tout, mais d'énormes coquilles d'escargot bleu pâle, avec de hautes pointes minces qui s'élèvent du sommet."
+		]
+	},
+	"Musselsprout Tree": {
+		"text": [
+			"Un coquillage géant qui pousse au sommet d'un tronc d'arbre court et épais.",
+			"Le tronc est vert mer et cannelé, et s'élargit en bas. Des algues vert foncé pendent souvent autour de son sommet.",
+			"La coquille est faite de deux moitiés arrondies, ouvertes sur un bord. Elle est bien plus large que le tronc, et violet foncé à l'intérieur.",
+			"Certaines coquilles sont rayées de bandes courbes vertes, bleues et rose poussière, et d'autres sont vert pâle avec une spirale sur chaque moitié.",
+			"Certaines sont à peine ouvertes. Les autres sont plus largement ouvertes, avec du corail lilas lisse qui en sort, ramifié comme des bois de cerf.",
+			"Souvent, une coquille plus petite, parfois bleu vif, pousse sur le tronc ou sur le dos de la grande."
+		]
+	},
+	"Overgrown Abyssal Tree": {
+		"text": [
+			"Un monstre pâle et charnu, enraciné dans le sol à la place d'un arbre par un cercle de racines épaisses, pointues, bleu foncé.",
+			"Sa peau est blanc bleuté, et il existe en deux sortes.",
+			"L'une est une paire de mâchoires géantes comme celles d'un crocodile, pointées droit vers le haut et grandes ouvertes, avec une gorge ridée et gonflée en dessous. L'intérieur est rouge foncé et bordé de crochets noirs, et de longues épines sombres sortent d'entre les mâchoires.",
+			"L'autre est une grosse tige couverte d'écailles blanches, chacune cernée de noir. Au sommet, elle s'ouvre en une grande fleur aux pétales rouge foncé bordés de blanc qui se terminent en longs filaments, autour d'un trou noir plein de fines brindilles hérissées."
+		]
+	},
+	"Plateleaf Tree": {
+		"text": [
+			"Une plante de la taille d'un arbre, avec d'énormes feuilles rondes sur de hautes tiges courbées.",
+			"Chaque tige est bleu foncé et lisse, et se courbe au sommet, de sorte que la feuille penche d'un côté.",
+			"Les feuilles ont des bords ondulés et des nervures sombres. Certaines sont vert vif, et d'autres sont à motifs de violet, de bleu-vert et de vert.",
+			"Une sorte a une seule tige avec une seule feuille violette et verte, et des tiges dressées d'algues vert foncé autour du bas.",
+			"L'autre sorte est un bouquet de tiges, avec des feuilles à toutes les hauteurs et quelques petites feuilles orange près du bas."
+		]
+	},
+	"Tearsap Bamboo": {
+		"text": [
+			"Une épaisse touffe de bambou, dont la moitié supérieure est cachée sous de longues feuilles vertes pendantes.",
+			"Plusieurs grosses cannes annelées se tiennent serrées au milieu, vertes, gris-bleu ou jaunâtres.",
+			"Les feuilles sont étroites et pendent en nombreuses couches qui se chevauchent. Elles se terminent en pointe au sommet et s'élargissent plus bas, de sorte que toute la plante a la forme d'un cône.",
+			"Certaines sont vert vif au sommet et d'autres vert foncé, et beaucoup deviennent bleu foncé vers le bord inférieur.",
+			"Des pousses plus courtes et pointues, avec quelques feuilles lâches, se tiennent à l'extérieur, et de larges éventails de feuilles vert clair couvrent le sol en dessous."
+		]
+	}
+}

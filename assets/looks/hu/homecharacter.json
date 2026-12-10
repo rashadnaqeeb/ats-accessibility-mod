@@ -1,0 +1,103 @@
+{
+	"ST_HEAD_ANGRY 1": {
+		"text": [
+			"A nő feje kissé el van fordítva, és hideg oldalpillantással néz, összeráncolt homlokkal és szorosan összeszorított ajkakkal."
+		]
+	},
+	"ST_HEAD_ANGRY 2": {
+		"text": [
+			"A nő egyenesen előre néz mogorván, szemöldöke erősen lehúzódik halványkék bal szeme fölé, ajka pedig szétnyílik, mintha élesen beszélne."
+		]
+	},
+	"ST_HEAD_ANGRY 3": {
+		"text": [
+			"A nő dühösen kiabál, szája tágra nyílik, bal szeme mély homlokráncolás alatt villog."
+		]
+	},
+	"ST_HEAD_ANGRY 4": {
+		"text": [
+			"A nő oldalra néz, fogát összeszorítja és kimutatja, az egész arca feszült a haragtól."
+		]
+	},
+	"ST_HEAD_HAPPY": {
+		"text": [
+			"A nő hangosan nevet, bal szemét is becsukja, szája pedig széles, boldog vigyorra nyílik."
+		]
+	},
+	"ST_HEAD_NEUTRAL 1": {
+		"text": [
+			"A nő halványkék bal szeme nyugodtan néz rád, és kis, sokat sejtető, csukott szájú mosolya van."
+		]
+	},
+	"ST_HEAD_NEUTRAL 2": {
+		"text": [
+			"A nő nyugodtan, barátságosan mosolyog, ajka kissé szétnyílik."
+		]
+	},
+	"ST_HEAD_NEUTRAL 3": {
+		"text": [
+			"A nő feje oldalra van fordítva, és halvány, csendes mosollyal, felhúzott szemöldökkel pillant át."
+		]
+	},
+	"ST_HEAD_NEUTRAL 4": {
+		"text": [
+			"A nő félrebillenti a fejét, és melegen mosolyog, bal szeme kissé összehúzódik."
+		]
+	},
+	"ST_HEAD_PROUD 1": {
+		"text": [
+			"A nő lesütött bal szemhéj alól néz rád magabiztos, elégedett mosollyal."
+		]
+	},
+	"ST_HEAD_PROUD 2": {
+		"text": [
+			"A nő büszkén ragyog, bal szemét is becsukja, mosolya széles, és kis arany csillagok csillognak a feje körül."
+		]
+	},
+	"ST_HEAD_SAD 1": {
+		"text": [
+			"A nő homloka az aggodalomtól ráncos, bal szemhéja lehanyatlik, szája sarka lefelé görbül."
+		]
+	},
+	"ST_HEAD_SAD 2": {
+		"text": [
+			"A nő fájdalmasan és bánatosan néz, szemöldöke felfelé összehúzódik, ajka szétnyílik."
+		]
+	},
+	"ST_HEAD_SHOCK": {
+		"text": [
+			"A nő bal szeme tágra nyílik a magasra húzott szemöldök alatt, és boldog meglepetéssel mosolyog."
+		]
+	},
+	"ST_HEAD_SHOCK 2": {
+		"text": [
+			"A nő riadtan mered, bal szeme tágra nyílt, szemöldöke felhúzva, ajka szétnyílik."
+		]
+	},
+	"ST_HEAD_THINKING": {
+		"text": [
+			"A nő feje el van fordítva és kissé lehajtva, lefelé néz, komolyan és elmélyülten gondolkodik."
+		]
+	},
+	"ST_HEAD_THINKING 2": {
+		"text": [
+			"A nő feje el van fordítva és kissé lehajtva, bal szemét is becsukja, miközben csendben gondolkodik."
+		]
+	},
+	"ST_HEAD_THINKING 3": {
+		"text": [
+			"A nő feje el van fordítva és kissé lehajtva, de felhúzott szemöldök alól felfelé néz, elgondolkodva és kissé szomorúan."
+		]
+	},
+	"body": {
+		"text": [
+			"Egy nő élénkpiros köpenyben, erősen és egyenesen áll, jobb vállán egy vadállat koponyája van páncélként.",
+			"Hosszú, hullámos haja kékeszöld, a válla alá lóg, és az arca egy részét is eltakarja.",
+			"Alatta durva, piros, pikkelyes hegek veszik körül a jobb szemét, amely csukva van.",
+			"A vállán lévő koponya hatalmas és acélkék, kerek fekete szemüregekkel és hegyes orrral.",
+			"Közte és a nyaka között vastag tollgallér van, hegyén sötétpiros, a torkánál élénk narancssárga.",
+			"A köpeny a koponya alól a dereka alá lóg, és eltakarja azt a kart.",
+			"A bal oldalán testhez simuló sötétkék tunikát visel, arannyal szegett barna bőrből, és hosszú barna kesztyűt, és az a keze fel van emelve mellette, tenyérrel felfelé."
+		]
+	}
+}

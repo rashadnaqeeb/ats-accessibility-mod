@@ -1,0 +1,252 @@
+{
+	"Altar_Portrait": {
+		"text": [
+			"Le visage d'une femme à capuche, vu de face, une moitié belle et l'autre moitié déformée.",
+			"La moitié gauche a une peau lisse et claire, une joue rose et un œil bleu-violet bordé de rouge, avec des ondes de cheveux cuivrés à côté.",
+			"À droite, la chair est gris-bleu et tordue.",
+			"Un œil gonflé sans paupières en sort en saillie au bout d'une épaisse tige ridée, d'un blanc jaunâtre avec une petite pupille rouge.",
+			"Sous cet œil, une rangée de dents fines comme des aiguilles fend sa joue.",
+			"Sa lèvre supérieure est rouge et sa lèvre inférieure est d'un bleu brillant, et la bouche est tirée de travers vers le côté tordu.",
+			"Elle porte une capuche violet terne, et un tentacule bleu pâle s'enroule près de son épaule."
+		]
+	},
+	"Bat": {
+		"text": [
+			"Un visage sous une capuche bleue, vu de très près, avec un masque en métal sur le nez et la bouche, qui regarde de côté vers le spectateur.",
+			"La capuche a un bord doré, découpé en courbes profondes qui se rejoignent en une pointe aiguë à côté de l'œil.",
+			"Le visage a une forme humaine, avec une peau lisse gris-violet et un lourd sourcil sombre.",
+			"Un seul œil est visible, rouge vif avec un contour noir, et son regard est froid et attentif.",
+			"Le masque est en métal sombre et en forme de coin, avec une arête aiguë sur le devant, et deux longs crocs d'acier pendent de son bord inférieur.",
+			"Des cheveux bleus brillants tombent sur le front et pendent en boucles à côté du masque."
+		]
+	},
+	"Bat widePortrait": {
+		"text": [
+			"Une chauve-souris au visage presque humain, sous une capuche bleue et avec un masque en métal, les bras longs largement écartés devant un ciel rouge orageux.",
+			"La chauve-souris est à gauche et regarde de côté vers le spectateur.",
+			"La peau est gris-violet, et le seul œil visible est rouge vif.",
+			"Le masque pointu couvre le nez et la bouche, et a deux longs crocs.",
+			"La capuche est bordée d'or, avec un bec doré courbe au-dessus du front.",
+			"Une grande oreille, grise à l'extérieur et rouge à l'intérieur, se dresse à côté de la capuche, et des mèches de cheveux bleus s'en échappent au vent.",
+			"Une armure dorée couvre la poitrine, avec une boule lumineuse orange-rouge enchâssée dedans.",
+			"Les bras sont nus et gris pâle, et une membrane d'aile rouge foncé pend du bras qui se lève vers la droite."
+		]
+	},
+	"Beaver": {
+		"text": [
+			"Le visage d'un vieux castor sous une capuche vert foncé, vu de très près.",
+			"Sa peau est brun rougeâtre et profondément marquée de rides, avec des poches sous ses petits yeux sombres à moitié fermés.",
+			"Ses épais sourcils sont rapprochés de façon inégale, ce qui lui donne un air douteux.",
+			"Au milieu de son visage se trouve un gros nez rond et brillant, bleu-noir.",
+			"Une épaisse moustache blanche s'étale des deux côtés, avec un bout relevé.",
+			"En dessous se trouvent une lèvre inférieure sombre et une barbe blanche fournie.",
+			"Il tient dans le coin de sa bouche le mince tuyau jaune d'une pipe."
+		]
+	},
+	"Beaver widePortrait": {
+		"text": [
+			"Un vieux castor sous une grande capuche vert foncé, qui fume une pipe dans une faible lumière bleue.",
+			"Il est à gauche, la tête penchée d'un côté, et regarde le spectateur avec méfiance.",
+			"Son visage est brun rougeâtre et ridé, avec de petits yeux plissés sous d'épais sourcils, et un nez rond et brillant, bleu-noir.",
+			"Il a une large moustache blanche, relevée à un bout, et une barbe blanche fournie.",
+			"À droite de son visage, sa main brune et épaisse tient la pipe.",
+			"Elle a un gros fourneau en bois jaune et un long tuyau qui arrive au coin de sa bouche.",
+			"Une lumière chaude tombe sur ses joues et ses articulations, et le côté droit de l'image s'estompe vers le noir."
+		]
+	},
+	"Fain_Portrait": {
+		"text": [
+			"Le visage d'un énorme insecte, vu de face, couvert d'une carapace dure, polie et beige, avec des yeux rouge vif.",
+			"La carapace est large en haut et se rétrécit en un museau émoussé en bas.",
+			"Chaque côté monte en une haute pointe au sommet, et entre les pointes se trouve une encoche profonde, remplie d'une chair rouge foncé tachetée.",
+			"Les yeux ont des fentes en guise de pupilles et s'inclinent vers le museau, si bien que le visage a l'air en colère.",
+			"Deux grosses pinces noires et courbes pendent sous les joues, et leurs bouts se croisent sous le menton.",
+			"Un épais corps brun à crêtes apparaît dans l'ombre derrière."
+		]
+	},
+	"Foxes": {
+		"text": [
+			"Le visage d'un renard, vu de très près et de face, avec des yeux bleus lumineux sans pupilles.",
+			"Sa fourrure est jaune doré au milieu et orange foncé sur les joues, et sur le front elle pousse en touffes en forme de feuilles.",
+			"Une partie du visage est faite de bois.",
+			"Sous l'œil de droite, la peau est une écorce noire et ridée, et une racine grise monte en travers du front au-dessus.",
+			"Le nez est vert sarcelle foncé, avec de la lumière bleue à l'intérieur des narines.",
+			"En dessous, la bouche s'abaisse d'un air sombre, avec de petites dents sur ses bords.",
+			"Des crochets gris et épineux s'enroulent hors de la mâchoire et des oreilles."
+		]
+	},
+	"Foxes widePortrait": {
+		"text": [
+			"La tête et les épaules d'un renard, de face, avec des yeux bleus lumineux, dans une forêt bleu foncé.",
+			"Une fourrure orange et dorée se hérisse en pointes tout autour de son visage, avec des touffes en forme de feuilles au-dessus des sourcils.",
+			"Sous l'œil de droite, la peau est une écorce noire et ridée, et une racine tordue monte sur le front au-dessus.",
+			"Une lumière bleue brille dans les narines, et la bouche en dessous s'abaisse d'un air sombre.",
+			"Des crochets sombres et des vrilles s'enroulent hors des joues.",
+			"Sous le menton se trouve une plaque de fourrure pâle, et de chaque épaule une grande corne grise à crêtes se courbe vers l'extérieur jusqu'à une pointe.",
+			"Derrière le renard, des deux côtés, des troncs d'arbres tordus s'estompent dans une brume bleue."
+		]
+	},
+	"Frog": {
+		"text": [
+			"La tête et l'épaule d'une grande grenouille verte, vues de près et de côté, tournée vers la droite.",
+			"Elle a l'air calme et très satisfaite d'elle-même.",
+			"Son œil est rouge-orange avec une pupille sombre, enfoncé dans des plis de peau bleu-noir.",
+			"Au-dessus de l'œil, une épaisse corne pointe droit vers l'arrière, verte à la base, puis jaune, puis orange, et le bout rouge d'une deuxième corne apparaît derrière elle.",
+			"La longue bouche se courbe en un léger sourire, ouverte juste assez pour montrer du rouge à l'intérieur.",
+			"Sous la bouche, une énorme gorge pâle pend en plusieurs gros plis.",
+			"L'épaule en dessous est vert vif avec des taches plus foncées.",
+			"Le fond est d'un crème uni."
+		]
+	},
+	"Frog widePortrait": {
+		"text": [
+			"Une énorme grenouille à cornes sous une pluie battante, vue de côté, avec des montagnes grises derrière elle.",
+			"La grenouille est à gauche, tournée vers la droite, le menton levé et l'air calme et fier.",
+			"Ses cornes pointent vers l'arrière depuis le dessus des yeux, vertes à la base, puis jaunes, orange et rouges.",
+			"L'œil est rouge vif, avec des paupières sombres et ridées, et la longue bouche pâle se courbe en un faible sourire suffisant.",
+			"Sous la bouche, la gorge blanche pend en gros plis, jusqu'à une épaule verte tachetée aux gros muscles.",
+			"Le large dos est bleu ardoise.",
+			"Des traînées de pluie traversent un ciel bleu profond, et les montagnes déchiquetées à droite s'estompent dans l'ombre."
+		]
+	},
+	"Harpy": {
+		"text": [
+			"Le visage d'une jeune femme à la peau bleu ciel, vu de très près, qui regarde vers le bas avec des yeux ambrés.",
+			"Elle a l'air distante et un peu triste.",
+			"La peau autour de ses yeux est noire, et une bande de plumes blanches en désordre passe sous eux et sur l'arête de son nez.",
+			"De plus petites plumes sont posées à plat sur son front et ses joues.",
+			"Le bout de son nez est brun, et ses lèvres sont sombres en haut et roses en bas.",
+			"Des cheveux gris argenté lâches tombent autour de son visage et sur un sourcil, sous le bord pâle d'une capuche."
+		]
+	},
+	"Harpy widePortrait": {
+		"text": [
+			"Une femme à la peau bleue, sous une grande capuche de couleur crème, qui regarde le spectateur vers le bas avec une expression froide et triste.",
+			"Ses yeux sont ambrés et la peau autour d'eux est noire, et des plumes blanches s'étalent sous eux sur son nez et ses joues.",
+			"Le bout de son nez est brun, ses lèvres sont roses, et des cheveux argentés ondulés pendent des deux côtés de son visage.",
+			"La capuche est doublée de beige doré.",
+			"Son devant avance loin au-dessus de sa tête en une longue pointe qui se courbe vers le bas au bout.",
+			"Des plumes pâles couvrent ses épaules, et de longues plumes noires se dressent derrière elle.",
+			"Le ciel est d'un violet et bleu orageux, et s'estompe vers le noir à droite."
+		]
+	},
+	"Human": {
+		"text": [
+			"Le visage d'une jeune femme pâle dans une capuche de pluie jaune, vu de près, qui regarde de côté vers le spectateur.",
+			"Elle a l'air fatiguée mais pas effrayée.",
+			"Elle a de lourdes paupières, des yeux brun foncé avec des ombres dessous, et un long nez un peu rose.",
+			"Un de ses épais sourcils noirs est légèrement levé, et sa petite bouche rose est fermée.",
+			"Des cheveux noirs humides pendent en mèches ondulées des deux côtés de son visage.",
+			"La capuche est usée et froissée, avec des points de couture grossiers le long d'une couture.",
+			"Derrière elle se courbe l'intérieur rouge-brun foncé d'une grande coquille de bois qu'elle porte sur le dos."
+		]
+	},
+	"Human widePortrait": {
+		"text": [
+			"Une jeune femme dans un imperméable jaune, avec une grande coquille de bois sur le dos, dans une forêt sombre et brumeuse.",
+			"Elle est à gauche, et regarde le spectateur depuis sous sa capuche, fatiguée et calme.",
+			"Sa peau est pâle, son nez est long et un peu rose, et il y a des ombres sous ses yeux bruns.",
+			"Des mèches mouillées de cheveux noirs pendent sur un large col relevé.",
+			"L'imperméable est froissé et brillant, avec une couture de points grossiers sur la capuche.",
+			"Une épaisse sangle de cuir sombre passant sur son épaule tient la coquille, et son intérieur rouge-brun se courbe derrière elle, plus haut que sa tête.",
+			"À droite, une lumière vert-bleu brille entre des troncs d'arbres flous."
+		]
+	},
+	"Lizard": {
+		"text": [
+			"La tête d'un lézard coiffé d'un large chapeau brun foncé, vue de côté, la gueule ouverte.",
+			"Son petit œil pâle lance un regard furieux sous un lourd sourcil en colère.",
+			"La longue partie supérieure du museau est une peau brune ridée, avec une plaque jaune lisse sur le bout.",
+			"Des rangées de petites dents pointues bordent la gueule.",
+			"La mâchoire inférieure est pâle et charnue, avec un gros muscle à la joue, et une fine barbe noire pend du menton en une pointe mouillée.",
+			"Le cou est long, avec de profonds plis.",
+			"Une pluie oblique tombe devant un ciel gris ardoise."
+		]
+	},
+	"Lizard widePortrait": {
+		"text": [
+			"La tête d'un vieux lézard barbu coiffé d'un énorme chapeau rond brun foncé, sous une pluie battante de nuit.",
+			"Il est à gauche, vu de côté, avec son long museau tourné vers la droite.",
+			"Sa peau est brune et coriace, avec des plis autour d'un petit œil furieux, et une plaque jaune lisse couvre le bout du museau.",
+			"La gueule est ouverte, avec des rangées de petites dents pointues, certaines tachées de brun.",
+			"La mâchoire inférieure est blanche, avec une barbe noire en désordre dessous, et la gorge est gris rosé et profondément ridée.",
+			"Des cheveux noirs pendent derrière le cou.",
+			"Le côté droit de l'image est un ciel gris foncé vide."
+		]
+	},
+	"Newcomers_Portrait": {
+		"text": [
+			"La tête d'une créature très vieille aux longs cheveux, avec un visage ridé presque humain et un large bec plat comme celui d'un ornithorynque.",
+			"Elle est tournée vers la droite et fronce les sourcils.",
+			"Le bec est gris-bleu et carré au bout, et il est entièrement sculpté de spirales enroulées.",
+			"Au-dessus, une peau rosâtre lâche pend en plis profonds sur le front et autour du seul œil visible.",
+			"Cet œil brille d'un turquoise vif sous un sourcil noir en désordre.",
+			"De longs cheveux sombres striés de gris-brun pendent autour du visage, et une épaisse barbe grise et hirsute pousse sous le bec.",
+			"Le fond est d'un gris brumeux uni."
+		]
+	},
+	"Portrait Kontai 256x256": {
+		"text": [
+			"Une grande tête ronde et chauve, sans yeux et avec un très large sourire, entourée d'une épaisse fourrure rouge.",
+			"Sa peau est beige et coriace, couverte de fissures et de petites bosses, avec des ombres bleutées.",
+			"Là où devrait se trouver un œil, la peau est en relief en une grande spirale.",
+			"En dessous se trouve une énorme bouche, une fente de travers qui traverse la tête et se relève à un bout.",
+			"À l'intérieur se trouvent de nombreuses dents jaunes inégales, serrées les unes contre les autres, au-dessus d'une épaisse lèvre inférieure gris-bleu.",
+			"La tête est inclinée vers l'avant, et le sourire est sournois."
+		]
+	},
+	"Portrait Malzor Stonespine 256x256": {
+		"text": [
+			"La tête d'un homme mi-dragon, dans une lumière rouge enfumée.",
+			"Sa tête est baissée, et il sourit légèrement, sûr de lui et méchant.",
+			"D'épaisses écailles pointues qui se chevauchent couvrent sa tête à la place des cheveux, bleu acier avec des bords couleur rouille.",
+			"Au-dessus de ses sourcils elles se dressent en pointes déchiquetées, et une crête d'écailles descend entre ses yeux jusqu'au bout de son nez.",
+			"Ses yeux brillent en orange.",
+			"Sous les écailles, son visage est humain, pâle et mince, avec des pommettes hautes, des lèvres fines et une mâchoire forte.",
+			"Quelques petites écailles bleues poussent le long de la mâchoire."
+		]
+	},
+	"Portrait Seal Keeper": {
+		"text": [
+			"La tête d'un vieux morse massif, levée haut devant un ciel bleu froid.",
+			"Il regarde vers le bas par-dessus son nez, sévère et fier.",
+			"Ses petits yeux brillent d'un bleu pâle sous d'épais sourcils blancs, et des poils blancs courts et raides couvrent le dessus de sa tête.",
+			"Deux épaisses défenses pendent de sa lèvre supérieure au-delà du bord inférieur de l'image, or pâle là où la lumière les touche.",
+			"Ses énormes joues ont des moustaches et de vieilles cicatrices, et un anneau d'or passe dans son nez.",
+			"La peau de son cou est gris-bleu foncé et pend en gros plis, au-dessus des bords courbes d'une armure de bronze terne."
+		]
+	},
+	"Portrait Zhera Mossback": {
+		"text": [
+			"La tête d'une grenouille vert vif avec de petites lunettes rondes, qui regarde vers la droite avec une légère désapprobation.",
+			"Les lunettes sont posées bas sur son museau, et une sangle de cuir monte d'elles entre les yeux.",
+			"Leurs verres sont troubles, et l'un est fêlé.",
+			"Derrière le verre fêlé, et non couvert par lui, se trouve un grand œil rouge avec une pupille noire verticale et une épaisse paupière sombre.",
+			"Deux hautes cornes pointues s'élèvent au-dessus des yeux, avec des bords rouges irréguliers, et le côté intérieur de l'une est bleu profond.",
+			"La large bouche est serrée, et la lèvre inférieure et la gorge sont rouge brique.",
+			"Autour du cou se trouve un col blanc.",
+			"Le fond est d'un vert profond."
+		]
+	},
+	"Potato Portrait": {
+		"text": [
+			"Le visage d'un homme barbu coiffé d'un très grand chapeau, avec un monocle mécanique sur un œil.",
+			"Il a l'air calme et un peu douteux.",
+			"Le chapeau est épais, bosselé et brun jaunâtre, et son bord remplit tout le haut de l'image.",
+			"Dessous, il porte une capuche rouge-orange.",
+			"Son visage est légèrement ridé, avec une moustache taillée et une courte barbe sombre, qui grisonne au menton.",
+			"Un œil brun regarde à travers la moitié d'une paire de lunettes noires rectangulaires.",
+			"À la place de l'autre verre se trouve un court tube d'acier avec un verre rouge-orange lumineux au bout, tenu par une sangle de cuir qui monte sur son front."
+		]
+	},
+	"Raven_Portrait": {
+		"text": [
+			"La tête d'un corbeau, vue de côté et tournée vers la droite, bleu-noir, avec un œil orange lumineux.",
+			"Le bec est long et lourd, et se courbe vers le bas jusqu'à une pointe aiguë.",
+			"Au-dessus de l'œil, des plumes bordées d'argent se courbent vers l'arrière.",
+			"Autour et en dessous de l'œil, le visage est couvert de plaques lisses bleu-noir, et d'autres plaques descendent le long de la gorge en longues crêtes.",
+			"Derrière l'œil se trouve une longue oreille pointue gris-violet, qui dépasse vers l'arrière d'épaisses plumes noires.",
+			"Le corps se perd dans l'obscurité, et derrière le corbeau, une lumière gris-bleu pâle tombe en traînées."
+		]
+	}
+}

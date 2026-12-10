@@ -1,0 +1,2671 @@
+{
+	"Academy": {
+		"text": [
+			"Mały zamek z niebieskoszarego kamienia, z wysoką wieżą pośrodku tyłu i niższą wieżą w każdym przednim narożniku.",
+			"Wszystkie trzy wieże mają strome, spiczaste niebieskie dachy z zaokrąglonymi gontami i cienką miedzianą iglicą na szczycie.",
+			"Rząd miedzianych kolców biegnie wokół dolnej krawędzi każdego dachu, a w każdym narożniku stoi wyższy kolec z zadziorami.",
+			"Każda przednia wieża ma ostrołukowy witraż prawie na dwie kondygnacje wysokości, jaskrawoczerwony, z czarnymi liniami rozgałęziającymi się po całej powierzchni.",
+			"Między tymi wieżami szerokie kamienne schody prowadzą z trzech stron w górę do wąskich, ciemnoczerwonych podwójnych drzwi w falistej miedzianej ramie.",
+			"Nad drzwiami jest srebrnoszara rzeźba nietoperza, pochylonego do przodu, z uniesionymi skrzydłami i długimi uszami podniesionymi do góry.",
+			"Z tyłu niebieski dach obramowany miedzią opada po obu stronach wysokiej wieży, nad parą małych czerwonych okien."
+		]
+	},
+	"Advanced Rain Catcher": {
+		"text": [
+			"Długa drewniana szopa na krótkich, grubych słupach, z płaskim dachem i dwoma dużymi, okrągłymi zbiornikami z niebieskiego metalu stojącymi przy jej prawym końcu.",
+			"Zbiorniki mają mosiężne opaski i są mniej więcej tak wysokie jak szopa.",
+			"Na szczycie tylnego zbiornika jest szeroki, otwarty lejek z jaskrawoniebieską wodą.",
+			"Ze szczytu przedniego zbiornika gruba rura wygina się nad dach szopy.",
+			"Dach jest zrobiony z desek, a wzdłuż jego tylnej krawędzi są dwa okrągłe misy świecącej niebieskiej wody, przykryte wygiętymi metalowymi prętami.",
+			"Ściany są z żółtych desek z zielonym pasem na dole.",
+			"Przy lewym końcu frontu krótka drewniana drabina prowadzi w górę do małego ganku i czerwonych drzwi, pod pochyłym czerwonym dachem.",
+			"Na prawo od ganku dwie niebieskie rury wychodzą ze ściany i wyginają się w dół do ziemi, obok dwóch beczek z niebieską wodą i kilku zielonych słojów.",
+			"Na tylnej ścianie są rura z niebieskiego szkła, mały mosiężno-niebieski silnik i duże czerwone koło zaworu."
+		]
+	},
+	"Alchemist Hut": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Niski, prostokątny biały budynek z fioletowym dachem i bardzo grubą niebieską rurą, która biegnie od szczytu dachu w dół do metalowego zbiornika po prawej.",
+			"Dach unosi się łagodnie ze wszystkich czterech stron do małego płaskiego szczytu z błyszczącą mosiężną kopułą.",
+			{
+				"working=yes": "Biała para tryska obok podstawy kopuły."
+			},
+			"Rura wychodzi obok kopuły, biegnie na bok obok czerwonego koła zaworu i zagina się prosto w dół do zbiornika.",
+			"Zbiornik to okrągła beczka z matowego niebieskiego metalu, leżąca na boku, ozdobiona mosiężnymi żabimi twarzami z jaskrawoniebieskimi oczami i szerokimi pyskami.",
+			{
+				"working=yes": "Biała para tryska z wygiętej rury na przednim końcu zbiornika."
+			},
+			"Ciemnoniebieskie rury połączone mosiądzem biegną wokół całej krawędzi dachu.",
+			"Ściany mają jasny morskozielony wzór wzdłuż górnej krawędzi i mosiężne żebra w narożnikach, które na dole wyginają się na zewnątrz.",
+			"Przednie drzwi to wąski ostrołukowy otwór, a obok niego na ścianie są dwa szklane walce z jaskrawoniebieską wodą.",
+			"Z tyłu są dwa wąskie, ciemne okna w mosiężnych ramach."
+		]
+	},
+	"Altar": {
+		"text": [
+			"Wysoka, okrągła kamienna świątynia, częściowo w ruinie, z pierścieniem grubych kolumn na dole, dwiema okrągłymi kondygnacjami nad nimi i złamaną kopułą na szczycie.",
+			"Kamień jest omszały i niebieskozielony, z pasami i krawędziami z poczerniałej miedzi.",
+			"Kolumny stoją na szerokiej, okrągłej posadzce z jasnych płyt, wykładanej zakrzywionymi liniami z miedzi.",
+			"Podtrzymują dolną kondygnację, szeroki pierścień ściany.",
+			"Górna kondygnacja jest węższa, z kilkoma ostrołukowymi oknami w miedzianych ramach, a zakrzywione kamienne żebra pochylają się ku niej od szczytu dolnej ściany.",
+			"Więcej kamiennych żeber wygina się w górę wokół kopuły i nie schodzi się na szczycie.",
+			"Między nimi zostały tylko postrzępione płaty jasnozielonej cegły kopuły.",
+			"Z tyłu płyta z płowego kamienia stoi w przerwie w kopule, pokazując czarne słońce z falistymi promieniami i świecącym pomarańczowym środkiem."
+		]
+	},
+	"Apothecary": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Biały budynek z zaokrąglonymi końcami i fioletowym dachem oraz bardzo grubą niebieską rurą, która wychodzi ze szczytu i wygina się w dół do ziemi z przodu.",
+			"Dach wznosi się w miękkich, zaokrąglonych warstwach, każda mniejsza od poprzedniej, do małego płaskiego szczytu.",
+			"Wokół dolnej krawędzi dachu jest szeroki brzeg z mosiądzu i jasnego turkusu, w którym leżą kawałki ciemnoniebieskiej rury.",
+			"Na płaskim szczycie mosiężna kopuła stoi na okrągłej niebieskiej podstawie.",
+			{
+				"working=yes": "Szary dym unosi się znad szczytu kopuły."
+			},
+			"Rura wychodzi obok kopuły i wygina się nad brzegiem, a na jej części biegnącej w dół obok ściany jest czerwone koło zaworu.",
+			"Mosiężne żebra stoją przy białych ścianach i na dole wyginają się na zewnątrz.",
+			"Wejście z przodu to wąski ostrołukowy otwór, nad którym zwisa głęboko fioletowa tkanina, a obok jest drewniany szyld.",
+			"Wokół wejścia stoją beczka świecącej niebieskiej wody, okrągłe niebieskie słoje i skrzynia z koszem jasnych grzybów na wierzchu.",
+			"Na tylnej ścianie leżą jeden nad drugim dwa niebieskie walce z mosiężnymi nasadkami, a pod nimi jest okrągły niebieski klejnot.",
+			{
+				"working=yes": "Strumień białej pary tryska obok klejnotu na tylnej ścianie."
+			}
+		]
+	},
+	"Artisan": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Warsztat z białymi ścianami i zaokrąglonym dachem zrobionym głównie z witrażu.",
+			"Szkło wygina się w dół z tyłu i po obu końcach, w wypukłych szybach o wzorze w kolorach niebieskim, fioletowym i jasnozielonym, osadzonych w mosiężnej siatce.",
+			"Z przodu dach kończy się płaską białą ścianą z małym panelem z niebieskiego szkła pośrodku.",
+			"Sam szczyt jest płaski i ciemny, a na nim stoją mosiężna kopuła i wyższy szklany walec pełen jaskrawoniebieskiej wody, ze spiczastą mosiężną nasadką.",
+			{
+				"working=yes": "Szary dym unosi się z kopuły, a biała para bucha u podstawy szklanego walca."
+			},
+			"Niebieskie rury biegną wokół dolnej krawędzi dachu, a mosiężne żebra wzdłuż ścian wyginają się na dole na zewnątrz.",
+			{
+				"storm=no": "Nad ostrołukowym wejściem z przodu fioletowa markiza jest złożona na przegubowych mosiężnych ramionach, a pod nią stoją stosy skrzyń i beczka świecącej niebieskiej wody.",
+				"storm=yes": "Nad ostrołukowym wejściem z przodu fioletowa markiza jest rozciągnięta daleko na przegubowych mosiężnych ramionach i przykrywa kilka stosów skrzyń oraz beczkę wody."
+			},
+			"Przy prawym końcu przedniej ściany rura schodzi z dachu do grubego, pionowego niebieskiego bojlera z okrągłym niebieskim klejnotem.",
+			{
+				"working=yes": "Biała para tryska obok bojlera."
+			}
+		]
+	},
+	"Bakery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Biała kamienna chata z trzech części: deskowego tarasu po lewej, pomieszczenia z płaskim dachem pośrodku i wyższej części ze stromym niebieskim dachem po prawej.",
+			"Na tarasie stoi kopułowy piec chlebowy z niebieskoszarej cegły, z rozżarzonymi węglami w otworze i krótkim kamiennym kominem zwieńczonym pomarańczową gliną.",
+			"Obok pieca czerwone drzwi prowadzą do środkowego pomieszczenia.",
+			"Krótkie kamienne schody prowadzą w górę do przodu tarasu, a obok nich na długim wysięgniku wisi drewniany szyld w kształcie tarczy.",
+			"Płaski dach środkowego pomieszczenia jest zawalony workami, skrzyniami i łupanymi kłodami, a wśród nich stoi gruby niebieski metalowy komin.",
+			{
+				"working=yes": "Szary dym unosi się z metalowego komina i z komina pieca."
+			},
+			"Stromy dach jest pokryty omszałymi łupkami i na dole wygina się na zewnątrz, z grubymi zakrzywionymi belkami wzdłuż obu krawędzi.",
+			{
+				"working=no": "Białe kamienne ściany mają ostrołukowe okna z bursztynowym szkłem i ciemnymi, rozgałęziającymi się szprosami.",
+				"working=yes": "Pomarańczowe światło wydobywa się z ostrołukowych okien w białych kamiennych ścianach."
+			},
+			"Cała chata stoi na niskich łukach z ciemnego kamienia."
+		]
+	},
+	"Bat House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Wysoka, wąska wieża z ciemnego niebieskoszarego kamienia obramowana miedzią, z dwoma niższymi skrzydłami, jednym z przodu i jednym z boku.",
+			"Dach wieży jest szeroki na dole i wznosi się stromo do długiego, cienkiego czubka.",
+			"Pokrywają go ciemnoniebieskie gonty z zaokrąglonymi końcami, a miedziane krawędzie w jego czterech narożnikach wyginają się w górę w haki.",
+			"Ostre miedziane kolce stoją na narożnikach skrzydeł, a wąskie, ostrołukowe okna są jaskrawoczerwone.",
+			{
+				"level=0,1": "Przednie skrzydło ma własny mały niebieski dach, z spiczastym miedzianym łukiem z przodu.",
+				"level=2": "Przednie skrzydło ma własny mały niebieski dach, z czarnymi żelaznymi kolcami wzdłuż szczytu i spiczastym miedzianym łukiem z przodu."
+			},
+			"Pod tym łukiem jest wejście, para ciemnoczerwonych drzwi w falistej, ostrołukowej miedzianej ramie.",
+			{
+				"level=2": "Długie, jaskrawoczerwone sztandary ze spiczastymi końcami wiszą po obu stronach drzwi."
+			},
+			{
+				"level=0": "Na płaskim dachu bocznego skrzydła leży gruby miedziany bojler.",
+				"level=1,2": "Na płaskim dachu bocznego skrzydła leży gruby miedziany bojler, z którego wznosi się cieńsza rura zakończona spiczastą nasadką."
+			},
+			{
+				"level=0": "W narożniku między dwoma skrzydłami stoi niski, okrągły miedziany piec, z pomarańczowym ogniem widocznym przez szczeliny i ciemną pokrywą ze wzorem półksiężyców.",
+				"level=1,2": "W narożniku między dwoma skrzydłami stoi okrągły miedziany piec z pomarańczowym ogniem widocznym przez szczeliny, a z niego wznosi się gruby miedziany komin, mija dolną krawędź dachu wieży i kończy się obrzeżem w kształcie czteroramiennej gwiazdy."
+			}
+		]
+	},
+	"Bath House": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Biały budynek z zaokrąglonymi narożnikami, dwukondygnacyjny po lewej i jednokondygnacyjny po prawej.",
+			"Wysoka część ma niski, pochyły fioletowy dach.",
+			"Na tym dachu stoją trzy rzeczy: świecący niebieski szklany walec ze spiczastą mosiężną nasadką, mała mosiężna kopuła i krótka niebieska rura wygięta w łuk.",
+			"Niska część ma zaokrąglony dach z witrażu, z niebieskimi, fioletowymi i jaskrawozielonymi szybami w mosiężnej ramie.",
+			{
+				"storm=no": "Nad szklanym dachem fioletowy płócienny baldachim wisi do połowy złożony na mosiężnych prętach.",
+				"storm=yes": "Nad szklanym dachem fioletowy płócienny baldachim jest szeroko rozpięty na mosiężnych prętach."
+			},
+			"Mosiężny rynsztok z leżącymi w nim niebieskimi rurami biegnie wokół szczytu każdej kondygnacji.",
+			{
+				"storm=no": "Wzdłuż frontu, na poziomie ziemi, jest rząd drzwi, a nad nimi fioletowa markiza złożona przy ścianie na wygiętych mosiężnych ramionach.",
+				"storm=yes": "Wzdłuż frontu, na poziomie ziemi, jest rząd drzwi, a nad nimi fioletowa markiza rozciągnięta daleko na mosiężnych ramionach."
+			},
+			"Grube niebieskie rury są ułożone w stos przy lewej ścianie bocznej, a dwie rury ze świecącego niebieskiego szkła są zamocowane na prawej."
+		]
+	},
+	"Bats Shrine": {
+		"text": [
+			"Mały, wąski zamek z ciemnego niebieskoszarego kamienia, z kwadratowym parterem i dwiema kwadratowymi wieżami na górze, jedną znacznie wyższą od drugiej.",
+			"Wysoka wieża stoi w tylnym narożniku, a niska w przednim narożniku, po przekątnej od niej.",
+			"Każda wieża ma stromy, spiczasty dach z niebieskich łusek, z długim miedzianym kolcem na szczycie i kolejnym w każdym narożniku.",
+			"Wysoka wieża ma długie, ostrołukowe okno z ciemnoczerwonego szkła w każdej z dwóch zewnętrznych ścian, a niska ma mniejsze, jaskrawoczerwone okna, wszystkie w miedzianych ramach.",
+			"Po obu stronach niskiej wieży mały niebieski dach opada do miedzianej iglicy pokrytej cierniami.",
+			"Pod tymi dachami dwie przednie ściany parteru są otwarte, każda z rzędem niskich kamiennych łuków.",
+			"Pod niską wieżą kamienny gargulec z rogami i skrzydłami nietoperza wychyla się z narożnika.",
+			"Wąskie czerwone sztandary wiszą pod gargulcem i pod dwiema iglicami z cierniami."
+		]
+	},
+	"Beanery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Mały drewniany dom z zaokrąglonym zielonym dachem i otwartym podestem po prawej z dwoma dużymi kotłami.",
+			"Szeroki pas jasnozielonego kamienia biegnie wzdłuż szczytu dachu, rzeźbiony w drobne koła i romby.",
+			"Pod nim dach jest pokryty jaskrawozielonymi gontami w kształcie liści, a frędzel takich samych gontów zwisa nad ścianami.",
+			"Pośrodku przedniej połaci jest sieć skręconych brązowych korzeni z błyszczącymi niebieskimi owalami.",
+			"Przy lewym końcu z tyłu dachu wznosi się niebieski metalowy komin ze spiczastą nasadką.",
+			{
+				"working=yes": "Szary dym unosi się z komina."
+			},
+			"Ściany są z szaroniebieskiego drewna między krzywymi pniami drzew, a przednie pnie mają niebieskie szklane kule.",
+			{
+				"working=no": "Małe, ostrołukowe okna mają wzorzyste niebieskie szkło z odrobiną pomarańczowego.",
+				"working=yes": "Jaskrawoturkusowe światło wydobywa się z małych, ostrołukowych okien."
+			},
+			"Przednie drzwi to mały ostrołukowy otwór z jasnymi szprosami, w osobnym małym ganku.",
+			"Kotły na podeście są z ciemnego metalu, z pokrywami, a ich dolne połowy żarzą się matową czerwienią.",
+			"Dom i podest mają wspólną kamienną podstawę rzeźbioną w splecione pnącza."
+		]
+	},
+	"Beaver House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Mały, kwadratowy drewniany dom z grubym, zaokrąglonym dachem i bardzo szerokim pniem drzewa na szczycie.",
+			"Pień jest jasny, z postrzępionym brzegiem i widocznymi w środku słojami, a wokół niego są omszałe głazy i liściaste rośliny.",
+			{
+				"level=1,2": "Wiązki ciętych kłód, związane metalowymi opaskami, opierają się o pień z dwóch stron."
+			},
+			"Pod pniem dach rozszerza się w poszarpanych warstwach drewnianych gontów, rdzawopomarańczowych u góry i jasnoszarobrązowych na dole.",
+			{
+				"level=1,2": "Z przodu dachu jest małe okno na poddaszu z zaokrąglonym wierzchem, ciemne w środku, pod grubym drewnianym łukiem."
+			},
+			{
+				"level=0": "Ogromne czerwonawe kłody z ostro zakończonymi końcami leżą wzdłuż przedniej i tylnej krawędzi dachu, a na przedniej jest wyrzeźbiony mały półokrąg z krótkimi promieniami.",
+				"level=1,2": "Ogromne czerwonawe kłody z ostro zakończonymi końcami, opasane niebieskim metalem, leżą wzdłuż przedniej i tylnej krawędzi dachu, a na przedniej jest wyrzeźbiony mały półokrąg z krótkimi promieniami."
+			},
+			"Cztery całe pnie drzew podtrzymują narożniki domu, ze sterczącymi kikutami złamanych gałęzi i korzeniami rozpostartymi po ziemi.",
+			"Ściany między nimi są z szarobrązowych desek, a niżej są pasy drewna wplecione w zygzak.",
+			"Przednie drzwi są niskie i okrągłe, zrobione z niebieskozielonych desek, z grubą drewnianą obwódką.",
+			{
+				"level=2": "Nad drzwiami wisi markiza z pomarańczowego płótna z żółtymi zawijasami i niebieskimi rombami, a obok drzwi stoją beczka jaskrawoniebieskiej wody, gliniany słój i siekiera."
+			}
+		]
+	},
+	"Big Shelter": {
+		"states": {
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Dwukondygnacyjny drewniany dom, prosty i zniszczony pogodą, z balkonem po jednej stronie.",
+			"Z przodu długi, pochyły dach biegnie od szczytu domu prawie do drzwi, pokryty nierównymi gontami w wyblakłym morskozielonym i płowym kolorze.",
+			{
+				"livedin=no": "Jedno małe okno z własnym spiczastym daszkiem wystaje z połaci, a wokół domu jest więcej małych okien, wszystkie z bursztynowym szkłem.",
+				"livedin=yes": "Jedno małe okno z własnym spiczastym daszkiem wystaje z połaci, a wokół domu jest więcej małych okien, wszystkie z pomarańczowym światłem wydobywającym się z nich."
+			},
+			"Za połacią szczyt domu jest prawie płaski i pokryty deskami, a przy jednym końcu stoi gruby niebieskoszary metalowy komin z szerokim brzegiem.",
+			"Ściany są z pionowych szarobrązowych desek między ciężkimi belkami, z kwadratowymi czerwonymi drzwiami z przodu.",
+			"Balkon stoi na grubych słupach, na wysokości górnej kondygnacji.",
+			"Drugie czerwone drzwi prowadzą na niego, pod małą markizą w zygzakowaty wzór, a pod spodem przechowywane są skrzynie i zielone słoje."
+		]
+	},
+	"Biome Black Market": {
+		"text": [
+			"Duży drewniany wóz z zaokrąglonym dachem, zaparkowany między czterema skupiskami zaostrzonych pali.",
+			"Dach jest z jaskrawoczerwonych desek, a boki pod nim są ciemnoniebieskie, malowane białymi wstęgami skręconymi wokół siebie.",
+			"Morskozielona tkanina leży pośrodku dachu, a z niej po każdej stronie zwisa spiczasty zielony proporzec.",
+			"Wóz ma niski brzeg z żółtawych desek i cztery duże koła z szprychami.",
+			"Przy jednym końcu kilka stopni prowadzi w górę do okrągłych drewnianych drzwi, a nad nimi na belce świeci pomarańczowo żelazna latarnia.",
+			"Obok jednego dłuższego boku stoi wysoka klatka z czarnych żelaznych prętów, z otwartymi drzwiami i niczym w środku.",
+			"Pale to grube słupy z jasnymi czubkami i kolczastymi metalowymi obręczami, a skupisko stoi przy każdym narożniku wozu.",
+			"Między palami a wozem są skrzynie, worek, kadź jaskrawoniebieskiej wody i zamknięta skrzynia ze skarbem."
+		]
+	},
+	"Biome Grass Spawner": {
+		"text": [
+			"Gęsta kępa wysokiej, dzikiej trawy.",
+			"Źdźbła są szerokie, spiczaste i lekko zakrzywione, ciemnozielone przy korzeniach i jasnozielone na końcach.",
+			"Rosną tak blisko siebie, że nie widać między nimi ziemi, i pochylają się we wszystkie strony, a najwyższe stoją prosto pośrodku."
+		]
+	},
+	"Biome Perk Crafter": {
+		"text": [
+			"Kuźnia z czarnego kamienia obramowanego złotem, w kształcie litery L, z jednym skrzydłem z tyłu i jednym wysuniętym do przodu po prawej.",
+			"Gruba, ośmioboczna wieża stoi na przednim skrzydle, a z jej otwartego szczytu wznosi się wysoki żółtopomarańczowy płomień.",
+			"Długie, wąskie szczeliny w bokach wieży świecą na żółto, a wokół dołu wieży dach jest czarną kratą, przez którą żarzy się ogień.",
+			"Z przodu tego skrzydła schody prowadzą w górę do szerokiego wejścia oświetlonego pomarańczowym światłem.",
+			"Nad wejściem jest duża głowa smoka, z wąskimi pomarańczowymi oczami, srebrnym pyskiem skierowanym w dół i wachlarzem złotych płytek rozchodzących się w tył od jego czoła.",
+			"Tylne skrzydło ma zaokrąglony dach z ciężkich, ciemnoszarych gontów, z rzędem świecących otworów.",
+			"Za wieżą z tego dachu wznosi się ciemnoczerwony komin, węższy ku górze, ze złotymi płytkami wokół szyjki, a gruba czarna rura biegnie po dachu obok niego.",
+			"Małe okna w złotych ramach świecą na pomarańczowo w ścianach."
+		]
+	},
+	"Biome Poro": {
+		"text": [
+			"Ogromne, ciężkie stworzenie z ciałem niedźwiedzia i krótkim, ciemnym dziobem, stojące wyprostowane na tylnych łapach w małej zagrodzie.",
+			"Jego gładkie futro jest białe na głowie i ramionach, jasnoniebieskie na nogach, z szeroką plamą złocistożółtą na brzuchu.",
+			"Głowa jest okrągła, z małym czubkiem na górze, małymi okrągłymi uszami i ciemnym, spiczastym pęczkiem sierści zwisającym przy każdym policzku.",
+			"Poro ma duże, ciemne, łagodne oczy, z odrobiną żółci między nimi a dziobem.",
+			"Jego ręce są długie i grube, z ciemnymi pazurami na łapach, a nogi są krótkie.",
+			"Ogrodzone są tylko narożniki zagrody, z niskimi żerdziami między grubymi, rzeźbionymi drewnianymi słupami.",
+			"W jednym rogu jest drewniane koryto pełne dużych zielonych liści i patyków, a w innym są koryto jaskrawoniebieskiej wody i okrągły garnek."
+		]
+	},
+	"Blight Post": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Dwukondygnacyjny budynek ze stromym czerwonym dachem, kwadratową wieżą obserwacyjną wznoszącą się przez dach i podniesionym drewnianym podestem wzdłuż jednego boku.",
+			"Dolne ściany są z białego kamienia, a górne z żółtych desek między ciężkimi belkami.",
+			"Na szczycie wieży jest otwarta platforma z balustradą.",
+			"Z przodu, pod szczytem dachu, okrągła tarcza z ciemnego metalu wisi między dwoma wąskimi czerwonymi proporczykami.",
+			"Pod tarczą szerokie schody prowadzą w górę do otwartego ganku pełnego okrągłych niebieskich butelek z korkami.",
+			"Podest stoi na słupach, na wysokości górnej kondygnacji, a pod nim przechowywanych jest wiele kolejnych butelek, obok dwóch wysokich niebieskich zbiorników.",
+			{
+				"working=yes": "Biała para bucha u dołu zbiorników."
+			},
+			"Jedna prosta drabina prowadzi z ziemi na podest, a druga z podestu na szczyt wieży.",
+			{
+				"level=0": "Drewniana skrzynia i kilka butelek stoją na podeście.",
+				"level=1": "Na podeście ciężka broń z długimi morskozielonymi lufami i wężem leży oparta o skrzynię, a wokół niej stoi kilka butelek.",
+				"level=2": "Na podeście ciężka broń z długimi morskozielonymi lufami i wężem leży oparta o skrzynię, obok dużej drewnianej skrzyni z żelaznymi okuciami."
+			},
+			"Po przeciwnej stronie budynku gruba niebieska rura z mosiężnymi obręczami i czerwonym kołem zaworu biegnie wzdłuż ściany.",
+			{
+				"working=no": "Pod rurą są dwa wąskie, ostrołukowe okna z bursztynowego szkła.",
+				"working=yes": "Pod rurą pomarańczowe światło wydobywa się z dwóch wąskich, ostrołukowych okien."
+			}
+		]
+	},
+	"Brewery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Mały biały kamienny dom ze stromym niebieskim dachem i ogromnym kotłem stojącym po lewej, z brzegiem prawie na wysokości górnych krawędzi ścian.",
+			"Kocioł jest z ciemnego metalu, żarzy się matową czerwienią na dole i jest pełen jaskrawoniebieskiego, bulgoczącego płynu.",
+			{
+				"working=yes": "Cienka para unosi się z płynu w kotle."
+			},
+			"Pod kotłem jest okrągły żelazny piec, z czerwonym światłem widocznym przez kraty i niebieską rurą biegnącą od jego tyłu do ziemi.",
+			{
+				"working=yes": "Biała para tryska z rury za piecem."
+			},
+			"Grubsza niebieska rura wychodzi z tyłu dachu i wygina się nad tył kotła, z czerwonym kołem zaworu blisko swojego końca.",
+			"Dach jest pokryty omszałymi łupkami i na dole wygina się na zewnątrz, z grubymi zakrzywionymi belkami wzdłuż obu krawędzi.",
+			"Nad szczytem dachu leży ogromna wydrążona kłoda, niska przy kotle i wyginająca się w górę na drugim końcu, gdzie podtrzymuje ją drewniany słup.",
+			"Z przodu kamienne schody z gładkimi, zakrzywionymi bokami prowadzą w górę do czerwonych drzwi, a po ich lewej stoją trzy beczki i zielony garnek.",
+			{
+				"working=no": "W tylnej i prawej ścianie są ostrołukowe okna z bursztynowym szkłem.",
+				"working=yes": "Pomarańczowe światło wydobywa się z ostrołukowych okien w tylnej i prawej ścianie."
+			}
+		]
+	},
+	"Brick Oven": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Niska, prostokątna kamienna chata z płaskim dachem z desek i krótką wieżą przyłączoną do jej tyłu, z dużym kopułowym piecem ceglanym na szczycie.",
+			"Piec jest zbudowany z niebieskoszarych cegieł, a z wierzchu kopuły wznosi się wysoki kamienny komin z grubą nasadką z pomarańczowej gliny.",
+			{
+				"working=yes": "Cienki szary dym unosi się z glinianej nasadki."
+			},
+			"Wieża pod piecem jest z białego kamienia i drewna, z wieloma płaskimi bokami i czerwonym kołem zaworu z tyłu.",
+			"Gruba niebieska rura wychodzi z przodu pieca, leży w poprzek dachu chaty i wygina się w dół przez deski, z kolejnym czerwonym kołem zaworu na wierzchu.",
+			"Chata ma białe kamienne ściany i grube drewniane słupy.",
+			"Z przodu są czerwone drzwi, pod małą płócienną markizą w kolorach kremowym, żółtym i zielonym.",
+			{
+				"working=no": "Z przodu i z tyłu jest po jednym wysokim, ostrołukowym oknie z bursztynowym szkłem i zakrzywionymi ciemnymi szprosami.",
+				"working=yes": "Pomarańczowe światło wydobywa się z wysokiego, ostrołukowego okna z przodu i drugiego z tyłu."
+			}
+		]
+	},
+	"Brickyard": {
+		"text": [
+			"Kwadratowy kamienny dziedziniec z niską kamienną balustradą wokół, bramą z przodu i małą chatką ze stromym dachem w tylnym prawym narożniku.",
+			"Brama to dwa filary, pomalowane na dole na niebiesko, podtrzymujące długie kamienne koryto pełne jaskrawoniebieskiej wody.",
+			"Chatka ma ściany z ciemnego kamienia i otwarte przejście w kształcie łuku zwrócone ku bramie.",
+			"Nad łukiem głowa żaby wyrzeźbiona w jasnozielonym kamieniu wygląda z przodu dachu, z ciężkimi powiekami i szeroko otwartym pyskiem.",
+			"Za żabą dach jest pokryty ciemnoniebieskimi gontami, po których rośnie żółtozielony mech, a wzdłuż samego szczytu biegnie wąski kanał niebieskiej wody.",
+			"Markiza z pomarańczowego i jasnoniebieskiego płótna, we wzór zawijasów, rozciąga się nad dziedzińcem od lewej strony chatki.",
+			"Na zielonawych płytach dziedzińca leżą ogromny blok szarego kamienia z kilofem na wierzchu oraz kilka ciemnych, gładkich brył na drewnianych deskach."
+		]
+	},
+	"Brineworks": {
+		"text": [
+			"Mały budynek z ciemnego niebieskoszarego kamienia ze stromym niebieskim dachem i rzędem kolumn w otwartym froncie.",
+			"Dach jest pokryty dużymi, ciemnoniebieskimi gontami z zaokrąglonymi końcami, a wzdłuż jego szczytu biegnie czarny żelazny płot ze spiczastymi sztachetami.",
+			"Gruba miedziana krawędź biegnie w górę na każdym końcu dachu do czubka.",
+			"Nisko na froncie dachu jest mały kamienny trójkąt w miedzianej ramie, między dwoma cienkimi miedzianymi kolcami.",
+			"Pod nim ciemne kamienne schody prowadzą w górę do kolumn, które mają miedziane podstawy.",
+			"Za kolumnami są ułożone worki, garnek, flaszka z korkiem i wysoka beczka jaskrawoniebieskiej wody.",
+			"Oba końce budynku też są otwarte, każdy z czerwoną zasłoną zawiązaną u góry, a łopata opiera się o jeden przedni narożnik.",
+			"Tylna ściana jest z litego kamienia, a z niej wychodzą dwie grube niebieskie rury i wyginają się w dół do ziemi, każda z czerwonym kołem zaworu."
+		]
+	},
+	"Butcher": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Drewniana hala w kształcie litery L ze stromymi czerwonymi dachami, ozdobiona rzeźbionymi głowami węży i kłami.",
+			"Jedno skrzydło biegnie od przodu do tyłu po prawej, a drugie odchodzi na lewo od niego.",
+			"Oba dachy są pokryte spiczastymi łuskami w kolorach czerwonym i popielatoszarym, z żółtozielenią widoczną między nimi.",
+			"Na każdym końcu dachu prawego skrzydła rzeźbione deski krzyżują się na szczycie i kończą dwiema głowami węży z otwartymi paszczami.",
+			"Wzdłuż szczytu dachu lewego skrzydła stoją dwie drewniane belki, które na zewnętrznych końcach wyginają się w górę.",
+			"Długie, jasne kły sterczą spod dachu wzdłuż prawego boku i tyłu.",
+			"Słupy narożne są całe rzeźbione i obsadzone małymi białymi kolcami, a ściany między nimi to brązowe deski i plamy białego tynku.",
+			"Szeroka rampa z desek prowadzi w górę do otwartego przedniego końca prawego skrzydła, pod czarnym, zakrzywionym łukiem.",
+			"Lewe skrzydło ma niskie czerwone drzwi, a obok nich wisi drewniany szyld.",
+			{
+				"working=no": "Gruby niebieski metalowy komin wznosi się z tyłu.",
+				"working=yes": "Gruby niebieski metalowy komin wznosi się z tyłu, a z niego wydobywa się cienki szary dym."
+			}
+		]
+	},
+	"Cannery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Długi, niski kamienny budynek z niebieskim dachem i wieżą przy lewym końcu z gigantyczną rzeźbioną głową żaby, nad małym basenem na dachu.",
+			"Żaba jest z jasnego kamienia, umieszczona pod okrągłym łukiem na szczycie wieży, z ciężkimi, do połowy przymkniętymi oczami i szeroko otwartym pyskiem.",
+			"Dwa ogromne zakrzywione kamienne rogi wznoszą się z łuku, po jednym z każdej strony.",
+			"Pod głową ciemnozielony mech zwisa w dół do basenu, który jest czysty i jaskrawoniebieski, z niską kamienną balustradą wokół.",
+			"Długi dach obok wieży jest pokryty zaokrąglonymi, jaskrawoniebieskimi gontami, z żółtozielonym mchem wzdłuż dolnych krawędzi.",
+			"Pas kwadratowych, ciemnoniebieskich płytek biegnie wokół całego budynku pod dachem i basenem.",
+			"Pod pasem front jest otwarty między kwadratowymi kamiennymi filarami, z pomarańczowymi zasłonami zwisającymi w środku.",
+			"Beczki, skrzynie, butelki i duże kamienne urny stoją na jasnej, wybrukowanej podłodze.",
+			{
+				"working=no": "Przy prawym końcu kamienna misa z ciemnoniebieską wodą stoi pod suchym wylewem.",
+				"working=yes": "Przy prawym końcu zasłona niebieskiej wody spada z wylewu do kamiennej misy."
+			},
+			{
+				"working=no": "Z tyłu niebieska rura z czerwonym kołem zaworu wygina się w dół z łukowatej niszy.",
+				"working=yes": "Z tyłu niebieska rura z czerwonym kołem zaworu wygina się w dół z łukowatej niszy, a obok niej jest słaby obłok pary."
+			}
+		]
+	},
+	"Carpenter": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Dom z kłód z wysokim, zaokrąglonym dachem i drugim, niższym dachem, który opada z jego prawego boku nad deskowym podestem.",
+			"Dom stoi na czterech całych pniach drzew, po jednym w każdym narożniku, z krótkimi, spiczastymi kikutami gałęzi i korzeniami rozpostartymi po ziemi.",
+			"Ogromne pomarańczowobrązowe kłody leżą w poprzek szczytów pni, z jasnymi końcami ściętymi na ostro.",
+			"Główny dach spoczywa na tych kłodach, pokryty warstwami surowych drewnianych gontów, rdzawopomarańczowych u góry i jasnych niżej, z zakrzywionymi pasami ciemnego metalu na wierzchu.",
+			{
+				"working=no": "Na samym szczycie jest kwadratowy otwór, z którego wystaje nieruchome wielkie koło z niebieskimi metalowymi łopatkami i ostrymi drewnianymi kolcami.",
+				"working=yes": "Na samym szczycie jest kwadratowy otwór, z którego wystaje wielkie koło z niebieskimi metalowymi łopatkami i ostrymi drewnianymi kolcami, kręcące się równomiernie, a po nim płynie jasnoniebieska woda."
+			},
+			"Z przodu, między dwoma pniami, są małe, okrągłe zielone drzwi w grubej drewnianej obręczy.",
+			"Boczny dach jest gładkim, wklęsłym łukiem z płowych gontów, a gruba niebieska rura z czerwonym kołem zaworu wychodzi z niego i wraca do środka.",
+			{
+				"working=yes": "Biała para wydobywa się z rury obok koła zaworu."
+			},
+			{
+				"working=no": "Pod bocznym dachem niebieskie metalowe koła z drewnianymi listwami leżą płasko nad podestem, nieruchome.",
+				"working=yes": "Pod bocznym dachem niebieskie metalowe koła z drewnianymi listwami leżą płasko nad podestem i się kręcą."
+			},
+			"Ciemne, omszałe głazy i paprocie są nagromadzone na dalekim końcu podestu."
+		]
+	},
+	"Cellar": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Mały, niski drewniany dom pod jednym zaokrąglonym dachem, który z przodu i z tyłu opada aż do ziemi.",
+			"Dach jest zrobiony z grubych płyt drewna o szorstkich brzegach, pomarańczowobrązowych pośrodku i jasnych ku końcom.",
+			"Dwa szerokie pasy szarozielonego metalu biegną przez jego środek.",
+			"Pośrodku frontu mały ganek wystaje przez dach, obramowany łukiem z surowych, kremowych bloków.",
+			"Wewnątrz ganku są okrągłe drzwi z zielonych desek, z mchem wzdłuż dolnej krawędzi i grubą obręczą brązowego drewna wokół.",
+			"Lewy i prawy koniec domu to płaskie ściany z żółtych desek, każda z małym, okrągłym, zakratowanym oknem.",
+			"Blisko prawego końca dachu stoi gruby niebieski metalowy komin z ciemną, spiczastą nasadką.",
+			{
+				"working=yes": "Jasnoszary dym wydobywa się spod nasadki komina."
+			},
+			"Z tyłu gruba niebieska rura wychodzi z dachu i wraca prosto do środka, z czerwonym kołem zaworu pośrodku.",
+			{
+				"working=yes": "Strumień białej pary tryska przy jednym końcu rury."
+			}
+		]
+	},
+	"Clan Hall": {
+		"text": [
+			"Duża, kwadratowa drewniana hala z płaskim dachem i mniejszym domem stojącym na jej szczycie, bliżej tyłu.",
+			"Reszta płaskiego dachu to taras z desek z niską balustradą.",
+			"Mały dom ma wysoki, stromy dach z zachodzących na siebie, spiczastych gontów, czerwonych i szarawofioletowych.",
+			"Szczyt tego dachu ugina się pośrodku, a belki wzdłuż jego krawędzi zawijają się na końcach na zewnątrz.",
+			"Hala poniżej ma ściany z białego tynku i czerwonych desek, w ramie z niebieskoczarnych belek, na ciemnej kamiennej podstawie, a jej słupy narożne są nabijane małymi białymi kolcami.",
+			"Każda ściana boczna ma jedno ciemne okno w kształcie łzy.",
+			"Z przodu krótkie drewniane schody prowadzą z obu stron w górę do podniesionego ganku i czerwonych drzwi.",
+			"Wzdłuż zewnętrznej krawędzi ganku stoją dwa grube czarne słupy, połączone u góry zakrzywionym czerwonym panelem.",
+			"Z każdego słupa zwisa długi czerwony sztandar malowany spiczastymi białymi wzorami."
+		]
+	},
+	"Clay Pit Workshop": {
+		"text": [
+			"Mała kamienna chatka z wysokim, stromym niebieskim dachem, a po jej lewej otwarty dół z mokrą, czerwonobrązową gliną, z niską kamienną balustradą wokół.",
+			"Chatka i balustrada stoją na krótkich filarach, a pod nimi jest ta sama czerwona glina.",
+			"Dach jest wyższy niż pomieszczenie pod nim, a na każdym końcu dwie grube kamienne belki opierają się o siebie, tworząc szczyt.",
+			"Jego gonty są jaskrawoniebieskie u góry, a ku dołowi pokrywa je coraz więcej żółtozielonego mchu, a wzdłuż szczytu biegnie wąski pas niebieskiej wody.",
+			"Pomieszczenie ma szare kamienne ściany, z szerokimi łukowatymi przejściami z przodu i z tyłu.",
+			"Na jego jasnozielonej kamiennej podłodze stoją beczki pełne niebieskiej wody, duże zielone garnki i ułożone skrzynie.",
+			"Kamienny chodnik ze słupami zwieńczonymi kwadratowymi nasadkami biegnie wzdłuż frontu chatki i dołu.",
+			"Nad dołem pas kremowo-żółto-zielonego płótna wisi między wygiętymi drewnianymi prętami, które wystają z boku chatki."
+		]
+	},
+	"Clothier": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Mały dom w kolorach fioletowym, białym i złotym, ze stromym dachem, zaokrąglonym frontem i jaskrawą tkaniną wiszącą na zewnątrz po lewej.",
+			"Dach jest fioletowy, a wzdłuż jego szczytu leży gruby mosiężny walec, przecięty krótszym, z niebieskimi klejnotami osadzonymi w końcach.",
+			"Środek przedniej ściany wygina się na zewnątrz w półokrąg, z wąskim ostrołukowym wejściem i kopułą z niebieskiego, fioletowego i jasnozielonego witrażu na wierzchu.",
+			"Ściany są białe z pasem jasnego morskiego koloru, a ciemnoniebieskie rury biegną wokół nich tuż pod dachem.",
+			{
+				"storm=no": "Po lewej stronie fioletowa markiza jest złożona blisko ściany na zakrzywionych mosiężnych ramionach, nad stosem worków, skrzyń i beczką, ze zwojem fioletowego płótna na wierzchu.",
+				"storm=yes": "Po lewej stronie fioletowa markiza sięga daleko na przegubowych mosiężnych ramionach, nad stosem worków, skrzyń i beczką, ze zwojem fioletowego płótna na wierzchu."
+			},
+			"Wokół stosu odcinki fioletowej i niebieskiej tkaniny wiszą na linach przywiązanych między drewnianymi słupami.",
+			"Z tyłu są dwa wąskie, ciemne okna, a z tyłu dachu wznosi się wysoki niebieski metalowy komin ze spiczastą nasadką.",
+			{
+				"working=yes": "Jasnoszary dym unosi się z komina."
+			}
+		]
+	},
+	"Cobbler": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Drewniana chata z zaokrąglonym zielonym dachem i ramą ze skręconych gałęzi, z długim głównym skrzydłem i krótszym skrzydłem wysuniętym z przodu.",
+			"Szeroki pas jasnozielonego kamienia, rzeźbiony w koła i romby, biegnie wzdłuż szczytu dachu każdego skrzydła, a jaskrawozielone gonty w kształcie liści pokrywają boki.",
+			"Na szczycie, gdzie oba skrzydła się spotykają, stoi duży, spiczasty niebieski kryształ w kształcie łzy.",
+			"Sękate gałęzie biegną wzdłuż każdej krawędzi dachów i zawijają się w górę w narożnikach, a dwie najwyższe, na obu końcach głównego skrzydła, trzymają błyszczące niebieskie kule.",
+			"Cienki niebieski metalowy komin z czarną, spiczastą nasadką wznosi się z tyłu dachu.",
+			{
+				"working=yes": "Jasnoszary dym wydobywa się spod nasadki komina."
+			},
+			"Ściany są z jasnoszarozielonego drewna między skręconymi pniami, na kamiennej podstawie rzeźbionej w wijące się pnącza.",
+			{
+				"working=no": "Boki i tył mają ostrołukowe okna z wzorzystego niebieskiego szkła.",
+				"working=yes": "Jaskrawoturkusowe światło wydobywa się z ostrołukowych okien wzdłuż boków i tyłu."
+			},
+			"Przednie drzwi to mały ostrołukowy otwór z jasnymi prętami, na końcu krótszego skrzydła, z długim zielonym proporcem po każdej stronie.",
+			"W narożniku między skrzydłami jest mały podest z desek, nad którym rozciągnięta jest jaskrawozielona tkanina, a pod nią wisi pomarańczowa tkanina nad workami, skrzyniami i słojami."
+		]
+	},
+	"Cookhouse": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Długi, niski dom z białego kamienia i drewna, lewa połowa pod stromym niebieskim dachem, a prawa połowa płaska na górze.",
+			"Stromy dach jest pokryty omszałymi łupkami i na dole wygina się na zewnątrz, z grubymi zakrzywionymi belkami wzdłuż obu krawędzi.",
+			"Przy jego lewym końcu stoi wysoki niebieski metalowy komin z ciemną, spiczastą nasadką.",
+			"Płaska połowa jest pokryta deskami i ma podniesioną drewnianą krawędź, z workami i skrzyniami ułożonymi wokół drugiego komina o szerokim wierzchu.",
+			{
+				"working=yes": "Szary dym unosi się z obu kominów."
+			},
+			"Z przodu, pod stromym dachem, kamienne schody z gładkimi, zakrzywionymi bokami prowadzą w górę do czerwonych drzwi.",
+			"Na lewo od schodów stoją beczka jaskrawoniebieskiej wody i niebieski garnek pełen suchych, słomkowych łodyg, pod wiszącym drewnianym szyldem.",
+			{
+				"working=no": "Ostrołukowe okna w ścianach mają bursztynowe szkło i ciemne, rozgałęziające się szprosy.",
+				"working=yes": "Pomarańczowe światło wydobywa się z ostrołukowych okien w ścianach."
+			},
+			"Przy prawej ścianie końcowej mały dach z jaskrawozielonych desek przykrywa więcej beczek, słojów i worków, za prostym płotem z poręczy.",
+			"Cały dom stoi na niskich łukach z ciemnego kamienia."
+		]
+	},
+	"Cooperage": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Biały warsztat ze stromym fioletowym dachem pośrodku i niższym, zakrzywionym pasem witrażu po każdej jego stronie.",
+			"Wzdłuż samego szczytu leży długi mosiężny walec, z okrągłym niebieskim klejnotem na każdym końcu.",
+			"Fioletowe połacie opadają stromo od walca, a pod nimi dwa pasy szkła wybrzuszają się na zewnątrz, w kolorach niebieskim, fioletowym i limonkowozielonym.",
+			"Niebieskie rury biegną wokół całej dolnej krawędzi dachu.",
+			"Biały tynk na ścianach miejscami starł się do cegieł, a narożniki mają kolumny w kolorach fioletowym i złotym.",
+			"Przednie drzwi to wąski ostrołukowy otwór, a wąskie, ciemne okna w mosiężnych ramach są w tylnej i lewej ścianie.",
+			"Po lewej stronie wysoki niebieski metalowy komin ze spiczastą nasadką wznosi się z krawędzi dachu.",
+			{
+				"working=yes": "Jasnoszary dym wydobywa się spod nasadki komina."
+			},
+			{
+				"working=no": "Przy prawej ścianie jest grupa dużych niebieskich metalowych kół z drewnianymi zębami, niektóre ustawione pionowo, a jedno leżące płasko, wszystkie nieruchome, obok wygiętej niebieskiej rury.",
+				"working=yes": "Przy prawej ścianie jest grupa dużych niebieskich metalowych kół z drewnianymi zębami, niektóre ustawione pionowo, a jedno leżące płasko, wszystkie się kręcą, obok wygiętej niebieskiej rury."
+			}
+		]
+	},
+	"Crude Workstation": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Niska, zbudowana z grubsza drewniana szopa z płaskim dachem z desek i otwartym frontem.",
+			"Dwie grube, ciemne belki, lekko zakrzywione, biegną wzdłuż przedniej i tylnej krawędzi dachu.",
+			{
+				"working=no": "Przy prawym końcu dachu jest przerwa, w której górna połowa dużego drewnianego koła z szerokimi listwami wystaje nieruchomo.",
+				"working=yes": "Przy prawym końcu dachu jest przerwa, w której górna połowa dużego drewnianego koła z szerokimi listwami wystaje i kręci się równomiernie, a jasnoniebieska woda chlapie po niej."
+			},
+			"Ściany są z żółtych desek z zielonymi panelami przy ziemi, a grube słupy narożne stoją na blokach szarego kamienia.",
+			"Nad otwartym frontem wisi płócienna markiza w kolorach kremowym i żółtym, z jaskrawozielonym pasem pośrodku.",
+			"Przed markizą stoi drewniany stół z grubym blatem, a na nim młotek i mała kadź.",
+			"Okrągłe zielone garnki z niebieskim pasem stoją pod markizą i wokół prawego narożnika, obok ułożonych skrzyń i dwóch dużych beczek."
+		]
+	},
+	"Distillery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Drewniana hala z zaokrąglonymi zielonymi dachami i dwoma skrzydłami: głównym skrzydłem ze ścianami, biegnącym od przodu do tyłu, i bocznym skrzydłem po prawej, które stoi otwarte na słupach nad dużymi metalowymi zbiornikami.",
+			"Pas jasnozielonego kamienia, rzeźbiony w koła i liście, biegnie wzdłuż szczytu każdego dachu, nad zielonymi gontami w kształcie liści.",
+			"Błyszcząca mosiężna kopuła stoi tam, gdzie oba dachy się spotykają, a krzywe gałęzie zawijają się w górę z narożników dachów.",
+			"Niebieski metalowy komin z czarną, spiczastą nasadką wznosi się z lewej strony głównego dachu.",
+			{
+				"working=yes": "Szary dym unosi się z komina."
+			},
+			"Ściany głównego skrzydła są z jasnego drewna z wirującym usłojeniem, między sękatymi pniami drzew.",
+			{
+				"working=no": "Małe ostrołukowe okna mają wzorzyste niebieskie i fioletowe szkło.",
+				"working=yes": "Jaskrawoturkusowe światło wydobywa się z małych ostrołukowych okien."
+			},
+			"Krzywe łodygi z jaskrawoniebieskimi pąkami stoją po obu stronach wąskich, ostrołukowych drzwi wejściowych.",
+			"Wysoko na tylnej ścianie jest duży panel z fioletowego i niebieskiego szkła, z ciemnymi szprosami rozgałęziającymi się ku górze.",
+			"Na końcu bocznego skrzydła rzeźbiona głowa lisa wygląda spod dachu, z ostrym nosem i długimi uszami.",
+			"Pod tym skrzydłem jest metalowy zbiornik leżący na boku, ozdobiony mosiężnymi żabimi twarzami z niebieskimi oczami, a obok niego stoi gruby, pionowy niebieski bojler z czerwonym kołem zaworu.",
+			{
+				"working=yes": "Biała para tryska z wygiętej rury na tylnym końcu zbiornika."
+			}
+		]
+	},
+	"Druid": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Mały drewniany dom z zaokrąglonym zielonym dachem i dużą zakrzywioną belką wznoszącą się z każdego końca dachu.",
+			"Obie belki wyginają się na zewnątrz i w górę, a potem z powrotem do siebie na końcach.",
+			"Pas jasnego rzeźbionego kamienia biegnie wzdłuż szczytu dachu, nad jaskrawozielonymi gontami w kształcie liści.",
+			"Na każdym końcu domu ściana pod dachem to ciemna sieć korzeni z błyszczącymi niebieskimi owalami, jednym dużym i resztą małych.",
+			"Pod tymi sieciami zwisają kiście cienkich, błękitnych płatków.",
+			"Dolne ściany są z jasnego drewna między skręconymi pniami drzew, a krzywa łodyga ze zwiniętym niebieskim pąkiem opiera się o każdy przedni narożnik.",
+			{
+				"working=no": "Ostrołukowe okna z niebieskiego i fioletowego szkła są w przedniej i tylnej ścianie.",
+				"working=yes": "Jaskrawoturkusowe światło wydobywa się z ostrołukowych okien w przedniej i tylnej ścianie."
+			},
+			"Nad przednim oknem, po lewej, mały spiczasty szczyt wystaje z dachu, wypełniony kolejną siecią niebieskich owali.",
+			"Na prawo od tego okna kamienne schody z gładkimi, zakrzywionymi bokami prowadzą w górę pod dach do ciemnych, rzeźbionych drzwi, a obok nich stoi kosz jasnych grzybów."
+		]
+	},
+	"Farmfield": {
+		"states": {
+			"crop": [
+				"none",
+				"planted",
+				"ready"
+			],
+			"plant": [
+				"Swamp Wheat",
+				"Berries",
+				"Crystal Tree",
+				"Flax",
+				"Herbs",
+				"Maggots",
+				"Roots",
+				"Moss Broccoli",
+				"Mushrooms",
+				"Resin Tree",
+				"Salt Plant"
+			],
+			"plowed": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Mały kwadrat czerwonobrązowej ziemi w nierównych bruzdach, z kruszącymi się brzegami i kilkoma jasnymi kamykami.",
+			{
+				"crop=none": "Na polu nic nie rośnie.",
+				"crop=planted&plant=Swamp Wheat": "Na polu rosną cztery niskie sadzonki z ząbkowanymi liśćmi w kolorze jasnej słomkowej żółci.",
+				"crop=ready&plant=Swamp Wheat": "Gęste kępy wysokich, ząbkowanych brązowych liści wypełniają pole, a nad nimi wystają cienkie złote kłosy.",
+				"crop=planted&plant=Berries": "Na polu rosną cztery niskie sadzonki z ząbkowanymi liśćmi, które są żółtozielone na brzegach i niebieskozielone wzdłuż środka.",
+				"crop=ready&plant=Berries": "Na środku pola rośnie jeden okrągły, kudłaty zielony krzew, cały pokryty kiściami błyszczących czerwonych jagód.",
+				"crop=planted&plant=Crystal Tree": "Na polu rosną cztery niskie rośliny, każda z szarozielonymi liśćmi wokół kiści jaskrawoniebieskich kryształów.",
+				"crop=ready&plant=Crystal Tree": "Na polu rośnie małe, powykręcane drzewo z pniem, który jest brązowy przy korzeniach, a wyżej bladoniebieski, z ostrymi niebieskimi kryształami na całych gałęziach i kilkoma postrzępionymi, bladoniebieskimi liśćmi.",
+				"crop=planted&plant=Flax": "Na polu rosną cztery niskie sadzonki z gładkimi niebieskozielonymi liśćmi obrzeżonymi bielą.",
+				"crop=ready&plant=Flax": "Wysokie zielone łodygi stoją na polu gęsto obok siebie, zwieńczone licznymi miękkimi niebieskimi kwiatami, z których każdy ma pięć płatków.",
+				"crop=planted&plant=Herbs": "Cztery niskie sadzonki z szerokimi, gładkimi, jednolicie zielonymi liśćmi prawie całkiem pokrywają pole.",
+				"crop=ready&plant=Herbs": "Grube zielone łodygi wyrastają z pola i zginają się na górze, a z każdej z nich zwisa duży, dzwonkowaty fioletowy kwiat.",
+				"crop=planted&plant=Maggots": "Zakrzywione, puste skorupki leżą rozrzucone po polu, z kremowymi i brązowymi pierścieniami, a każda zwęża się w ostry czubek.",
+				"crop=ready&plant=Maggots": "Na polu leżą zwinięte, tłuste, blade larwy z pierścieniowanymi, błyszczącymi ciałami, kremowymi z jednej strony i szarymi z drugiej.",
+				"crop=planted&plant=Roots": "Na polu rosną cztery niskie sadzonki z postrzępionymi zielonymi liśćmi tuż przy ziemi i długimi, cienkimi źdźbłami, które wyginają się nad nimi łukiem.",
+				"crop=ready&plant=Roots": "Grube, bladożółte korzenie sterczą z pola, splecione ze sobą, z długimi, cienkimi, zwiniętymi końcówkami.",
+				"crop=planted&plant=Moss Broccoli": "Na polu rosną cztery niskie sadzonki z liśćmi, które są ciemnoniebieskozielone pośrodku i żółtozielone na brzegach.",
+				"crop=ready&plant=Moss Broccoli": "Na polu rośnie duża sterta pomarszczonych zielonych kul, a pod nią rozłożone są okrągłe, płaskie liście.",
+				"crop=planted&plant=Mushrooms": "Wiele maleńkich grzybów pokrywa pole, z kremowymi trzonami i kapeluszami w ciemnobrązowe i pomarańczowe plamki.",
+				"crop=ready&plant=Mushrooms": "Na polu stoi kępa grubych grzybów, z żebrowanymi kremowymi trzonami i szerokimi kapeluszami w ciemnobrązowe i pomarańczowe plamki.",
+				"crop=planted&plant=Resin Tree": "Na polu rosną cztery niskie rośliny z niebieskozielonymi liśćmi obrzeżonymi bielą, a za nimi sterczy kilka nagich, rozwidlonych brązowych gałązek.",
+				"crop=ready&plant=Resin Tree": "Na polu stoi małe, stożkowate drzewo iglaste, jodła, z zielonymi gałęziami w postrzępionych warstwach.",
+				"crop=planted&plant=Salt Plant": "Na polu rosną cztery sztywne, małe rośliny ze spiczastymi liśćmi, które są ciemnoszare pośrodku i białe na brzegach.",
+				"crop=ready&plant=Salt Plant": "Na polu rosną gęste kępy kredowobiałych kolców o tępych końcach."
+			},
+			{
+				"plowed=yes": "Nad glebą migoczą małe złote gwiazdki o czterech ramionach."
+			}
+		]
+	},
+	"Feast Hall": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Długa, niska biała sala z zaokrąglonymi narożnikami, otwarta na niebo pośrodku i częściowo przykryta dużym purpurowym baldachimem.",
+			"Baldachim jest półkolem z materiału, które rozciąga się ku przodowi od niebieskiej kolumny z tyłu, na długich, ostrych mosiężnych żebrach.",
+			"Pod baldachimem, przez otwór w dachu, widać podłogę z drewnianych desek.",
+			"Wokół tego otworu dach składa się z purpurowych desek na obu końcach oraz zaokrąglonego rzędu witrażu wzdłuż przodu i tyłu, w kolorach niebieskim, fioletowym i jaskrawozielonym.",
+			"Szeroka mosiężna rynna z leżącymi w niej niebieskimi rurami otacza dolną część dachu, nad gładkimi białymi ścianami z paskiem w kolorze morskim wzdłuż góry.",
+			{
+				"storm=no": "W przedniej ścianie jest pięć otwartych drzwi w rzędzie, a nad nimi purpurowa markiza, złożona przy ścianie na zgiętych mosiężnych ramionach.",
+				"storm=yes": "W przedniej ścianie jest pięć otwartych drzwi w rzędzie, pod purpurową markizą rozciągniętą daleko na mosiężnych ramionach."
+			},
+			"Spiczasty zielony cyprys w kamiennej donicy stoi na każdym końcu frontu, a każda ściana boczna ma duży witraż."
+		]
+	},
+	"Field Kitchen": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Mała drewniana szopa z zielonym dachem i otwartym frontem, z dużym kotłem po prawej i wysokim kominem w tylnym lewym rogu.",
+			"Dach jest płaski, zrobiony z jaskrawozielonych desek, z czarnymi żelaznymi pasami wzdłuż przedniej i tylnej krawędzi.",
+			"Front jest obramowany dwoma grubymi, zakrzywionymi słupami, które u dołu pochylają się na zewnątrz, a między nimi zwisa ciemnozielony materiał.",
+			"Na podłodze z desek w środku stoją surowa ława zrobiona z rozłupanej kłody i kilka metalowych garnków do gotowania.",
+			"Pozostałe ściany są z żółtych desek z zielonymi panelami przy ziemi.",
+			"Kocioł jest z ciemnego metalu, z pokrywą, żarzy się matową czerwienią u dołu i stoi na okrągłym żelaznym piecu, przez którego kraty widać czerwone światło.",
+			"Komin jest niebieską metalową kolumną, znacznie wyższą od szopy, z ciemną, spiczastą nasadą.",
+			{
+				"working=yes": "Spod nasady komina unosi się blady szary dym."
+			},
+			"Niebieska rura z czerwonym kołem zaworu leży na ziemi za szopą i prowadzi do dolnej części komina."
+		]
+	},
+	"Finesmith": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Kamienny warsztat na kilku poziomach, z wysokim pomieszczeniem po lewej pod wygiętym dachem, niskim podestem z przodu po prawej i wyższym tarasem za podestem.",
+			"Kamienne schody prowadzą na podest, na którym stoi kilka skrzyń przy czerwonych drzwiach.",
+			"Drzwi prowadzą do parteru, który ma białe kamienne ściany obramowane grubym drewnem, a taras jest jego płaskim dachem.",
+			"Na tarasie stoją kopułowy ceglany piec pełen czerwonego żaru i dwie balie z niebieską wodą.",
+			{
+				"working=no": "Ciężki młot z kwadratową metalową głowicą wisi nieruchomo nad czarnym kowadłem na tarasie, na ramieniu połączonym z dużym okrągłym kołem zamachowym.",
+				"working=yes": "Ciężki młot z kwadratową metalową głowicą uderza w górę i w dół nad czarnym kowadłem na tarasie, napędzany dużym okrągłym kołem zamachowym."
+			},
+			"Koło zamachowe jest zamontowane na boku wysokiego pomieszczenia, które ma dach czerwony pośrodku i szarobiały przy brzegach, z krótkim kominem na górze.",
+			{
+				"working=yes": "Cienki szary dym unosi się z komina pieca i z krótkiego komina na wysokim pomieszczeniu."
+			},
+			{
+				"working=no": "Duże niebieskie koła z krótkimi drewnianymi łopatkami stoją nieruchomo przed wysokim pomieszczeniem, za nim i pod krawędzią tarasu.",
+				"working=yes": "Duże niebieskie koła z krótkimi drewnianymi łopatkami obracają się przed wysokim pomieszczeniem, za nim i pod krawędzią tarasu."
+			},
+			{
+				"working=no": "Tuż przy ziemi gruba niebieska rura z czerwonym kołem zaworu wychodzi z przedniej ściany i zawraca z powrotem do ściany.",
+				"working=yes": "Tuż przy ziemi gruba niebieska rura z czerwonym kołem zaworu wychodzi z przedniej ściany i zawraca z powrotem do ściany, buchając białą parą."
+			},
+			"W bokach i z tyłu są ostrołukowe okna z bursztynowym szkłem."
+		]
+	},
+	"Fishing Hut": {
+		"text": [
+			"Kryty wóz z zaokrąglonym dachem z błyszczących rybich łusek, markizą wzdłuż jednego boku i rybami wiszącymi dookoła.",
+			"Łuski są duże, niebieskie i turkusowe i zachodzą na siebie między łukowatymi drewnianymi żebrami.",
+			"Markiza jest zrobiona z takich samych łusek, rozciągnięta do dwóch wysokich słupów, z postrzępionym brzegiem.",
+			"Żółte i niebieskie ryby wiszą w rzędzie na linie pod markizą, a pod nimi stoją beczka pełna kolejnych ryb, kilka skrzyń i mały garnek.",
+			"Na jednym ze słupów wisi ogromna ryba za otwartą szczękę, prawie tak wysoka jak wóz, z jaskrawopomarańczowym grzbietem i białym brzuchem.",
+			"Pod jej ogonem na niskim drewnianym stole leży mniejsza ryba.",
+			"Kotwica, wędka i długie harpuny wiszą z tej strony wozu.",
+			"Kolejny rząd ryb wisi wzdłuż przeciwnego boku, nad kołami ze szprychami."
+		]
+	},
+	"Flame Altar": {
+		"text": [
+			"Okrągła, otwarta świątynia z bladego, zielonkawego kamienia, z wielkim ogniem płonącym pośrodku.",
+			"Jej podstawę tworzą szerokie okrągłe stopnie, a na nich stoi pierścień grubych, gładkich kolumn.",
+			"Ciężki kamienny pierścień, schodkowy w ten sam sposób, spoczywa na kolumnach.",
+			"Kolumny są szarozielone, z fioletowymi smugami.",
+			"Pośrodku podłogi między nimi jest płytki okrągły dół ze złotymi bokami i ciemnym dnem, ozdobiony wzorem z zakrzywionych miedzianych linii.",
+			"W dole stoi okrągła kamienna misa, z której wznoszą się wysokie żółte i pomarańczowe płomienie, z iskrami i odrobiną czarnego dymu.",
+			"Nad ogniem nie ma dachu, tylko szeroki okrągły otwór w kamiennym pierścieniu, wyłożony matowym złotem i z niską kamienną poręczą wokół krawędzi.",
+			"Pomarańczowe światło ognia świeci między kolumnami."
+		]
+	},
+	"Flawless Brewery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Mały biały kamienny dom ze stromym niebieskim dachem i ogromnym kotłem stojącym po lewej, którego brzeg sięga prawie do górnej krawędzi ścian.",
+			"Kocioł jest z ciemnego metalu, żarzy się matową czerwienią u dołu i jest pełen jaskrawoniebieskiego, bulgoczącego płynu.",
+			{
+				"working=yes": "Z płynu w kotle unosi się cienka para."
+			},
+			"Pod kotłem jest okrągły żelazny piec, z czerwonym światłem widocznym przez kraty i niebieską rurą biegnącą z jego tyłu w ziemię.",
+			{
+				"working=yes": "Biała para tryska z rury za piecem."
+			},
+			"Grubsza niebieska rura wychodzi z tyłu dachu i zagina się do tyłu kotła, z czerwonym kołem zaworu blisko swojego końca.",
+			"Dach jest pokryty omszałymi łupkami i wygina się na zewnątrz u dołu, z grubymi zakrzywionymi belkami wzdłuż obu krawędzi.",
+			"Nad szczytem dachu leży ogromna wydrążona kłoda, niska od strony kotła i wygięta w górę z drugiej strony, gdzie podtrzymuje ją drewniany słup.",
+			"Z przodu kamienne schody z gładkimi, zakrzywionymi bokami prowadzą do czerwonych drzwi, a po ich lewej stronie stoją trzy beczki i zielony garnek.",
+			{
+				"working=no": "W tylnej i prawej ścianie są ostrołukowe okna z bursztynowym szkłem.",
+				"working=yes": "Pomarańczowe światło świeci z ostrołukowych okien w tylnej i prawej ścianie."
+			},
+			"Cienkie, blade smugi niebieskiego światła unoszą się w powietrzu wokół domu, a między nimi dryfują maleńkie niebieskie iskry."
+		]
+	},
+	"Flawless Cellar": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Mały, niski drewniany dom pod jednym zaokrąglonym dachem, który z przodu i z tyłu opada aż do ziemi.",
+			"Dach jest zrobiony z grubych płyt drewna o szorstkich brzegach, pomarańczowobrązowych pośrodku i jasnych ku końcom.",
+			"Dwa szerokie pasy szarozielonego metalu biegną przez środek dachu.",
+			"Pośrodku frontu przez dach wystaje mały ganek, obramowany łukiem z szorstkich, kremowych bloków.",
+			"Wewnątrz ganku są okrągłe drzwi z zielonych desek, z mchem u dołu i grubym pierścieniem brązowego drewna wokół nich.",
+			"Lewa i prawa ściana domu są płaskie, z żółtych desek, i każda ma małe, okrągłe, zakratowane okno.",
+			"Blisko prawego końca dachu stoi gruby niebieski metalowy komin z ciemną, spiczastą nasadą.",
+			{
+				"working=yes": "Spod nasady komina unosi się blady szary dym."
+			},
+			"Z tyłu gruba niebieska rura wychodzi z dachu i wraca prosto do środka, z czerwonym kołem zaworu pośrodku.",
+			{
+				"working=yes": "Strumień białej pary tryska z jednego końca rury."
+			},
+			"Wysokie, blade smugi niebieskiego światła unoszą się w powietrzu wokół domu, a między nimi dryfują jaskrawoniebieskie iskry."
+		]
+	},
+	"Flawless Cooperage": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Kwadratowy warsztat z niskimi białymi ścianami i dużym dachem w trzech pasach: stromy purpurowy szczyt pośrodku i zaokrąglony pas witrażu po każdej stronie.",
+			"Gruba mosiężna rura leży wzdłuż szczytu dachu, z okrągłą gałką z niebieskiego szkła na każdym końcu.",
+			"Szkło po bokach wygina się w dół między mosiężnymi żebrami, we wzorze niebieskim, fioletowym i limonkowozielonym.",
+			"U dołu dachu niebieska rura z mosiężnymi obejmami otacza cały budynek.",
+			"Wysoki niebieski komin ze spiczastą nasadą stoi w tylnym lewym rogu dachu.",
+			{
+				"working=yes": "Spod nasady komina unosi się blady szary dym."
+			},
+			"Ściany poniżej są ze wytartego tynku, z wyblakłym paskiem w kolorze morskim wzdłuż góry.",
+			"Pośrodku frontu jest wąskie wejście zakończone ostrym łukiem.",
+			{
+				"working=no": "Przy prawej ścianie ciężkie zębate koła stoją nieruchomo między stosem skrzyń a zagiętą niebieską rurą.",
+				"working=yes": "Przy prawej ścianie ciężkie zębate koła obracają się między stosem skrzyń a zagiętą niebieską rurą."
+			},
+			"Słabe smugi niebieskiego światła dryfują wokół budynku, a maleńkie, jaskrawoniebieskie iskry unoszą się tuż nad ziemią."
+		]
+	},
+	"Flawless Druid": {
+		"text": [
+			"Mała chata z bladego rzeźbionego kamienia, z krzywymi pniami drzew jako słupami narożnymi i wysokim, zaokrąglonym zielonym dachem.",
+			"Drewniana belka wzdłuż szczytu dachu wystaje poza oba końce dachu, a każdy jej koniec wygina się w górę w długi hak.",
+			"Tuż pod belką dach jest z bladego kamienia rzeźbionego w winorośle, a niżej pokrywają go duże, jaskrawozielone gonty w kształcie liści.",
+			"Mniejszy, spiczasty dach jest zwrócony do przodu w lewej połowie frontu.",
+			"Ciemne, sękate drewno wypełnia przestrzeń pod tym dachem i pod oboma końcami głównego dachu, z osadzonymi w nim gładkimi, owalnymi niebieskimi kamieniami.",
+			"Duże, przezroczyste niebieskie liście z drobnymi żyłkami zwisają pod każdym końcem głównego dachu.",
+			"Okna są zakończone ostrym łukiem, z niebieskim i srebrnym szkłem.",
+			"W prawej połowie frontu białe kamienne schody prowadzą pod dach do ciemnych drzwi.",
+			"Do każdego przedniego słupa narożnego przymocowany jest turkusowy kamień z wyrzeźbioną spiralą.",
+			"Słabe smugi niebieskiego światła dryfują wokół budynku, a maleńkie, jaskrawoniebieskie iskry unoszą się tuż nad ziemią."
+		]
+	},
+	"Flawless Leatherworks": {
+		"text": [
+			"Drewniana chata w kształcie litery L, ze stromymi czerwonymi dachami.",
+			"Długa część to główna sala, która leży wzdłuż tyłu, a krótka część wysuwa się do przodu po lewej i mieści wejście.",
+			"Szczyt dachu sali zapada się pośrodku, a na obu jego końcach deski krawędziowe krzyżują się i kończą rzeźbionymi głowami węży.",
+			"Grube drewniane belki leżą wzdłuż szczytu mniejszego dachu nad wejściem i wyginają się w górę.",
+			"Oba dachy pokrywają spiczaste, zachodzące na siebie gonty, jaskrawoczerwone u góry i szaraworóżowe niżej, z żółtozielonym między nimi.",
+			"Ściany są z białego tynku u góry i z czerwonych desek u dołu, a słupy narożne są owinięte ciężkim, ciemnym kamieniem.",
+			"Z przodu części z wejściem są szerokie, niskie czerwone drzwi pod ciężką drewnianą belką, a nad nimi wisi szyld w kształcie tarczy.",
+			"Na prawo od wejścia sala nie ma ścian, tylko słupy.",
+			"Pod jej dachem w tym miejscu czerwone skóry wiszą na linach między żerdziami, obok skrzyń, worków, niebieskiego garnka i beczki z jaskrawoniebieską wodą.",
+			"Słabe smugi niebieskiego światła dryfują wokół budynku, a maleńkie, jaskrawoniebieskie iskry unoszą się tuż nad ziemią."
+		]
+	},
+	"Flawless Rain Mill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Wysoka, wąska wieża z trzema drewnianymi kołami wodnymi jedno nad drugim po prawej stronie i niskim skrzydłem z płaskim dachem po lewej.",
+			"Na szczycie wieży długie, zakrzywione drewniane koryto opada ukośnie z lewej do prawej i kończy się tuż nad najwyższym kołem.",
+			"Górne koło jest wyższe od drzwi, koło pod nim jest mniejsze, a najniższe ma mniej więcej rozmiar beczki.",
+			{
+				"working=no": "Żadne z kół się nie porusza.",
+				"working=yes": "Wszystkie trzy koła się obracają, a po nich spływa blada niebieska woda."
+			},
+			"Najwyższe piętro wieży jest z brązowych desek, a niższe piętra są z białych kamiennych bloków między grubymi belkami.",
+			{
+				"working=no": "Nieliczne okna są małe i zakończone ostrym łukiem, z bursztynowym szkłem.",
+				"working=yes": "Nieliczne okna są małe i zakończone ostrym łukiem, a jaskrawopomarańczowe światło świeci z nich."
+			},
+			"Z przodu wieży kamienne schody prowadzą do czerwonych drzwi, pod żółtą i zieloną markizą.",
+			"Dach skrzydła jest tarasem z poręczą, na którym stoi stos worków pod drugą markizą.",
+			"Krzywa drabina opiera się o przód skrzydła, a przy jej dolnej części są skrzynie i otwarta beczka z jaskrawoniebieską wodą.",
+			"Cały budynek stoi na niskich kamiennych łukach.",
+			"Słabe smugi niebieskiego światła dryfują wokół budynku, a maleńkie, jaskrawoniebieskie iskry unoszą się tuż nad ziemią."
+		]
+	},
+	"Flawless Smelter": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Mały, dwupiętrowy budynek z surowego, ciemnoszarego kamienia, ze stromym niebieskim dachem i ogromnym miedzianym kominem stojącym w jego przednim prawym rogu.",
+			"Komin jest wyższy od budynku i zrobiony z zachodzących na siebie miedzianych płyt, ze złotym wylotem w kształcie gwiazdy na górze i pierścieniem szczelin wokół podstawy, żarzących się czerwienią w środku.",
+			"Na lewo od komina jest niski ganek, z wąskimi ciemnoczerwonymi drzwiami w falistej złotej ramie.",
+			"Główna sala wznosi się za gankiem, pod dachem z ciemnoniebieskich gontów.",
+			"Szeroka miedziana obwódka obramowuje dach z przodu i z tyłu, zakończona ostro u góry, z dużymi hakami sterczącymi po bokach, a w narożnikach stoją cienkie miedziane iglice.",
+			"Okrągły miedziany bojler wystaje z przodu sali, nad gankiem, ze spiczastym wylotem na końcu.",
+			{
+				"working=yes": "Szary dym unosi się z ogromnego komina, z wylotu na bojlerze i z drugiego wylotu po prawej stronie dachu."
+			},
+			"Okna sali są małe i zakończone ostrym łukiem, z jaskrawoczerwonym szkłem.",
+			"Wzdłuż prawej strony sali, za kominem, jest podwyższony taras z zakrzywionymi złotymi poręczami, gdzie ogień widać przez szczeliny małego kopułowego piecyka.",
+			{
+				"working=yes": "Biała para bucha z góry piecyka."
+			},
+			"Słabe smugi niebieskiego światła dryfują wokół budynku, a maleńkie, jaskrawoniebieskie iskry unoszą się tuż nad ziemią."
+		]
+	},
+	"Forager's Camp": {
+		"text": [
+			"Drewniany wóz z zaokrąglonym dachem z jaskrawozielonego materiału, z markizą i miejscem pracy po jednej stronie i skrzynkami z roślinami po drugiej.",
+			"Materiał leży na drewnianych łukach i jest ozdobiony żółtymi rombami.",
+			"Markiza to dwa długie pasy tego samego materiału, sięgające do pary wysokich słupów, a koniec każdego pasa jest zwinięty i związany.",
+			"Na ziemi pod nią są niski stół z sierpem, ława, łopata, niebieski garnek z suchą trawą i skrzynka ze skręconymi korzeniami.",
+			"Po drugiej stronie dwa rzędy skrzynek są przymocowane do wozu, wypełnione liściastymi niebieskozielonymi roślinami i suchymi brązowymi łodygami.",
+			"Na jednym końcu wozu pochylnia z desek opada do ziemi, pod mniejszym zielonym baldachimem, z którego zwisają wąskie pasy materiału.",
+			"Niski płot stoi wzdłuż strony ze skrzynkami z roślinami i wokół drugiego końca."
+		]
+	},
+	"Forum": {
+		"text": [
+			"Kamienny budynek w kształcie podkowy, otwarty z przodu, z wysoką, okrągłą fontanną na dziedzińcu wewnątrz łuku.",
+			"Dach budynku jest jaskrawy, ciemnoniebieski, z plamami żółtozielonego mchu, a kanał z jaskrawoniebieską wodą otacza całą jego krawędź.",
+			"Zakrzywiony rząd bladych kamiennych łuków stoi na szczycie dachu.",
+			"Fontanna jest okrągłą kamienną misą z niską poręczą, podtrzymywaną na wysokości krawędzi dachu przez pierścień filarów, które są częściowo pomalowane na niebiesko.",
+			"Blada niebieska woda wiruje w misie, a niżej, między filarami, jest drugi basen.",
+			"Ziemia przy otwartym froncie jest wybrukowana jasnym kamieniem, z wąskim, spiczastym cyprysem w donicy po każdej stronie.",
+			"Na każdym końcu podkowy kilka stopni prowadzi do bramy z zielonym mchem zwisającym w środku.",
+			"Z tyłu zakrzywiona ściana jest z brązowego kamienia, z rzędem zamurowanych łuków."
+		]
+	},
+	"Fox House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Mała, kwadratowa chata z zaokrąglonym dachem pokrytym dużymi zielonymi liśćmi.",
+			"Dach składa się z dwóch połaci, które spotykają się pod kątem prostym, jedna opada nad przednią ścianą, a druga nad boczną.",
+			"Liście zachodzą na siebie rzędami, szczyt dachu jest z bladego, srebrzystego kamienia, a miedzianobrązowe belki wyginają się łukiem nad krawędziami.",
+			{
+				"level=0": "W bocznej połaci dachu jest przerwa w liściach, z plątaniną korzeni i owalami niebieskiego szkła między nimi.",
+				"level=1": "W bocznej połaci dachu jest przerwa w liściach, z plątaniną korzeni i owalami niebieskiego szkła między nimi, a w przedniej połaci jest ostrołukowe okno na poddaszu z bladymi, rozgałęzionymi szprosami.",
+				"level=2": "Dwa ostrołukowe okna poddasza wystają z dachu, jedno w przedniej połaci z bladymi, rozgałęzionymi szprosami, a wyższe w bocznej połaci z niebieskim i fioletowym witrażem."
+			},
+			"Słupy narożne chaty są ze skręconych pni drzew i stoją na podstawie z szarozielonego kamienia rzeźbionego w splecione winorośle i niebieskie owale.",
+			"Między słupami ściany są w łagodnym morskim kolorze, pomalowane wirującymi liniami.",
+			"Wąskie przednie drzwi są fioletowoszare, pod spiczastym daszkiem, z małą szybką w kształcie rombu.",
+			"Pozostałe dwie ściany, na końcach dachu, mają niebieski i fioletowy witraż, w dwóch ostrołukowych oknach na dole i dużym zakrzywionym wzorze u góry.",
+			{
+				"level=1": "W narożniku między ścianą przednią a boczną na łodydze rośnie jaskrawoniebieski pączek kwiatu, a pod nim są blade niebieskie płatki.",
+				"level=2": "Ogromne, blade niebieskie płatki rozkładają się pod obydwoma oknami poddasza, a jaskrawoniebieskie pączki kwiatów rosną w narożniku między nimi."
+			}
+		]
+	},
+	"Frog House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2",
+				"3",
+				"4"
+			]
+		},
+		"text": [
+			"Kwadratowy kamienny dom z basenem na płaskim dachu i małym pawilonem nad jednym rogiem basenu.",
+			"Basen zajmuje prawie cały dach, z jaskrawą, bladoniebieską wodą i rdzawoczerwoną drewnianą poręczą wokół.",
+			{
+				"level=3,4": "Dwa smukłe, spiczaste cyprysy stoją przy brzegu basenu."
+			},
+			"Pawilon stoi na kamiennych filarach, a jego stromy dach pokrywają ciemnoniebieskie gonty porośnięte żółtozielonym mchem.",
+			{
+				"level=0,1,2,3": "Na każdym końcu szczytu dachu pawilonu stoi kwadratowy kamienny słup.",
+				"level=4": "Na każdym końcu szczytu dachu pawilonu stoi kamienny słup, a słupy podtrzymują okrągłą misę z niebieską wodą."
+			},
+			{
+				"level=0": "Przód dachu pawilonu, pod jego szczytem, jest z gładkiego, bladego kamienia.",
+				"level=1": "Duża kamienna głowa żaby wypełnia przód dachu pawilonu, pod jego szczytem, z wyłupiastymi oczami i szeroką paszczą.",
+				"level=2,3,4": "Duża kamienna głowa żaby wypełnia przód dachu pawilonu, pod jego szczytem, z wyłupiastymi oczami, a z jej szerokiej paszczy do basenu spływa tafla niebieskiej wody."
+			},
+			"Pod basenem pas ciemnoniebieskich glazurowanych płytek otacza dom, a pod nim są grube szare filary i łuki z brązowego kamienia.",
+			{
+				"level=0": "Wejście jest łukiem z przodu z zielonym mchem zwisającym w środku, pod gładkim, zakrzywionym kamiennym daszkiem.",
+				"level=1,2,3,4": "Wejście jest łukiem z przodu z zielonym mchem zwisającym w środku, pod trójkątnym kamiennym daszkiem."
+			},
+			{
+				"level=0,1,2,3": "Obok wejścia jeden narożnik parteru jest otwartym gankiem wybrukowanym jasnym kamieniem.",
+				"level=4": "Obok wejścia jeden narożnik parteru jest otwartym gankiem wybrukowanym jasnym kamieniem, z misą z wodą i dużymi kamiennymi urnami w środku."
+			},
+			{
+				"level=2,3,4": "Za rogiem od wejścia mały wodospad spływa po ścianie do kamiennej misy."
+			}
+		]
+	},
+	"Furnace": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Mały dom z wysokim czerwonym dachem i okrągłym ceglanym piecem stojącym przy jego prawej ścianie.",
+			"Szczyt dachu zapada się pośrodku, a deski krawędziowe krzyżują się na każdym końcu i kończą rzeźbionymi głowami węży.",
+			"Gonty są spiczaste i zachodzą na siebie, czerwone i przygaszony róż, z żółtozielonym między nimi.",
+			"Krótka niebieska rura z czerwonym kołem zaworu wychodzi z przodu dachu i zagina się z powrotem do niego, a z tyłu wznosi się wysoki niebieski komin ze spiczastą nasadą.",
+			{
+				"working=yes": "Biała para bucha z dolnego końca rury, a spod nasady komina unosi się szary dym."
+			},
+			"Pod dachem przednia ściana jest z białego tynku między brązowymi belkami, a niżej są niskie czerwone drzwi w ciężkiej drewnianej ramie.",
+			"Słupy narożne są owinięte ciemnym, surowym kamieniem.",
+			"Piec jest kopułą z niebieskich cegieł, z wąskim ceglanym kominem z mosiężnym zwieńczeniem.",
+			{
+				"working=yes": "Szary dym unosi się z komina pieca."
+			},
+			"Rozżarzone czerwone węgle widać przez kraty z przodu pieca, a rzucają pomarańczowy blask na kamienną krawędź wokół niego.",
+			"Za piecem niski boczny dach z takimi samymi czerwonymi gontami przykrywa kłody i skrzynie."
+		]
+	},
+	"Granary": {
+		"text": [
+			"Mała, solidna stodoła na kamiennej podstawie, z wysokim łupkowym dachem i otwartym gankiem w lewej połowie frontu.",
+			"Dach opada stromo do przodu i do tyłu i wygina się na zewnątrz u dołu.",
+			"Trzy grube drewniane belki podążają za krzywizną dachu, po jednej na każdym końcu i jedna pośrodku, a między nimi są wyszczerbione niebieskoszare łupki i trochę mchu.",
+			"Ściany nie mają okien i są ze złotobrązowych desek, z pasem zielonych paneli przy podłodze.",
+			"Białe kamienne schody z zakrzywionymi bokami prowadzą na ganek między dwoma słupami.",
+			"Na ganku stoją trzy duże zielone gliniane słoje, skrzynia i kilka beczek.",
+			"W kamiennej podstawie jest rząd niskich łuków."
+		]
+	},
+	"Greenhouse Workshop": {
+		"text": [
+			"Długi budynek z witrażu, z zaokrąglonym dachem, który na szczycie jest płaski.",
+			"Wzdłuż płaskiego szczytu leży pas purpurowych desek, między dwiema grubymi niebieskimi rurami, które kończą się okrągłymi niebieskimi szklanymi gałkami.",
+			"Po obu stronach pasa dach wygina się w dół w panelach szkła obramowanych mosiądzem, we wzorze turkusowym, fioletowym i limonkowozielonym.",
+			"Ściany boczne niżej są z ciemnoniebieskiego witrażu we wzór różowych liści, nad niską białą podstawą.",
+			"Przód i tył wyglądają tak samo, każdy to biała ściana w kolorze morskim z trzema otwartymi arkadami zakończonymi ostrym łukiem i obramowanymi zmatowiałym mosiądzem.",
+			"Nad arkadami przez ścianę biegnie niebieska rura, a nad rurą jest niskie, ostrołukowe okno z niebieskich, zielonych i fioletowych szklanych liści.",
+			"Przez arkady widać, że podłoga to goła, czerwonawa ziemia, zaorana w bruzdy."
+		]
+	},
+	"Grill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Mały, ciemny kamienny budynek w dwóch częściach: zamknięte pomieszczenie po lewej i niższe pomieszczenie z otwartymi bokami po prawej.",
+			"Obie części mają strome dachy z niebieskimi gontami, obrzeżone miedzią, a wzdłuż szczytu każdego z nich stoi czarny żelazny płot ze spiczastymi prętami.",
+			"Trzy metalowe rury od piecyka ze spiczastymi miedzianymi nasadami wystają z zamkniętego pomieszczenia, jedna z przodu dachu, jedna z tyłu i jedna z lewej ściany.",
+			{
+				"working=yes": "Szary dym unosi się ze wszystkich trzech rur."
+			},
+			"W przedniej ścianie zamkniętego pomieszczenia są wąskie, ciemnoczerwone drzwi i jaskrawoczerwone okno, oba zakończone ostrym łukiem.",
+			"Otwarte pomieszczenie ma kamienne filary w narożnikach, a w środku stoją dwa duże miedziane piecyki, z ogniem widocznym przez szczeliny w ich bokach."
+		]
+	},
+	"Grove": {
+		"text": [
+			"Mała, kwadratowa drewniana chata z wysokim kopułowym dachem, podtrzymywana w narożnikach przez cztery grube pnie drzew.",
+			"Kopuła jest zrobiona z grubych, postrzępionych warstw drewnianych gontów, jasnych u dołu i rdzawopomarańczowych wyżej, z mchem między nimi.",
+			"Płaskie pasy niebieskoszarego metalu wyginają się w dół po niej, a na samym szczycie rośnie liściasta zielona roślina.",
+			"Kopuła spoczywa na kwadracie ciężkich czerwonawych kłód ze spiczastymi końcami, a małe liściaste rośliny rosną tam, gdzie kłody się krzyżują.",
+			"Pnie pod narożnikami mają kolczaste kikuty połamanych gałęzi, a ich korzenie rozchodzą się po ziemi.",
+			"Ściany między pniami są niskie, z jasnymi deskami u góry i pasami drewna wplecionymi zygzakiem u dołu.",
+			"Z przodu jest szerokie, otwarte wejście z siekierą opartą obok, a w środku stoją drewniana beczka, zielony garnek i stos worków."
+		]
+	},
+	"Guild House": {
+		"text": [
+			"Duża chata z kłód i kory, z wysokim głównym domem po prawej, niższym skrzydłem po lewej i trzema ogromnymi pniakami drzew na głównym dachu.",
+			"Największy pniak stoi pionowo z tyłu, z jasnym, postrzępionym brzegiem, a wyrasta z niego mała okrągła drewniana wieżyczka ze spiczastym dachem.",
+			"Pozostałe dwa pniaki pochylają się na zewnątrz z przodu, pokazując swoje słoje, z omszałymi skałami między nimi.",
+			"Pod pniakami dach wybrzusza się na zewnątrz w szorstkich warstwach, pomarańczowy u góry i płowy u dołu.",
+			"Niższe skrzydło ma płaski szczyt, który jest tarasem z desek z poręczą i dwiema ławkami.",
+			"Na wysokości tarasu grube czerwonawe kłody otaczają całą chatę, a ich jasne końce są wyrzeźbione w głowy bobrów z dużymi nosami, wielkimi przednimi zębami i gniewnymi minami.",
+			"Pod kłodami w każdym narożniku stoi pień drzewa z cierniami i rozłożystymi korzeniami, a w ścianach są małe okrągłe okna.",
+			"Z przodu niższego skrzydła są okrągłe niebieskozielone drzwi, pod płową markizą z zielonym i niebieskim pasem, z beczką jaskrawoniebieskiej wody po lewej i stosem skrzyń po prawej."
+		]
+	},
+	"Hallowed Herb Garden": {
+		"text": [
+			"Niska, szeroka drewniana szopa z łagodnie nachylonym dachem i otwartym frontem.",
+			"Jedna bardzo gruba kłoda z szorstką pomarańczową korą leży wzdłuż szczytu dachu od przodu do tyłu, a jej spiczaste końce wystają poza ściany.",
+			"Po każdej stronie kłody połać wytartych płowych gontów z plamami mchu opada do ciężkiej krawędzi z niebieskoszarego metalu.",
+			"Rzeźbiona głowa wilka wisi pod przednim końcem kłody, ze skośnymi bladymi oczami, długimi spiczastymi uszami i kudłatą brodą.",
+			"Pod głową jaskrawozielone zasłony są związane w pętle w poprzek otwartego frontu.",
+			"Po jednej stronie otworu dwa słupy podtrzymują zieloną markizę z żółtym rombem, nad małą drewnianą ławką z sierpem.",
+			"Wewnątrz szopy stoją beczki, niebieski garnek z liściastymi ziołami, brązowa torba i stos białych worków.",
+			"Pozostałe trzy ściany są z pomarańczowych desek między ciemnymi słupami, ozdobione półksiężycami z ciemnego metalu.",
+			"Cienkie smugi i pasma bladoniebieskiego światła unoszą się wokół szopy, a jaskrawoniebieskie iskry unoszą się w powietrzu."
+		]
+	},
+	"Hallowed SmallFarm": {
+		"text": [
+			"Bardzo mała drewniana chata z wysokim, zaokrąglonym dachem i małym ogrodzonym podwórkiem wzdłuż jednego boku.",
+			"Górę dachu pokrywają jaskrawozielone gonty, a jego strome dolne krawędzie są z bladoszarego kamienia, przytrzymywanego cienkimi żelaznymi pasami.",
+			"Ściany są z żółtopomarańczowych desek, z rzędem zielonych paneli przy ziemi.",
+			"Na przednim końcu gruby łuk z ciemnego drewna otacza otwarte wejście, a w środku stoją beczka i dwie ułożone skrzynie.",
+			"Drewniany szyld ze spiczastym dołem wisi na ciężkiej belce nad łukiem.",
+			"Zielony słój stoi po jednej stronie wejścia, a po drugiej jest mała balia z bladymi, okrągłymi warzywami.",
+			"Podwórko jest zamknięte poręczą między dwoma grubymi słupami i częściowo przykryte materiałową markizą w żółte i szare zygzaki i z zielonym i niebieskim pasem.",
+			"Pod markizą i wokół niej stoją duża beczka, kolejny zielony słój, brązowy dzbanek i białe worki.",
+			"Wokół całej chaty wysokie, cienkie pióropusze niebieskiego światła falują w powietrzu, a między nimi dryfują jaskrawoniebieskie iskry."
+		]
+	},
+	"Harpy House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"choice": [
+				"0",
+				"1"
+			]
+		},
+		"text": [
+			"Mały dom z białymi ścianami, wysokim, stromym purpurowym dachem i półkopułą z witrażu na jednym końcu.",
+			"Kopuła znajduje się nad zaokrąglonym końcem domu, a przeciwległy koniec jest płaski.",
+			"Jej szkło jest niebieskie, fioletowe i limonkowozielone, między zakrzywionymi mosiężnymi żebrami.",
+			"Dach jest z purpurowych desek, a wzdłuż jego szczytu leży gruby mosiężny walec z niebieskim szkłem na końcach i spiczastymi mosiężnymi klamrami zwisającymi z niego.",
+			{
+				"level=1,2": "Zakrzywione mosiężne żebra dzielą połacie dachu, a wysoka rura z niebieskiego szkła stoi przy płaskim końcu, naprzeciw kopuły."
+			},
+			"Szeroka mosiężna rynna otacza dom pod dachem, w środku zielona od starości i częściowo wypełniona niebieskimi rurami.",
+			"Ściany niżej są białe, z pasem wyblakłego koloru morskiego u góry, a długie panele z ciemnoniebieskiego koloru i mosiądzu zdobią narożniki.",
+			"Z przodu jest ostrołukowe wejście obramowane mosiądzem, a pozostałe ściany mają smukłe, ostrołukowe okna.",
+			{
+				"level=1": "Obok wejścia są niska drewniana ławka, zielony słój, luźny kawałek niebieskiej rury i skrzynia z małym garnkiem na wierzchu.",
+				"level=2&choice=0": "Fioletowoniebieska markiza wisi nad wejściem, z nadrukiem bladych pączków kwiatów.",
+				"level=2&choice=1": "Purpurowa markiza wisi nad wejściem na przegubowych mosiężnych ramionach, do połowy złożona, z opadającym przednim brzegiem."
+			},
+			{
+				"level=2": "Obok wejścia są zielony słój, luźny kawałek niebieskiej rury, skrzynia, beczka jaskrawoniebieskiej wody i niska ławka ze zwojem purpurowego materiału, a więcej purpurowego materiału wisi na płaskim końcu i na tylnej ścianie."
+			}
+		]
+	},
+	"Harvester Camp": {
+		"text": [
+			"Otwarty wóz stojący pod szerokim baldachimem z pomarańczowego materiału, podtrzymywanym przez cztery wysokie drewniane słupy.",
+			"Materiał jest ozdobiony żółtymi wirami oraz niebieskimi i czerwonymi rombami, z postrzępionymi pasami błękitu nieba wzdłuż brzegów.",
+			"Jeden długi pas wygina się łukiem nad wozem od przodu do tyłu, a dwa inne krzyżują go z boku na bok, zwisając między słupami.",
+			"Wóz jest platformą z niskimi bokami z desek i dużymi kołami ze szprychami.",
+			"Z przodu stoi gruby drewniany łuk z dwiema wąskimi pomarańczowymi wstęgami zwisającymi w nim, a przez niego prowadzi szeroka pochylnia z desek.",
+			"Na platformie stoją zielony słój, skrzynia i kilka worków.",
+			"Na ziemi wokół wozu są skrzynka z trzciną, beczka, stos skrzyń, więcej worków i sierp oparty o koło."
+		]
+	},
+	"Herb Garden": {
+		"text": [
+			"Niska, szeroka drewniana szopa z łagodnie nachylonym dachem i otwartym frontem.",
+			"Jedna bardzo gruba kłoda z szorstką pomarańczową korą leży wzdłuż szczytu dachu od przodu do tyłu, a jej spiczaste końce wystają poza ściany.",
+			"Po każdej stronie kłody połać wytartych płowych gontów z plamami mchu opada do ciężkiej krawędzi z niebieskoszarego metalu.",
+			"Rzeźbiona głowa wilka wisi pod przednim końcem kłody, ze skośnymi bladymi oczami, długimi spiczastymi uszami i kudłatą brodą.",
+			"Pod głową jaskrawozielone zasłony są związane w pętle w poprzek otwartego frontu.",
+			"Po jednej stronie otworu dwa słupy podtrzymują zieloną markizę z żółtym rombem, nad małą drewnianą ławką z sierpem.",
+			"Wewnątrz szopy stoją beczki, niebieski garnek z liściastymi ziołami, brązowa torba i stos białych worków.",
+			"Pozostałe trzy ściany są z pomarańczowych desek między ciemnymi słupami, ozdobione półksiężycami z ciemnego metalu."
+		]
+	},
+	"Herbalist's Camp": {
+		"text": [
+			"Drewniany wóz z zaokrąglonym dachem z ciemnopurpurowego materiału, który z jednej strony rozciąga się jako markiza.",
+			"Materiał leży na łukowatych drewnianych żebrach, a przyszyte są do niego fioletowoniebieskie kwadraty, każdy z bladym konturem pączka kwiatu między dwoma liśćmi.",
+			"Markiza wisi między dwoma wysokimi słupami, z kilkoma pustymi linami rozpiętymi pod nią.",
+			"Na ziemi pod markizą są skrzynie, gliniane słoje, łopata i drewniana skrzynka z grubymi pomarańczowymi grzybami.",
+			"Tuż za jednym ze słupów duży niebieskoszary garnek z białymi kwiatami i sierp leżą na niskim stole.",
+			"Przy tym końcu wozu pochylnia z desek opada do ziemi.",
+			"Wzdłuż przeciwnego boku kolejne pomarańczowe grzyby wypełniają rząd skrzynek nad kołami ze szprychami."
+		]
+	},
+	"Holy Market": {
+		"text": [
+			"Mały, kwadratowy dziedziniec targowy z niskim drewnianym płotem wokół i straganem w każdym rogu.",
+			"Wejście jest z przodu, między dwoma szarymi słupami z długą, ciemną, pustą tablicą nad nimi.",
+			"Dwa ze straganów to drewniane budki z zaokrąglonymi czerwonymi dachami, szarymi drewnianymi ramami i ścianami z żółtych desek z zielonymi panelami u dołu.",
+			"Mniejsza budka jest w przednim lewym rogu, z małą materiałową markizą nad rzeźbioną ławką po jej prawej stronie.",
+			"Większa budka jest w tylnym prawym rogu, z czerwoną drewnianą klapą podpartą na otwarto od strony dziedzińca i szyldem w kształcie tarczy wiszącym na żerdzi.",
+			"Pozostałe dwa stragany to stoły, każdy osłonięty płową tkaniną na czterech słupach, ze złotymi zygzakami i zielonym i niebieskim pasem.",
+			"Na stole z przodu po prawej leżą siekiera, młot i drewniana miska, a obok stoją ułożone skrzynie.",
+			"Na stole z tyłu po lewej leżą zakrzywione białe kły, małe kości i pełna drewniana miska, a obok stoją beczki i zielone słoje.",
+			"Mglista niebieska poświata wypełnia środek dziedzińca, a wysokie pasma niebieskiego światła unoszą się z niej."
+		]
+	},
+	"Holy Temple": {
+		"text": [
+			"Mały kościół z białego kamienia i brązowego drewna, ze stromym dachem i okrągłą wieżą, która wznosi się z dachu blisko frontu.",
+			"Wieża ma wąskie bursztynowe okna, spiczasty dach z niebieskoszarego łupka i długie czerwone chorągwie z białymi wzorami po bokach.",
+			"Główny dach jest z niebieskoszarego łupka z odrobiną mchu, a każda strona schodzi w dwóch stopniach, które wyginają się na zewnątrz u dołu.",
+			"Na przednim i tylnym końcu dachu grube drewniane belki podążają za tymi krzywiznami i wyginają się w górę na czubkach.",
+			"Ściany są z dużych bloków białego kamienia między ciemnymi belkami, na szerokiej podstawie z szarej cegły.",
+			"W ścianach są wysokie, ostrołukowe okna z bursztynowego szkła w złotych ramach, po trzy z każdej strony, jedno z tyłu i jedno z przodu.",
+			"Pod przednim oknem kamienne schody prowadzą do szerokiego, niskiego wejścia w łuku bez drzwi, z podłogą z desek w środku.",
+			"Gładka, wąska pochylnia z białego kamienia znajduje się pośrodku schodów.",
+			"Kilka małych niebieskich iskier unosi się wokół dolnej części ścian."
+		]
+	},
+	"Homestead": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Wysoki, wąski, trzypiętrowy dom gospodarski z gankiem z przodu, gankiem magazynowym z jednej strony i dużym kołem młyńskim zamontowanym wysoko na ścianie nad gankiem magazynowym.",
+			"Ściany są z białego kamienia między brązowymi belkami.",
+			"Dom i oba ganki mają każdy niebieskoszary łupkowy dach, który u góry jest stromy, a u dołu wygina się na zewnątrz, z grubymi drewnianymi belkami wzdłuż krawędzi.",
+			"Długa, zakrzywiona belka leży na samym szczycie domu i wznosi się wysoko na jednym końcu.",
+			{
+				"working=no": "Koło młyńskie jest drewniane, z szerokimi listwami wokół obręczy, i nie obraca się.",
+				"working=yes": "Koło młyńskie jest drewniane, z szerokimi listwami wokół obręczy, i obraca się, a po nim spływa blada niebieska woda."
+			},
+			{
+				"working=no": "Małe, ostrołukowe okna z bursztynowym szkłem są osadzone w białych ścianach.",
+				"working=yes": "Małe, ostrołukowe okna są osadzone w białych ścianach, a pomarańczowe światło świeci z nich."
+			},
+			"Szerokie schody z desek prowadzą na przedni ganek, a między dwoma gankami są niskie czerwone drzwi.",
+			"Skrzynie, worki, beczka i duży sierp stoją na ganku magazynowym."
+		]
+	},
+	"Human House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Mała, kwadratowa, parterowa kamienna chata ze stromym dachem, który u dołu wygina się na zewnątrz.",
+			"Dach pokrywają niebieskoszare łupki z odrobiną mchu między nimi.",
+			"Grube drewniane belki podążają za krzywizną dachu wzdłuż jego przedniej i tylnej krawędzi.",
+			{
+				"level=2": "Okrągły niebieski komin ze spiczastą metalową nasadą stoi po jednej stronie dachu."
+			},
+			"Ściany są z dużych bloków jasnego kamienia między brązowymi belkami, na podstawie z niskich kamiennych łuków.",
+			"W przedniej ścianie jest okno po lewej i czerwone drzwi po prawej, a do drzwi prowadzi kilka kamiennych stopni.",
+			{
+				"livedin=no": "Okna we wszystkich czterech ścianach są zakończone ostrym łukiem, z bursztynowym szkłem i zakrzywionymi czarnymi kratami.",
+				"livedin=yes": "Okna we wszystkich czterech ścianach są zakończone ostrym łukiem, z zakrzywionymi czarnymi kratami, a pomarańczowe światło świeci z nich."
+			},
+			{
+				"level=1": "Trzy drewniane wsporniki zakończone niebieskim metalem wystają z przedniej ściany, nad oknem i drzwiami.",
+				"level=2": "Płowa markiza z zielonym i niebieskim pasem wisi nad przednim oknem, a latarnia świeci na pomarańczowo na wsporniku przy drzwiach."
+			},
+			{
+				"level=1": "Na ziemi pod przednim oknem stoją drewniana skrzynia, duży zielony słój i pusta ławka.",
+				"level=2": "Na ziemi pod markizą stoją drewniana skrzynia, duży zielony słój i ławka z sierpem i małym niebieskim garnkiem."
+			}
+		]
+	},
+	"Hydrant": {
+		"text": [
+			"Mały, okrągły zbiornik z niebieskiego metalu, uniesiony nad ziemię na czterech grubych drewnianych słupach.",
+			"Zbiornik ma gładką, kopułową pokrywę i mosiężne pasy u góry i u dołu, a duże czerwone koło zaworu wystaje z jego lewego boku.",
+			"Z przodu zagina się w dół krótka wylewka.",
+			"Z prawego boku grubsza rura zakrzywia się w dół do ziemi, z mniejszym czerwonym kołem na niej.",
+			"Okrągła niebieska butelka z korkiem w szyjce stoi na ziemi przed tą rurą."
+		]
+	},
+	"Kiln": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Mały warsztat z jednym stromym czerwonym dachem nad dwiema połowami, zamkniętym pomieszczeniem po lewej i otwartym pomieszczeniem z piecami po prawej.",
+			"Szczyt dachu zapada się pośrodku, a deski krawędziowe krzyżują się na każdym końcu i kończą rzeźbionymi głowami węży.",
+			"Gonty są spiczaste i zachodzą na siebie, czerwone i przygaszony róż, z żółtozielonym między nimi.",
+			"Gruba niebieska rura wychodzi z przodu dachu, biegnie w poprzek niego i zagina się z powrotem do środka.",
+			"Dwa wysokie niebieskie kominy wznoszą się nad dachem, jeden z tyłu ze spiczastą nasadą i jeden na prawym końcu, który jest otwarty u góry.",
+			{
+				"working=yes": "Szary dym unosi się z obu kominów."
+			},
+			"Zamknięte pomieszczenie ma ściany z białego tynku i czerwonych desek na kamiennej podstawie, z niskimi czerwonymi drzwiami z przodu w grubej drewnianej ramie.",
+			"Otwarte pomieszczenie nie ma ścian, tylko słupy owinięte surowym, ciemnym kamieniem.",
+			{
+				"working=no": "Dwa okrągłe żelazne piecyki stoją między słupami na niebieskiej metalowej podłodze, jeden za drugim, z czerwonymi szczelinami w bokach i bez płomieni na wierzchu.",
+				"working=yes": "Dwa okrągłe żelazne piecyki stoją między słupami na niebieskiej metalowej podłodze, jeden za drugim, z wysokimi pomarańczowymi płomieniami płonącymi na ich wierzchu."
+			}
+		]
+	},
+	"Leatherworks": {
+		"text": [
+			"Drewniana chata w kształcie litery L, ze stromymi czerwonymi dachami.",
+			"Długa część to główna sala, która leży wzdłuż tyłu, a krótka część wysuwa się do przodu po lewej i mieści wejście.",
+			"Szczyt dachu sali zapada się pośrodku, a na obu jego końcach deski krawędziowe krzyżują się i kończą rzeźbionymi głowami węży.",
+			"Grube drewniane belki leżą wzdłuż szczytu mniejszego dachu nad wejściem i wyginają się w górę.",
+			"Oba dachy pokrywają spiczaste, zachodzące na siebie gonty, jaskrawoczerwone u góry i szaraworóżowe niżej, z żółtozielonym między nimi.",
+			"Ściany są z białego tynku u góry i z czerwonych desek u dołu, a słupy narożne są owinięte ciężkim, ciemnym kamieniem.",
+			"Z przodu części z wejściem są szerokie, niskie czerwone drzwi pod ciężką drewnianą belką, a nad nimi wisi szyld w kształcie tarczy.",
+			"Na prawo od wejścia sala nie ma ścian, tylko słupy.",
+			"Pod jej dachem w tym miejscu czerwone skóry wiszą na linach między żerdziami, obok skrzyń, worków, niebieskiego garnka i beczki z jaskrawoniebieską wodą."
+		]
+	},
+	"Lizard House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Mały, kwadratowy drewniany dom, wyższy niż szerszy, ze stromym dachem i rzeźbionymi głowami węży na obu końcach dachu.",
+			"Szczyt dachu zapada się pośrodku i wygina w górę z przodu i z tyłu, gdzie deski wzdłuż jego krawędzi spotykają się i kończą parą głów węży, zwróconych od siebie, z otwartymi paszczami.",
+			"Dach pokrywają zachodzące na siebie, spiczaste gonty, czerwone i szarawofioletowe, z żółtozielonym widocznym między nimi.",
+			{
+				"level=0": "Zwykła, prosta belka leży pośrodku każdej połaci.",
+				"level=1,2": "Rzeźbiona belka leży pośrodku każdej połaci i wygina się na zewnątrz u góry i u dołu."
+			},
+			{
+				"level=1,2": "Tuż pod dachem rząd długich, zakrzywionych białych kłów wystaje z każdej ściany."
+			},
+			"Ściany są z białego tynku u góry, z czerwonych desek pośrodku i z ciemnego kamienia u dołu, między niebieskoczarnymi słupami narożnymi nabijanymi małymi białymi kolcami.",
+			{
+				"level=2": "Długie czerwone chorągwie malowane spiczastymi białymi wzorami wiszą w narożnikach, a czerwony materiał jest przewieszony przez ściany boczne."
+			},
+			{
+				"level=0,1": "Pośrodku przedniej ściany są małe czerwone drzwi z czarnymi żelaznymi pasami, pod grubą deską.",
+				"level=2": "Pośrodku przedniej ściany są małe czerwone drzwi z czarnymi żelaznymi pasami, pod grubą deską i czerwoną markizą."
+			},
+			"Nad drzwiami są dwa ciemne okna w kształcie łezki, obok siebie.",
+			{
+				"level=0,1": "Nad oknami, pod szczytem dachu, jest trójkąt białego tynku z jedną pionową belką.",
+				"level=2": "Nad oknami, pod szczytem dachu, wisi duża czaszka bestii, bladozielona, z pyskiem skierowanym w dół."
+			},
+			{
+				"level=0": "Tylna ściana ma dwa kolejne okna w kształcie łezki i nie ma drzwi.",
+				"level=1,2": "Tylna ściana ma dwa kolejne okna w kształcie łezki, a nad nimi większe, i nie ma drzwi."
+			}
+		]
+	},
+	"Lumbermill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Mały tartak, otwarty z przodu i z tyłu, z dużym kołem wodnym wystającym przez górę.",
+			"Dwa długie boki to ściany z ułożonych kłód, a gruby, okrągły drewniany łuk stoi nad każdym otwartym końcem.",
+			"Między łukami nie ma dachu, a górna połowa koła wystaje przez tę przerwę.",
+			{
+				"working=no": "Koło ma niebieskie metalowe łopatki, z rzędem drewnianych kolców wzdłuż każdego obrzeża, i nie obraca się.",
+				"working=yes": "Koło ma niebieskie metalowe łopatki, z rzędem drewnianych kolców wzdłuż każdego obrzeża, i obraca się powoli, a po nim spływa blada niebieska woda."
+			},
+			"Jego oś to rzeźbiona kłoda, która sięga w poprzek całego budynku i opiera się na wysokim, rozwidlonym pniu drzewa na zewnątrz każdej ściany.",
+			{
+				"working=no": "Wewnątrz przedniego łuku duża piła tarczowa z długimi, ząbkowanymi stalowymi zębami stoi pionowo między dwiema ciemnymi belkami na ziemi i nie obraca się.",
+				"working=yes": "Wewnątrz przedniego łuku duża piła tarczowa z długimi, ząbkowanymi stalowymi zębami obraca się pionowo między dwiema ciemnymi belkami na ziemi, a po belkach ślizga się ku niej kłoda."
+			},
+			"Na ziemi z przodu leżą trzy grube kłody po lewej i kilka pociętych desek po prawej.",
+			"Belka leży wzdłuż szczytu każdej ściany i wystaje na obu końcach, a każdy z czterech końców jest wyrzeźbiony w głowę zmarszczonego bobra z długimi przednimi zębami.",
+			"Słupy narożne pod głowami to surowe pniaki drzew, z korzeniami rozłożonymi po ziemi."
+		]
+	},
+	"Main Storage (not-buildable)": {
+		"text": [
+			"Duży, długi drewniany magazyn z zaokrąglonym dachem, uniesiony nad ziemię na krótkich, grubych słupach.",
+			"Dach jest z desek, czerwonych u góry i szarobiałych niżej, z żelaznymi pasami w poprzek.",
+			"Mała izba z własnym zaokrąglonym czerwonym dachem stoi na wierzchu, pośrodku.",
+			"Z przodu szeroka pochylnia prowadzi na otwarty podest.",
+			"Po każdej stronie pochylni jest ganek z małym zaokrąglonym dachem i niską poręczą.",
+			"Pasiasta markiza z kremowego, żółtego i zielonego materiału wisi nad podestem, między dwoma gankami.",
+			"Skrzynie, beczki, worki, zielone gliniane garnki i bloki szarego kamienia są ułożone na podeście i w gankach.",
+			"Ściany końcowe są z żółtych desek, a na każdej jest zamontowane ciemne koło ze szprychami, zaś tylna ściana jest z żółtych desek z zielonymi panelami u dołu."
+		]
+	},
+	"Makeshift Post": {
+		"text": [
+			"Mały drewniany stragan, otwarty z przodu, z niskim, zaokrąglonym czerwonym dachem.",
+			"Środek dachu jest z jaskrawoczerwonych desek, dolne krawędzie są z bladych, wytartych desek, a krótkie pasy niebieskiego żelaza łączą je ze sobą.",
+			"Pozostałe trzy strony to ściany z pomarańczowobrązowych desek, z zielonymi panelami u dołu.",
+			"Surowy stół stoi w otwartym froncie z małą drewnianą balią na nim, a za nim są skrzynie, beczka i zielony gliniany słój.",
+			"Krótki kawałek płotu wystaje przy lewym słupie.",
+			"Po prawej stronie straganu mniejszy, pochyły czerwony dach przykrywa więcej skrzyń, drugą beczkę i kolejny zielony słój z niebieskim pasem."
+		]
+	},
+	"Manufactory": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Dwupiętrowy warsztat z białymi ścianami, purpurowymi dachami i mosiężnymi oraz niebieskimi rurami wzdłuż każdej krawędzi.",
+			"Parter jest szeroki, a piętro to mniejszy blok z tyłu parteru, pod niskim, kopułowym purpurowym dachem z mosiężnymi pasami.",
+			{
+				"working=no": "Połowa dużego zębatego koła wystaje przez szczelinę w szczycie kopuły i nie obraca się.",
+				"working=yes": "Połowa dużego zębatego koła wystaje przez szczelinę w szczycie kopuły i obraca się powoli, a blada niebieska woda pryska z niego."
+			},
+			"Przed piętrem stromy purpurowy dach przykrywa przednią część parteru, nad drzwiami, a gruba mosiężna rura z niebieskim szklanym końcem leży wzdłuż jego szczytu.",
+			"Na lewo od piętra parter ma długi, zakrzywiony dach z niebieskiego i zielonego witrażu.",
+			"Okna w ścianach są wąskie i zakończone ostrym łukiem, obramowane mosiądzem.",
+			{
+				"storm=no": "W przednim lewym rogu beczki są ułożone na małym drewnianym podeście, a nad nimi wisi do połowy złożony purpurowy baldachim na mosiężnych prętach.",
+				"storm=yes": "W przednim lewym rogu beczki są ułożone na małym drewnianym podeście, a nad nimi jest rozpostarty szeroki purpurowy baldachim na mosiężnych prętach."
+			}
+		]
+	},
+	"Market": {
+		"text": [
+			"Mały, kwadratowy dziedziniec targowy z niskim drewnianym płotem wokół i straganem w każdym rogu.",
+			"Wejście jest z przodu, między dwoma szarymi słupami z długą, ciemną, pustą tablicą nad nimi.",
+			"Dwa ze straganów to drewniane budki z zaokrąglonymi czerwonymi dachami, szarymi drewnianymi ramami i ścianami z żółtych desek z zielonymi panelami u dołu.",
+			"Mniejsza budka jest w przednim lewym rogu, z małą materiałową markizą nad rzeźbioną ławką po jej prawej stronie.",
+			"Większa budka jest w tylnym prawym rogu, z czerwoną drewnianą klapą podpartą na otwarto od strony dziedzińca i szyldem w kształcie tarczy wiszącym na żerdzi.",
+			"Pozostałe dwa stragany to stoły, każdy osłonięty płową tkaniną na czterech słupach, ze złotymi zygzakami i zielonym i niebieskim pasem.",
+			"Na stole z przodu po prawej leżą siekiera, młot i drewniana miska, a obok stoją ułożone skrzynie.",
+			"Na stole z tyłu po lewej leżą zakrzywione białe kły, małe kości i pełna drewniana miska, a obok stoją beczki i zielone słoje."
+		]
+	},
+	"Mine": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Mała chata z kłód z ogromnym wiertłem w środku i rzędem trzech dużych metalowych kół po jej lewej stronie.",
+			"Chata ma zaokrąglony czerwony dach z jasnymi drewnianymi krawędziami i niebieskimi metalowymi pasami.",
+			"Środek jej przedniej ściany jest otwarty, a wiertło wisi tam, skierowane w dół na jamę z pokruszoną ziemią.",
+			"Wiertło jest grubym, szaroniebieskim metalowym stożkiem ze skręconymi ostrzami.",
+			"Na prawo od otworu gruba niebieska rura z mosiężnymi pierścieniami wychodzi z dachu i zagina się w dół do ziemi z przodu, z czerwonym kołem zaworu blisko swojego końca.",
+			"Trzy koła stoją jedno za drugim, od przodu do tyłu.",
+			{
+				"working=no": "Pierwsze dwa to zębate koła z mosiądzu i niebieskiego metalu, mniejsze i większe, każde stoi nieruchomo między dwoma rzeźbionymi drewnianymi słupami.",
+				"working=yes": "Pierwsze dwa to zębate koła z mosiądzu i niebieskiego metalu, mniejsze i większe, każde obraca się między dwoma rzeźbionymi drewnianymi słupami."
+			},
+			"Trzecie koło, z tyłu, jest najszersze, z płaskimi metalowymi łopatkami między dwiema grubymi mosiężnymi obręczami, a jego dolna połowa jest zagłębiona w ciemnej metalowej podstawie.",
+			{
+				"working=yes": "Biała para unosi się między najszerszym kołem a chatą."
+			},
+			"Na ziemi między kołami a otworem chaty są dwie skrzynie, beczka jaskrawoniebieskiej wody, łopata i kilof."
+		]
+	},
+	"Monastery": {
+		"text": [
+			"Dwupiętrowy dom z brązowego drewna i białego kamienia, z grubą, okrągłą wieżą po prawej stronie, blisko tyłu.",
+			"Wieża jest nieco wyższa od domu i ma spiczasty dach z niebieskoszarego łupka z drewnianą krawędzią.",
+			"Jej ściany są z desek u góry i z białego kamienia niżej, z dwoma pasami surowych bloków kamiennych wokół nich.",
+			"Główny dach jest z tego samego niebieskoszarego łupka, stromy i trochę omszały, z bokami wyginającymi się na zewnątrz u dołu.",
+			"Na przednim i tylnym końcu dachu drewniane listwy podążają za krzywizną i sterczą w górę ponad szczyt.",
+			"Długa czerwona chorągiew ze spiczastymi białymi wzorami wisi pod szczytem dachu na każdym końcu.",
+			"Na piętrze są wąskie, ostrołukowe okna z bursztynowego szkła.",
+			"Na poziomie ziemi w przedniej ścianie są szerokie, niskie czerwone drzwi.",
+			"Rzeźbiona ławka z małym niebieskim garnkiem stoi przed wieżą, a za nią stoją beczka i skrzynia."
+		]
+	},
+	"Pantry": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Dwupiętrowy dom z bladego szarozielonego kamienia, ze stromym niebieskim dachem.",
+			"Jego prawy przedni narożnik jest otwarty na obu piętrach, z balkonem na górze i gankiem na dole.",
+			"Gonty dachu są jaskrawoniebieskie, a grube żółtozielone mchy rosną na niższych.",
+			"Z przodu i z tyłu ciężkie kamienne belki obramowują spiczasty koniec dachu.",
+			"Niebieski metalowy komin ze spiczastą nasadą stoi z tyłu dachu.",
+			{
+				"working=yes": "Spod nasady komina unosi się blady szary dym."
+			},
+			"Balkon ma czerwonobrązową drewnianą poręcz, a beczki i gliniane słoje są tam przechowywane pod pomarańczowym materiałem we wzór wirów.",
+			"Między piętrami kamienna rynna pełna jaskrawoniebieskiej wody otacza dom.",
+			"Ganek na dole ma wybrukowaną podłogę, z workami, niebieskim garnkiem i skrzyniami na niej, a na lewo od niego jest ciemny łuk z postrzępionym zielonym mchem zwisającym w środku.",
+			"Okna to zwykłe otwory, zaokrąglone u góry i czarne w środku."
+		]
+	},
+	"Path": {
+		"text": [
+			"Mały, płaski kwadrat gołej brązowej ziemi, z jaśniejszymi plamami suchego błota pośrodku.",
+			"Małe białe i szare kamyki leżą wzdłuż jego krawędzi.",
+			"Tam, gdzie kilka kwadratów się styka, łączą się w jedną gruntową drogę z kamykami po obu stronach."
+		]
+	},
+	"Paved Road": {
+		"text": [
+			"Kwadrat jasnego niebieskoszarego bruku z zaokrąglonymi narożnikami, osadzony płasko w ziemi.",
+			"Gładkie, lekko fioletowe bloki tworzą szeroką obwódkę wokół niego.",
+			"W obwódce są wytarte, kwadratowe kostki brukowe, ciasno dopasowane i ciemniejsze ku brzegom."
+		]
+	},
+	"Plantation": {
+		"text": [
+			"Mała szopa gospodarska z zaokrąglonym, jaskrawoczerwonym dachem i materiałową markizą rozpostartą z jednej strony.",
+			"Dach jest z czerwonych desek, z czarnymi pasami wyginającymi się nad nim z boku na bok.",
+			"Na każdym końcu, pod krzywizną dachu, do drewna przymocowana jest ciemna metalowa ozdoba ze zwiniętych liści.",
+			"Ściany niżej są z żółtobrązowych desek, z pasem zielonych paneli przy ziemi.",
+			"Przedni koniec jest otwarty między dwoma ciemnymi słupami, ze skrzyniami po jednej stronie i zielonymi garnkami po drugiej.",
+			"Markiza sięga od bocznej ściany do dwóch słupów, a jej materiał jest kremowy, z żółtymi i szarymi zygzakami oraz zielonym i niebieskim brzegiem.",
+			"Za słupami zwykły brązowy koniec materiału zwisa do ziemi.",
+			"Pod markizą są beczki, białe worki i kolejny zielony garnek."
+		]
+	},
+	"Port": {
+		"text": [
+			"Drewniane molo z dwiema chatami z czerwonymi dachami obok siebie z tyłu i wąskim pomostem wysuniętym z lewej strony frontu.",
+			"Chata po prawej jest wysoka i wąska, ze stromym dachem z gontów, ścianami z żółtych desek i ramą z jasnego drewna.",
+			"Jej front jest otwarty, z czerwonymi zasłonami, dwoma harpunami opartymi obok otworu i żelazną latarnią z pomarańczowym blaskiem wiszącą nad nim.",
+			"Dwie rzeźbione ławki stoją wzdłuż jej lewej ściany, zwrócone do drugiej chaty.",
+			"Chata po lewej jest niższa, z zaokrąglonym dachem przytrzymywanym przez dwa ciemne metalowe pasy i połataną czerwoną markizą na słupach nad frontem.",
+			"Przed markizą są balia z niebieskimi i żółtymi rybami oraz kufer z metalowymi pasami.",
+			"Na prawym skraju mola, przed wysoką chatą, duża pomarańczowa ryba w kształcie rekina wisi za szczękę na słupie, z niebieskoszarą kotwicą obok.",
+			"Molo i pomost stoją na okrągłych kamiennych filarach z ciemnymi, kopułowymi zwieńczeniami, a ciężkie łańcuchy zwisają z dwóch filarów na końcu pomostu."
+		]
+	},
+	"Press": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Niski, szeroki kamienny budynek ze stromym niebieskim dachem nad lewą częścią i dwiema miedzianymi maszynami stojącymi na płaskim dachu prawej części.",
+			"Stromy dach ma jaskrawoniebieskie gonty, w połowie pokryte żółtozielonym mchem, a na każdym końcu para kamiennych belek spotyka się pod kwadratowym blokiem.",
+			"Maszyny na płaskim dachu są zaokrąglone i kopułowe, i stoją wewnątrz niskiego białego muru.",
+			"Kamienny kanał z jaskrawoniebieską wodą otacza cały budynek, na szczycie ścian.",
+			"Ściany są z brązowego i złotego kamienia między szarozielonymi filarami, z małymi czarnymi oknami zaokrąglonymi u góry.",
+			"Lewy przedni narożnik jest otwartym gankiem z jasną wybrukowaną podłogą i związanymi pomarańczowymi zasłonami, a w środku stoją gliniane słoje.",
+			"Na prawym końcu przedniej ściany i pośrodku tylnej ściany jest stos trzech grubych niebieskich walców z miedzianymi końcami i okrągłą gałką z niebieskiego szkła.",
+			{
+				"working=yes": "Biała para bucha obok szklanych gałek."
+			}
+		]
+	},
+	"Primitive Fishing Hut": {
+		"text": [
+			"Mały wóz na kołach ze szprychami, z otwartymi bokami i zaokrąglonym dachem z błyszczących rybich łusek.",
+			"Łuski są duże, niebieskie i turkusowe, i zachodzą na siebie między łukowatymi drewnianymi żebrami, z przerwami wzdłuż ich postrzępionych dolnych krawędzi.",
+			"Przez otwarte boki widać na podłodze wozu z desek zielone garnki, połatane worki i skrzynie.",
+			"Wzdłuż jednego boku pięć tłustych ryb z żółtymi brzuchami wisi na zwisającej linie, nad kołami.",
+			"Na ziemi pod nimi stoi beczka jaskrawoniebieskiej wody z kolejnymi rybami wystającymi z niej oraz dwie skrzynie z zakrzywionym ostrzem i małym garnkiem na wierzchu.",
+			"Obok skrzyń na niskim drewnianym stole leży jedna duża ryba.",
+			"Na końcu wozu najbliżej stołu ciężka żelazna kotwica wisi na haku, obok długiego harpuna z zadziorami."
+		]
+	},
+	"Primitive Forager's Camp": {
+		"text": [
+			"Mały drewniany wóz z krótkim, zaokrąglonym dachem z zielonego materiału i otwartymi bokami.",
+			"Dach jest jednym pasem jaskrawozielonego materiału, rozciągniętym na czterech drewnianych łukach i pomalowanym żółtymi rombami.",
+			"Gruba, kwadratowa belka leży wzdłuż szczytu i wystaje na obu końcach.",
+			"Wóz ma niskie ściany z desek, a nad nimi widać w środku beczkę, kilka skrzyń i niebieski garnek z suchymi łodygami.",
+			"Na jednym końcu pochylnia z desek opada do ziemi.",
+			"Na ziemi wzdłuż jednej strony są dwa ułożone worki z sierpem na wierzchu, niska ławka z łopatą i drugi garnek z suchymi łodygami obok maleńkiego pustego.",
+			"Niski płot z żerdzi stoi wzdłuż przeciwnej strony i w poprzek końca przeciwległego do pochylni."
+		]
+	},
+	"Primitive Herbalist's Camp": {
+		"text": [
+			"Mały drewniany wóz z otwartymi bokami i zaokrąglonym dachem z jaskrawofioletowego płótna.",
+			"Płótno jest naciągnięte na czterech łukowatych żebrach, a części jego dolnego brzegu są zwinięte i związane na obu końcach.",
+			"Gruba belka leży wzdłuż szczytu dachu i wystaje z przodu i z tyłu.",
+			"Wóz ma niskie ściany z ciemnych desek, a nad nimi widać w środku zielone garnki, jasny worek, skrzynie i skrzynkę z grubymi pomarańczowymi grzybami.",
+			"Przy jednym końcu wozu pochylnia z desek i metalowych pasów opada do ziemi.",
+			"Na ziemi obok szprychowych kół stoi okrągły niebieskoszary garnek z małymi białymi kwiatami.",
+			"Obok garnka leży sierp na dwóch skrzyniach, a łopata leży na niskiej drewnianej ławce."
+		]
+	},
+	"Primitive Trapper's Camp": {
+		"text": [
+			"Ciężki drewniany wóz zbudowany jak klatka na zwierzęta, otwarty z przodu i zamknięty żelaznymi prętami z tyłu.",
+			"Jego rama jest z grubego, bladopomarańczowego drewna z niebieskoszarym metalem na łączeniach, a cztery koła są z litego metalu.",
+			"Żelazne pręty są wygięte łukiem nad środkiem dachu i po obu bokach opadają w dół.",
+			"Przed tymi prętami i za nimi pasy czerwonej skóry z siecią jasnych pęknięć leżą na dachu i zwisają w poszarpanych szpicach.",
+			"Tuż za otwartym przodem na deskach podłogi leżą skrzyżowane dwie duże białe kości, a z tyłu są ułożone w stos skrzynie.",
+			"Na ziemi obok wozu leżą małe, puste żelazne klatki, duży topór, stalowa pułapka z poszarpanymi zębami i mała balia z kilkoma bladozielonymi jajkami."
+		]
+	},
+	"Provisioner": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Drewniany warsztat z szerokim, zaokrąglonym dachem, zamknięty po lewej stronie i otwarty po prawej.",
+			"Dach jest z jaskrawoczerwonych i wytartych białych desek, spiętych pasami z niebieskiego żelaza, a jego środkowy pas leży nieco wyżej niż boki.",
+			"Z tego pasa wznosi się niebieski metalowy komin ze szpiczastą nasadką.",
+			{
+				"working=yes": "Blady szary dym unosi się spod nasadki komina."
+			},
+			"Pod dachem jest rama z grubych, jasnoszarych belek, która dzieli front na trzy części.",
+			"Lewa część ma ściany ze złotobrązowych desek, z okrągłym okienkiem z listew wysoko i szerokimi czerwonymi drzwiami niżej, pod żółto-zieloną płócienną markizą.",
+			"Środkowa część ma na dole ścianę z desek i zielonych płyt, a wyżej otwarty strych, na którym beczki są ustawione w stos obok dolnej części komina.",
+			{
+				"working=no": "Prawa część jest otwarta od podłogi do dachu, a w niej są skrzynie, zielone gliniane słoje, ogromne żelazne kowadło i para dużych kół zębatych, które się nie obracają.",
+				"working=yes": "Prawa część jest otwarta od podłogi do dachu, a w niej są skrzynie, zielone gliniane słoje, ogromne żelazne kowadło i para dużych kół zębatych, które się obracają."
+			}
+		]
+	},
+	"Purged Bat House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Wąska wieża z ciemnego niebieskoszarego kamienia z dwiema niższymi częściami przy niej, jedną z przodu, gdzie są drzwi, i drugą po lewej stronie.",
+			"Dach wieży jest wysoki i spiczasty, z bokami wygiętymi do wewnątrz, i pokryty dużymi, zaokrąglonymi niebieskimi gontami.",
+			"Miedziane listwy schodzą po narożnikach tego dachu i kończą się zagiętymi do góry hakami.",
+			"Miedziane pasy otaczają ściany, a cienkie miedziane szpice stoją na narożnikach obu niższych części.",
+			"Wszystkie okna są małe, ostrołukowe i jaskrawoczerwone.",
+			"W przedniej części wąska para ciemnoczerwonych drzwi jest osadzona w ostrołukowej miedzianej ramie z falistymi brzegami.",
+			{
+				"level=2": "Po każdej stronie drzwi wisi długi czerwony sztandar zakończony szpicem."
+			},
+			"Nad drzwiami przednia część ma mały, stromy niebieski dach.",
+			{
+				"level=2": "Czarne żelazne kolce stoją wzdłuż szczytu małego niebieskiego dachu."
+			},
+			{
+				"level=0": "W narożniku między dwiema niższymi częściami stoi okrągły miedziany piec z ciemną pokrywą, a ogień widać przez szczeliny w jego boku.",
+				"level=1,2": "W narożniku między dwiema niższymi częściami stoi okrągły miedziany piec, ogień widać przez szczeliny w jego boku, a gruby miedziany komin wznosi się do połowy wysokości dachu wieży."
+			},
+			{
+				"level=0": "Okrągły miedziany zbiornik leży na boku na płaskim wierzchu lewej części.",
+				"level=1,2": "Okrągły miedziany zbiornik leży na boku na płaskim wierzchu lewej części, a wznosi się z niego mała rura ze szpiczastą nasadką."
+			},
+			"Słabe smugi niebieskiego światła wznoszą się wokół wieży, a małe, jaskrawoniebieskie iskry unoszą się tuż nad ziemią."
+		]
+	},
+	"Purged Beaver House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Niski, kwadratowy dom z kłód i kory, z grubym, zaokrąglonym dachem i ogromnym pniakiem stojącym na wierzchu.",
+			"Pniak jest jasny, z postrzępionym brzegiem, a jego słoje widać w środku, a wokół jego podstawy są liście, trawa i omszałe niebieskoszare kamienie.",
+			{
+				"level=1,2": "Wiązki ciętych kłód opierają się o lewą i prawą stronę pniaka."
+			},
+			"Pod pniakiem dach wybrzusza się na zewnątrz warstwami szorstkich gontów, na górze pomarańczowych, a na dole beżowych.",
+			{
+				"level=1,2": "Z przodu dachu jest mały, ciemny otwór z okrągłą górą, pod szerokim drewnianym łukiem."
+			},
+			{
+				"level=0": "Cztery grube, czerwonawe kłody obramowują dół dachu, a przednia i tylna wystają poza narożniki, z końcami ściętymi na szpic.",
+				"level=1,2": "Cztery grube, czerwonawe kłody z niebieskimi metalowymi opaskami obramowują dół dachu, a przednia i tylna wystają poza narożniki, z końcami ściętymi na szpic."
+			},
+			"Kłody spoczywają na pniu drzewa w każdym narożniku, z krótkimi, spiczastymi kikutami gałęzi i korzeniami, które rozchodzą się po ziemi.",
+			"Między pniami ściany są z szarych desek na górze i z plecionych pasków drewna na dole, z małym okrągłym oknem w każdej ścianie bocznej.",
+			"Okrągłe niebieskozielone drzwi z grubą drewnianą ramą są osadzone nisko w przedniej ścianie.",
+			{
+				"level=2": "Nad drzwiami wisi pomarańczowa markiza ze wzorem złotych zawijasów i niebieskich rombów, a na ziemi po lewej stronie drzwi leżą topór i gliniany słój, a po prawej stoi beczka jaskrawoniebieskiej wody."
+			},
+			"Słabe smugi niebieskiego światła wznoszą się wokół domu, a małe, jaskrawoniebieskie iskry unoszą się tuż nad ziemią."
+		]
+	},
+	"Purged Fox House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Mały, kwadratowy dom z dwoma zaokrąglonymi dachami, które łączą się pod kątem prostym.",
+			"Każdy dach ma szeroki pas jasnego, rzeźbionego kamienia wzdłuż szczytu i zachodzące na siebie zielone liście po bokach.",
+			"Wygięte belki z czerwonobrązowego drewna leżą wzdłuż krawędzi dachów.",
+			"Ściany są morskozielone, rzeźbione w wijące się linie, między grubymi, skręconymi słupkami narożnymi z brązowego drewna.",
+			"Dół domu opasa pas szarozielonego kamienia, rzeźbiony w splecione krzywe.",
+			"Pośrodku przedniej ściany są wąskie liliowoszare drzwi z szybą w kształcie rombu, w ciemnej, ostrołukowej ramie o wygiętych bokach.",
+			{
+				"level=1": "Nad drzwiami w dachu jest ostrołukowe okno z jasnymi, rozwidlonymi prętami.",
+				"level=2": "Nad drzwiami w dachu jest ostrołukowe okno z jasnymi, rozwidlonymi prętami, a pod nim wiszą duże, jasnoniebieskie płatki."
+			},
+			{
+				"level=0,1": "Po prawej stronie dachu jest przerwa w liściach, wypełniona ciemnymi korzeniami i kawałkami niebieskiego szkła.",
+				"level=2": "Po prawej stronie dachu jest wysokie, ostrołukowe okno z niebieskiego i liliowego szkła, a pod nim duże, jasnoniebieskie płatki."
+			},
+			{
+				"level=1": "W przednim prawym narożniku ze słupka wyrasta niebieski pąk kwiatu.",
+				"level=2": "W przednim prawym narożniku ze słupka wyrastają dwa niebieskie pąki kwiatów."
+			},
+			"Lewa i tylna ściana mają po dwa ostrołukowe okna z niebieskiego i liliowego szkła, a nad nimi duże okno w kształcie kwiatu.",
+			"Słabe smugi niebieskiego światła wznoszą się wokół domu, a małe, jaskrawoniebieskie iskry unoszą się tuż nad ziemią."
+		]
+	},
+	"Purged Frog House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2",
+				"3",
+				"4"
+			]
+		},
+		"text": [
+			"Mały, kwadratowy budynek z szarego kamienia, z otwartym basenem jaskrawoniebieskiej wody na płaskim wierzchu.",
+			"Czerwonobrązowa drewniana balustrada otacza basen, a wąski kanał z wodą znajduje się wokół jej zewnętrznej strony.",
+			{
+				"level=3,4": "Tuż wewnątrz balustrady, po prawej stronie, rosną dwa smukłe, spiczaste cyprysy."
+			},
+			"Nad tylnym lewym narożnikiem basenu stoi na filarach stromy niebieski dach, z żółtozielonym mchem na dolnej połowie.",
+			{
+				"level=0,1,2,3": "Na każdym końcu szczytu niebieskiego dachu sterczy kwadratowy kamienny słup.",
+				"level=4": "Na każdym końcu szczytu niebieskiego dachu kamienny słup podtrzymuje okrągłą misę z wodą."
+			},
+			{
+				"level=0": "Przód niebieskiego dachu to trójkąt z gładkiego kamienia.",
+				"level=1": "Na przodzie niebieskiego dachu jest duża żabia głowa wyrzeźbiona w kamieniu, z ciężkimi powiekami i szerokim uśmiechem.",
+				"level=2,3,4": "Na przodzie niebieskiego dachu jest duża żabia głowa wyrzeźbiona w kamieniu, z ciężkimi powiekami i szerokimi ustami, a z ust spada do basenu strumień niebieskiej wody."
+			},
+			"Pod basenem szeroki pas ciemnoniebieskich szkliwionych kwadratów otacza budynek, nad grubymi szarymi filarami z brązowymi kamiennymi łukami między nimi.",
+			{
+				"level=0": "Po lewej stronie przedniej ściany jest wejście zasłonięte postrzępionym zielonym mchem, pod półkolem z gładkiego kamienia.",
+				"level=1,2,3,4": "Po lewej stronie przedniej ściany jest wejście zasłonięte postrzępionym zielonym mchem, pod ostrołukowym kamiennym daszkiem."
+			},
+			{
+				"level=0,1,2,3": "Przedni prawy narożnik to otwarty, pusty ganek z podłogą z jasnych kamiennych płyt.",
+				"level=4": "Przedni prawy narożnik to otwarty ganek z podłogą z jasnych kamiennych płyt, na którym stoją kamienna niecka i szerokie urny pełne wody."
+			},
+			{
+				"level=2,3,4": "Po lewej stronie budynku woda spada ze ściany do kamiennej niecki."
+			},
+			"Słabe smugi niebieskiego światła wznoszą się wokół budynku, a małe, jaskrawoniebieskie iskry unoszą się tuż nad ziemią."
+		]
+	},
+	"Purged Harpy House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"choice": [
+				"0",
+				"1"
+			]
+		},
+		"text": [
+			"Mały biały dom, z lewej strony płaski, a z prawej zaokrąglony, z wysokim, stromym dachem z jaskrawofioletowych desek.",
+			"Gruba mosiężna rura z niebieskimi szklanymi końcami leży wzdłuż szczytu dachu, a trzy spiczaste mosiężne płyty wiszą pod nią na każdym skosie.",
+			{
+				"level=1,2": "Cienkie mosiężne żebra schodzą po fioletowych deskach, a pionowy niebieski szklany walec stoi przy płaskim końcu dachu."
+			},
+			"Fioletowy dach nie sięga do zaokrąglonego końca, który jest przykryty połową kopuły z witrażu w kolorach niebieskim, liliowym i jaskrawozielonym.",
+			"Szeroka mosiężna rynna otacza cały budynek u dołu dachów, a leżą w niej błyszczące niebieskie rury.",
+			"Pod rynną białe ściany mają u góry pas morskozielony, a na narożnikach stoją wysokie panele z mosiądzu i w kolorze ciemnoniebieskim, na kwadratowych brązowych blokach.",
+			"W przedniej ścianie jest wąskie, ostrołukowe wejście.",
+			{
+				"level=2&choice=0": "Nad wejściem wisi liliowoniebieska markiza z jasnymi zarysami pąków kwiatów.",
+				"level=2&choice=1": "Nad wejściem wisi fioletowa markiza, częściowo złożona na przegubowych mosiężnych ramionach."
+			},
+			{
+				"level=1": "Wzdłuż przedniej ściany stoją ławka, zielony słój, kawałek niebieskiej rury i skrzynia z małym garnkiem na wierzchu.",
+				"level=2": "Wzdłuż przedniej ściany stoją ławka ze zwiniętym fioletowym płótnem, zielony słój, kawałek niebieskiej rury, skrzynia z małym garnkiem na wierzchu i beczka jaskrawoniebieskiej wody."
+			},
+			{
+				"level=2": "Fioletowe płótno jest przewieszone przez ścianę przy płaskim końcu, a dwa długie, spiczaste fioletowe sztandary wiszą na tylnej ścianie."
+			},
+			"Słabe smugi niebieskiego światła wznoszą się wokół domu, a małe, jaskrawoniebieskie iskry unoszą się tuż nad ziemią."
+		]
+	},
+	"Purged Human House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Mały, kwadratowy, parterowy kamienny domek ze stromym dachem, który u dołu wygina się na zewnątrz.",
+			"Dach jest pokryty niebieskoszarymi łupkami z odrobiną mchu między nimi.",
+			"Grube drewniane belki powtarzają krzywiznę dachu na jego przedniej i tylnej krawędzi.",
+			{
+				"level=2": "Okrągły niebieski komin ze szpiczastą metalową nasadką stoi po jednej stronie dachu."
+			},
+			"Ściany są z dużych bloków jasnego kamienia między brązowymi belkami, na podstawie z niskich kamiennych łuków.",
+			"W przedniej ścianie jest okno po lewej, a czerwone drzwi po prawej, a do drzwi prowadzi kilka kamiennych stopni.",
+			{
+				"livedin=no": "Okna we wszystkich czterech ścianach są ostrołukowe, z bursztynowym szkłem i wygiętymi czarnymi prętami.",
+				"livedin=yes": "Okna we wszystkich czterech ścianach są ostrołukowe, z wygiętymi czarnymi prętami, a pomarańczowe światło świeci z ich wnętrza."
+			},
+			{
+				"level=1": "Trzy drewniane wsporniki zakończone niebieskim metalem sterczą z przedniej ściany, nad oknem i drzwiami.",
+				"level=2": "Beżowa markiza z zielono-niebieskim paskiem wisi nad przednim oknem, a latarnia świeci na pomarańczowo na wsporniku przy drzwiach."
+			},
+			{
+				"level=1": "Na ziemi pod przednim oknem stoją drewniana skrzynia, duży zielony słój i pusta ławka.",
+				"level=2": "Na ziemi pod markizą stoją drewniana skrzynia, duży zielony słój i ławka z sierpem i małym niebieskim garnkiem."
+			},
+			"Słabe smugi niebieskiego światła wznoszą się wokół domu, a małe, jaskrawoniebieskie iskry unoszą się tuż nad ziemią."
+		]
+	},
+	"Purged Lizard House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Mały, kwadratowy drewniany dom, wyższy niż szeroki, ze stromym dachem i rzeźbionymi głowami węży na obu końcach dachu.",
+			"Górna linia dachu jest wklęsła pośrodku i wygięta do góry z przodu i z tyłu, gdzie deski wzdłuż jego krawędzi spotykają się i kończą parą głów węży, zwróconych od siebie, z otwartymi paszczami.",
+			"Dach jest pokryty zachodzącymi na siebie, spiczastymi gontami, czerwonymi i szarofioletowymi, z żółtozielonym widocznym między nimi.",
+			{
+				"level=0": "Gładka, prosta belka leży pośrodku każdego skosu, od góry do dołu.",
+				"level=1,2": "Rzeźbiona belka leży pośrodku każdego skosu i zwija się na zewnątrz u góry i u dołu."
+			},
+			{
+				"level=1,2": "Tuż pod dachem z każdej ściany wystaje rząd długich, zakrzywionych białych kłów."
+			},
+			"Ściany są u góry z białego tynku, pośrodku z czerwonych desek, a u dołu z ciemnego kamienia, między niebieskoczarnymi słupkami narożnymi nabijanymi małymi białymi kolcami.",
+			{
+				"level=2": "Długie czerwone sztandary malowane spiczastymi białymi wzorami wiszą na narożnikach, a czerwone płótno jest przewieszone przez ściany boczne."
+			},
+			{
+				"level=0,1": "Pośrodku przedniej ściany są małe czerwone drzwi z czarnymi żelaznymi opaskami, pod grubą deską.",
+				"level=2": "Pośrodku przedniej ściany są małe czerwone drzwi z czarnymi żelaznymi opaskami, pod grubą deską i czerwoną markizą."
+			},
+			"Nad drzwiami są dwa ciemne okna w kształcie łzy, jedno obok drugiego.",
+			{
+				"level=0,1": "Nad oknami, pod szczytem dachu, jest trójkąt z białego tynku z jedną pionową belką.",
+				"level=2": "Nad oknami, pod szczytem dachu, wisi duża czaszka zwierzęcia, bladozielona, z pyskiem skierowanym w dół."
+			},
+			{
+				"level=0": "Tylna ściana ma jeszcze dwa okna w kształcie łzy i nie ma drzwi.",
+				"level=1,2": "Tylna ściana ma jeszcze dwa okna w kształcie łzy, a nad nimi jedno większe, i nie ma drzwi."
+			},
+			"Słabe smugi niebieskiego światła wznoszą się wokół domu, a małe, jaskrawoniebieskie iskry unoszą się tuż nad ziemią."
+		]
+	},
+	"Rain Catcher": {
+		"text": [
+			"Mała maszyna na wodę z dwóch części: otwarta drewniana chatka z przodu i gruby metalowy bęben za nią z ogromnym niebieskim lejkiem na wierzchu.",
+			"Lejek jest otwarty ku niebu, z wyszczerbionym brzegiem, a w środku świeci jaskrawoniebieska woda.",
+			"Bęben leży na boku, a gruba niebieska rura z mosiężnymi pierścieniami zgina się w dół do ziemi z każdego jego końca.",
+			"Po lewej stronie chatki wyższa rura wznosi się z ziemi i zgina się nad dach chatki.",
+			"Chatka ma płaski dach z desek, pochylone słupy i ściany boczne z żółtych i zielonych desek.",
+			"W środku chatki są dwie beczki i kilka okrągłych zielonych słojów, a dwie kolejne beczki, pełne niebieskiej wody, stoją po jej prawej stronie.",
+			"Z tyłu bębna jest mosiężna twarz z kręconymi brwiami, okrągłymi niebieskimi oczami i bardzo szerokim niebieskim uśmiechem."
+		]
+	},
+	"Rain Mill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Wysoka, wąska wieża z trzema drewnianymi kołami wodnymi, jedno nad drugim, po jej prawej stronie, i niskim skrzydłem z płaskim dachem po lewej.",
+			"Na szczycie wieży długie, wygięte drewniane koryto opada od lewej do prawej i kończy się tuż nad najwyższym kołem.",
+			"Górne koło jest wyższe niż drzwi, to pod nim jest mniejsze, a najniższe ma wielkość beczki.",
+			{
+				"working=no": "Żadne z kół się nie porusza.",
+				"working=yes": "Wszystkie trzy koła się obracają, a po nich spływa bladoniebieska woda."
+			},
+			"Najwyższe piętro wieży jest z brązowych desek, a niższe piętra z białych bloków kamiennych między grubymi belkami.",
+			{
+				"working=no": "Nieliczne okna są małe i ostrołukowe, z bursztynowym szkłem.",
+				"working=yes": "Nieliczne okna są małe i ostrołukowe, a świeci z nich jaskrawe pomarańczowe światło."
+			},
+			"Z przodu wieży kamienne schody prowadzą do czerwonych drzwi, pod żółto-zieloną markizą.",
+			"Dach skrzydła jest tarasem z balustradą, na którym stoi stos worków pod drugą markizą.",
+			"Krzywa drabina jest oparta o przód skrzydła, a u jej dołu stoją skrzynie i otwarta beczka jaskrawoniebieskiej wody.",
+			"Cały budynek stoi na niskich kamiennych łukach."
+		]
+	},
+	"Rainpunk Foundry": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Drewniana szopa z ogromnymi kołami zębatymi sterczącymi z jej otwartego wierzchu i dużym niebieskim kotłem na ziemi po jej lewej stronie, połączonym z nią grubą rurą.",
+			{
+				"working=no": "Koła są z niebieskiego metalu z drewnianymi zębami, ustawione blisko siebie jedno za drugim, i nie obracają się.",
+				"working=yes": "Koła są z niebieskiego metalu z drewnianymi zębami, ustawione blisko siebie jedno za drugim, i obracają się powoli."
+			},
+			"Ściany szopy są ze złotobrązowych desek z zielonym pasem u dołu, obramowane ciemnym żelazem, a szopa stoi na krótkich, grubych słupach.",
+			"Z przodu kilka drewnianych stopni prowadzi na podest i do czerwonych drzwi, nad którymi jest wygięta niebieska rura.",
+			"Na prawej ścianie jest niebieski komin, otwarty u góry.",
+			{
+				"working=yes": "Szary dym unosi się z komina."
+			},
+			"Kocioł ma kształt beczki i leży na boku, ze świecącymi czerwonymi szczelinami w zaokrąglonym niebieskim przodzie.",
+			{
+				"working=yes": "Biała para wydobywa się nad czerwonymi szczelinami kotła."
+			},
+			"Wokół środka kotła jest szeroki złoty pas z twarzą ropuchy po każdej stronie, a oczy i szeroka, uśmiechnięta paszcza są jaskrawoniebieskie.",
+			"Za kotłem stoi wysoki niebieski zbiornik z lejkiem na wierzchu, w którym jest trochę jaskrawoniebieskiej wody.",
+			{
+				"working=yes": "Smugi pary unoszą się z lejka."
+			}
+		]
+	},
+	"Ranch": {
+		"text": [
+			"Kwadratowa zagroda z prostym płotem z żerdzi, małą zadaszoną wiatą w tylnym prawym rogu i trzema dużymi, dziwnymi zwierzętami leżącymi na ziemi.",
+			"Zwierzęta mają gładkie, ciężkie ciała jak u manata, z dwiema szerokimi przednimi płetwami i płaskim, rozwidlonym ogonem.",
+			"Ich skóra jest błyszcząca, turkusowa, z pierścieniowymi fałdami w stronę szyi.",
+			"Nie mają twarzy, tylko tępy, rdzawoczerwony pysk, który kończy się okrągłą paszczą z małymi zębami.",
+			"Jedno zwierzę ma szyję wyciągniętą do pustego drewnianego koryta przy tylnym płocie, jedno leży blisko bramy, a jedno leży pod wiatą.",
+			"Wiata to stromy mały dach na czterech słupach obłożonych ciemnym kamieniem.",
+			"Jej gonty są czerwone i różowe, a deski krawędziowe krzyżują się na obu końcach i kończą rzeźbionymi głowami węży.",
+			"Brama jest pośrodku przodu, a jej poprzeczki są jaśniejsze niż reszta płotu."
+		]
+	},
+	"Reinforced Road": {
+		"text": [
+			"Mały, okrągły fragment bruku, osadzony płasko w ziemi.",
+			"Jeden okrągły niebieskozielony kamień leży pośrodku, otoczony dwoma pierścieniami zakrzywionych, ściśle dopasowanych płyt, a z zewnątrz leży kilka bardziej surowych, szarszych kawałków.",
+			"Smugi jaskrawopomarańczowej miedzi przecinają płyty i leżą wzdłuż ich krawędzi."
+		]
+	},
+	"Scribe": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Mały, niski dom zbudowany z ogromnych kłód, z głową bobra wystającą z każdego przedniego narożnika dachu.",
+			"Głowy to jasne, rzeźbione końce dwóch grubych pomarańczowobrązowych kłód, które leżą wzdłuż boków, i mają zmarszczone brwi, duże okrągłe nosy i długie przednie zęby.",
+			"Między nimi przód dachu to jeden stromy skos z jasnych, omszałych gontów w ramie z cieńszych kłód.",
+			"Tył dachu jest zaokrąglony i zrobiony z brązowych desek, a wznosi się z niego niebieski metalowy komin ze szpiczastą nasadką.",
+			{
+				"working=yes": "Blady szary dym unosi się spod nasadki komina."
+			},
+			"Cierniste pniaki drzew z rozłożystymi korzeniami podtrzymują cztery narożniki.",
+			"Pośrodku przodu są niskie, okrągłe drzwi z niebieskozielonych desek, pod zadaszeniem z krótkich, ściętych kłód ułożonych obok siebie.",
+			"Przy prawym boku domu pomarańczowo-niebieskie płótno jest rozpięte między słupami nad drewnianym kufrem, skrzyniami i kilkoma workami."
+		]
+	},
+	"Seal High Diff": {
+		"text": [
+			"Ogromny okrągły dół z gigantycznym czerwonym okiem w środku, patrzącym w górę.",
+			"Mur z kamiennych filarów i zakrzywionych szarych szponów otacza dół, a cztery wysokie posągi w kapturach stoją na zewnątrz muru.",
+			"Oko wypełnia dół od jednej strony do drugiej, ciemnoczerwone i wilgotne, ze świecącą pomarańczową tęczówką i czarną źrenicą, która jest okrągła na obu końcach i wąska pośrodku.",
+			"Dwie obręcze z brązu leżą wzdłuż brzegu dołu, z krótkimi, falistymi kolcami skierowanymi do wewnątrz nad okiem.",
+			"Na brzegu leżą połamane kawałki okrągłej pokrywy, czarnej ze złotymi zygzakami i czerwonymi klejnotami, z jaskrawym turkusem wzdłuż złamanych krawędzi.",
+			"Filary wokół dołu są sześciokątne, niebieskoszare i różnej wysokości, a szpony wznoszą się między nimi, wyższe niż filary.",
+			"Wszystkie posągi są zwrócone twarzą do dołu, w długich szatach, ciemnych na dole i bladozłotych na ramionach.",
+			"Ich kaptury są czarne i puste w środku.",
+			"Za każdą głową jest duża złota obręcz, otwarta u góry, z długimi złotymi piórami wokół jej zewnętrznej krawędzi."
+		]
+	},
+	"Sealed Biome Shrine": {
+		"text": [
+			"Gruba, okrągła wieża z szerokim niebieskim dachem wokół niej blisko szczytu i dużym ogniem płonącym nad dachem w pierścieniu drewnianych belek.",
+			"Belki wyginają się w górę i na zewnątrz i krzyżują się nawzajem, z przerwami między nimi.",
+			"Pomarańczowe i żółte płomienie wznoszą się wysoko nad ich wierzchołkami, z podłogi z bladozielonego kamienia.",
+			"Dach opada w dół i na zewnątrz ze wszystkich stron, pokryty omszałymi niebieskimi łupkami, z wygiętymi deskami schodzącymi po nim, które na końcach zawijają się do góry.",
+			"Pod dachem jest pas brązowych desek i wsporników, a pod nim szeroki drewniany występ.",
+			"Od występu w dół ściany są z białego kamienia, obramowane ciemnymi drewnianymi słupami, obręczami i skośnymi zastrzałami, na grubej szarej kamiennej podstawie.",
+			"Z przodu kamienne schody o gładkich, zakrzywionych bokach prowadzą do niskich czerwonych drzwi z grubą łukową belką nad nimi.",
+			"Po pozostałych stronach, tuż nad podstawą, są małe ostrołukowe okna, z których świeci jaskrawe pomarańczowe światło."
+		]
+	},
+	"Shelter": {
+		"states": {
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Lekko krzywy drewniany dom w kształcie litery L, z kwadratową dwupiętrową wieżą w narożniku i dwoma niskimi skrzydłami, jednym z przodu i jednym po prawej.",
+			"Ściany są ze zniszczonych przez pogodę szarobrązowych desek.",
+			"Wieża ma płaski wierzch z desek, obramowany czterema grubymi belkami.",
+			"Tuż poniżej tych belek dach opada nad każdym skrzydłem, stromy u góry i bardziej płaski u dołu.",
+			"Gonty są grube i nierówne, w kolorze morskozielonym wytartym do słomkowożółtego, z postrzępionymi dolnymi brzegami.",
+			{
+				"livedin=no": "Małe okno z łukowym drewnianym daszkiem wystaje z dachu każdego skrzydła, a w ścianach jest więcej małych okien, wszystkie z żółtymi szybami.",
+				"livedin=yes": "Małe okno z łukowym drewnianym daszkiem wystaje z dachu każdego skrzydła, a w ścianach jest więcej małych okien, wszystkie świecą żółtym światłem."
+			},
+			"Na końcu przedniego skrzydła są szerokie, niskie czerwone drzwi z dwiema ciemnymi metalowymi opaskami w poprzek.",
+			"Słupki narożne skrzydeł stoją na prostych blokach szarego kamienia."
+		]
+	},
+	"Small Hearth": {
+		"states": {
+			"hub": [
+				"0",
+				"1",
+				"2",
+				"3"
+			],
+			"fire": [
+				"lit",
+				"out",
+				"corrupted"
+			],
+			"sacrifice": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ogromny kamienny posąg zwierzęcia, pół żółwia, pół smoka, pochylony nad okrągłym kamieniem paleniska.",
+			"Jest z niebieskozielonej skały i kilka razy wyższy od mieszkańca.",
+			"Zwierzę ma wysoki, kopułowy pancerz, rzeźbiony w węzły i spirale, z okiem na każdym boku.",
+			"Rogata smocza głowa na grubej szyi wysuwa się spod przodu pancerza nad kamień paleniska, z zakrzywionymi kłami i małymi pomarańczowymi oczami.",
+			"Półkole z surowych stojących kamieni podtrzymuje zwierzę, otaczając kamień paleniska i zostawiając przód otwarty.",
+			"Po obu stronach głowy szeroka, płaska przednia łapa z wyblakłymi pomarańczowymi zawijasami spoczywa na tych kamieniach.",
+			{
+				"hub=0": "Pod głową zwierzęcia kamień paleniska leży na gołej ziemi.",
+				"hub=1,2,3": "Pod głową zwierzęcia kamień paleniska jest osadzony w okrągłej kamiennej podłodze w kolorach niebieskim i pomarańczowym, z szerokim złotym pierścieniem wokół niego."
+			},
+			{
+				"fire=lit": "Kamień paleniska świeci białozłotym światłem, pomarańczowe płomienie wznoszą się z niego w stronę podbródka smoka, a cienki dym unosi się wokół smoczych rogów.",
+				"fire=out": "Na kamieniu paleniska nie pali się ogień, a kamień jest zimny i niebieskoszary, z rzeźbionymi pierścieniami.",
+				"fire=corrupted": "Na kamieniu paleniska pali się jaskrawoniebieski ogień, a czarne macki unoszą się, zwijając się, z ciemnego dymu wokół niego."
+			},
+			{
+				"hub=1,2,3": "Cztery smukłe niebieskie filary stoją w poprzek otwartego przodu, dwa zewnętrzne wysokie, a dwa wewnętrzne niskie, każdy zwieńczony złotym półksiężycem."
+			},
+			{
+				"hub=2,3": "Liściaste zielone krzewy z dużymi czerwonymi kwiatami pokrywają stojące kamienie po obu stronach, a paprocie rosną wokół tyłu pancerza."
+			},
+			{
+				"hub=3": "Za pancerzem stoją dwa krępe cokoły rzeźbione w spirale, a każdy trzyma szeroki złoty półmisek z trzema małymi złotymi miseczkami, a małe rzeźbione kamienie leżą wokół na podłodze."
+			},
+			{
+				"sacrifice=yes": "Duży, cienki pierścień pomarańczowego ognia wisi w powietrzu wokół zwierzęcia."
+			}
+		]
+	},
+	"SmallFarm": {
+		"text": [
+			"Bardzo mały drewniany domek z wysokim, zaokrąglonym dachem i małym ogrodzonym podwórkiem wzdłuż jednego boku.",
+			"Góra dachu jest pokryta jaskrawozielonymi gontami, a jego strome dolne krawędzie są z jasnoszarego kamienia, spięte cienkimi żelaznymi pasami.",
+			"Ściany są z żółtopomarańczowych desek, z rzędem zielonych paneli blisko ziemi.",
+			"Na przednim końcu gruby łuk z ciemnego drewna otacza otwarte wejście, a w środku są beczka i dwie ułożone skrzynie.",
+			"Drewniany szyld z zaostrzonym dołem wisi na ciężkiej belce nad łukiem.",
+			"Zielony słój stoi po jednej stronie wejścia, a po drugiej jest mała balia jasnych, okrągłych warzyw.",
+			"Podwórko jest zamknięte poręczą między dwoma grubymi słupami i częściowo przykryte płócienną markizą w żółte i szare zygzaki z zielonym i niebieskim paskiem.",
+			"Pod markizą i wokół niej są duża beczka, kolejny zielony słój, brązowy dzban i białe worki."
+		]
+	},
+	"Smelter": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Mały, dwupiętrowy budynek z surowego, ciemnoszarego kamienia, ze stromym niebieskim dachem i ogromnym miedzianym kominem stojącym w jego przednim prawym narożniku.",
+			"Komin jest wyższy niż budynek i zrobiony z zachodzących na siebie miedzianych płyt, ze złotym wylotem w kształcie gwiazdy u góry i pierścieniem szczelin wokół podstawy, świecących w środku na czerwono.",
+			"Na lewo od komina jest niski ganek z wąskimi ciemnoczerwonymi drzwiami w falistej złotej ramie.",
+			"Główna sala wznosi się za gankiem, pod dachem z ciemnoniebieskich gontów.",
+			"Szeroka miedziana listwa obramowuje dach z przodu i z tyłu, spiczasta u góry, z dużymi hakami wystającymi po bokach, a cienkie miedziane iglice stoją na narożnikach.",
+			"Okrągły miedziany kocioł wystaje z przodu sali, nad gankiem, ze spiczastym otworem wentylacyjnym na jego końcu.",
+			{
+				"working=yes": "Szary dym unosi się z ogromnego komina, z otworu wentylacyjnego na kotle i z drugiego otworu po prawej stronie dachu."
+			},
+			"Okna sali są małe i ostrołukowe, z jaskrawoczerwonym szkłem.",
+			"Wzdłuż prawego boku sali, za kominem, jest podwyższony taras z zakrzywionymi złotymi balustradami, na którym widać ogień przez szczeliny małego kopułowego piecyka.",
+			{
+				"working=yes": "Biała para unosi się z wierzchu piecyka."
+			}
+		]
+	},
+	"Smithy": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ciemna kamienna kuźnia ze stromym niebieskim dachem i szerokim otwartym wejściem z przodu oraz gigantycznym młotem stojącym po jej prawej stronie.",
+			"Główny dach ma ciemnoniebieskie gonty i składa się z dwóch stopni, niskiej części nad wejściem i wyższej za nią, a każda ma czarny żelazny płot ze spiczastych żerdzi wzdłuż góry.",
+			"Szeroka miedziana listwa obramowuje przód każdej części, z wysokim szpicem u góry, a duże haki wystają po bokach wyższej.",
+			"Dwie cienkie miedziane iglice stoją na przednich narożnikach, a niebieski metalowy komin ze szpiczastą nasadką wznosi się z lewej strony dachu.",
+			{
+				"working=yes": "Blady szary dym unosi się spod nasadki komina."
+			},
+			"Przy wejściu, pod czerwonym oknem w kształcie rombu, szerokie ciemne schody prowadzą w górę między kamiennymi filarami do otwartej sali.",
+			{
+				"working=no": "Po prawej stronie sali, pod niższym niebieskim dachem na słupach, gigantyczny młot jest uniesiony nad dużym kowadłem, nieruchomy, z rozżarzonymi do czerwoności szczelinami w głowicy.",
+				"working=yes": "Po prawej stronie sali, pod niższym niebieskim dachem na słupach, gigantyczny młot opada na duże kowadło, z rozżarzonymi do czerwoności szczelinami w głowicy."
+			},
+			{
+				"working=no": "Dwa koła zębate wypełniają otwory w tylnej ścianie, pod grubą niebieską rurą z czerwonym zaworem.",
+				"working=yes": "Dwa koła zębate, mokre od bladoniebieskiej wody, obracają się w otworach w tylnej ścianie, pod grubą niebieską rurą z czerwonym zaworem, a obok nich unosi się biała para."
+			}
+		]
+	},
+	"Smokehouse": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Mały domek ze stromym czerwonym dachem na ciemnej kamiennej podstawie, z dwoma grubymi niebieskimi kominami nad nim i niebieską rurą, która zgina się w dół z dachu do żelaznego pieca z przodu.",
+			"Górna linia dachu jest wklęsła pośrodku, a deski krawędziowe krzyżują się na każdym końcu i kończą rzeźbionymi głowami węży.",
+			"Gonty są spiczaste i zachodzą na siebie, czerwone i brudnoróżowe, z żółtozielonym między nimi.",
+			"Jeden komin wznosi się z tyłu dachu i ma spiczastą metalową nasadkę, a drugi wychodzi z prawego końca i jest otwarty u góry.",
+			{
+				"working=yes": "Szary dym unosi się z obu kominów."
+			},
+			"Rura z przodu schodzi obok czerwonego koła zaworu do pieca, który jest niski i okrągły, z ogniem żarzącym się na czerwono za małymi kratkami.",
+			"Na lewo od pieca jasne kamienne schody o zakrzywionych bokach prowadzą do czerwonych drzwi.",
+			"Ściany są z wąskich czerwonych i brązowych desek pod pasem białego tynku.",
+			"Po lewej stronie domku jest małe ogrodzone podwórko z kłodami, beczkami i zielonymi słojami, częściowo przykryte żółto-zieloną markizą."
+		]
+	},
+	"Stamping Mill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Wąska wieża z omszałego, jasnego kamienia z gigantyczną żabią głową na szczycie oraz kołem wodnym i dwoma ogromnymi młotami po lewej stronie.",
+			"Żabia głowa jest rzeźbiona w szarozielonym kamieniu i zwrócona do przodu, z ciężkimi powiekami i szeroką, na wpół otwartą paszczą.",
+			"Jest osadzona w okrągłym łuku, na przednim końcu zaokrąglonego dachu z jaskrawoniebieskich gontów.",
+			"Tuż pod dachem rynna pełna jaskrawoniebieskiej wody otacza wieżę.",
+			{
+				"working=no": "Koło wodne jest drewniane i stoi nieruchomo w połowie wysokości wieży, pod suchym kamiennym wylewem w dachu.",
+				"working=yes": "Koło wodne jest drewniane i obraca się w połowie wysokości wieży, a strumień wody leje się na nie z kamiennego wylewu w dachu."
+			},
+			{
+				"working=no": "Pod kołem dwa młoty z niebieskimi żelaznymi głowicami leżą obok siebie na ciemnej platformie, połączone z grubymi bębnami opasanymi złotem.",
+				"working=yes": "Pod kołem dwa młoty z niebieskimi żelaznymi głowicami uderzają w górę i w dół o ciemną platformę, napędzane grubymi bębnami opasanymi złotem."
+			},
+			"Na prawo od młotów kamienne schody ze spadzistymi poręczami prowadzą do łukowego wejścia w wieży, w którym wisi postrzępiony zielony mech.",
+			"Niebieska rura z czerwonym zaworem schodzi po tylnej ścianie wieży.",
+			{
+				"working=yes": "Biała para unosi się z rury."
+			}
+		]
+	},
+	"Stonecutter's Camp": {
+		"text": [
+			"Długi, ciężki wóz z zaokrąglonym dachem z jaskrawoniebieskiego płótna, które z jednej strony rozciąga się jako markiza.",
+			"Płótno leży na pięciu drewnianych łukach, z grubą belką wzdłuż góry.",
+			"Markiza sięga do dwóch wysokich słupów i zwisa między nimi postrzępioną krawędzią.",
+			"Wóz ma niskie ściany z desek obramowane ciemnym metalem, a na jego podłodze stoją skrzynie i duże, surowe głazy.",
+			"Koła są z litych drewnianych tarcz z grubymi metalowymi obręczami.",
+			"Pod markizą czerwonobrązowy i szarozielony głaz stoi na kilku deskach, a oparty o niego jest kilof.",
+			"Łopata jest oparta o jedno koło, a przy drugim stoi mała drewniana skrzynka z bryłą ciemnego kamienia."
+		]
+	},
+	"Storage (buildable)": {
+		"text": [
+			"Mała drewniana szopa z otwartymi bokami i dużym zaokrąglonym dachem, uniesiona nad ziemię na czterech krótkich, grubych słupach.",
+			"Dach stanowi około połowy wysokości szopy.",
+			"Jest zrobiony z desek, jaskrawoczerwonych u góry, potem szarobiałych, a na dole ciemnobrązowych, z czarnymi żelaznymi pasami w poprzek.",
+			"Grube, jasne belki powtarzają łuk dachu na obu końcach, a przestrzeń pod łukiem jest wypełniona żółtymi deskami.",
+			"Pod dachem nie ma ścian, tylko słup w każdym narożniku i kilka poręczy wokół podłogi z desek.",
+			"Beczki, skrzynie, wysokie zielone garnki, worki, sterta szarych skał, kwadratowe niebieskoszare kamienie i otwarta skrzynka ze skałami stoją na podłodze.",
+			"Z przodu krótka pochylnia z desek schodzi na ziemię."
+		]
+	},
+	"Supplier": {
+		"text": [
+			"Dwupiętrowy magazyn, na dole z kamienia, na górze z drewna, z tarasem z desek wokół przodu i prawej strony górnego piętra.",
+			"Górne piętro ma stromy, jaskrawoczerwony dach i ściany ze złotobrązowych desek i zielonych paneli.",
+			"Na jego przodzie czerwone drzwi pod własnym małym czerwonym dachem prowadzą na taras, który ma drewnianą balustradę.",
+			"Po prawej stronie tarasu żółto-zielone płótno jest rozpięte na słupach nad workami, beczką i zielonymi glinianymi słojami.",
+			"Parter jest z białego kamienia między jasnymi belkami, z oknami z bursztynowego i pomarańczowego szkła, ostrołukowymi.",
+			"Pośrodku jego przodu kilka kamiennych stopni prowadzi do ciemnoczerwonych drzwi pod wygiętą drewnianą belką.",
+			"Na prawo od tych drzwi, pod tarasem, jest otwarty magazynek ze skrzyniami, słojami i dużymi beczkami, a prowadzi do niego pochylnia z desek.",
+			"Latarnia świecąca na pomarańczowo wisi obok pochylni na wygiętym drewnianym wsporniku, a cały budynek stoi na niskich kamiennych łukach."
+		]
+	},
+	"Tavern": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Wysoki, wąski kamienny dom, dwupiętrowy, z zadaszonym gankiem po prawej stronie.",
+			"Dach domu jest stromy, niebieskoszary i lekko omszały, a jego przednia i tylna połać wyginają się na zewnątrz u dołu.",
+			"Grube drewniane belki leżą wzdłuż lewej i prawej krawędzi dachu i wystają ponad szczyt.",
+			"Okrągły niebieski komin z mosiężnym pierścieniem i szpiczastą metalową nasadką stoi na tylnej połaci.",
+			{
+				"working=yes": "Blady szary dym unosi się spod nasadki komina."
+			},
+			"Ściany są z białego kamienia w brązowej drewnianej ramie, na podstawie z niskich kamiennych łuków.",
+			{
+				"working=no": "Okna na obu piętrach są ostrołukowe, z bursztynowym szkłem i wygiętymi czarnymi prętami.",
+				"working=yes": "Okna na obu piętrach są ostrołukowe, a pomarańczowe światło świeci z ich wnętrza."
+			},
+			"Kilka kamiennych stopni prowadzi do czerwonych drzwi wejściowych, a mały garnek stoi na skrzyni po ich lewej stronie.",
+			"Dach ganku opada od boku domu do dwóch słupów, a pusty drewniany szyld wisi na jego przednim narożniku.",
+			"Pod dachem ganku są drugie czerwone drzwi i stół z desek z ławkami.",
+			"Zielony słój i dwie duże beczki jaskrawoniebieskiej wody stoją tuż przed gankiem."
+		]
+	},
+	"Tea Doctor": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Parterowy dom w kształcie litery L z dużym kotłem na dachu.",
+			"Długa część domu leży wzdłuż tyłu, a krótkie skrzydło wysuwa się do przodu z jej lewego końca.",
+			"Obie części mają zaokrąglone dachy, z jasnym rzeźbionym kamieniem wzdłuż góry, zachodzącymi na siebie zielonymi liśćmi po bokach i wygiętymi belkami z czerwonobrązowego drewna wzdłuż krawędzi.",
+			"Kocioł stoi pośrodku długiego dachu, niebieskoszary i pełen świecącego fioletowego płynu.",
+			"Za nim wznosi się cienki komin, a gruba rura biegnie od boku kotła wzdłuż dachu i w dół tylnej ściany.",
+			{
+				"working=yes": "Morskozielona para unosi się z kotła, szary dym unosi się z komina, a strumień białej pary tryska z rury z tyłu."
+			},
+			{
+				"working=no": "Ściany są morskozielone, z małymi ostrołukowymi oknami z niebieskiego i liliowego szkła.",
+				"working=yes": "Ściany są morskozielone, z małymi ostrołukowymi oknami, z których świeci jaskrawe niebieskie światło."
+			},
+			"Na przedniej ścianie krótkiego skrzydła jest rzeźbiona głowa lisa z dwoma długimi rogami, a słupki narożne po obu jej stronach są zwieńczone niebieskimi pąkami kwiatów.",
+			"Wejście jest w długiej części, na prawo od skrzydła, pod markizą z dużych, jasnoniebieskich płatków.",
+			"Między wejściem a skrzydłem drugi kocioł z fioletowym płynem, z rynienką na boku, stoi na małym żelaznym piecyku.",
+			{
+				"working=yes": "Morskozielona para unosi się z drugiego kotła."
+			}
+		]
+	},
+	"Tea House": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Mały domek z kopułowym dachem z dużych zielonych liści i kotłem stojącym na zewnątrz po jego prawej stronie.",
+			"Liście są jaskrawozielone i spiczaste, zachodzą na siebie rzędami, a najniższe wystają nad ściany.",
+			"Miedzianobrązowe belki wyginają się nad kopułą z jej czterech narożników i krzyżują się na szczycie, nad zwieńczeniem z jasnego, rzeźbionego kamienia.",
+			"Niebieski metalowy komin ze szpiczastą nasadką wystaje z lewej strony kopuły.",
+			{
+				"working=yes": "Szary dym unosi się z komina."
+			},
+			"Skręcone pnie drzew podtrzymują dach, a między nimi są morskozielone ściany malowane w zawijasy, na kamiennej podstawie rzeźbionej w splecione pnącza.",
+			{
+				"working=no": "Niskie okna są ostrołukowe, z niebieskim i liliowym witrażem.",
+				"working=yes": "Niskie okna są ostrołukowe, a świeci z nich jaskrawe, bladoniebieskie światło."
+			},
+			"Po prawej stronie przodu są wąskie, ostrołukowe drzwi z ciemnymi szczelinami, pod własnym małym dachem z liści.",
+			"Za rogiem od drzwi jest duży niebieski metalowy zbiornik z czerwonym kołem zaworu.",
+			"Za zbiornikiem, na kamiennej platformie, stoi kocioł, który jest okrągły, żelazny i pełen jaskrawofioletowego płynu.",
+			{
+				"working=yes": "Cienka para unosi się z kotła."
+			}
+		]
+	},
+	"Temple": {
+		"text": [
+			"Mały kościół z białego kamienia i brązowych belek, ze stromym dachem i okrągłą wieżą wznoszącą się z dachu blisko przodu.",
+			"Wieża ma wąskie bursztynowe okna, spiczasty dach z niebieskoszarego łupka i długie czerwone sztandary z białymi wzorami po bokach.",
+			"Główny dach jest z niebieskoszarego łupka z odrobiną mchu, a każda strona schodzi w dwóch stopniach, które wyginają się na zewnątrz u dołu.",
+			"Na przednim i tylnym końcu dachu grube drewniane belki powtarzają te krzywizny i zawijają się do góry na końcach.",
+			"Ściany są z dużych bloków białego kamienia między ciemnymi belkami, na szerokiej podstawie z szarej cegły.",
+			"Wysokie, ostrołukowe okna z bursztynowego szkła w złotych ramach są osadzone w ścianach, po trzy z każdej strony, jedno z tyłu i jedno z przodu.",
+			"Poniżej przedniego okna kamienne schody prowadzą do szerokiego, niskiego łukowego wejścia bez drzwi, z podłogą z desek w środku.",
+			"Gładka, wąska pochylnia z białego kamienia znajduje się pośrodku schodów, od góry do dołu."
+		]
+	},
+	"Temporary Engineering Station": {
+		"text": [
+			"Mała kuźnia na drewnianym podeście, z małą chatką na lewej połowie i kopułowym ceglanym piecem na otwartym powietrzu na prawej połowie.",
+			"Podest jest uniesiony nad ziemię na krótkich, grubych słupach z niebieskoszarego metalu.",
+			"Chatka ma niski, zaokrąglony dach z desek, jaskrawoczerwony pośrodku i wytarty do bladoszarego po bokach.",
+			"Jej lewa i tylna ściana są z żółtych desek nad pasem zieleni, a strona zwrócona do pieca jest otwarta.",
+			"Z przodu chatki trzy drewniane stopnie prowadzą do otwartego wejścia, a latarnia świecąca na bursztynowo wisi na lewym narożniku.",
+			"W środku są skrzynie, okrągłe słoje i beczka jaskrawoniebieskiej wody.",
+			"Piec to kopuła z niebieskoszarych cegieł, z żarem świecącym na czerwono za rusztem i ceglanym kominem z miedzianym wierzchem.",
+			"Czarne kowadło stoi przed piecem.",
+			"Pod podestem jest długi niebieski zbiornik z okrągłym czerwonym zaworem z tyłu."
+		]
+	},
+	"Temporary Hearth (buildable)": {
+		"states": {
+			"hub": [
+				"0",
+				"1",
+				"2",
+				"3"
+			],
+			"fire": [
+				"lit",
+				"out"
+			]
+		},
+		"text": [
+			"Mała kamienna wiata z kopułowym dachem, otwarta z przodu, zbudowana wokół ognia.",
+			"Dach stoi na grubych, surowych słupach z niebieskozielonego kamienia, ustawionych w półkole wokół tyłu i boków ognia, z przerwami między nimi.",
+			"Długie, ciężkie kamienie leżą w poprzek wierzchołków słupów, a kopuła spoczywa na nich.",
+			"Dwie smocze głowy są wyrzeźbione z tyłu kopuły, zwrócone od siebie, z otwartymi paszczami i obnażonymi zębami.",
+			{
+				"hub=0": "Pośrodku wiaty niski, okrągły kamień paleniska rzeźbiony w zakrzywione linie leży na gołej ziemi.",
+				"hub=1,2,3": "Pośrodku wiaty niski, okrągły kamień paleniska rzeźbiony w zakrzywione linie jest osadzony w szerokiej kamiennej podłodze w kolorach niebieskim i pomarańczowym, z szerokim złotym pierścieniem wokół niego."
+			},
+			{
+				"fire=lit": "Pomarańczowe płomienie wznoszą się z kamienia paleniska.",
+				"fire=out": "Na kamieniu paleniska nie pali się ogień, a kamień jest zimny i niebieskoszary."
+			},
+			{
+				"hub=1,2,3": "Cztery smukłe niebieskie filary stoją w poprzek otwartego przodu, dwa zewnętrzne wysokie, a dwa wewnętrzne niskie, każdy zwieńczony złotym półksiężycem."
+			},
+			{
+				"hub=2,3": "Liściaste zielone krzewy z dużymi czerwonymi kwiatami pokrywają słupy po obu stronach, a rząd paproci rośnie wzdłuż tyłu."
+			},
+			{
+				"hub=3": "Za wiatą stoją dwa krępe cokoły rzeźbione w spirale, a każdy trzyma szeroki złoty półmisek z trzema małymi złotymi miseczkami, a małe rzeźbione kamienie leżą wokół na podłodze."
+			}
+		]
+	},
+	"Tinctury": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Mała chatka z zaokrąglonym dachem, który sięga do podłogi po obu stronach, uniesiona na krótkich metalowych słupach, z czterema grubymi niebieskimi rurami wystającymi z niej.",
+			"Dach jest z jaskrawoczerwonych desek na górze i wytartych białych desek niżej.",
+			"Przód to płaska ściana ze złotobrązowych desek pod grubym drewnianym łukiem.",
+			"Pośrodku niej są czerwone drzwi, z małym gankiem i trzema drewnianymi stopniami.",
+			"Na lewo od drzwi pierwsza rura wychodzi ze szczytu dachu, zgina się nad krawędzią i biegnie w dół do ziemi, obok czerwonego koła zaworu.",
+			{
+				"working=yes": "Biała para unosi się obok rury z zaworem."
+			},
+			"Na prawo od drzwi krótsza rura wychodzi ze ściany i zgina się w dół.",
+			"Po lewej stronie dachu trzecia rura stoi prosto w górę.",
+			{
+				"working=yes": "Szary dym unosi się z pionowej rury."
+			},
+			"Po prawej stronie dachu czwarta rura wystaje i zgina się, a jej szeroki wylot jest skierowany ku ziemi.",
+			"Zielone słoje, skrzynie i beczki stoją na ziemi wokół chatki, a dwie z beczek są pełne jaskrawoniebieskiej wody."
+		]
+	},
+	"Tinkerer": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Mały dom z ciemnego kamienia ze stromym niebieskim dachem, kołami zębatymi na przedniej ścianie i gigantycznym mechanicznym młotem stojącym przy jego prawym boku.",
+			"Dach jest z ciemnoniebieskich gontów między trzema wygiętymi miedzianymi żebrami, z czarnym żelaznym płotem ze spiczastych żerdzi wzdłuż góry.",
+			"Krótkie miedziane kolce stoją wzdłuż jego dolnej krawędzi ze wszystkich stron, a niebieski metalowy komin ze szpiczastą nasadką wznosi się z tyłu.",
+			{
+				"working=yes": "Blady szary dym unosi się spod nasadki komina."
+			},
+			"W przedniej ścianie z ciężkich szaroniebieskich bloków są wąskie ciemnoczerwone drzwi w falistej, ostrołukowej miedzianej ramie.",
+			{
+				"working=no": "Na prawo od drzwi są dwa koła zębate z niebieskiego metalu i mosiądzu, jedno duże i jedno małe, zazębione ze sobą i nieruchome.",
+				"working=yes": "Na prawo od drzwi dwa koła zębate z niebieskiego metalu i mosiądzu, jedno duże i jedno małe, obracają się razem na ścianie."
+			},
+			{
+				"working=no": "Młot jest zamontowany na ceglanej podstawie, między dwiema grubymi mosiężnymi tarczami, a jego ogromna głowica jest uniesiona, nieruchoma, nad ogromnym kowadłem.",
+				"working=yes": "Młot jest zamontowany na ceglanej podstawie, między dwiema grubymi mosiężnymi tarczami, i opuszcza swoją ogromną głowicę na ogromne kowadło."
+			},
+			"Rozgrzane do czerwoności szczeliny świecą w bokach głowicy młota.",
+			"Na lewej ścianie domu są dwa ostrołukowe okna, czerwone w środku, a gruba niebieska rura leży w poprzek tylnej ściany.",
+			{
+				"working=yes": "Biała para unosi się z rury."
+			}
+		]
+	},
+	"Toolshop": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Ciemny kamienny warsztat ze stromym niebieskim dachem i płaskim kamiennym tarasem po prawej stronie, przez który wznosi się ogromny miedziany komin.",
+			"Dach jest pokryty ciemnoniebieskimi gontami, a jego dolne krawędzie są wycięte w szerokie łuki z ostrymi szpicami między nimi.",
+			"Wygięte miedziane listwy obramowują dach na obu końcach, czarny żelazny płot ze spiczastych żerdzi stoi wzdłuż góry, a cienka miedziana rura kominowa ze szpiczastą nasadką wznosi się z tyłu.",
+			"Pod przednią krawędzią dachu niskie schody prowadzą do ciemnoczerwonych drzwi w falistej miedzianej ramie, z jaskrawoczerwonym ostrołukowym oknem po ich lewej stronie.",
+			"Taras ma żelazną balustradę, a beczki jaskrawoniebieskiej wody stoją na nim wokół komina.",
+			"Komin zwęża się ku górze i ma złoty wylot w kształcie gwiazdy.",
+			{
+				"working=yes": "Szary dym unosi się z komina i z rury kominowej."
+			},
+			"Pod tarasem budynek jest otwarty między grubymi kamiennymi filarami, a tam widać piec u dołu komina, z ogniem świecącym na pomarańczowo przez jego szczeliny, i kowadło przed nim."
+		]
+	},
+	"Trading Post": {
+		"text": [
+			"Mały przydrożny targ, z malowanym wozem i drewnianym straganem obok siebie.",
+			"Wóz to kabina z okrągłym wierzchem na czterech dużych szprychowych kołach, z trzema stopniami prowadzącymi do łukowych drewnianych drzwi na przednim końcu.",
+			"Jego dach jest czerwony, a ciemnoniebieskie boki są pomalowane zapętlonymi białymi wstęgami.",
+			"Zielone płótno z turkusowym środkiem leży na wierzchu wozu i zwisa po obu stronach.",
+			"Stragan to mała chatka z żółtych desek z zaokrąglonym dachem, zielonym u góry i szarobiałym niżej.",
+			"Strona zwrócona do wozu jest otwarta nad ladą, na której leżą worki i skrzynia.",
+			"Gruby słup sterczy przez dach straganu, z drewnianym ramieniem, które trzyma szyld w kształcie tarczy nad ladą.",
+			"Niski płot z żerdzi stoi przy obu końcach straganu, a wzdłuż niego są beczki, skrzynie i zielone garnki.",
+			"Na przednim końcu płotu stoi krzywy drogowskaz, ze spiczastą metalową strzałką u góry i latarnią świecącą na pomarańczowo pod nią."
+		]
+	},
+	"Trapper's Camp": {
+		"text": [
+			"Ciężki wóz zbudowany jak klatka na zwierzęta, z drewna i żelaza, z dużą czaszką zwierzęcia z przodu i kolcami na kołach.",
+			"Czaszka jest zamontowana nad przednimi prętami, jest bladozielonobiała, z haczykowatym dziobem, głębokimi oczodołami i długimi, zakrzywionymi zębami zwisającymi w dół.",
+			"Za nią pasy czerwonej skóry z siecią jasnych pęknięć leżą na dachu między zakrzywionymi żelaznymi prętami, a mała okrągła klatka stoi na tylnym końcu.",
+			"Pionowe żelazne pręty zamykają oba końce wozu, a przez nie widać skrzynie, duże białe kości i balię z bladym jajkiem.",
+			"Koła są z niebieskoszarego metalu, większe z tyłu, z ostrymi kolcami wokół obręczy.",
+			"Gruby kolczasty łańcuch zwisa nisko w poprzek przodu.",
+			"Po jednej stronie długi pas czerwonej skóry rozciąga się od dachu nad wygiętym drągiem aż do ziemi.",
+			"W przestrzeni pod nim są stos żelaznych klatek, topór i stalowe pułapki z poszarpanymi zębami."
+		]
+	},
+	"Water Extractor": {
+		"states": {
+			"water": [
+				"Drizzle Water",
+				"Clearance Water",
+				"Storm Water"
+			]
+		},
+		"text": [
+			"Wysoka, okrągła maszyna z niebieskiego metalu, mosiądzu i szkła, szeroka u dołu, z wąską kolumną wznoszącą się ze środka.",
+			"Stoi na grubym, wgniecionym mosiężnym pierścieniu.",
+			"Najniższą częścią jest pas nitowanych niebieskich płyt, a nad nim jest szeroka szklana kopuła z mosiężnymi żebrami.",
+			"Kolumna wznosi się ze szczytu kopuły, z okrągłą szklaną bańką w połowie wysokości, wewnątrz mosiężnych prętów, i niebieskim kominem na górze, który rozszerza się ku brzegowi.",
+			"Trzy mniejsze szklane kule z mosiężnymi nasadkami są ustawione wokół kopuły, połączone z kolumną wygiętymi niebieskimi rurami.",
+			{
+				"water=Drizzle Water": "Jaskrawy limonkowozielony płyn z żółtymi zawijasami wypełnia bańkę, kopułę i kule.",
+				"water=Clearance Water": "Bursztynowopomarańczowy płyn ze złotożółtymi zawijasami wypełnia bańkę, kopułę i kule.",
+				"water=Storm Water": "Jaskrawoniebieski płyn z jaśniejszymi zawijasami wypełnia bańkę, kopułę i kule."
+			},
+			"Z przodu szeroki mosiężny okap wystaje z niebieskich płyt, z dwiema krótkimi rurami na wierzchu, skierowanymi w górę i na zewnątrz.",
+			"Gruby brązowy wylew wychodzi spod okapu i opada ukośnie do ziemi."
+		]
+	},
+	"Weaver": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Drewniany dom z dwóch części, wysokiej po prawej i niskiej po lewej, z jaskrawoczerwonymi dachami nad obiema.",
+			"Niebieskoszara żelazna belka leży wzdłuż każdej strony wyższego dachu, blisko jego dolnej krawędzi.",
+			"Wysoka część ma dwa piętra i nie ma przedniej ściany, więc oba piętra są widoczne.",
+			"Na górze jest strych z podłogą z desek i balustradą, gdzie drewniany szyld w kształcie tarczy wisi na belce pod szczytem dachu.",
+			"Na dole są białe worki, zielone gliniane słoje i skrzynie.",
+			"Niska część ma szerokie czerwone drzwi, a przed nimi stoi pojedynczy słup, z cienkimi, luźnymi linami rozpiętymi od niego do domu.",
+			"Ściany są ze złotobrązowych desek nad zielonymi panelami, wszystkie obramowane ciemnym drewnem.",
+			{
+				"working=no": "Po bokach i z tyłu są małe okna z żółtymi szybami, każde pod własnym małym drewnianym daszkiem.",
+				"working=yes": "Po bokach i z tyłu są małe okna, każde pod własnym małym drewnianym daszkiem, a pomarańczowe światło świeci z ich wnętrza."
+			}
+		]
+	},
+	"Woodcutters Camp": {
+		"text": [
+			"Drewniany wóz z wysokim, zaokrąglonym dachem z czerwonych desek, otwarty z przodu i załadowany kłodami w środku i na zewnątrz.",
+			"Stoi na czterech litych drewnianych kołach z żelaznymi obręczami, a grube niebieskoszare żelazne obręcze wyginają się nad dachem.",
+			"Całe pnie brzozy z grubo zaostrzonymi końcami są przywiązane pasami na zewnątrz, jeden wzdłuż góry, a inne wzdłuż boków.",
+			"Przód to wysoki żelazny łuk, z wiązką łupanego drewna przywiązaną po każdej jego stronie.",
+			"Dwa bardzo duże topory są skrzyżowane na szczycie łuku, a latarnia świeci na pomarańczowo pod nimi.",
+			"Krótka pochylnia z desek prowadzi w górę przez łuk do stosu grubych kłód, który prawie wypełnia wóz.",
+			"Na ziemi obok wozu są dwie skrzynie, sterta ciemnych kłód i pniak z toporem wbitym w wierzch."
+		]
+	},
+	"Workshop": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Niski, ciężki budynek z kłód w kształcie litery L, z dwoma kołami wodnymi i grubą rurą sterczącymi z dachu.",
+			"Długa część litery L wysuwa się do przodu po lewej, a krótka część sięga w prawo z tyłu.",
+			{
+				"working=no": "Większe koło jest do połowy zapadnięte w dach długiej części, z niebieskimi metalowymi łopatkami i spiczastymi drewnianymi zębami, i nie obraca się.",
+				"working=yes": "Większe koło jest do połowy zapadnięte w dach długiej części, z niebieskimi metalowymi łopatkami i spiczastymi drewnianymi zębami, i obraca się, a po nim spływa bladoniebieska woda."
+			},
+			"Po obu stronach koła, w jasnym drewnie w jego środku, jest wyrzeźbiona surowa twarz z długim nosem.",
+			"Za tym kołem niebieska rura wychodzi z dachu i zgina się z powrotem w dół do niego, a mniejsze koło jest w dachu krótkiej części.",
+			{
+				"working=yes": "Bladoniebieska woda pluska na mniejsze koło."
+			},
+			"Wokół kół dach jest zaokrąglony i pokryty postrzępionymi warstwami kory, omszałymi i rdzawymi u góry, a jaśniejszymi niżej.",
+			"Ogromne czerwonawe kłody leżą wzdłuż jego dolnej krawędzi, z końcami ściętymi na tępe szpice.",
+			"Ściany są z ułożonych jedna na drugiej kłód między ciernistymi pniakami, z niskimi, okrągłymi drzwiami z niebieskozielonych desek z przodu długiej części.",
+			{
+				"working=no": "Krótka część jest od spodu otwarta, a ogromna, ząbkowana tarcza piły wisi tam nieruchomo nad dwiema długimi, ciemnymi belkami na ziemi.",
+				"working=yes": "Krótka część jest od spodu otwarta, a ogromna, ząbkowana tarcza piły obraca się tam nad dwiema długimi, ciemnymi belkami na ziemi."
+			}
+		]
+	}
+}

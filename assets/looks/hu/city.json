@@ -1,0 +1,73 @@
+{
+	"BrassForge": {
+		"text": [
+			"Egy hatalmas, négyzet alapú, világos téglatorony, a Sárgaréz Kohó, áll a Citadellától jobbra lévő alacsony sziklahalmon.",
+			"Kőpárkányok futnak körbe a tornyon, sárgaréz gallérú vastag kék csövek vannak az oldalaihoz rögzítve, és két rövid, sárgaréz sapkás kémény áll a tetőn.",
+			"Kis, favázas csarnok kék tetővel áll a bal oldalához építve, mögötte nagy fogaskerekek sorával."
+		]
+	},
+	"Cathedral": {
+		"text": [
+			"A jobb oldali sziklamagaslat tetején áll a Vigyázó Láng Kolostora, fehér kő templom két négyzet alapú toronnyal és magas, éles, halványkék toronysisakokkal.",
+			"Arany fény süt az ívelt ajtóból és a tornyok közötti csúcsíves ablakpárból, és mögöttük a hosszú, sötét csarnok kék ködben tűnik el."
+		]
+	},
+	"Citadel": {
+		"text": [
+			"Alul a Citadella széles és fehér, vastag, ferde falakkal egy magas ívelt kapu két oldalán, és a kapu fölött kunkorodó sötét vasdíszítéssel.",
+			"Onnan a torony lépcsőkben keskenyedik, magas ívek sorai szegélyezik, a tetején lévő két karcsú feléig.",
+			"Belső széleik narancssárgán izzanak, és a köztük lévő sötét panelen narancssárga, leveles hajtást ábrázoló jelkép világít."
+		]
+	},
+	"First Dawn Headquaters": {
+		"text": [
+			"A bal oldali magas szikla legtetején, magasan a síkság fölött áll az Első Hajnal Főhadiszállása.",
+			"Magas, favázas csarnok fehér téglafalakkal, ívelt kék tetővel és két kerek fa kistoronnyal, hegyes kék tetővel, és három nagy küllős fakerék van az oldalához rögzítve."
+		]
+	},
+	"Home": {
+		"text": [
+			"Az előtér füvén, kissé a középtől balra áll az otthonod, egy kis faház.",
+			"Mohos, kék zsindelyes teteje magas, éles csúcsról lejt a földig mindkét oldalon, narancsbarna elülső oldalán két kis hegyes ajtónyílás és fölöttük egy keskeny ablak van.",
+			"Mellette egy szikla van, amelyet egy ráncolt homlokú, hosszú bajszú és szakállú öregember fejévé faragtak."
+		]
+	},
+	"Market": {
+		"text": [
+			"Több száz favázas ház és alacsony kerek torony élénk narancsvörös tetőkkel, a Homályos tér körüli város, áll szorosan egymás mellett a síkságon a Citadella lábánál.",
+			"Apró ablakok izzanak sárgán a falakban, és kék köd száll az utcákon."
+		]
+	},
+	"Obsidian Archives": {
+		"text": [
+			"Egy nagy, szürke kőépület több szárnnyal, az Obszidián Levéltár, áll a füvön a bal oldali domboldal alján.",
+			"Mohos kék tetői ívelt, arannyal szegett csúcsokban végződnek, alattuk borostyánsárga fény izzik csúcsíves ablakok soraiban.",
+			"Az ívelt ajtók pirosak, és vastag zöld repkény fedi az épület jobb végét."
+		]
+	},
+	"PioneersGate": {
+		"text": [
+			"Az erdő szélén, a jobb előtérben áll az Úttörők Kapuja, magas favázas ház fehér falakkal és meredek, mohos kék tetőkkel, amelyek alul kifelé ívelnek.",
+			"Hosszú nyitott szín fedett szekerekkel belül az oldalához van építve, és egy másik, élénkpiros ponyvás szekér áll az elülső lépcsők mellett."
+		]
+	},
+	"Vanguard Spire": {
+		"text": [
+			"Messze a Citadellától balra, a keskeny sötét sziklanyúlvány tetején áll az Élcsapat Tornya.",
+			"Vékony, kerek torony sötét kékesszürkében, függőleges bordákkal és apró horgok gyűrűivel egészen felfelé, tetején nagy karmok köre ível befelé egy üres tér körül."
+		]
+	},
+	"whole view": {
+		"text": [
+			"Egy széles, ködös völgy felülről nézve, közepén hatalmas fehér toronnyal, mögötte még nagyobb vulkánnal.",
+			"Bal oldalon az ég halványkék és krémszínű, a felhőkben egy kevés arannyal, jobb felé pedig mély kék viharrá sötétedik.",
+			"A vulkán kitölti a hátteret a középtől jobbra, szürkészöld lejtőin izzó narancssárga lávacsíkokkal, a teteje a viharban rejtőzik.",
+			"A lábánál álló fehér torony a Citadella, amely a tetején kettéhasad.",
+			"Élénk narancssárga fény ég a hasadékban, és narancssárga tűz sugara lő ki belőle egyenesen felfelé a felhők közé.",
+			"A Citadellától balra keskeny sötét sziklanyúlvány áll alacsony, párás dombok előtt, jobbra pedig csupasz szikla alacsony halma fekszik.",
+			"Lapos síkság terül el a torony előtt, és közelebb hozzád sötét erdősáv szeli át a völgyet, a fák között köddel.",
+			"A bal előtérben szikláktól tarkított zöld domboldal emelkedik egy magas sziklához, amelynek lapos teteje kihajlik a függőleges mélység fölé, és világos ösvény kanyarog fel hozzá.",
+			"Jobbra egy második sziklás magaslat emelkedik ki az erdőből, vastag köd száll le róla."
+		]
+	}
+}

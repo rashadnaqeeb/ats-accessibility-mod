@@ -1,0 +1,123 @@
+{
+	"Trader - Glade 01": {
+		"text": [
+			"Un renard de profil, le menton levé haut, sur un fond vert foncé.",
+			"L'œil visible est vide et d'un blanc argenté, et des traînées noires ramifiées descendent de l'œil le long de la joue.",
+			"Une fourrure orange vif couvre l'arcade et la joue en touffes pointues, et le museau et la gorge sont blanc crème, avec la bouche fermée et un nez sombre.",
+			"Les longues oreilles sont couchées en arrière, gris-bleu et dures, faites d'une matière plus proche de la corne que de la fourrure.",
+			"Une pointe grise recourbée sort sur le côté de la mâchoire, et la fourrure hirsute du cou est un mélange de gris, de blanc et d'orange.",
+			"Le renard a l'air solennel et rêveur."
+		]
+	},
+	"Trader - Glade 02": {
+		"text": [
+			"Une vieille créature courbée, semblable à un reptile, avec un énorme museau arrondi et de longs cheveux blancs.",
+			"Les cheveux sont raides, séparés par une raie au milieu, et pendent des deux côtés du visage.",
+			"La peau est coriace, jaune sable sur le museau et gris-bleu autour des yeux.",
+			"Un symbole fait d'une seule ligne anguleuse et sinueuse est peint en bleu pâle sur le côté du museau.",
+			"Un petit œil rougeâtre est visible, aux paupières lourdes et triste.",
+			"La bouche est un peu entrouverte et montre quelques dents émoussées, et une frange en désordre pousse le long de la mâchoire inférieure.",
+			"Le fond est bleu foncé, et la créature a l'air fatiguée et douce."
+		]
+	},
+	"Trader - Glade 03": {
+		"text": [
+			"La tête d'un renard couverte de grandes écailles en forme de feuille, du sommet du crâne jusqu'au nez.",
+			"Les écailles sont dentelées et nervurées, et elles se chevauchent sur le front et le long du dessus du museau, du rouge foncé et de l'orange au sommet du crâne jusqu'au jaune doré près du nez.",
+			"Deux yeux bleus lumineux regardent de chaque côté, sous des sourcils blancs hérissés.",
+			"Les joues sont rouges et blanches, et en dessous, les longues touffes blanches de la mâchoire durcissent en crochets lisses et courbes.",
+			"Une peau grise et craquelée apparaît sur le cou.",
+			"La tête est baissée et tournée en partie sur le côté, sur un fond terne gris olive, et le regard du renard est fixe et menaçant."
+		]
+	},
+	"Trader 0 - General": {
+		"text": [
+			"Une jeune femme humaine dans un capuchon de pluie jaune, qui regarde vers le haut et au loin avec un petit sourire plein d'espoir.",
+			"Ses cheveux ondulés, noir bleuté, sont trempés, avec des boucles libres collées sur son front et ses joues.",
+			"Elle a de grands yeux brun foncé, des sourcils foncés, la peau brun clair et des lèvres pleines et rosées, et des gouttes de pluie brillent sur sa joue.",
+			"Le capuchon est large et souple, jaune vif là où la lumière le touche et brun doré dans les plis.",
+			"La pluie tombe en longues lignes obliques sur un ciel gris-bleu, plus clair devant son visage.",
+			"Elle a l'air chaleureuse et amicale, et la pluie ne la dérange pas."
+		]
+	},
+	"Trader 1 - First Dawn Company": {
+		"text": [
+			"Une grenouille au visage très gras, avec un sourire rusé aux lèvres violettes qui va d'un côté de la tête à l'autre.",
+			"Le visage remplit presque tout le portrait, large et rond, à l'intérieur du bord sombre d'un capuchon.",
+			"Deux grands sourcils bosselés ressortent du haut de la tête et pèsent sur de petits yeux jaune-orange, l'un ouvert et l'autre plissé dans l'ombre.",
+			"La peau est tachetée de vert mousse, de jaune et de gris, couverte de verrues et de plis, avec une fine cicatrice sur un sourcil.",
+			"Sous la bouche, des mentons pâles pendent en plis épais et mous.",
+			"Le fond est d'un brun violacé terne, et la grenouille a l'air content d'elle et amusée."
+		]
+	},
+	"Trader 2 - Brass Order": {
+		"text": [
+			"Un vieux castor bourru, le menton levé sous une pluie battante, qui sourit en montrant une dent en or.",
+			"Le dessus de sa tête est couvert d'une fourrure mouillée bleu foncé qui se dresse sur l'arcade, et ses yeux sont plissés en fentes pâles.",
+			"Il a un large nez gris foncé et des moustaches touffues, de couleur crème, couchées sur ses joues.",
+			"Sa barbe énorme est rousse et crème, tressée en nattes très épaisses qui remplissent toute la partie basse du portrait.",
+			"Sa dent de devant est un gros bloc d'or, et les dents à côté brillent en orange.",
+			"Des traînées blanches de pluie traversent en oblique un ciel froid gris-bleu, et il a l'air dur et têtu."
+		]
+	},
+	"Trader 3 - Ancient": {
+		"text": [
+			"Une lourde créature sans yeux, avec une grande tête dorée en forme de dôme, encadrée de longs cheveux blancs.",
+			"Le haut du visage n'est que peau bosselée jaune-orange, brillante sur le dessus, avec un tourbillon rond de rides sur un côté.",
+			"Sous le dôme, une seule large bouche fermée traverse toute la tête, sa lèvre supérieure formant une rangée de plis épais.",
+			"Les cheveux hirsutes pendent du haut de la tête sur les épaules, où ils s'assombrissent en gris et en brun.",
+			"Le fond est uni, bleu foncé, et la créature est assise tranquillement, sans aucune expression lisible."
+		]
+	},
+	"Trader 4 - Vanguard of the Stolen Keys": {
+		"text": [
+			"Une femme lézard élégante, avec une épaisse crinière de cheveux, qui jette un regard vers le bas et de côté avec un léger sourire froid.",
+			"Son visage est long et lisse, avec un museau arrondi couleur sable qui s'incurve vers le bas, et un duvet blanc le long de la joue.",
+			"Un œil ambre est visible, avec une pupille en fente et un épais bord noir.",
+			"Ses cheveux sont noir bleuté foncé, avec une longue frange brun châtain, et ils pendent en ondulations lâches au-delà de son long cou.",
+			"Elle porte un col sombre bordé de métal, et un col de fourrure blanche et grise sur une épaule.",
+			"Une lumière douce venue d'un ciel lilas et rose tombe sur le bord de ses cheveux, et elle a l'air sûre d'elle et intelligente."
+		]
+	},
+	"Trader 5 - Royal Trading Company": {
+		"text": [
+			"Un chevalier à tête d'oiseau, dans un casque d'acier, vu de côté sur un fond orange vif.",
+			"Le casque est lisse et gris-bleu, en forme de tête de perroquet, avec une crête relevée sur le dessus et un bec de métal pointu et recourbé à l'avant.",
+			"À travers une grande ouverture oblique pour l'œil, un seul œil jaune regarde fixement, dans une peau foncée et ridée.",
+			"En dessous, une fente courbe sur le côté du bec de métal laisse voir à l'intérieur le propre bec noir bleuté du chevalier, légèrement ouvert.",
+			"De fines lignes en spirale sont gravées le long de la mâchoire.",
+			"D'épaisses plumes rouge foncé sortent de sous le casque, à côté d'une lourde plaque d'épaule arrondie.",
+			"La tête est inclinée vers l'avant, et le chevalier a l'air sévère."
+		]
+	},
+	"Trader 6 - Wandering Merchant": {
+		"text": [
+			"Une belle femme semblable à une chouette, qui regarde droit devant elle sous un capuchon sombre et pointu, calme et un peu triste.",
+			"Sa peau est bleu pâle, avec des lèvres gris-bleu, un petit nez et un menton pointu.",
+			"Des plumes blanches et orange poussent sur son visage en forme de masque, depuis l'arête du nez sur les pommettes, et se terminent en pointes aiguës.",
+			"Ses yeux ambre sont grands, aux paupières sombres, avec de longs cils noirs.",
+			"D'autres plumes blanches couvrent son front, et de longues plumes blanches, grises et orange rouille pendent des deux côtés de son visage à la place des cheveux.",
+			"La lumière est douce et tombe seulement sur son visage."
+		]
+	},
+	"Trader 7 - Trickster": {
+		"text": [
+			"Une silhouette sombre à capuchon, avec une tête de cheval, penchée et silencieuse.",
+			"Une lourde cape gris fumée couvre la tête et le cou, son bord avant déchiré en longues pointes noires qui pendent au-delà de l'arcade.",
+			"Seul le bas du visage se voit nettement : un long museau gris foncé, mince et finement ridé, avec une large narine et une bouche fermée et tombante.",
+			"Le tissu couvre entièrement les yeux, mais une faible lumière rouge brille à travers, à l'endroit d'un œil, au-dessus d'une zone de fines lignes enroulées.",
+			"Au-dessus de la silhouette, le fond est strié de bleu d'orage, et sous le museau il devient or chaud et brumeux.",
+			"L'ambiance est étrange et mélancolique."
+		]
+	},
+	"Trader 8 - Syndicate": {
+		"text": [
+			"La tête d'une créature semblable à un insecte, penchée sur le côté et qui regarde de sous un capuchon.",
+			"Le capuchon est en tissu gris-bleu foncé, avec une large bordure anguleuse d'un or terne.",
+			"Le visage à l'intérieur est dur, blanc grisâtre et craquelé, avec un creux sombre dans le front.",
+			"Un œil est visible, étroit et d'un rouge lumineux, avec une pupille en fente, tandis que l'autre côté du visage est dans l'ombre du capuchon.",
+			"À la place d'une mâchoire, deux paires de crocs courbes d'un rouge lumineux se referment autour d'une bouche noire, une paire à l'intérieur de l'autre.",
+			"Des plis pâles et annelés d'un corps de larve se voient sous le capuchon à gauche, et le fond est vert foncé."
+		]
+	}
+}

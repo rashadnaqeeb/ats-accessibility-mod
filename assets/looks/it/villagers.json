@@ -1,0 +1,163 @@
+{
+	"Bat female": {
+		"text": [
+			"Una pipistrella alta e snella che sta su due gambe, vestita di blu scuro, con ali al posto delle braccia e un secondo paio di braccia di ottone.",
+			"Due orecchie corte e appuntite si rizzano dal cappuccio, che ha un bordo azzurro pallido.",
+			"Dentro il cappuccio ci sono due occhi rossi, un pezzo appuntito d'argento sulla fronte e una maschera di metallo grigio con due lunghe zanne che copre il naso e la bocca.",
+			"Le spalle sono nude, e le ali partono da lì: lunghe braccia grigie con artigli uncinati, e pelle rosso scuro tesa tra le ossa delle dita.",
+			"Una piastra di ottone è legata intorno alla sua vita, con una lente rossa rotonda che brilla al centro.",
+			"Le braccia di ottone sono attaccate ai lati della piastra, e hanno polsini spessi e squadrati e pinze curve al posto delle mani.",
+			"I suoi pantaloni sono blu, e gli alti stivali neri finiscono in artigli."
+		]
+	},
+	"Bat male": {
+		"text": [
+			"Un pipistrello magro che sta su due gambe, con lunghe ali al posto delle braccia e un secondo paio di braccia di ottone.",
+			"Indossa un cappuccio rosso che si allarga in una corta mantellina con un bordo dorato spento, e due orecchie grigie, alte e strette, sporgono verso l'alto attraverso la parte superiore del cappuccio.",
+			"Dentro il cappuccio, una maschera di metallo grigio con fori per respirare e due lunghe zanne bianche copre il viso.",
+			"Le ali escono da sotto la mantellina: lunghe braccia grigio pallido con artigli blu ardesia, e pelle rosso scuro tesa tra le ossa delle dita.",
+			"Una piastra di ottone copre la parte anteriore del suo corpo, con una lente rossa rotonda che brilla al centro.",
+			"Le braccia di ottone sono attaccate ai lati della piastra, e hanno polsini spessi e squadrati e pinze curve al posto delle mani.",
+			"I suoi pantaloni sono marroni, e gli stivali scuri finiscono in artigli."
+		]
+	},
+	"Beaver female": {
+		"text": [
+			"Una castora bassa e tozza che sta su due gambe, con un cappuccio verde vivo.",
+			"Il viso rotondo e peloso è arancione dorato sulle guance e bianco intorno agli occhi e sopra la bocca.",
+			"Ha occhi marroni con ciglia scure, un naso stretto grigio-blu e una piccola bocca che si piega verso il basso agli angoli.",
+			"Il cappuccio si allarga in una corta mantellina sfilacciata sulle spalle, e sotto la mantellina ci sono maniche verdi e lunghi guanti marroni.",
+			"Indossa un top blu trapuntato, e sopra lo stomaco un corsetto di pelle marrone allacciato davanti.",
+			"Sotto il corsetto ci sono una cintura larga con una fibbia d'argento, pantaloni di pelle marrone e stivali grigi infangati.",
+			"Una lunga gonna verde pende dalla parte posteriore della cintura, aperta davanti, e una larga coda piatta grigia segnata da squame sporge sotto l'orlo della gonna."
+		]
+	},
+	"Beaver male": {
+		"text": [
+			"Un vecchio castoro basso e molto largo che sta su due gambe, con un lungo cappotto verde e un cappuccio profondo.",
+			"Il viso è coperto di pelo arancione-marrone, con occhi piccoli, un naso lucido grigio-blu e un'espressione corrucciata.",
+			"Ha folti baffi bianchi e una lunga barba color crema che finisce a punta sotto il petto.",
+			"Il cappotto pende aperto su una camicia marrone scuro, e una cintura di pelle marrone lo tiene in vita.",
+			"Le maniche del cappotto sono cucite con punti grossolani, e pesanti guanti di pelle coprono le mani e gli avambracci del castoro.",
+			"Le gambe sono corte e spesse, in pantaloni neri e grandi stivali marroni con la punta rotonda.",
+			"Una larga coda piatta grigia sporge da sotto la parte posteriore del cappotto."
+		]
+	},
+	"Foxes female": {
+		"text": [
+			"Una volpe snella che sta su due gambe, vestita di verde, con lunghe spine curve che crescono dagli avambracci e dai polpacci.",
+			"Il viso è arancione sopra e bianco sotto, con occhi azzurro pallido, obliqui e luminosi, e una macchia blu sotto ciascuno.",
+			"Le orecchie verde petrolio sono lunghe, rigide e puntate all'indietro.",
+			"I suoi capelli sono fatti di grandi foglie arancioni con le punte bianche, a strati fino alle scapole.",
+			"Indossa un top verde corto con un motivo di foglie, che lascia nuda la vita rosso-marrone, e una piastra sulla spalla destra.",
+			"Sotto la cintura ha piastre marroni sui fianchi e leggings verdi aderenti.",
+			"Le braccia hanno pelo pallido e ispido che diventa nero sulle mani, e i piedi nudi sono neri.",
+			"Una folta coda arancione pende fino a terra dietro di lei, con punte di freccia verdi lungo il centro e la punta bianca."
+		]
+	},
+	"Foxes male": {
+		"text": [
+			"Una volpe magra che sta su due gambe, vestita con un'armatura verde petrolio e rame, con lunghe spine curve che crescono dagli avambracci e dai polpacci.",
+			"Il viso è arancione sopra e bianco sotto, con un naso blu-nero e occhi azzurro pallido, obliqui e luminosi.",
+			"Le orecchie verde petrolio sono lunghe, rigide e puntate all'indietro, e sotto due corna grigie piegate crescono dal collo.",
+			"Ampie piastre appuntite coprono le spalle, con piume verde petrolio che pendono da sotto quella destra, e il suo pettorale verde petrolio ha un motivo di foglie.",
+			"Indossa pantaloni larghi verde petrolio e marroni, raccolti al ginocchio.",
+			"Le braccia hanno pelo bianco che diventa nero sulle mani, e gli stinchi sono rosso ruggine, sopra piedi neri nudi.",
+			"Una lunga coda arancione pende fino a terra dietro di lui, con punte di freccia verde petrolio lungo il centro e la punta bianca."
+		]
+	},
+	"Frog female": {
+		"text": [
+			"Una rana robusta con i fianchi larghi, che sta su due gambe, in un abito corto azzurro pallido, con un corno rosso aguzzo sopra ogni occhio.",
+			"La testa è liscia e verde, con una bocca larga e pallida che si piega leggermente verso il basso, e occhi rossi con palpebre pesanti e bordi neri.",
+			"I corni sono sottili, e si curvano verso l'alto e verso l'esterno.",
+			"Piccole macchie gialle punteggiano le guance, e strisce rosse scendono lungo la parte posteriore della testa.",
+			"L'abito non ha maniche.",
+			"L'abito ha un largo colletto dorato che finisce a punta davanti, e una cintura dorata con un fermaglio rotondo a forma di foglia di ninfea.",
+			"Fasce dorate e marroni circondano la parte superiore delle braccia, i polsi e le caviglie.",
+			"I suoi avambracci sono spessi e forti, con grandi mani blu, e le gambe muscolose sono verde spento, con piedi lunghi, piatti e nudi."
+		]
+	},
+	"Frog male": {
+		"text": [
+			"Una rana enorme e pesante che sta su due gambe, con un corno sopra ogni occhio, una grossa pancia rotonda e braccia molto muscolose.",
+			"La testa è larga e piatta, senza collo, e la bocca larga si piega verso il basso sopra un doppio mento.",
+			"Gli occhi sono rosso vivo, i suoi corni sono spessi e verdi con le punte blu-nero, e c'è un disco pallido su ogni lato della testa al posto dell'orecchio.",
+			"La schiena e le braccia sono verde vivo, e il petto e la pancia sono nudi, pallidi e lisci.",
+			"Indossa solo un corto gonnellino bianco plissettato, con linguette rosso scuro bordate d'oro appese, protezioni rosso scuro allacciate sugli avambracci e fasce rosso scuro intorno agli stinchi.",
+			"Le grandi mani sono blu, con dita spesse e smussate.",
+			"I piedi nudi sono blu-verde, lunghi e piatti, e larghi alle dita."
+		]
+	},
+	"Harpy female": {
+		"text": [
+			"Una donna alta e snella con la pelle blu, le braccia piumate e le lunghe gambe sottili di un uccello, con un cappuccio e un cappotto bianchi.",
+			"Il cappuccio sporge sulla fronte in una lunga punta, a forma di becco, con una piccola cresta blu in cima e una fodera dorata.",
+			"Dentro il cappuccio, i capelli bianchi incorniciano un viso umano delicato con sopracciglia scure e arcuate, occhi ambra e una piccola bocca scura.",
+			"Indossa un corpetto aderente viola con rifiniture dorate, e leggings viola scuro con fasce dorate.",
+			"Il cappotto bianco è aperto davanti e si svasa dietro di lei.",
+			"Piume bianche coprono le braccia fino alle mani blu.",
+			"Piume più lunghe pendono da dietro le mani fino sotto le ginocchia, blu ardesia sulle punte.",
+			"Sotto i leggings le gambe sono nere e molto sottili, con grandi piedi d'uccello grigio-blu."
+		]
+	},
+	"Harpy male": {
+		"text": [
+			"Un uomo alto e magro con la pelle blu, le braccia piumate e le gambe di un uccello, con un cappuccio e una giacca a code bianchi.",
+			"Il cappuccio sporge sulla fronte in una lunga punta, a forma di becco, con una piccola cresta blu in cima.",
+			"Dentro il cappuccio c'è un viso umano magro con sopracciglia scure, occhi infossati rosso-marrone e una bocca che non sorride, e una lunga ciocca di capelli bianchi pende su ogni lato.",
+			"La giacca a code chiara ha risvolti scuri rifiniti d'oro, ed è aperta su un gilet rosso.",
+			"Folte piume bianche coprono le braccia fino alle mani rosso-marrone.",
+			"Piume più lunghe pendono da dietro le mani fino sotto le ginocchia, bianche che diventano blu ardesia.",
+			"I suoi pantaloni blu-viola sono raccolti sotto il ginocchio.",
+			"Da lì in giù le gambe sono nere e molto sottili, con grandi piedi d'uccello blu-grigio."
+		]
+	},
+	"Human female": {
+		"text": [
+			"Una giovane donna in un lungo cappotto giallo, con un guscio di legno sulla schiena alto quasi quanto lei.",
+			"Il guscio ha la forma di mezzo uovo, con la punta in alto e il lato cavo rivolto verso di lei.",
+			"Il guscio è fatto di assi consumate dalle intemperie e di strisce di legno incrociate.",
+			"La parte superiore del guscio si protende in avanti sopra la testa e i suoi lati si curvano intorno a lei, così da dietro si vedono solo l'orlo e gli stivali.",
+			"Sotto il cappuccio giallo, una frangia scura cade su un viso pallido e stretto con occhi marroni e un mento appuntito.",
+			"Molte parti del cappotto sono di pelle scura: un gilet borchiato sul petto, un corsetto con fermagli d'acciaio, una spessa cintura marrone e pannelli lungo i lati della gonna.",
+			"Le maniche finiscono in ampi polsini, e l'orlo è infangato.",
+			"I guanti e gli stivali sono neri."
+		]
+	},
+	"Human male": {
+		"text": [
+			"Un uomo robusto in un lungo impermeabile giallo, con un enorme guscio di legno legato alla schiena.",
+			"Il guscio ha la forma di mezzo uovo, con la punta in alto e il lato cavo rivolto verso di lui.",
+			"La parte superiore del guscio si protende in avanti sopra la testa, i lati si curvano intorno a lui, e il guscio scende quasi fino agli stivali.",
+			"L'esterno del guscio è fatto di assi consumate dalle intemperie e di strisce di legno incrociate, così da dietro l'uomo è quasi completamente nascosto.",
+			"Sotto il cappuccio giallo c'è un viso pallido, magro e stanco, con sopracciglia marroni abbassate, barba grigia corta e una bocca che si piega verso il basso.",
+			"Le cinghie scure del guscio passano sulla corta mantellina abbottonata dell'impermeabile.",
+			"L'impermeabile ha cuciture grossolane sulle maniche, ampi polsini, una cintura rosso-marrone e un orlo infangato.",
+			"Indossa guanti marroni e stivali di gomma grigi."
+		]
+	},
+	"Lizard female": {
+		"text": [
+			"Una lucertola robusta che sta su due gambe, con un largo cappello di paglia poco profondo con la punta d'acciaio.",
+			"Ha un muso liscio marrone chiaro, una mascella inferiore pallida e occhi dorati.",
+			"Lunghi capelli rossi lisci le cadono sulla schiena da sotto il cappello.",
+			"Indossa una giacca nera corta rifinita di pelliccia bianca, sopra un top rosso vivo allacciato in vita.",
+			"I suoi leggings sono rossi davanti e scuri sui lati, bordati della stessa pelliccia bianca.",
+			"Le mani sono scure, e gli alti stivali scuri hanno una piastra pallida sopra la punta.",
+			"Una spessa coda marrone chiaro si curva dietro di lei, quasi fino a terra."
+		]
+	},
+	"Lizard male": {
+		"text": [
+			"Una lucertola tarchiata che sta su due gambe, con un largo cappello di paglia, con la schiena curva e le ginocchia piegate.",
+			"Il cappello è un cono largo e poco profondo con la punta d'acciaio, e sta così in basso che nasconde gli occhi.",
+			"Sotto la tesa c'è un muso pesante e smussato, arancione-marrone sopra e crema sotto, con una bocca lunga, ondulata e chiusa.",
+			"Un vello ispido rosso-marrone si rizza intorno al collo spesso e pende lungo la schiena fino a una punta irregolare.",
+			"Indossa una tunica blu-viola scuro, avvolta sul petto e stretta da una cintura marrone, con punte frastagliate sulle spalle e corte maniche marrone chiaro.",
+			"Bende grigie sono avvolte intorno ai suoi avambracci e alle mani.",
+			"I suoi pantaloni larghi sono infilati in alti stivali neri.",
+			"Una lunga coda spessa pende dietro di lui, avvolta in bende grigie da un'estremità all'altra."
+		]
+	}
+}

@@ -1,0 +1,20 @@
+{
+	"BlueFaction": {
+		"text": [
+			"Egy halvány, erezett kőből faragott láng élénkkék alapon.",
+			"Az alsó széle csipkés vonal mentén le van vágva, alatta és az oldalán lefelé cikcakkos villámok futnak."
+		]
+	},
+	"GreenFaction": {
+		"text": [
+			"Egy halvány, erezett kőből faragott láng élénkzöld alapon.",
+			"A közepe tüskés növény alakjában ki van vágva, körülötte ívelt tövisek és szárak kunkorodnak."
+		]
+	},
+	"OrangeFaction": {
+		"text": [
+			"Egy halvány, erezett kőből faragott láng sötét narancssárga alapon.",
+			"Három éles, keskeny rés vág bele alulról fölfelé, a középső sokkal magasabb a másik kettőnél, és egy kőpiramis csúcsa áll alatta."
+		]
+	}
+}

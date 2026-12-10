@@ -1,0 +1,231 @@
+{
+	"Bay": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Egy óriás moszatokból és óriás kancsóvirágokból álló erdő, homokon és mohán.",
+			"A moszat élénkzöld, olyan magas, mint a fák, hosszú, széles, hullámos levelei vannak, és olyan sűrűn nő, hogy egyetlen összegabalyodott tömeget alkot.",
+			"A kancsóvirágok a moszat között nőnek, és nagy, külön csoportokat is alkotnak.",
+			"Mindegyik egy kövér, üreges zsák, széles, nyitott szája körül vastag, vörösesbarna ajkakkal.",
+			"Egy hosszú zöld levél hajlik a száj fölé fedőként, közepén vörösesnarancs csíkkal.",
+			"A tisztásokat olívazöld hínár és moha borítja, narancssárga homokcsíkokkal és sötétebb kékeszöld foltokkal.",
+			{
+				"season=Drizzle": "Enyhe eső esik, a fény lágy és szürkés, a zöldek mélyebbek.",
+				"season=Clearance": "A levegő tiszta, meleg, sárgás fény teszi világosabbá a zöld leveleket és a narancssárga homokot.",
+				"season=Storm": "Erős eső esik hideg, kék homályban, a moszat sötét kékeszöld, és a kancsóvirágok piros ajkai kitűnnek."
+			}
+		]
+	},
+	"Cave": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Egy kopár fákból álló erdő, amelyek a leveleik helyett nagy sziklatömböket tartanak.",
+			"A törzsek és a gyökerek csavarodottak és szürkésbarnák, megmarkolják a kékesszürke sziklákat, és a föld fölött tartják őket.",
+			"A sziklák közül sok éles csúcsban végződik, így az erdő szaggatott, hegyes kövek tömege.",
+			"Más törzsek hosszú, lombtalan tüskékként nőnek fel a kövek között.",
+			"Levél egyáltalán nincs, csak élénk sárgászöld moha van a sziklák repedéseiben.",
+			"A tisztásokon sötét pala foltjai látszanak ki a barna földből.",
+			"A többit vékony, mohás fű borítja olíva- és sárgászöld színben.",
+			{
+				"season=Drizzle": "Enyhe eső esik, a tompa szürke fényben a sziklák hideg kékesszürkék, élükön nedves fénnyel.",
+				"season=Clearance": "A tiszta, meleg fényben a kő minden éle látszik, a sziklák halványabb szürkék lesznek, és a csupasz talaj világosbarna.",
+				"season=Storm": "Erős eső esik, és minden sötét, hideg kék."
+			}
+		]
+	},
+	"Coral Forest": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Egy élénk színű korallokból, kagylókból és hatalmas levelekből álló erdő, amely szárazföldön nő.",
+			"Háromféle fa nő itt, mindegyik a saját ligetében.",
+			"Az elsők élénk bíborvörös korallok, vastag kékeszöld szárral és felálló, hegyes ágakból álló koronával.",
+			"A másodikak óriás kagylók halmai: csíkos kagylók és felcsavarodó csigaházak szürke, ibolyaszínű és kék árnyalatban.",
+			"E kagylók egy része nyitva van, belül mélylila, és villás ágú, halvány orgonaszínű korall nő ki belőlük.",
+			"A harmadikaknak nagyon nagy, lehajló leveleik vannak ívelt kék száron, élénkzöldek ibolyaszínű foltokkal.",
+			"Sötét kékeszöld moszat nő a fák töve körül.",
+			"A nyílt talaj barna sár, zöld moha és kékeszöld foltok kavargó összevisszasága.",
+			{
+				"season=Drizzle": "Enyhe eső esik, és a lágy, tompa fényben a korallok bíborszíne egy kicsit sötétebb.",
+				"season=Clearance": "A fény élénk és tiszta, a rózsaszín, az ibolyaszín és a zöld a legerősebb.",
+				"season=Storm": "Erős eső esik kék sötétségben, és a színek hidegek és tompák lesznek."
+			}
+		]
+	},
+	"Cursed Royal Woodlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Egy halott, halvány szürke erdő, csavarodott fákkal, egyetlen levél nélkül, sötét talajú tisztások körül.",
+			"A fák görbék és hajlottak, csupasz, ívelt ágaik éles, horgas csúcsban végződnek.",
+			"Olyan közel nőnek egymáshoz, hogy az erdő halvány ágakból álló egyetlen sűrű gubanc.",
+			"Néhány törzsön tompa sárga folt van, ez az erdő egyetlen meleg színe.",
+			"Fagyos kék páfrányok nőnek a tisztások szélén.",
+			"A nyílt talaj nagyon sötét, palakék, majdnem fekete.",
+			"Helyenként egy régi kikövezett út kockakövei látszanak, ívelt sorokban lerakva.",
+			{
+				"season=Drizzle": "Enyhe eső esik, a szürke fényben a halvány ágak kitűnnek a mély árnyékból.",
+				"season=Clearance": "A fény tiszta, de hideg, és az egész erdő halvány kékeszöld lesz.",
+				"season=Storm": "Erős eső esik, és minden mély, éjkék, a csupasz ágakon halvány fénnyel."
+			},
+			"A vidék szomorúnak és ellenségesnek látszik."
+		]
+	},
+	"Moorlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Egy óriási virágokból álló erdő, sötétpiros és halvány szürke virágokkal, rozsdaszínű talajú tisztások körül.",
+			"Mindegyik virág akkora, mint egy fa koronája, és olyan közel nőnek egymáshoz, hogy felülről mindent eltakarnak, ami alattuk van.",
+			"A piros és a halvány virágok csomókban, vegyesen nőnek.",
+			"A piros virágoknak hegyes szirmaik vannak, a szélükön élénkpirosak, a közepük felé sötétebbek.",
+			"A halvány virágok ezüstös, szürkés orgonaszínűek, minden szirmuk széle világosabb.",
+			"Vastag, szürke, tüskés szárak kígyóznak a talajon a tisztások szélén.",
+			"A nyílt talaj rozsdavörös és narancssárga, kékesszürke csíkokkal tarkított, durva föld.",
+			{
+				"season=Drizzle": "Enyhe eső esik, és a tompa fény elhalványítja a piros és a halvány virágokat is.",
+				"season=Clearance": "Meleg, aranyszínű fény teszi világosabbá a tájat, a piros virágok élénkek, a halványak pedig krémszínűnek látszanak.",
+				"season=Storm": "Erős eső esik sötét, ibolyáskék homályban, a halvány virágok palakékek, a pirosak pedig mélyen sötétpirosak."
+			}
+		]
+	},
+	"Poro Biome": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Egy sűrű zöld bambuszerdő, amely addig tart, ameddig a szem ellát.",
+			"Minden fa hosszú, keskeny, lehajló levelekből álló magas csomó, amely csúcsban végződik, felül élénkzöld, alul mélyzöld.",
+			"Vékony, tagolt nádszálak látszanak itt-ott az erdő szélén.",
+			"A fák közel nőnek egymáshoz, és a köztük levő terek sötétzöld árnyékban vannak.",
+			"A nyílt talaj puha zöld moha világos és sötét foltokban, narancsbarna földcsíkokkal és néhány kékesszürke kőlappal.",
+			"Az erdő csendesnek és védettnek látszik.",
+			{
+				"season=Drizzle": "Enyhe eső esik, és a lágy fényben a levelek hűvösnek és nedvesnek látszanak.",
+				"season=Clearance": "A levegő tiszta, és a meleg fény sárgás árnyalatot ad a fák csúcsának, mély kék árnyékok fölött.",
+				"season=Storm": "Erős eső esik, az erdő szélei feketék, és csak a legközelebbi levelek kapnak hideg, kékeszöld fényt."
+			}
+		]
+	},
+	"Royal Woodlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Egy sűrű, sötétzöld erdő, ahol nagy, kerek koronájú fák és hegyes fenyők nőnek egymás mellett.",
+			"A kerek fáknak vastag, szürke, csomós törzsük van, a koronájuk telt és sima, majdnem tökéletes kupola.",
+			"A köztük álló fenyőknek rongyos ágrétegeik vannak. Egyesek lenyúlnak a földig, mások magasan kezdődnek egy csupasz, vöröses törzsön.",
+			"Széles levelű növények és csupasz kis fácskák nőnek az árnyékban a gyökerek körül.",
+			"Az erdő szorosan körbeveszi a tisztásokat.",
+			"A nyílt talajon rövid, dús fű, kopott barna földfoltok és apró kék virágok foltjai vannak.",
+			"Itt-ott egy régi út kockakövei látszanak ki a fűből, mohásan és egyenetlenül, és eltűnnek a fák alatt.",
+			{
+				"season=Drizzle": "Enyhe eső esik, a fény lágy és szürke, az erdő szélei árnyékban vannak.",
+				"season=Clearance": "Enyhe, aranyszínű fény melegíti a fák csúcsát, és világosabbá teszi a fű zöldjét.",
+				"season=Storm": "Erős eső esik, a fák kékesfekete alakok, a tisztásokat hideg, tompa kék fény borítja."
+			}
+		]
+	},
+	"Sealed Biome": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Egy rémálomszerű erdő kékesfekete fákból, amelyeknek szemük és fogaik vannak.",
+			"A fák szorosan egymás mellett állnak, síkosak és sötétek, hosszú, vékony tüskék állnak ki belőlük.",
+			"Sok közülük magas, hegyes csuklya, a csuklya alatt egy arccal: kerek, halványkék szemek csoportjaival, és tátott vagy szemfogakkal teli szájjal.",
+			"Mások meghajlott púpok, amelyeket ugyanezeknek a halvány szemeknek a csoportjai borítanak.",
+			"Helyenként nagy fehér, belül piros növények nyílnak a sötét fák között, és apró sötétpiros növények nőnek a törzsek közt.",
+			"A tisztások talaja sötétkék és szürke, vékony, halvány gyökerek szelik át, tollas kékesszürke páfrányalakokkal és rozsdaszínű levelek foltjaival.",
+			{
+				"season=Drizzle": "Enyhe eső esik, és hideg kék fény ragyog a nedves fákon.",
+				"season=Clearance": "A fény tiszta és ibolyás árnyalatú, a talaj sötétlila lesz, és a fák fekete alakjai jól láthatók.",
+				"season=Storm": "Erős eső esik, és az erdő szinte teljesen fekete, a tisztásokon hideg kék fénnyel."
+			}
+		]
+	},
+	"The Marshlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Egy óriás kék gombákból álló erdő hideg, halvány talajon.",
+			"A gombák akkorák, mint a fák, kalapjukat kerek, fekete lyukak pöttyözik.",
+			"Egyeseknek széles, rongyos kalapjuk van, mások felül laposak, mások pedig felfelé tölcsérré nyílnak, amelyek belsejében apró, élénkkék, kerek fejű gombák csoportjai nőnek.",
+			"Hatalmas, halvány bogarak ülnek sok kalapon, hosszú borostyánszínű szárnyaikat felemelve.",
+			"Itt-ott, a gombák között, halványkék kagylóhéjak állnak, tetejükön magas, vékony tüskékkel.",
+			"A tisztások talaja kemény és sima, fehér, szürke és türkiz csíkokkal, helyenként lerakott kövekből álló körökkel.",
+			"Aranyos narancssárga zuzmó foltjai nőnek rajta, apró zöld pöttyökkel.",
+			{
+				"season=Drizzle": "Enyhe eső esik tompa, kékeszöld fényben, és minden nedvesnek látszik.",
+				"season=Clearance": "A tiszta, enyhe fény krémes, halvány türkizre világosítja a nyílt talajt, a zuzmót pedig aranyszínűre.",
+				"season=Storm": "Erős eső esik, a gombák éjkékek, és a csupasz talajon hideg, halvány fény van."
+			},
+			"A vidék hűvösnek, nedvesnek és furcsának látszik."
+		]
+	},
+	"Wasteland": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Félig romos erdő, ahol olíva-sárga fák állnak hatalmas, letört tuskók között.",
+			"Az élő fák hosszú, lehajló levelekből álló rétegzett kúpok, felül mustárszínűek és olívaszínűek, alul sötétebbek.",
+			"A tuskók halvány szürkék és üregesek, a tetejükön hosszú szilánkokból álló gyűrűben törtek le.",
+			"Néhány tuskó oldalán a repedésekben valami élénk vörösesnarancs színnel izzik.",
+			"A tisztásokon olívazöld fű, sötétebb mohafoltok és barna sár csíkjai vannak.",
+			{
+				"season=Drizzle": "Enyhe eső esik lapos, tompa fényben, és az olívazöld levelek fakónak látszanak.",
+				"season=Clearance": "A levegő tiszta és meleg, és a levelek élénk sárgásaranyszínűek.",
+				"season=Storm": "Erős eső esik, a levelek majdnem feketék, a holt fa ibolyásszürke, és a vörösesnarancs izzás kitűnik a sötétben."
+			},
+			"A vidék leégettnek és szomorúnak látszik."
+		]
+	}
+}

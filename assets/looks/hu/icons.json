@@ -1,0 +1,2089 @@
+{
+	"07_b": {
+		"text": [
+			"Egy ág vagy kis farönk üreges darabja, nyitott vége a nézőre néz, jobbra fent.",
+			"A rönk fala vékony, több helyen repedezett, belül sötét.",
+			"Durva, kerek, narancsbarna kéregfoltok borítják kívülről."
+		]
+	},
+	"121_b": {
+		"text": [
+			"Széles karimájú barna filckalap, oldalra billentve.",
+			"A kalap tetője behorpadt, tövében sötétbarna szalag fut körbe.",
+			"A karima kopott és egyenetlen, az elülső szélén egy bevágás van.",
+			"Vékony arany fény keretezi az egész kalapot, és arany pöttyök lebegnek körülötte."
+		]
+	},
+	"126": {
+		"text": [
+			"Sima, kerek, átlátszó narancssárga kőgömb.",
+			"Belül durva, szögletes lapok látszanak, fent halvány rózsaszínűek, lent sötétbarnák.",
+			"A pereme balra sárgán, jobbra pirosan csillog, fekete háttér előtt."
+		]
+	},
+	"176_b": {
+		"text": [
+			"Megdöntött, sötétbarna fatál vastag, krémszínű folyadékkal.",
+			"Egy fanyél áll ki belőle.",
+			"A tál pereme kicsorbult, és a folyadék az elülső peremen át a tál mellé csöpög, tócsákba."
+		]
+	},
+	"194_b": {
+		"text": [
+			"Száraz, szalmaszínű levelek kis csokra, halvány madzaggal összekötve.",
+			"A széles, hegyes levelek balra lógnak le, a levágott szárak a csomó fölött állnak ki."
+		]
+	},
+	"200_b": {
+		"text": [
+			"Meredek halom vörösesbarna por egy négyzet alakú, sárgás papír- vagy ruhadarabon.",
+			"Előtte egy kis fém kanál fekszik.",
+			"A háttér fekete."
+		]
+	},
+	"8098_b": {
+		"text": [
+			"Nagy hordó halvány, rózsaszínes fából, az oldalán fekszik egy fa állványon.",
+			"Széles, kékes fém abroncsok futnak körbe rajta.",
+			"A hordó kerek vége jobbra van, a bal vége nem látszik."
+		]
+	},
+	"8108_b": {
+		"text": [
+			"Narancsbarna fából készült hordó, függőlegesen áll.",
+			"Három széles, halványszürke fém abroncs fut körbe rajta, fent, középen és lent.",
+			"A fa fedél kicsit a perem alatt van."
+		]
+	},
+	"8225_b": {
+		"text": [
+			"Kövér, kékeszöld vászonzsák, a nyakán egy barna szövetcsíkkal átkötve.",
+			"Barna öltések sora fut fel a jobb oldalán.",
+			"A csomó fölött a laza szövet szétterül.",
+			"A háttér fekete."
+		]
+	},
+	"84_b": {
+		"text": [
+			"Kövér narancssárga lárva, feje balra lent van, teste jobbra fent hegyesen elkeskenyedik.",
+			"A testét egymást átfedő, páncélszerű lemezek borítják.",
+			"Nagy, kerek, halvány narancssárga szeme van, és két vastag, ívelt fogója a szájánál."
+		]
+	},
+	"BagsAndBoxes_10": {
+		"text": [
+			"Kis barna tarisznya egy széles barna bőröv mellett, amely átlósan fut mögötte.",
+			"A tarisznyának széles, ferde oldalú fedele, egyenes alsó széle és világosbarna szegélye van, kerek fém gomb zárja."
+		]
+	},
+	"BagsAndBoxes_100": {
+		"text": [
+			"Zárt fa láda, íves fedéllel.",
+			"A deszkák aranybarnák, és halvány fém csíkok borítják az összes élét, és átfutnak a fedélen.",
+			"Elöl egy négyzet alakú fém lemez van kulcslyukkal."
+		]
+	},
+	"BagsAndBoxes_108": {
+		"text": [
+			"Egy tele, szürkésfehér vászonzsák felső része.",
+			"Krémszínű zsineg több menete köti be a nyakát, és a zsineg fölött a laza szövet legyezőszerűen szétterül."
+		]
+	},
+	"BagsAndBoxes_19": {
+		"text": [
+			"Egy kis, szürkészöld válltáska, balra megdöntve.",
+			"Széles elülső fedele kerek fehér gombbal záródik, és egy pánt hurokban lóg balra.",
+			"A háttér fekete és sötétkék."
+		]
+	},
+	"BagsAndBoxes_22": {
+		"text": [
+			"Négyzet alakú, narancsbarna bőrtarisznya.",
+			"Hegyes elülső fedelén széles sárga szegély és kerek sárga gomb van.",
+			"Néhány sötét öltés foltozza a jobb alsó oldalát."
+		]
+	},
+	"BagsAndBoxes_26": {
+		"text": [
+			"Egy zárt fa rekesz egyik sarka, felülről nézve.",
+			"A fedele széles, világosbarna deszkákból áll, szürke fém szögekkel lerögzítve.",
+			"Az oldalai sötétebb barnák, és az egyik deszka vége kicsorbult."
+		]
+	},
+	"BagsAndBoxes_32": {
+		"text": [
+			"Tele, élénkzöld vászonzsák, jobbra dől.",
+			"Vékony kékeszöld zsineg van a nyaka köré csavarva.",
+			"A zsineg fölött a zsák szája tágra nyitva lóg, látszik a sötétebb zöld belseje."
+		]
+	},
+	"BagsAndBoxes_58": {
+		"text": [
+			"Kis, dundi barna vászonzsák, függőlegesen áll.",
+			"Kék zsineg köti át a nyakánál, mindkét vége az elején lóg le.",
+			"A zsineg fölött a szövet kitárul, és halvány sárgászöld bélés látszik.",
+			"A háttér sötétzöld."
+		]
+	},
+	"BagsAndBoxes_60": {
+		"text": [
+			"Régi, narancsbarna bőrhátizsák, oldalról nézve.",
+			"Széles vállpánt lóg balra, a táskán lévő nagy, sötét mélyedés mellett.",
+			"A tetején lévő fedél a szélén elszakadt, és egy rövid krémszínű zsinegdarab lóg elöl.",
+			"A háttér sötétkék."
+		]
+	},
+	"BagsAndBoxes_66": {
+		"text": [
+			"Széles barna bőrtáska, elöl nagy, lekerekített fedéllel.",
+			"Sötét pánt fut át a fedélen, és négyzet alakú fém csattal záródik.",
+			"Néhány öltés foltozza a fedél alsó szélét."
+		]
+	},
+	"BagsAndBoxes_75": {
+		"text": [
+			"Zárt, élénkzöld fa láda, elölről nézve.",
+			"Halvány szürkészöld fém keret borítja a sarkait, és átfut a közepén.",
+			"Mindkét oldalon egy nagy, hegyes fém szeg áll ki, és középen hatszögletű zár lóg kulcslyukkal."
+		]
+	},
+	"BagsAndBoxes_76": {
+		"text": [
+			"Zárt láda élénkrózsaszín fa fedéllel és sötétlila előlappal.",
+			"Világoskék fém keret borítja a sarkait, és átfut a közepén.",
+			"A kereten mindkét oldalon egy nagy spirál van.",
+			"Középen hegyes levelek alakú kulcslyuk-lemez látszik."
+		]
+	},
+	"BagsAndBoxes_77": {
+		"text": [
+			"Zárt barna fa láda, elölről nézve.",
+			"Kékesszürke fém keret borítja a sarkait, és átfut a közepén.",
+			"Mindkét oldalon egy kerek fém szeg van, középen pedig egy nagy, egyszerű zár kulcslyukkal."
+		]
+	},
+	"BagsAndBoxes_98": {
+		"text": [
+			"Alacsony, négyzet alakú doboz rózsaszínes piros deszkákból, a szélein fehér fémmel.",
+			"A fedél közepéből egy négyzet alakú fehér fogantyú áll fel.",
+			"A háttér sötétlila."
+		]
+	},
+	"Barbarian_icons_67_b": {
+		"text": [
+			"Vastag, hegyes barna szőr- vagy tollcsomók, közelről nézve.",
+			"Rétegekben fekszenek egymáson, jobbra fent világosbarnák, balra lent sötétebbek, és sötét vörösesbarna csomók látszanak a szélek mögött.",
+			"A háttér fekete."
+		]
+	},
+	"Blackberry_01_b": {
+		"text": [
+			"Két vastag fürt kerek, fényes bogyó egymás mellett.",
+			"A bogyók fent kékek és lilák, lent élénkrózsaszínűek.",
+			"Élénkzöld levelek állnak ki mögöttük."
+		]
+	},
+	"BlueLootBox_17_b": {
+		"text": [
+			"Kis kés keskeny, éles acélpengével, amely jobbra fent mutat.",
+			"Vörösesbarna bőr van a vastag nyelére tekerve, amely kerek fém kupakban végződik.",
+			"A háttér sötétzöld."
+		]
+	},
+	"BlueLootBox_32_b": {
+		"text": [
+			"Nagy, tele, rózsaszín vászonzsák.",
+			"Halványszürke zsineg köti át a nyakát laza masniban, és a szövet laza vége jobbra hajlik."
+		]
+	},
+	"BlueLootBox_34_b": {
+		"text": [
+			"Dundi, világosbarna bőrtarisznya, fent keskeny, lent kerek.",
+			"Nagy öltések futnak le a bal oldalán.",
+			"Halvány madzag köti át, és a tarisznya laza vége jobbra hajlik."
+		]
+	},
+	"BlueLootBox_57_b": {
+		"text": [
+			"Nehéz, kerek, sötétkék kőkorong vastag ezüst keretben.",
+			"Vékony, világoskék repedések futnak szét az egész kövön.",
+			"Apró jelek vannak vésve a keret körül."
+		]
+	},
+	"BlueLootBox_89_b": {
+		"text": [
+			"Vastag köteg megsárgult papír, az egyik sarka a néző felé mutat.",
+			"Kifakult kézírás borítja a legfelső lapot, és a széle szakadt.",
+			"Kék pánt négyzet alakú ezüst csattal van a köteg köré tekerve."
+		]
+	},
+	"BlueLootBox_90_b": {
+		"text": [
+			"Megsárgult pergamenlap hat sor barna kézírással, vékony rajzolt szegélyen belül.",
+			"Kerek, narancsvörös viaszpecsét van a jobb alsó sarokba nyomva, két rövid szalag lóg le róla.",
+			"Egy másik lap fekszik alatta."
+		]
+	},
+	"Brewery_icon": {
+		"text": [
+			"Kis, fehér falú épület kék cserepekből álló meredek tetővel, és a tető szélein nehéz, ívelt fa gerendákkal.",
+			"Egy rövid lépcsősor vezet fel a piros ajtajához.",
+			"A bal oldalán kerek fém tartály áll, felül nyitott, tele izzó, élénkkék vízzel.",
+			"Vastag kék csövek futnak a tartálytól a tetőig, és kis hordók állnak elöl a földön."
+		]
+	},
+	"Explorers Lodge_icon": {
+		"text": [
+			"Sötét fa ház meredek, egyenetlen tetővel, piros és barna zsindelyből.",
+			"Durva rönkök fekszenek át a tetőn, és több közülük egy ponton keresztezi egymást a közepe táján.",
+			"Hosszú, halvány, ívelt tüskék állnak ki a tetőgerincből és a ház mindkét végéből.",
+			"Rövid fa lépcső vezet fel az elejéhez."
+		]
+	},
+	"ForestIcons_100_b": {
+		"text": [
+			"Göcsörtös, világosbarna kinövés, több összeolvadt kerek dudorból.",
+			"Mindegyik dudor tetején egy lyuk van, élénkzöld nyálkával tele.",
+			"A legnagyobb bal felül van, és négy kisebb ül alatta és jobbra tőle.",
+			"A háttér zöld."
+		]
+	},
+	"ForestIcons_101_b": {
+		"text": [
+			"Zöld válltáska nagy levelekből.",
+			"Hegyes elülső fedele kerek, halványzöld gombbal záródik.",
+			"Kis levelek állnak ki az alsó széle mentén és ott, ahol a pántok csatlakoznak.",
+			"A pántok szintén zöldek, és a lazán lógók fém gyűrűkben végződnek."
+		]
+	},
+	"ForestIcons_114_b": {
+		"text": [
+			"Zöld levelekből font koszorú fekete háttéren, elöl egy nagy fehér virággal.",
+			"A virágnak sok keskeny, hegyes szirma van egy halványsárga és narancssárga közép körül.",
+			"Néhány apró fehér virág nő a koszorú két oldalán."
+		]
+	},
+	"ForestIcons_32_b": {
+		"text": [
+			"Kerek fa korong, rajta egy fa képe.",
+			"A fának széles, kerek, élénkzöld lombkoronája, vastag barna törzse és alul szétterülő gyökerei vannak.",
+			"A mögötte lévő fa narancsbarna, körülötte halvány sáv fut, a pereme sötétebb barna."
+		]
+	},
+	"ForestIcons_35_b": {
+		"text": [
+			"Gyűrött, narancsbarna papírlap szakadt szélekkel.",
+			"Sötétzöld fenyőfa van a közepére festve, halványzöld gyűrűn belül.",
+			"A lap jobb felső sarka be van hajtva, és vékony barna vonal fut körbe a szélén."
+		]
+	},
+	"ForestIcons_46_b": {
+		"text": [
+			"Három fürt fényes narancssárga bogyó, vékony zöld száron lógnak.",
+			"Hosszú, keskeny zöld levelek nőnek fölöttük.",
+			"Mögöttük halvány arany fény látszik."
+		]
+	},
+	"Grove_icon": {
+		"text": [
+			"Kis fa épület magas, kupolás tetővel.",
+			"A kupola rongyos zsindelyrétegekből áll, alul halvány, fent rozsdás narancssárga, kék fém pántokkal borítva, a tetején zöld növényekkel.",
+			"Nehéz, vöröses rönkökön nyugszik, amelyek halvány, hegyes végei kiállnak a sarkoknál.",
+			"Vastag fatuskók tartják a sarkait, gyökereik szétterülnek a földön."
+		]
+	},
+	"Herb Garden_icon": {
+		"text": [
+			"Alacsony fa menedék széles, csúcsos tetővel és nyitott elejével.",
+			"A tetőt halványbarna zsindely borítja, a gerince és a szélei mentén vastag, vörösesbarna rönkök vannak, a sarkokon pedig kék fém sapkák.",
+			"Halvány, faragott állatfej lóg a felső rönk elülső vége alatt.",
+			"Sötét oszlopok állnak az elülső sarkoknál.",
+			"Elöl mintás zöld kendő lóg egy kis fa kereten."
+		]
+	},
+	"HuntingIcons_108_b": {
+		"text": [
+			"Vastag szelet nyers piros hús fehér zsírszegéllyel.",
+			"Két kerek, átvágott csont látszik a húsban, és halvány zsírvonalak futnak át rajta.",
+			"A háttér sötétpiros."
+		]
+	},
+	"Icon_Cornerstone_AlarmBells": {
+		"text": [
+			"Arany harang vastag piros kötélen lóg, az egyik oldalra lendül.",
+			"A kerek ütő a pereme alatt látszik.",
+			"Vékony rózsaszín gyűrűk terjednek szét az ütő körül a hang jelzésére, sötétkék és lila háttér előtt."
+		]
+	},
+	"Icon_Cornerstone_BedAndBReakfast": {
+		"text": [
+			"Szürke serpenyő tele reggelivel, közelről nézve.",
+			"Két tükörtojás élénksárga sárgájával fekszik egymás mellett, előttük szalonnacsíkok.",
+			"A tojások mögött arany, kockára vágott burgonya halma van, zöld levelekkel keverve."
+		]
+	},
+	"Icon_Cornerstone_BloodPriceContract": {
+		"text": [
+			"Szakadt krémszínű pergamendarab sötétpiros háttéren.",
+			"Élénkpiros csíkok futnak le a szakadt széleitől.",
+			"A felső széle begöndörödik, és barna, íves és háromszög alakú vonalak látszanak rajta.",
+			"A göndörödés alatt furcsa, szögletes betűk sora van sötétpirossal írva."
+		]
+	},
+	"Icon_Cornerstone_BoneTools": {
+		"text": [
+			"Két barna csontból készült szerszám keresztezi egymást fekete háttéren.",
+			"A mögötte lévő vastag, széles, kerek végű, és a közepén sötétkék szövet van köré tekerve.",
+			"Az elöl lévő vékony, és az alsó vége keskeny kanálszerűen ki van vájva."
+		]
+	},
+	"Icon_Cornerstone_BorrowedTime": {
+		"text": [
+			"Nagy kékeszöld ököl a kép tetején, alatta izzó arany homok folyik ki belőle.",
+			"A homok keskeny sugárban hullik egy széles narancssárga halomra, és együtt homokóra alakot formálnak.",
+			"Ívelt arany csíkok kerengenek a sugár körül.",
+			"A háttér fekete és lila."
+		]
+	},
+	"Icon_Cornerstone_BurntToACrisp": {
+		"text": [
+			"Nagy, kerek, teljesen feketére égett csomó fekszik a földön.",
+			"A felülete hosszú, fényes bordákra repedezett.",
+			"Fehér füst száll fel a tetejéről, és az alja körül kavarog.",
+			"Zöld fű nő a barna földfolt körül, amelyen fekszik."
+		]
+	},
+	"Icon_Cornerstone_Cannibalism": {
+		"text": [
+			"Közeli kép egy emberi koponya egy részéről.",
+			"Egy nagy, sötét szemüreg tölti ki a közepét, tőle balra az orrnyílás.",
+			"A csont sárgásbarna.",
+			"Alatta a felső fogak vannak, kopottak és elmosódottak, mellettük sötétpiros árnyékkal."
+		]
+	},
+	"Icon_Cornerstone_CityOfWonders": {
+		"text": [
+			"Kövér, zöld békaszerű lény derékig ábrázolva, jobbra néz.",
+			"Széles, csukott szája, sötét szeme van, körülötte piros bőrrel, és nagy, halványzöld hasa.",
+			"Az egyik kékeszöld keze, vastag, kerek végű ujjakkal, laposan a homlokához van szorítva, a szeme fölött.",
+			"A másik keze vastag fabotot tart."
+		]
+	},
+	"Icon_Cornerstone_CrystalCathode": {
+		"text": [
+			"Üvegcső mindkét végén fém sapkával, megdöntve és élénkkékben izzik.",
+			"Mindkét sapkában egy hegyes, világoskék kristály van rögzítve, és a két csúcs egymással szemben áll egy résen át.",
+			"Kis izzó pöttyök lebegnek közöttük."
+		]
+	},
+	"Icon_Cornerstone_DualCarriage": {
+		"text": [
+			"Két megrakott szekér egymás mellett, alulról nézve, a közelebbi balra van.",
+			"A szekerek barna fából vannak, nehéz, kékesszürke fém keretekben.",
+			"Mindegyik magasra van rakva tele, krémszínű zsákokkal.",
+			"A háttér sötétzöld."
+		]
+	},
+	"Icon_Cornerstone_ExplorationExpedition": {
+		"text": [
+			"Utazó élénksárga csuklyás köpenyben, hátulról nézve, a kép jobb oldalán.",
+			"Magas fa botot tart fel, amelynek a teteje kampós.",
+			"Sötétzöld erdőre néz szürke ég alatt."
+		]
+	},
+	"Icon_Cornerstone_FesteringWound": {
+		"text": [
+			"Közeli kép vastag, szürkéslila szőrről, amelyben nyílt seb van.",
+			"A seb tele van izzó, sárgászöld nyálkával, amely a szőrön át jobbra lent folyik le.",
+			"Zöld köd lebeg a sötétben mögötte."
+		]
+	},
+	"Icon_Cornerstone_FieryWrath": {
+		"text": [
+			"Emberi koponya tűzzel körülvéve, kissé balra fordítva.",
+			"A csont narancssárga és piros, a szemüregek sötétek.",
+			"Erős fehér fény ragyog ki a fogai közül.",
+			"Sárga és narancssárga lángok töltik ki a hátteret."
+		]
+	},
+	"Icon_Cornerstone_FirekeepersPrayers": {
+		"text": [
+			"Csuklyás köntösű személy, hátulról nézve, fekete körvonalként egy tűzfal előtt.",
+			"Magasra emeli a bal kezét, és lángszalag göndörödik körülötte.",
+			"A jobb keze hosszú lándzsát tart, amelynek hegye alatt kampó van."
+		]
+	},
+	"Icon_Cornerstone_FirgeTripHammer": {
+		"text": [
+			"Nehéz, szürke fém kalapácsfej, vastag fa gerendához rögzítve, egy izzó forró fémdarabra nyom le.",
+			"A forró fém egy kerek talapzaton fekszik, és sárga szikrák repülnek szét mindkét oldalon."
+		]
+	},
+	"Icon_Cornerstone_FlameAmulets": {
+		"text": [
+			"Izzó narancssárga ovális kő szürke fém medálba foglalva, közelről nézve.",
+			"Ívelt, hegyes formákból álló minta van a kőbe faragva, a tetejénél egy kis ovállal, amely szemnek tűnik.",
+			"Barna zsinór látszik a medál mögött."
+		]
+	},
+	"Icon_Cornerstone_HaulingCart": {
+		"text": [
+			"Fa szekér kis fém kerekeken, egy földúton áll.",
+			"Kékesszürke fém keretű, és magasra van rakva tele, krémszínű zsákokkal.",
+			"Fém gépezet tölti ki a keret elejét, egy hosszú, hegyes fém láb nyúlik le belőle az útra.",
+			"Ködös zöld erdő áll mögötte."
+		]
+	},
+	"Icon_Cornerstone_HiddenFromTheQueen": {
+		"text": [
+			"Halványkék arc alsó fele, közelről nézve, az ajkához tartott ujjal.",
+			"Az ajka élénkkék.",
+			"Az ujj sötétkék, hosszú, hegyes körömmel.",
+			"Fehér tollak borítják a helyet, ahol a szemeknek lenniük kellene."
+		]
+	},
+	"Icon_Cornerstone_ImprovisedTools": {
+		"text": [
+			"Durva kalapács szürke kőből és vastag fabotból.",
+			"A kő a bot tetején keresztben van, nagyobb vége balra lent, és barna kötél köti össze a kettőt.",
+			"A háttér zöld."
+		]
+	},
+	"Icon_Cornerstone_MarkOfTheSealedOnes": {
+		"text": [
+			"Nagy, élénkkék ékkő lapos, csiszolt oldalakkal, barna karmok gyűrűjében tartva.",
+			"Zöld örvények látszanak az ékkő belsejében, és a szélei világoskéken izzanak.",
+			"Lila szövet van a gyűrű egyes részei köré tekerve."
+		]
+	},
+	"Icon_Cornerstone_MistPiercers": {
+		"text": [
+			"Sötétkék bőrű, hosszú, fehér hajú személy, vállig ábrázolva.",
+			"Széles zöld kalap takarja az arca felső részét.",
+			"Kiemelkedő bordák futnak végig a kalapon, és mindegyik a szélénél hegyes csúcsban végződik.",
+			"A kalap alatt egyik szemén nagy, kerek, arany peremű védőszemüveg van.",
+			"Sötétkék sál van a nyaka köré tekerve, és halványkék köd tölti ki a hátteret."
+		]
+	},
+	"Icon_Cornerstone_OverzaelousArchitects": {
+		"text": [
+			"Zöld bőrű kéz farag egy szürke kőtömböt.",
+			"A kéz fém vésőt fog, és fehér szilánkok repülnek a hegyéből.",
+			"Fa kalapács van közvetlenül a véső fölött, a kép tetején.",
+			"A tömb tetején faragott szegély van, és szögletes betűk vannak az oldalába vésve.",
+			"A karon sötét kékeszöld ujj van arany szegéllyel."
+		]
+	},
+	"Icon_Cornerstone_ProtectedTrade": {
+		"text": [
+			"Ezüst páncélos alak kardot húz, közelről nézve derékig.",
+			"Lemezes fém kesztyűi a kép mindkét oldalán vannak.",
+			"Köztük a kard élénkkék keresztvasa van, és a pengéből egy rövid darab látszik a barna hüvely fölött.",
+			"Arany szegélyű piros szövet látszik mögötte."
+		]
+	},
+	"Icon_Cornerstone_QueensGift": {
+		"text": [
+			"Egy tiszta üveggömb tele kavargó narancssárga és piros tűzzel.",
+			"A lángok között sötétpiros forma van, közepén széles és mindkét végén hegyes, szem alakú.",
+			"Fehér fény tükröződik az üvegen."
+		]
+	},
+	"Icon_Cornerstone_RebelliousSpirit": {
+		"text": [
+			"Három felemelt ököl egy tűzfal előtt.",
+			"A középső nagy és közeli, mindkét oldalon egy kisebb van távolabb.",
+			"Az ökölek vöröses barnák, és sárga és narancssárga lángok és szikrák töltik ki a levegőt mögöttük."
+		]
+	},
+	"Icon_Cornerstone_ShaildasCookbook": {
+		"text": [
+			"Vastag, régi könyv bal alsó sarka barna bőrborítóval, közelről nézve.",
+			"Kerek fém szeggel ellátott bőrdarab védi a sarkot.",
+			"Szögletes betűk vannak vésve a borító alsó széle mentén, és halványabb bőr rétegek vannak a közepébe illesztve.",
+			"Kék szalag áll ki a megsárgult lapok közül."
+		]
+	},
+	"Icon_Cornerstone_SmugglerVisit": {
+		"text": [
+			"Egy férfi arca vékony bajusszal és rövid szakállal, homlokráncolva.",
+			"Széles szalmakalap van rajta piros csuklya fölött.",
+			"Sötét keretes szemüveg takarja az egyik szemét, és kerek fém lencse izzó piros közepével a másikat.",
+			"A háttér kék."
+		]
+	},
+	"Icon_Cornerstone_SpiritOfCooperation": {
+		"text": [
+			"Barna szőrrel borított kéz, két ujja között izzó, világoskék tollat tart.",
+			"Az ujjak fekete karmokban végződnek.",
+			"A toll széles és ívelt, és megvilágítja a sötétlila hátteret."
+		]
+	},
+	"Icon_Cornerstone_StormwalkerTax": {
+		"text": [
+			"Hód arca élénkzöld csuklyában, nagyon közelről nézve.",
+			"A hódnak kerek, fekete keretes szemüvege, fekete orra, szürke bajusza és két nagy metszőfoga van.",
+			"Az egyik szeme félig csukva van.",
+			"Barna ujjak izzó, narancsvörös korongot tartanak a másik szeme előtt."
+		]
+	},
+	"Icon_Cornerstone_StrengthInNumbers": {
+		"text": [
+			"Öt ököl összefogva egy körben, mindegyik más személyé.",
+			"Az egyik halvány kötésekkel van betekerve, az egyik kék, a csuklóján tollakkal, és az egyik barna szőrrel borított.",
+			"A másik kettő egy fényes zöld, és egy rózsaszín emberi kéz sárga ujjal."
+		]
+	},
+	"Icon_Cornerstone_SurvivorBonding": {
+		"text": [
+			"Két erős kar összekulcsolt kezekkel, könyökkel lefelé.",
+			"A bal karnak narancsbarna, pikkelyes bőre van, és szürke kötések a csuklója körül.",
+			"A jobb kar vastag és barna szőrrel borított, a vállánál szakadt zöld ujjal.",
+			"A háttér kék."
+		]
+	},
+	"Icon_Cornerstone_ZhorgsIngredient": {
+		"text": [
+			"Kerek zöld üveg teteje lapos fa fedéllel, közelről nézve.",
+			"Krémszínű papírcsík van a fedélre ragasztva és lefelé az üvegre, hogy lezárja.",
+			"Furcsa piros betűk és egy piros csík vannak a csíkra festve.",
+			"Halványzöld, repedezett foltokból álló sáv fut körbe az üvegen alatta."
+		]
+	},
+	"Icon_FirekeeperBonus_Bats": {
+		"text": [
+			"Magas, barna fém kémény, vastag, világoskék füst ömlik belőle.",
+			"Kiemelkedő fém abroncsok futnak körbe a kéményen.",
+			"A füst jobbra sodródik és a kép felét kitölti, és izzó kék szikrák lebegnek a sötétlila égen."
+		]
+	},
+	"MiningIcons_112_b": {
+		"text": [
+			"Hosszú, vastag kristályok csoportja, jobbra fent mutatnak.",
+			"Fehérek ott, ahol a fény éri őket, és élénkrózsaszínűek az árnyékban.",
+			"Apró rózsaszín pöttyök lebegnek a sötétlila háttérben."
+		]
+	},
+	"MiningIcons_38_b": {
+		"text": [
+			"Három nehéz, halvány szürkészöld fém- vagy kőrúd, kettő egymás mellett és a harmadik a tetején.",
+			"Az oldalaik ferdék, a tetejük sima és lapos.",
+			"A háttér sötétzöld."
+		]
+	},
+	"NecromancerIcons_17_b": {
+		"text": [
+			"Nagy, ívelt állatfog vagy szarv, éles hegye balra lent mutat.",
+			"Cikkcakk vonalak és kis pontok csoportja van belefaragva.",
+			"Narancsbarna bőrzsinór van a vastag vége köré tekerve, két laza vége lóg le."
+		]
+	},
+	"NecromancerIcons_18_b": {
+		"text": [
+			"Durva, átlátszó, narancsarany kődarab szögletes oldalakkal.",
+			"Sima, fényes, ezüstfehér kő van a felső részébe ágyazva.",
+			"A háttér fekete és barna, kis narancssárga pöttyökkel."
+		]
+	},
+	"NecromancerIcons_42_b": {
+		"text": [
+			"Hosszú, porosrózsaszín köpeny, amelyben senki sincs.",
+			"Széles, felálló gallérja van a nyak körül, és rövid palástja a vállon, amely elöl hegyben végződik.",
+			"Vékony sárga szegély fut minden széle mentén.",
+			"Kis sárga gyűrű fogja össze a palástot, és alatta a köpeny nyitva lóg sötét bélés fölött."
+		]
+	},
+	"NecromancerIcons_79_b": {
+		"text": [
+			"Élénkpiros, fényes emberi szív, kivéve a testből.",
+			"Halvány erek ágaznak el az elején, és levágott csövek állnak ki a tetején és a bal oldalán.",
+			"A háttér fekete."
+		]
+	},
+	"Order_Generic 2": {
+		"text": [
+			"Feltekert pergamentekercs fekszik egy asztalon, piros viasszal lepecsételve.",
+			"Alatta egy kinyitott, írással teli lap van.",
+			"Zöld tintásüveg áll jobbra lent fehér tollal, és néhány aranypénz fekszik balra lent."
+		]
+	},
+	"Plantation_icon": {
+		"text": [
+			"Kis nyitott menedék íves tetővel, egy az oldalán fekvő fél hordó alakú.",
+			"A tető élénkpiros deszkákból áll, sötét sávokkal keresztben, és rövid fa oszlopokon áll.",
+			"A bal oldalán mintás, krémszínű és zöld kendő van kifeszítve egy fa keretre.",
+			"Kerek zöld fazék áll a földön a tető eleje alatt."
+		]
+	},
+	"PrehistoricIcon_102_b": {
+		"text": [
+			"Fényes zöld alma rövid barna szárral és egy sötétzöld levéllel.",
+			"Élénkzöld fény keretezi, és zöld pöttyök lebegnek a fekete háttérben."
+		]
+	},
+	"PrehistoricIcon_129_b": {
+		"text": [
+			"Nagy zöld tojás, jobbra megdöntve.",
+			"Fent élénk sárgászöld, halvány foltokkal, lent sötétebb, sötétzöld foltokkal.",
+			"Kék fény veszi körül."
+		]
+	},
+	"SGI_02": {
+		"text": [
+			"Két ember kezet fog, csak a kezük és a csuklójuk látszik.",
+			"Mindkét kéz világos bőrű.",
+			"A bal oldali személynek rózsaszín ujja van, a jobb oldalinak zöld ujja sárga szegéllyel.",
+			"A háttér sötétzöld és barna."
+		]
+	},
+	"SGI_100": {
+		"text": [
+			"Őr halvány, ráncos arccal és rövid szürke szakállal, derékig ábrázolva.",
+			"Kerek acélsisakja van, és kék csuklyája, amely a nyakát és a vállát takarja.",
+			"Alatta barna bőrmellény és bő, krémszínű ujjak vannak.",
+			"Az egyik kezében hosszú fa rudat tart, amely a vállának támaszkodik."
+		]
+	},
+	"SGI_111": {
+		"text": [
+			"Átlósan fekvő acélkard, markolata jobbra lent van.",
+			"A markolat barna bőrrel van betekerve, és a keresztvas mindkét végén a penge felé hajlik.",
+			"Szakadt zöld szövet fekszik alatta."
+		]
+	},
+	"SGI_113": {
+		"text": [
+			"Sárgaréz szextáns, szögmérő műszer, függőlegesen áll.",
+			"Az alsó széle széles ív, mentén jelekkel.",
+			"Hosszú kar vezet fel az ívtől a tetején lévő kerek tükörhöz.",
+			"Kis, sötétpiros távcső van keresztben a karra rögzítve.",
+			"A háttér fekete."
+		]
+	},
+	"SGI_114": {
+		"text": [
+			"Egy ember egyedül áll az utcán éjjel, egy széles nyitott ajtó előtt.",
+			"Élénksárga fény esik az ajtóból a földre.",
+			"Az ember sötét körvonal a fény felé fordulva, mögötte hosszú árnyék nyúlik el."
+		]
+	},
+	"SGI_127_modified": {
+		"text": [
+			"Halvány, krémszínű fából vagy elefántcsontból faragott sakkhuszár, jobbra néz.",
+			"Egy ló feje és nyaka kerek talapzaton.",
+			"Szürke felületen áll sötét háttér előtt."
+		]
+	},
+	"SGI_129": {
+		"text": [
+			"Zárt fa láda áll homokos talajon.",
+			"A fedele és a bal oldala világosbarna.",
+			"Az eleje sötétpiros, nehéz fém zárral."
+		]
+	},
+	"SGI_134_modified": {
+		"text": [
+			"Élénklila és fehér üstökös zuhan egy kékeszöld éjszakai égen.",
+			"Jobbra fentről érkezik, hosszú, izzó farokkal.",
+			"Sötét fenyőfák borítják alatta a dombokat."
+		]
+	},
+	"SGI_145": {
+		"text": [
+			"Kis fa ház, egy szekérre építve.",
+			"Meredek, sötétpiros teteje, nyitott ajtaja és az ajtó fölött kerek ablaka van.",
+			"Fa kerekek vannak alatta, és két hosszú húzórúd nyugszik a földön elöl.",
+			"Hó van a földön, és szürke kő tornyok állnak mögötte."
+		]
+	},
+	"SGI_149": {
+		"text": [
+			"Fa őrtorony négy magas oszlopon, alulról nézve.",
+			"A tetején kerek kunyhó van sötét kilátónyílással.",
+			"A kupolás tetejét rövid tüskék borítják, és nagy, ívelt szarvak állnak ki a széle körül.",
+			"Száraz, sziklás dombok és kék ég van mögötte."
+		]
+	},
+	"SGI_158": {
+		"text": [
+			"Kerek, tele, világosbarna tarisznya fekszik zöld füvön.",
+			"Durva öltések sora zárja a jobb oldalán lévő szakadást.",
+			"Halvány zsinór köti át, és a szövet laza vége jobbra lóg."
+		]
+	},
+	"SGI_165": {
+		"text": [
+			"Egy öregember nagy faragott arca, szemből nézve.",
+			"Üres fekete szemlyukai, erős szemöldöke, hosszú orra és mély ráncai vannak.",
+			"A szája kissé nyitva van egy hosszú bajusz alatt, amely mindkét oldalon lóg.",
+			"Az egész arc sárgásbarna."
+		]
+	},
+	"SGI_25": {
+		"text": [
+			"Nagy fehér épület három kupolával, élénkkék ég alatt.",
+			"A legnagyobb kupola egy kerek toronyon áll, amely körül kis, sötét ablakok sora fut.",
+			"Két kisebb kupola alacsonyabban áll elöl, mindkét oldalon egy."
+		]
+	},
+	"SGI_29": {
+		"text": [
+			"Zárt fa láda áll repedezett, poros talajon.",
+			"Íves fedele, világosbarna deszkái vannak, és vastag szürke fém fut minden éle mentén.",
+			"Elöl négyzet alakú fém zár van kulcslyukkal."
+		]
+	},
+	"SGI_48_modified": {
+		"text": [
+			"Négytagú család áll egy dombon, fekete körvonalakként.",
+			"Középen egy férfi fogja a bal oldalon álló gyerek kezét.",
+			"Jobbra egy hosszú szoknyás nő kis gyereket visz.",
+			"Mögöttük halvány nap áll alacsonyan egy kékeszöld égen."
+		]
+	},
+	"SGI_56": {
+		"text": [
+			"Kerek fonott kosár magas fogantyúval, tele fényes piros gyümölccsel.",
+			"Néhány zöld levél látszik a gyümölcsök között, és egy gyümölcs kiesett elöl.",
+			"A háttér zöld."
+		]
+	},
+	"SGI_57": {
+		"text": [
+			"Nagy, görnyedt lény áll vöröses sziklán, lehajtott fejjel.",
+			"A teste sötétbarna és durva, kő- vagy kéreglemezek borítják.",
+			"Hegyes, narancsbarna arca van látható száj nélkül, két magas, felálló szarva, és vastag mellső lába karmos lábfejekkel.",
+			"Halványsárga fény tölti ki az eget mögötte."
+		]
+	},
+	"SGI_65": {
+		"text": [
+			"Nagy, négyzet alakú halványszürke kőtömb, mellette balra egy kisebb tömb.",
+			"Fém véső támaszkodik a nagy tömb elejének.",
+			"Nehéz kalapács, fa nyéllel és kő fejjel, fekszik mellette a földön."
+		]
+	},
+	"SGI_82": {
+		"text": [
+			"Három fegyveres lovas egy domboldalon napnyugtakor, sötét körvonalakként.",
+			"A legközelebbi a legnagyobb, hegyes sisakban, feje fölé emelt bárddal.",
+			"A második lovas balra van, a harmadik, szarvas sisakban, messze mögötte jobbra.",
+			"Az ég sötét narancssárga, a föld közelében sárga fénnyel."
+		]
+	},
+	"SGI_85": {
+		"text": [
+			"Régi, megsárgult térkép fekszik egy asztalon, felülről nézve.",
+			"Barna szárazföldfoltok vannak ráfestve, vékony vonalakból álló rács alatt.",
+			"Két éles hegyű fém körző nyitva fekszik balra, és fa vonalzó fekszik jobbra."
+		]
+	},
+	"SGI_93": {
+		"text": [
+			"Sötét kastély éjjel, élénkzöld fénnyel az ablakaiban.",
+			"Magas, hegyes torony áll a jobb oldalon, tetején kereszttel, és alacsonyabb tetők csipkézett korlátokkal állnak tőle balra.",
+			"Zöld fény izzik a falak alja körül, és szürke felhők töltik ki az eget."
+		]
+	},
+	"SGI_95": {
+		"text": [
+			"Magas, halvány kő torony világoskék, felhős ég alatt.",
+			"A torony alul széles, és lépcsőzetesen keskenyedik a teteje felé.",
+			"Durva sziklatömbön áll, és két nagy ívvel ellátott fal fut tőle balra."
+		]
+	},
+	"SGI_addons_182": {
+		"text": [
+			"Vörösesbarna ló feje és nyaka, jobbra fordulva.",
+			"Világos narancssárga sörénye van, széles fehér csík az arcán végig, és rózsaszín orra.",
+			"Halvány kötélből készült kantár van rajta.",
+			"A háttér fekete."
+		]
+	},
+	"ScrollsAndBooks_03": {
+		"text": [
+			"Vastag, élénklila könyv, a borítóján ezüst háromszöggel.",
+			"Fém darabok védik a sarkait, és egy lap szakadt csúcsa kiáll alul.",
+			"A háttér fekete."
+		]
+	},
+	"ScrollsAndBooks_10": {
+		"text": [
+			"Halvány rózsaszín kártya, az alsó szélén kis szakadással.",
+			"Lefelé mutató háromszög van a közepére rajzolva, benne egy ponttal, fölötte négy ponttal.",
+			"Göndör vonalak díszítik a sarkokat.",
+			"Élénkrózsaszín fény veszi körül a kártyát."
+		]
+	},
+	"ScrollsAndBooks_23": {
+		"text": [
+			"Vastag köteg krémszínű papír, az egyik sarka a néző felé mutat.",
+			"Sötét kézírás borítja a legfelső lapot.",
+			"Kerek, narancsvörös viaszpecsét van a legfelső lapon, az elülső sarok közelében, és egy rövid szalag lóg le róla a szélen át."
+		]
+	},
+	"ScrollsAndBooks_26": {
+		"text": [
+			"Zöld könyv, a borítója közepébe sárga, rombusz alakú ékkő van ágyazva.",
+			"Vékony, göndör arany vonalak díszítik a borítót az ékkő körül.",
+			"A lapok szélei sárgák, és apró fénypöttyök lebegnek a sötétkék háttérben."
+		]
+	},
+	"ScrollsAndBooks_32": {
+		"text": [
+			"Vastag zöld könyv sötétszürke fém kerettel a borítója körül és arany darabokkal a sarkain.",
+			"Kerek, aranynarancs kő van a borító közepébe ágyazva.",
+			"A lapok krémszínűek, a háttér fekete."
+		]
+	},
+	"ScrollsAndBooks_45": {
+		"text": [
+			"Két világosbarna papírlap sarka, az egyik a másikon.",
+			"A felső lapra sötétbarna vonalakkal terv van rajzolva: egy nagy, részekre osztott gyűrű egy része, mellette rövid jegyzetsorokkal.",
+			"Dupla vonal fut a széle mentén."
+		]
+	},
+	"ScrollsAndBooks_48": {
+		"text": [
+			"Nagy, részben kigöngyölt barna pergamentekercs, közelről nézve.",
+			"A feltekert széle átlósan fut át a képen.",
+			"Mögötte a kinyitott részt sötét, firkált kézírás borítja, és a felső széle szakadt."
+		]
+	},
+	"ScrollsAndBooks_51": {
+		"text": [
+			"Barna bőrkönyv, a borítójába egyszerű szegély van nyomva.",
+			"A közepén sötét jel van, két hosszú, függőleges levélalakból, amelyeket ívelt vonalak kötnek össze két rövidebbel alattuk.",
+			"A lapok fehérek, a háttér sötétszürke."
+		]
+	},
+	"ScrollsAndBooks_60": {
+		"text": [
+			"Egy krémszínű papírlap bal alsó sarka, közelről nézve.",
+			"A sarok felkunkorodik.",
+			"Nagy, vékony spirálokból álló szegély van rajzolva az aljára, fölötte néhány sötét, firkált szóval."
+		]
+	},
+	"ScrollsAndBooks_68": {
+		"text": [
+			"Feltekert, krémszínű tekercs fekszik átlósan.",
+			"Sötétbarna zsinór van a közepére tekerve, és élénk kékeszöld levelek állnak ki mögüle.",
+			"A háttér sötét kékeszöld."
+		]
+	},
+	"ScrollsAndBooks_88": {
+		"text": [
+			"Feltekert világosbarna papírköteg, a közepén élénkpiros szalaggal összeszorítva.",
+			"Kerek, aranysárga pecsét van a szalag fölé rögzítve, és a szalag két vége lóg le.",
+			"A háttér sötétszürke."
+		]
+	},
+	"ScrollsAndBooks_94": {
+		"text": [
+			"Kopott, kékesszürke könyv, a borítóján arany bárddal.",
+			"A bárdnak két pengéje van, és függőlegesen áll.",
+			"A borító szélei repedezettek, és egy laza lap kilóg az oldalán.",
+			"A háttér sötétlila."
+		]
+	},
+	"ScrollsAndBooks_98": {
+		"text": [
+			"Kigöngyölt pergamentekercs göndör végekkel és rongyos szélekkel.",
+			"A közepén halvány vörösesbarna vonalakkal háromszög van rajzolva, benne ívelt vonalakkal, alatta apró írás sorai.",
+			"Lila fény veszi körül a tekercset."
+		]
+	},
+	"ScrollsAndBooks_add_002_b": {
+		"text": [
+			"Vastag, élénkkék könyv egyenetlen, kopott borítóval.",
+			"Két kiemelkedő sáv fut át a borítón, mindegyiken öt kerek ezüst szeggel.",
+			"A lapok krémszínűek, és világoskék könyvjelző áll ki alul."
+		]
+	},
+	"ScrollsAndBooks_add_008_b": {
+		"text": [
+			"Vastag, élénkkék könyv, a borítóján sötét, kitárt szárnyú madárral.",
+			"Finom, halvány repedések futnak át a borítón a madár körül.",
+			"Krémszínű darabok védik két sarkát.",
+			"Rózsaszín szalag lóg ki a lapok közül."
+		]
+	},
+	"ScrollsAndBooks_add_009_b": {
+		"text": [
+			"Feltekert, halvány szürkészöld tekercs fekszik átlósan.",
+			"Élénkkék szalag köti át a közepén, kerek kék pecséttel rögzítve.",
+			"A szalag két vége lazán lóg jobbra."
+		]
+	},
+	"SmallFarm_icon": {
+		"text": [
+			"Kis fa fészer zöld zsindelyből készült íves tetővel és széles, nyitott, íves előlappal.",
+			"Szerszámok és hordók állnak benne és körülötte.",
+			"A bal oldalán mintás, krémszínű és zöld kendőből készült napellenző nyúlik ki az oldalfalból, alatta zsákokkal a földön.",
+			"Alacsony fa korlát áll mögötte."
+		]
+	},
+	"SpellBook01_07": {
+		"text": [
+			"Élénkkék és fehér üstökös sötétkék éjszakai égen.",
+			"Izzó feje balra fent van, és hosszú farka jobbra lent ível le.",
+			"Fekete fenyőfák állnak alatta."
+		]
+	},
+	"SpellBook01_101": {
+		"text": [
+			"Sok nagy, hegyes levél vagy láng terül szét legyező alakban.",
+			"A legtöbb sárgásbarna, és egy a közepe közelében élénk narancsvörös.",
+			"Előttük fekete, csavarodott, éles hegyű forma áll."
+		]
+	},
+	"SpellBook01_47": {
+		"text": [
+			"Sötét, árnyékszerű alak hegyes fülekkel és fehér, izzó szemekkel, derékig ábrázolva.",
+			"Balra dől, karjai kitárva az oldalán.",
+			"Egy második, halványabb alak áll mögötte.",
+			"A háttér porosrózsaszín és lila."
+		]
+	},
+	"SpellBook01_50": {
+		"text": [
+			"Madár koponyája hosszú, éles, ívelt csőrrel, balra néz.",
+			"Halvány kékesszürke, nagy, üres szemüreggel.",
+			"A nyak csontjai jobbra folytatódnak.",
+			"A koponya alatt további hosszú, ívelt csontok vannak, és a háttér fekete."
+		]
+	},
+	"SpellBook01_55": {
+		"text": [
+			"Állat koponyája tágra nyitott állkapoccsal, balra néz.",
+			"Fehéresen kék fény ragyog a szájában és a szemüregében.",
+			"A csont sárgásbarna.",
+			"Kék és fehér fény árad felfelé körülötte."
+		]
+	},
+	"SpellBook01_62": {
+		"text": [
+			"Hatalmas denevér repül a telihold előtt, szárnyait szélesen kitárva.",
+			"A denevér teste csaknem fekete, a szárnyai sötétpirosak és lilák.",
+			"Hegyes füle és keskeny, halvány szeme van.",
+			"A hold nagy és krémszínű, és az ég körülötte lila.",
+			"Sötét, csipkézett fák csúcsa áll ki alul."
+		]
+	},
+	"SpellBook01_98": {
+		"text": [
+			"Két széles, ívelt, világoskék fényáram folyik a sötétben.",
+			"Balra hajlanak, és alul egyesülnek, ahol a fény a legfényesebb.",
+			"Kis kék cseppek repülnek le jobbra."
+		]
+	},
+	"SpellBook06_03": {
+		"text": [
+			"Sötét, csavarodott gyökerek vagy csápok emelkednek egy izzó zöld háttér előtt.",
+			"A legnagyobb a tetején horogban hajlik, göndör, hegyes véggel.",
+			"Vékonyabb, halványabbak állnak mögötte."
+		]
+	},
+	"SpellBook06_06": {
+		"text": [
+			"Három fényes kék gömb különböző méretben lebeg egy sötétkék égen.",
+			"A legnagyobb középen van, fehér fénnyel körülvéve, a többi kicsi és távolabb van.",
+			"Fehér fénysugarak terjednek szét a jobb felső sarokból."
+		]
+	},
+	"SpellBook06_114": {
+		"text": [
+			"Izzó zöld kövek vagy kristályok halma.",
+			"A tetején lévők függőlegesen állnak és a legfényesebbek, az alattuk lévők szélesebbek és lefelé sötétebbek.",
+			"Szürkészöld köd lebeg fölöttük a sötétben."
+		]
+	},
+	"SpellBookPage09_07": {
+		"text": [
+			"Nagy, élénkzöld levél lóg lefelé, a csúcsán sárgán izzik.",
+			"Valami kis kerek lyukat evett a csúcsa közelében, és darabokat harapott ki a széléből.",
+			"Kisebb levelek látszanak mögötte, és izzó pöttyök lebegnek a sötétben."
+		]
+	},
+	"SpellBookPage09_106": {
+		"text": [
+			"Izzó sárga fénygömb fehér középpel, balra lent repül.",
+			"Széles sárga fénycsík árad mögötte, és sok vékony, ívelt szálra válik szét.",
+			"A háttér fekete."
+		]
+	},
+	"SpellBookPage09_14": {
+		"text": [
+			"Leveles zöld ágacska három kis fürt kerek, fehér bogyóval.",
+			"A levelek hosszúak és hegyesek, némelyik világoszöld, mások sötétzöld.",
+			"A háttér fekete."
+		]
+	},
+	"SpellBookPage09_16_modified": {
+		"text": [
+			"Kékeszöld fény érkezik fentről, és lefelé szétterül.",
+			"Hullámos, fekete csíkok metszik át, és elrejtik egyes részeit."
+		]
+	},
+	"SpellBookPage09_22": {
+		"text": [
+			"Három izzó kék csepp esik jobbra lent, egy nagy és két kicsi.",
+			"Mindegyik élénkkék, belül kerek sejtekből álló mintával, és vékony szálakat húz maga után.",
+			"A háttér sötétkék."
+		]
+	},
+	"SpellBookPage09_29": {
+		"text": [
+			"Nehéz, halványbarna kő csapódik egy élénkpiros folyadékból álló tóba.",
+			"A kő durva, fent széles, lent keskeny.",
+			"A piros folyadék alóla minden irányban szétfröccsen."
+		]
+	},
+	"SpellBookPage09_35": {
+		"text": [
+			"Izzó, élénkrózsaszín gömb hosszú farokkal, amely jobbra megy ki, felfelé hajlik, és fent balra visszagöndörödik.",
+			"A gömb a közepén majdnem fehér.",
+			"Sötétebb vöröseslila füst veszi körül, és kerek cseppek hullanak le róla jobbra lent."
+		]
+	},
+	"SpellBookPage09_62": {
+		"text": [
+			"Kísérteties, kékeszöld izzó szarvas áll egy sötétzöld mezőn.",
+			"Magas, ívelt agancsa és fehér szeme van.",
+			"A teste balra néz, a feje pedig a néző felé fordul.",
+			"A hátsó lábai elhalványulnak.",
+			"Két halványabb szarvas áll messze mögötte jobbra, és kis fények lebegnek a levegőben."
+		]
+	},
+	"SpellBookPage09_64": {
+		"text": [
+			"Hal sötét csontváza izzó, kékeszöld vízben.",
+			"A feje balra lent van, élénk, halvány szemmel.",
+			"Csupasz bordái és farka jobbra fent mutatnak.",
+			"Halvány buborékok lebegnek körülötte."
+		]
+	},
+	"SpellBookPage09_66": {
+		"text": [
+			"Izzó, kékeszöld füst ömlik ki barna, kerek csomók halmából jobbra lent.",
+			"A füst széles, hullámos szálakban árad balra fel.",
+			"Sötét darabok repülnek ki vele.",
+			"A háttér tompa kék, alul egy folt sárgászöld talajjal."
+		]
+	},
+	"SpellBookPage09_70": {
+		"text": [
+			"Halványzöld, izzó kövekből álló kerek csomó esik egyenesen lefelé.",
+			"Zöld fényáramok emelkednek a tetejéről.",
+			"Sötét kődarabok repülnek fel mindkét oldalán."
+		]
+	},
+	"SpellBookPage09_71": {
+		"text": [
+			"Élénkkék fénygömb esik jobbra lent, széles, kék szálakból álló farok árad mögötte.",
+			"Sötét, kerek hézagok látszanak a gömbben, fehéresen kék fényvonalak között.",
+			"A háttér sötétkék, kis kék pöttyökkel."
+		]
+	},
+	"SpellBookPage09_81_modified": {
+		"text": [
+			"Arany gőz száll fel a sziklák közti résből.",
+			"A rés majdnem fehéren izzik, és a gőz vastag, göndör szálakban csavarodik felfelé.",
+			"A sziklák világos aranyszínűek, a háttér sötétbarna, és kis szikrák lebegnek a levegőben."
+		]
+	},
+	"SpellBookPage09_84": {
+		"text": [
+			"Halványzöld szellem hosszú, sikoltó arccal.",
+			"Két fekete, ovális szeme és nagyon hosszú, ferde fekete szája van.",
+			"Izzó teste jobbra rongyos szálakban elvékonyodik.",
+			"A háttér sötétzöld."
+		]
+	},
+	"SpellBookPage09_93": {
+		"text": [
+			"Kerek gömb élénkrózsaszín és lila örvényekből vastag arany gyűrűben.",
+			"A színek spirálban fordulnak a közép felé.",
+			"A gyűrű rövid arany lábakon áll, és a háttér sötétkék."
+		]
+	},
+	"SpellBookPage09_97": {
+		"text": [
+			"Kövér narancssárga zsák, durva öltésekkel és foltokkal borítva, balra dől.",
+			"Sárga zsinór köti át a nyakát.",
+			"Mellette a földön szürke kőgyűrű, lapos, kerek szürke kő és kis szürke szikla fekszik."
+		]
+	},
+	"SpellBookPage09_98": {
+		"text": [
+			"Csákány támaszkodik sötétkék szikla falának.",
+			"Ívelt, kétcsúcsú feje halványsárga csontból vagy kőből van.",
+			"Vastag barna zsinór köti a fejet a vörösesbarna fa nyélhez."
+		]
+	},
+	"SpellBookPage09_add_001": {
+		"text": [
+			"Izzó, aranysárga kő gonosz, vigyorgó arccal.",
+			"Ferde, dühös szeme és széles szája van, csipkézett fogakkal.",
+			"A kő fent és lent hegyes.",
+			"Három kis kődarab lebeg körülötte."
+		]
+	},
+	"TradingIcons_02": {
+		"text": [
+			"Kis, nyitott zsák világosbarna szövetből, belül sötétbarna szemek látszanak.",
+			"A felső széle le van hajtva és be van varrva.",
+			"Vastag fehér kötél van a zsák köré kötve, és elöl megcsomózva.",
+			"Sötét kékeszöld fény veszi körül."
+		]
+	},
+	"TradingIcons_112": {
+		"text": [
+			"Aranypénz oszlopok.",
+			"A legmagasabb oszlop hátul van, előtte egy alacsonyabb.",
+			"Balra alacsony, háromérmés oszlop áll, mögötte néhány szétszórt érmével.",
+			"A háttér sötétszürke és lila."
+		]
+	},
+	"TradingIcons_129_b": {
+		"text": [
+			"Ezüst villa négy ággal, jobbra fent mutat.",
+			"A nyele sötétpiros fém véggel.",
+			"A háttér sötét kékesszürke."
+		]
+	},
+	"TradingIcons_139_b": {
+		"text": [
+			"Vastag tekercs sima, világossárga kötélből, laposan fekszik.",
+			"Egy laza vége kijön a jobb oldalából, és előre ível a tekercs előtt.",
+			"A háttér fekete."
+		]
+	},
+	"TradingIcons_52": {
+		"text": [
+			"Arany fém kesztyűs kéz, ökölbe záródik.",
+			"Az ujjakat sima arany lemezek borítják, és vastag arany gyűrűk futnak a csukló körül.",
+			"A háttér fekete."
+		]
+	},
+	"TradingIcons_97": {
+		"text": [
+			"Vastag aranyérme, rajta szarvas feje és nyaka, balra néz.",
+			"A szarvasnak nagy, ágas agancsa van.",
+			"Az érme széle recézett, és a felülete finoman repedezett.",
+			"Arany pöttyök lebegnek a sötétbarna háttérben."
+		]
+	},
+	"TrophyIcons_108_b": {
+		"text": [
+			"Négyzet alakú, élénkzöld ajándékdoboz, halvány sárgászöld szalaggal átkötve.",
+			"A szalag átfut a fedélen, és a tetején nagy masniban végződik.",
+			"A háttér sötét kékeszöld."
+		]
+	},
+	"TrophyIcons_109_b": {
+		"text": [
+			"Rövid sárgaréz távcső, széles vége jobbra fent van.",
+			"Három csőből áll, amelyek a szemlencse felé keskenyednek.",
+			"A széles végén lévő nagy lencse sötétkék, élénk fehér tükröződéssel."
+		]
+	},
+	"TrophyIcons_111_b": {
+		"text": [
+			"Kerek, narancsbarna jelvény, rajta keresztben arany tőr.",
+			"A tőr pengéje rövid, széles és csorba, és balra lent mutat.",
+			"A jelvénynek halvány gyűrűje van közvetlenül a széle belső oldalán."
+		]
+	},
+	"TrophyIcons_47_b": {
+		"text": [
+			"Arany korona fekszik ferdén, elöl nagy, kerek piros ékkővel.",
+			"Ívelt, éles csúcsok állnak az elülső felén, és a hátulja egyszerű, vékony pánt.",
+			"A legmagasabb csúcs közvetlenül az ékkő fölött van."
+		]
+	},
+	"TrophyIcons_75_b": {
+		"text": [
+			"Egyetlen aranyérme, megdöntve, hogy látsszon a lapja, semmi sincs rányomva.",
+			"A fém sima és élénksárgán izzik, és a kiemelkedő pereme kissé csorba.",
+			"A háttér barna."
+		]
+	},
+	"TrophyIcons_add_007_b": {
+		"text": [
+			"Lapos, arany fém villám, balra lent mutat.",
+			"Fent narancssárga, a csúcsa felé élénksárga.",
+			"A háttér sötétpiros."
+		]
+	},
+	"WitchCraftIcons_106_b": {
+		"text": [
+			"Egy kerek kő talizmán, a közepén nagy, élénkkék szemmel.",
+			"Spirálok és bordák vannak a szem körül faragva, és különböző méretű, ívelt tüskék állnak ki a széléből.",
+			"A tetején egy gyűrű van, hogy fel lehessen akasztani.",
+			"A háttér sötét kékeszöld."
+		]
+	},
+	"addon_10": {
+		"text": [
+			"Narancssárga és sárga fény terjed szét a jobb alsó sarokból.",
+			"A sarok majdnem fehér.",
+			"Ívelt, láng alakú csíkok nyúlnak balra fel, és sötét narancssárgába halványulnak, és kis szikrák lebegnek közöttük.",
+			"A háttér fekete."
+		]
+	},
+	"addon_14": {
+		"text": [
+			"Sok vékony, ágazó vonal halványlila fényből.",
+			"Egy élénk fehér pontból indulnak a bal alsó sarokban, és felfelé és jobbra terülnek szét.",
+			"A háttér sötétebb lila."
+		]
+	},
+	"addon_20": {
+		"text": [
+			"Élénklila szörny hatalmas, tátott szájjal.",
+			"Egyenetlen, kerek, halványrózsaszín és barna fogak szegélyezik a száját, belül fekete.",
+			"Fölötte két kidülledő, kerek fehér szem van.",
+			"A lény bőrét puha, ujj alakú dudorok borítják."
+		]
+	},
+	"addon_33": {
+		"text": [
+			"Vastag, csavarodó, élénksárga fényáramok a sötétben.",
+			"Balra lentről indulnak, ide-oda kanyarognak, és jobbra fent nyúlnak el.",
+			"Kis, kerek sárga cseppek lebegnek körülöttük."
+		]
+	},
+	"addon_39": {
+		"text": [
+			"Nagy, fényes, élénkkék vízbuborék.",
+			"Világosabb kék hullámok göndörödnek benne, és fehér fény tükröződik a bal felső részén.",
+			"Vastag kék szálak lógnak le hozzá fentről, és kék cseppek veszik körül."
+		]
+	},
+	"addons_25_b": {
+		"text": [
+			"Két vastag ezüstérme durva, egyenetlen szélekkel, az egyik részben a másikon fekszik.",
+			"Kopott, homályos minta van egy gyűrűn belül a felső érmére nyomva.",
+			"A háttér fekete."
+		]
+	},
+	"am_b_06": {
+		"text": [
+			"Kis, halványzöld magok szóródnak egy sötét felületen.",
+			"Az egyik végükön kerekek, a másikon keskenyebbek.",
+			"A legtöbb halomban fekszik balra, és néhány jobbra legurult."
+		]
+	},
+	"artifact_01_b": {
+		"text": [
+			"Sötétszürke kő kis piramisa, az egyik oldalára dőlve.",
+			"Mély barázdák osztják rétegekre, és szögletes betűk sorai vannak beléjük faragva.",
+			"Narancssárga fény esik az egyik élére hátulról."
+		]
+	},
+	"artifact_06_b": {
+		"text": [
+			"Kerek, vörösesbarna hagyma göcsörtös, repedezett héjjal.",
+			"Két rövid, vastag csonk áll ki a tetejéből.",
+			"Vékony, göndörödő szár élénkzöld levelekkel nő ki közöttük.",
+			"A háttér fekete."
+		]
+	},
+	"artifact_07_b": {
+		"text": [
+			"Faragott fa maszk két izzó kék szemmel.",
+			"Durva barna deszkákból áll, az álla felé keskeny, a teteje felé széles.",
+			"Az egyik szürke pánt a homlokán fut át, egy másik, fordított V alakú, keresztezi az arcot a szemek alatt.",
+			"Kék tollak vagy levelek állnak ki alatta."
+		]
+	},
+	"artifact_11_b": {
+		"text": [
+			"Hegyes, halványbarna kődarab, a közepébe sima lila gömb van ágyazva.",
+			"Vékony repedések és apró faragott jelek veszik körül a gömböt.",
+			"A kő egy törött kőgyűrűben áll, és a háttér sötétlila."
+		]
+	},
+	"axe_b_01": {
+		"text": [
+			"Fejsze egyszerű, nehéz acélfejjel és fa nyéllel.",
+			"A széles, ívelt penge balra lent mutat, és az élesített széle világosabb a többinél.",
+			"Kerek jel van a fej oldalába nyomva."
+		]
+	},
+	"axe_b_04": {
+		"text": [
+			"Nehéz fejsze széles, halvány, ívelt pengével, amely jobbra mutat.",
+			"A sötétszürke fej hátulja négyzetes kalapácsfej alakú.",
+			"A nyél narancsbarna fa, fém abronccsal körülvéve.",
+			"A háttér sötétpiros."
+		]
+	},
+	"b_03_modified": {
+		"text": [
+			"Hét csillag egyenes rózsaszín vonalakkal összekötve, csillagképet alkotnak.",
+			"Közülük négy ferde négyszöget alkot jobbra, a másik három pedig hajlott vonalat, amely balra lefelé fut.",
+			"Mögöttük éjszakai ég van barna, rózsaszín és arany fényű felhőkkel."
+		]
+	},
+	"b_10": {
+		"text": [
+			"Élénkkék fénysugár ér egy nagy, sötét gömb szélét.",
+			"A sugár balra fentről jön, és további kék sugarak terjednek szét körülötte.",
+			"A gömb jobbra lent van, izzó kék széllel és sötét, kerek gödrökkel a belsejében.",
+			"A háttér fekete."
+		]
+	},
+	"b_13": {
+		"text": [
+			"Több száz kis, elmosódott kék fénypont.",
+			"Élénkek és sűrűn állnak a jobb felső sarokban, ahol fehérbe olvadnak össze.",
+			"Balra lefelé egyre kevesebb és sötétebb van belőlük, fekete háttér előtt."
+		]
+	},
+	"b_16": {
+		"text": [
+			"Magas, izzó kék lángok emelkednek egy kis halom élénkkék buborékból.",
+			"Vékony, csavarodó fényszálak látszanak a lángokban.",
+			"A sötétkék külső részük rongyos, lyukakkal.",
+			"A háttér fekete."
+		]
+	},
+	"b_22": {
+		"text": [
+			"Fekete lény három kerek, izzó kék szemmel, sötétkék háttér előtt.",
+			"A feje balra lent van, és a teste jobbra fent hosszú, hegyes farokba keskenyedik.",
+			"A körvonala kéken izzik, és rongyos, tüskés szélei vannak."
+		]
+	},
+	"b_25": {
+		"text": [
+			"Fényes, kerek narancssárga bogyók fürtje egy bokor közepén.",
+			"Élénkzöld, hegyes levelek terülnek szét a bogyók körül.",
+			"A háttér sötét narancsbarna."
+		]
+	},
+	"b_63": {
+		"text": [
+			"Egy kerek, fehér fém gép egy része, oldalról nézve.",
+			"A bal vége kerek nyílás, és élénk kékeszöld fény és ködcseppek lövellnek ki belőle.",
+			"Az oldala sima, ívelt lemezekből áll egy sötét, kerek gomb körül."
+		]
+	},
+	"bag_08_b": {
+		"text": [
+			"Barna bőrhátizsák, kissé jobbra dől.",
+			"Széles, világosbarna fedél takarja a tetejét, és lyukakkal ellátott pánt fut le a fedél közepén.",
+			"Az elülső zseb sötétebb, halvány öltésekkel a szélei mentén és kerek fém gombbal."
+		]
+	},
+	"beer": {
+		"text": [
+			"Nagy fa söröskorsó vastag, halványsárga habbal, amely túlfolyik a peremén.",
+			"A korsó széles, sárgásbarna deszkákból áll, göndör mintákkal belefaragva.",
+			"Szürke fém abroncsok futnak a teteje és az alja körül, és nehéz fa füle van."
+		]
+	},
+	"blue_01": {
+		"text": [
+			"Kerek jel izzó, halvány kékeszöld formákból fekete háttéren.",
+			"Három ívelt, karomszerű horog forog egy kis gyűrű körül a közepén.",
+			"Köztük három további kis gyűrű van, és egy görbe, törött szürke gyűrű halványan látszik mögöttük.",
+			"Három kis, ívelt csúcs fekszik kívül körülötte."
+		]
+	},
+	"blue_06": {
+		"text": [
+			"Világoskék szél sávjai, balra fentről balra lent ívelnek körbe széles kanyarban.",
+			"A középső sáv a legszélesebb, és majdnem fehér.",
+			"Kis kék pöttyök lebegnek körülötte, és fehér fény ragyog a bal alsó sarokban."
+		]
+	},
+	"blue_06_modified": {
+		"text": [
+			"Aranysárga szél sávjai, balra fentről balra lent ívelnek körbe széles kanyarban.",
+			"A középső sáv a legszélesebb, és halvány krémszínű.",
+			"Kis arany pöttyök lebegnek körülötte, és fehér fény ragyog a bal alsó sarokban."
+		]
+	},
+	"blue_07": {
+		"text": [
+			"Két nagy, élénkkék kristály a sötétben, egymás felé mutatnak.",
+			"Az egyik kitölti a bal felső részt, a másik jobbra lent van.",
+			"A szélük világosabb kék és tele van kis lyukakkal.",
+			"Kis fehéresen kék fénygömb ragyog a csúcsaik közötti résben."
+		]
+	},
+	"blue_15": {
+		"text": [
+			"Mély hasadék két világoskék jégfal között.",
+			"Fehér fény tölti ki a hasadékot, amely fent széles, és lent hegyben végződik.",
+			"A jég csipkézett, és az alsó sarkok felé sötétebb."
+		]
+	},
+	"blue_17": {
+		"text": [
+			"Nagy spirál sötétkék és halványlila sávokból, egy kis, sötét közép felé forog.",
+			"Kitölti az egész képet, a sarkokban feketével."
+		]
+	},
+	"blue_33": {
+		"text": [
+			"Sziklás, sötétkék domb élénkkék ég alatt.",
+			"Fehér fény vonala fut a domb tetején.",
+			"Nagy, kerek sziklatömbök borítják a lejtőt, közöttük vörösesbarna föld foltjaival."
+		]
+	},
+	"blue_35": {
+		"text": [
+			"Kerek, átlátszó kék buborék élénkkék széllel.",
+			"Fehér fény tükröződik a bal felső részén.",
+			"Szürke és kékeszöld köd veszi körül, fekete háttéren."
+		]
+	},
+	"blue_36": {
+		"text": [
+			"Karmos kéz nyúl le jobbra fentről.",
+			"Az ujjak narancssárgák, pikkelyesek és hegyesek.",
+			"A csukló és a kar szürke sziklából van, és darabjai a levegőbe törnek le.",
+			"Mögötte kék ég és sötétzöld dombok vannak."
+		]
+	},
+	"blue_38": {
+		"text": [
+			"Egy vastag, élénkkék vízhullám, amely körbe tekeredik.",
+			"A lekerekített csúcsa balra van, fehér csillogással.",
+			"A tekeredés belsejében lévő sötétkék térben néhány kerek csepp lebeg."
+		]
+	},
+	"book_03_b": {
+		"text": [
+			"Vastag könyv repedezett, krémszínű borítóval.",
+			"Néhány ferde vonásból álló sötétbarna jel van ráfestve.",
+			"Két fém kapocs tartja a borítót a gerinchez, és lágy, halvány fény veszi körül a könyvet."
+		]
+	},
+	"book_05_b": {
+		"text": [
+			"Vastag, élénkzöld könyv laposan fekszik.",
+			"Széles krémszínű papírsáv van a közepe köré tekerve, spirállal rárajzolva.",
+			"A lapok vastagok és egyenetlenek.",
+			"Világoskék fény keretezi a könyvet."
+		]
+	},
+	"book_06_b": {
+		"text": [
+			"Vastag fekete könyv, a borítójába sikoltó koponyaarc van nyomva.",
+			"Az arcnak két kerek szemlyuka, kis orrnyílása és tágra nyílt szája van.",
+			"Szögletes jel van a gerincébe vésve.",
+			"A megsárgult lapok rongyosak, és barna szalag lóg ki közülük."
+		]
+	},
+	"book_b_03": {
+		"text": [
+			"Sötétpiros bőrkönyv arany szegéllyel.",
+			"Lila ékkő van a borítójába ágyazva, háromcsúcsú, göndörödő arany gyűrűben.",
+			"Rövid arany sávok ívelnek a gerinc körül.",
+			"Élénklila fény veszi körül a könyvet."
+		]
+	},
+	"dd_02_b": {
+		"text": [
+			"Egy nagy madár levágott lába, egy kis arany gyűrűről lóg.",
+			"A bőre narancssárga és ráncos.",
+			"Az ujjai szétterülnek és begörbülnek, és mindegyik hosszú, ívelt, sárgás karomban végződik."
+		]
+	},
+	"element(air)_b_01": {
+		"text": [
+			"Kerek üveggömb, benne vihar.",
+			"Sötétzöld és szürke felhők kavarognak, és fehér villám cikkcakkol fentről lefelé.",
+			"Az üveg a bal felső részén csillog.",
+			"A háttér zöld és lila."
+		]
+	},
+	"ember_b_01": {
+		"text": [
+			"Izzó, narancssárga és sárga borostyándarab, benne sötét rovar rekedt.",
+			"A rovarnak hosszú, keskeny szárnyai és vékony, vonszolódó lábai vannak.",
+			"A borostyán a szélein piros, és a háttér sötétbarna."
+		]
+	},
+	"emerald_10": {
+		"text": [
+			"Fekete kör, körülötte izzó, kékeszöld gyűrű.",
+			"A gyűrű egyenetlen, és balra és lefelé ívelt csúcsokban végződik.",
+			"Vékony, kékeszöld vonalakból álló háló terül szét belőle a sötétbe."
+		]
+	},
+	"emerald_12": {
+		"text": [
+			"Sötétkék víz tava, jég és hó veszi körül.",
+			"Fehér jégtömbök fekszenek a közelebbi szélén, és jégfal emelkedik a túlsó oldalon.",
+			"Halvány buborékok látszanak a víz közepén."
+		]
+	},
+	"en_craft_22": {
+		"text": [
+			"Üvegcső mindkét végén barna fém sapkával, jobbra megdöntve.",
+			"Nagy, durva, élénkzöld kristály lebeg benne.",
+			"Zöld fénnyel tölti meg a csövet."
+		]
+	},
+	"en_craft_52": {
+		"text": [
+			"Szürke fémből készült gépi karom.",
+			"Három vastag, kampós ujja van, amelyek egymás felé záródnak, és egy nagy, kerek csuklónál csatlakoznak.",
+			"Kék és sárga vezetékek futnak a mögötte lévő kar mentén.",
+			"A háttér fekete."
+		]
+	},
+	"en_craft_55": {
+		"text": [
+			"Alacsony, kerek, sötétszürke fém doboz, fedéllel lezárva.",
+			"Hosszúkás világosbarna papírdarab van a fedélre ragasztva.",
+			"A pereme halvány és csorba, és kis lyukak vannak az oldalán.",
+			"A háttér fekete."
+		]
+	},
+	"en_craft_58": {
+		"text": [
+			"Lapos, szürke fém spatula, három hosszú rés van átvágva rajta.",
+			"A lapos rész kitölti a kép nagy részét, és a nyél egy rövid darabja látszik jobbra lent.",
+			"A háttér fekete."
+		]
+	},
+	"en_craft_62": {
+		"text": [
+			"Kerek, sötétbarna vas kohó.",
+			"Narancssárga tűz ég benne, egy négyzet alakú nyílás mögött, vastag fém rácsokkal.",
+			"Kis számlap tűvel és rövid fém kémény áll a tetején."
+		]
+	},
+	"en_craft_73": {
+		"text": [
+			"Két vastag fa gerenda illesztése, közelről nézve.",
+			"Az egyik gerenda laposan fekszik, a másik egyenesen lefelé indul belőle.",
+			"Szürke fém konzol két kerek csavarral takarja azt a helyet, ahol találkoznak."
+		]
+	},
+	"en_craft_79": {
+		"text": [
+			"Élénkkék papírlap szakadt sarka, vékony fehér vonalakkal borítva.",
+			"A vonalak dobozokat alkotnak firkált jegyzetekkel, és egy rajz egy részét.",
+			"Egy második, sötétebb lap fekszik alatta.",
+			"A háttér fekete."
+		]
+	},
+	"en_craft_86": {
+		"text": [
+			"Nehéz fém prés egy része, közelről nézve.",
+			"Sima, fényes, kékesszürke rúd csúszik ki egy vastag, barna fém hengerből, és lefelé nyomódik egy barna fém talpba.",
+			"Egy második rúd egy része látszik jobbra lent.",
+			"A háttér fekete."
+		]
+	},
+	"engeniring_08_b": {
+		"text": [
+			"Két hosszú fém cső fut egymás mellett a sötétbe.",
+			"Rövid szakaszokból állnak, amelyeket gallérok kötnek össze, kerek csavarokkal mentén.",
+			"Csipkézett, hegyes fémdarabok lógnak minden szakaszról.",
+			"Minden szürke és lila."
+		]
+	},
+	"engeniring_57_b": {
+		"text": [
+			"Vastag, halvány fa keret sarka, vékony fa rudak futnak át a nyílásán.",
+			"A rudak közötti rések feketék."
+		]
+	},
+	"engeniring_59_b": {
+		"text": [
+			"Kis fém szerszámok készlete, hurkokban tartva egy rózsaszín bőrtokon.",
+			"Három különböző alakú penge van, az egyiknek a végén gyűrű, egy másiknak sárga nyele van.",
+			"Két kisebb fém szerszám van jobbra lent.",
+			"A háttér fekete."
+		]
+	},
+	"essence_02_b": {
+		"text": [
+			"Széles, kerek sárgásbarna kő tál, repedezett és csorba peremmel.",
+			"Tele van élénklila, izzó porral.",
+			"Lila füst száll fel a porból, és arany pöttyök lebegnek a sötétben."
+		]
+	},
+	"f_05": {
+		"text": [
+			"Vékony, izzó, világoskék csápok fürtje nő egy sziklás szár végéből.",
+			"Minden irányban kifelé hajlanak.",
+			"A szár szürke és barna csomókból áll, és jobbra lentről emelkedik.",
+			"A háttér sötét kékeszöld."
+		]
+	},
+	"ff_03_b": {
+		"text": [
+			"Barna bőrszíj fut átlósan, rajta nehéz szürke fém csattal.",
+			"A csat tömör lemez, alul hegyes, a tetején mély bevágással, és a bevágás alatt kerek szegecs van.",
+			"Fölötte világosbarna bőrdarab van a szíjra szegecselve."
+		]
+	},
+	"fishing_03_b": {
+		"text": [
+			"Egész, aranybarna hal mély, kerek testtel, balra fent mutat.",
+			"Kis szája, kerek sárga szeme és halvány sötét csíkok vannak az oldalán.",
+			"Hosszú, tüskés úszó fut a hátán.",
+			"Halványkék fény keretezi sötét háttér előtt."
+		]
+	},
+	"fishing_17_b": {
+		"text": [
+			"Vékony, halványbarna zsinegekből álló háló, rombusz alakban keresztezik egymást.",
+			"Kis, kerek csomók tartják össze a zsinegeket, ahol keresztezik egymást.",
+			"A háttér sötét kékeszöld."
+		]
+	},
+	"fishing_47_b": {
+		"text": [
+			"Egy különös, kis lény csontváza, körbegörbülve, feje jobbra lent van.",
+			"A koponya nagy, hegyes orrral, kerek szemlyukkal és éles szarvval a tetején.",
+			"Mögötte ívelt bordák és hosszú, vékony csontfarok van, amely fent végződik.",
+			"A háttér sötétlila."
+		]
+	},
+	"flask_b_01": {
+		"text": [
+			"Narancsvörös lombik tök alakú, alul kerek és középen keskeny.",
+			"Dugó zárja a hajlott nyakát.",
+			"Barna zsinór van a keskeny rész köré kötve, és a jobb oldalán lóg le.",
+			"A háttér sötét rózsaszín és barna."
+		]
+	},
+	"folder_b": {
+		"text": [
+			"Lapos, sötétbarna bőr mappa, a tetején és az alján arany csíkokkal.",
+			"Nagy arany kapocs nyúlik át rajta a jobb oldaláról.",
+			"A kapocsnak ívelt, kampós csúcsai vannak, és egy gyűrű, benne hegyes, rombusz alakú szeggel.",
+			"A háttér sötétkék."
+		]
+	},
+	"g_05": {
+		"text": [
+			"Arany gabonakalászok csokra, jobbra dől.",
+			"A kalászok vastagok és göcsörtösek, vékony sárga száron.",
+			"Hosszú, sárgászöld levelek hajlanak le alul.",
+			"A háttér fekete."
+		]
+	},
+	"g_10": {
+		"text": [
+			"Sok hullámos, zöld szál terül szét legyező alakban egy élénk pontból a jobb alsó sarokban.",
+			"A sarok közelében világoszöldek, és felfelé feketébe halványulnak.",
+			"Izzó zöld pöttyök lebegnek közöttük."
+		]
+	},
+	"gr_04": {
+		"text": [
+			"Kerek fűrészlap egy fém kar végén.",
+			"A penge világosszürke és karcos, nagy, kampós fogakkal körben.",
+			"A kar vörösesbarna, és jobbra fentről nyúlik le.",
+			"Sötétpiros fény látszik alul."
+		]
+	},
+	"grains": {
+		"text": [
+			"Tele, világosbarna zsák, szorosan megtömve, a négy sarka kiáll.",
+			"Fehér kör van az elejére nyomtatva, benne háromlevelű ággal.",
+			"A zsák egyik oldala nagy öltésekkel van összevarrva."
+		]
+	},
+	"green_03": {
+		"text": [
+			"Magas bambuszszárak, sötétzöld formákként sárgászöld fény előtt.",
+			"A legvastagabb szár középen áll, és keskeny, hegyes levelek nőnek az oldalaiból.",
+			"Halványabb szárak állnak távolabb hátrébb, és tüskés bokor nő balra lent."
+		]
+	},
+	"green_23": {
+		"text": [
+			"Egy ember mindkét karját felnyújtva, hátulról nézve, sötétzöld körvonalként.",
+			"Élénkzöld fényáramba nyúl, amely a kép tetejéről jön le.",
+			"A fény körülveszi a fejét és a karjait."
+		]
+	},
+	"green_25": {
+		"text": [
+			"Izzó, sárgászöld szem jel, ferdén rajzolva.",
+			"A körvonala balra lent hegyes, és jobbra fent göndör vonalban végződik.",
+			"Belül gyűrűk vannak egy élénk, kerek pupilla körül.",
+			"Három kis pont van a szemtől balra, és a háttér sötétebb zöld."
+		]
+	},
+	"green_29": {
+		"text": [
+			"Izzó, élénkzöld gomba vagy tok, sok vékony, szálas gyökér tartja.",
+			"Tompa, kerek teteje van, kerek, buborék alakú dudorokkal borítva.",
+			"A gyökerek jobbra lefelé lógnak, és összegabalyodnak.",
+			"Még több látszik belőlük halványan a sötétzöld háttérben."
+		]
+	},
+	"green_30_modified": {
+		"text": [
+			"Nagy, sima sötétkék folyadékcseppek mozognak balra.",
+			"A legnagyobb a közepén van, vastag farokkal mögötte.",
+			"Még kettő látszik jobbra, részben takarásban.",
+			"Mindegyiken kis, halvány csillogás van."
+		]
+	},
+	"green_32": {
+		"text": [
+			"Vastag, aranysárga gyökerek vagy ágak keresztezik egymást, hálót alkotva.",
+			"Vékony, élénkzöld vonalak futnak rajtuk.",
+			"A közöttük lévő rések sötétzöldek."
+		]
+	},
+	"helmets_13": {
+		"text": [
+			"Acélsisak, amely az egész fejet takarja, jobbra fordulva.",
+			"Lekerekített, fényezett teteje van, amely keskeny sávban lejön az orr fölé.",
+			"Széles lemezek takarják az arcot.",
+			"A szemek és a száj rése teljesen sötét."
+		]
+	},
+	"helmets_19": {
+		"text": [
+			"Sisak széles, ívelt karimával és fém maszkkal, amely az egész arcot takarja.",
+			"A sisak krémszínű, kék árnyalatokkal.",
+			"A maszk az állnál hegyben végződik, és kerek lyukcsoportok vannak rajta, hogy lásson és lélegezzen rajtuk.",
+			"Négyzet alakú fém lemezek védik a nyakat."
+		]
+	},
+	"ice_stone_b": {
+		"text": [
+			"Nagy, élénkkék ékkő lapos, csiszolt oldalakkal, fent széles és lent hegyes.",
+			"A teteje közelében sötétkék, a csúcsa közelében világoskék.",
+			"Halványabb foltok látszanak a közepén.",
+			"A háttér fekete és sötétkék."
+		]
+	},
+	"m_03": {
+		"text": [
+			"Narancsvörös gombák csoportja széles, vékony kalappal és alul mély bordákkal.",
+			"A legmagasabb hátul áll, balra dől.",
+			"Az előttük lévőknek a kalapja sekély tálakká van felhajtva.",
+			"A háttér aranybarna."
+		]
+	},
+	"ni_b_05": {
+		"text": [
+			"Ásó, jobbra fent mutat.",
+			"Széles, kerek, világosszürke fém lapátja és narancsbarna fa nyele van.",
+			"A háttér sötétzöld."
+		]
+	},
+	"orb_04_b": {
+		"text": [
+			"Tiszta üveggömb, benne kékeszöld fény kavarog.",
+			"A fény ívelt sávokat alkot, amelyek a közép fölötti pont körül forognak.",
+			"Halvány kékeszöld köd és néhány szikra veszi körül a gömböt a sötétben."
+		]
+	},
+	"p_01": {
+		"text": [
+			"Izzó rózsaszín fény sötét, hegyes formák gyűrűjének közepén.",
+			"A formák ívesek és keskenyek, és minden oldalról befelé mutatnak a fény felé.",
+			"A fény rózsaszínből sötétlilába halványul a szélek felé."
+		]
+	},
+	"p_07": {
+		"text": [
+			"Négy élénkrózsaszín fénycsík esik a jobb felső sarokból.",
+			"Mindegyiknek kerek, izzó, majdnem fehér csúcsa és hosszú farka van.",
+			"A legnagyobb középen van.",
+			"Az ég mögöttük mélylila."
+		]
+	},
+	"p_17": {
+		"text": [
+			"Kis, izzó rózsaszín ember fut át egy halvány fénysugáron a sötétben.",
+			"A sugár egy nagy, izzó rózsaszín és lila korongból jön jobbra fent.",
+			"Rózsaszín pöttyök lebegnek mindkettő körül."
+		]
+	},
+	"p_22": {
+		"text": [
+			"Egyetlen nagy, élénkrózsaszín folyadékcsepp, fent hegyes és lent kerek.",
+			"Halvány csillogás van az elején, és vékony kék fényvonal fut le a jobb oldalán.",
+			"A háttér sötétlila."
+		]
+	},
+	"p_24": {
+		"text": [
+			"Vastag, izzó, rózsaszín és lila áram folyik le a kép tetejéről.",
+			"Több szálra válik szét, amelyek alul szétterülnek.",
+			"A háttér sötétlila halvány, kerek foltokkal."
+		]
+	},
+	"pick_b_01": {
+		"text": [
+			"Csákány ívelt, szürke fém fejjel, amely mindkét végén hegyes.",
+			"A fém durva és horpadt.",
+			"A nyél egy darab durva, szálkás fa, amelynek a vége kiáll a fej tetején.",
+			"A háttér sötétlila."
+		]
+	},
+	"pirates_04": {
+		"text": [
+			"Régi kincses térkép szakadt szélekkel, a sarkán iránytűvel.",
+			"Zöld szárazföldfoltok vannak rárajzolva a megsárgult papírra, és az egyik nagy, sötétpiros X-szel van megjelölve.",
+			"Az iránytű kerek és ezüst, piros és kék tűvel."
+		]
+	},
+	"pirates_16": {
+		"text": [
+			"Nehéz fém szerszámfej sárgásbarna fa nyélen.",
+			"Két hosszú, ívelt tüske áll ki a fejből ellentétes irányban, köztük egy rövidebb.",
+			"Tompa, kerek csúcs van a közepén.",
+			"A háttér sötétzöld."
+		]
+	},
+	"pt_b_07": {
+		"text": [
+			"Négyzet alakú, kékesszürke palack rövid nyakkal és dugóval.",
+			"A palack fent szélesebb, mint lent, és a fény megcsillan éles szélein.",
+			"Sötét felületen áll."
+		]
+	},
+	"pt_b_11": {
+		"text": [
+			"Két fém fogaskerék.",
+			"Az elöl lévő nagy és rézbarna, vastag, szögletes fogakkal, és az alsó szélén kis repedéssel.",
+			"Mögötte balra fent egy kisebb, sárgásbarna fogaskerék van."
+		]
+	},
+	"r_12": {
+		"text": [
+			"Fekete, repedezett szikla halma, a repedésekben izzó narancssárga lávával.",
+			"A tetején a láva sárgán ragyog, és narancssárga és piros szikrák felhője száll fel a sötétbe."
+		]
+	},
+	"r_33": {
+		"text": [
+			"Sok vékony, ívelt arany fonal áramlik át a képen balról jobbra.",
+			"Jobbra lent élénksárgák, és felfelé sötétbarnába halványulnak.",
+			"Kis arany pöttyök lebegnek fölöttük."
+		]
+	},
+	"r_46": {
+		"text": [
+			"Lapos, sima, kék kövekkel borított talaj.",
+			"A kövek különböző méretűek, köztük sötét résekkel.",
+			"A legfelső nagy kő szélén rövid repedés van, és halvány spirál a felszínén."
+		]
+	},
+	"rc_b_01": {
+		"text": [
+			"Régi levelek kötege, zsinórral átkötve, amely a közepén keresztezi egymást.",
+			"A papír megsárgult, kifakult vörösesbarna kézírással.",
+			"A szélei szakadtak és megégettek, és letört papírdarabok fekszenek a köteg körül."
+		]
+	},
+	"red_01": {
+		"text": [
+			"Szarvas sisakos személy mindkét ökle felemelve, sötétpiros formaként.",
+			"Nagyon vastag karjai és széles melle van, és az arca árnyékba rejtőzik.",
+			"Arany fénysugarak terjednek szét mögötte."
+		]
+	},
+	"red_31": {
+		"text": [
+			"Egy hatalmas, tátott száj belseje, szemből nézve.",
+			"Hosszú, ívelt, sárgás szemfogak nőnek a piros ínyből fent és lent.",
+			"Mögöttük vastag, sötétpiros, fényes nyelv van, és a többi fekete."
+		]
+	},
+	"runestone_b_05": {
+		"text": [
+			"Nagy, halvány szürkészöld kő, spirállal belefaragva.",
+			"A felülete durva és tele van kis gödrökkel.",
+			"A kő kitölti a kép nagy részét, fekete háttér előtt."
+		]
+	},
+	"runestone_b_06": {
+		"text": [
+			"Kék kőtömb, alul széles és fent keskenyebb, mindkettő mentén világoskék peremmel.",
+			"Nagy, szögletes jel van mélyen az elejébe vésve, mindkét oldalán egy kerek lyukkal.",
+			"A tömb barna felületen áll."
+		]
+	},
+	"scroll_09_b": {
+		"text": [
+			"Feltekert, krémszínű tekercs sötétbarna bőrhüvelyben.",
+			"A hüvely a közepét takarja, és halvány zsinórral van összefűzve.",
+			"A papír végei rongyosak.",
+			"Kis arany pöttyök lebegnek a sötétbarna háttérben."
+		]
+	},
+	"scroll_11_b": {
+		"text": [
+			"Hosszú, régi, krémszínű papírlap, két oszlop kis fekete kézírással tele.",
+			"Aláírás és sötétpiros viaszpecsét van jobbra lent.",
+			"A lap szélei repedezettek, és tintafolt van a bal felső részén."
+		]
+	},
+	"sffi_02": {
+		"text": [
+			"Élénkkék, izzó füst vagy villám lő ki egy szürke fém cső végéből.",
+			"A cső balra lent van, kerek, nyitott véggel és fekete rések az oldalán.",
+			"A kék fény jobbra fent szétterül, és ágazó szálakra válik szét.",
+			"A háttér sötétkék és fekete."
+		]
+	},
+	"sffi_04": {
+		"text": [
+			"Nagy, fényes, sötét gömb élénkrózsaszín fénnyel a bal felső részén.",
+			"Izzó rózsaszín és lila szálakból álló háló veszi körül minden oldalról, és kitölti a hátteret."
+		]
+	},
+	"sickle_b_01": {
+		"text": [
+			"Sarló vékony, halványkék acélpengével, nagy félkörben ívelve.",
+			"A penge éles hegyben keskenyedik el.",
+			"A rövid, kerek nyél narancsbarna fa.",
+			"A háttér fekete."
+		]
+	},
+	"spawn_b_01": {
+		"text": [
+			"Fényes, kerek, aranybarna hagymák halma különböző méretekben.",
+			"A legnagyobb balra fent van, az alja közelében kiemelkedő, ágazó erekkel.",
+			"Apró hagymák és letört darabok fekszenek alatta.",
+			"Sárgászöld fény ragyog jobbra lent."
+		]
+	},
+	"staff_04_b": {
+		"text": [
+			"Szerszám nagy, kampós pengével, amely szélesen és tompán végződik, közelről nézve.",
+			"A penge fekete, göndör mintákkal és halvány arany szegéllyel.",
+			"A nyél sötétpiros, és csak a felső vége látszik.",
+			"A háttér sötétszürke."
+		]
+	},
+	"storm": {
+		"text": [
+			"Fehér villámok csapnak le egy izzó fehér felhőből.",
+			"A villámok cikkcakkban jönnek le, és közben szétágaznak.",
+			"Kékeszöld fény veszi körül őket, és a kép sarkai feketék."
+		]
+	},
+	"teeth_b_01": {
+		"text": [
+			"Nagy, ívelt, sárgás állatfogakból álló nyaklánc barna zsinóron.",
+			"A fogak különböző méretűek, és a legtöbb hegyével lefelé lóg.",
+			"Egy vastag fog U alakban meg van hajlítva, hegyével felfelé, és mindkét végén csomókkal van felkötve.",
+			"Egy második, kisebb fogakból álló fűzér látszik mögötte."
+		]
+	},
+	"tin_tube_b": {
+		"text": [
+			"Szürke fém tölcsér, az aljából cső jön ki.",
+			"A tölcsérnek vastag, horpadt pereme van.",
+			"A cső egyenes darabokból áll, amelyek éles szögben csatlakoznak, és jobbra, majd felfelé megy.",
+			"A háttér fekete."
+		]
+	},
+	"tongs_b_01": {
+		"text": [
+			"Nehéz fém fogó, közelről nézve.",
+			"A széles, ívelt pofák gyűrűvé záródnak össze.",
+			"Kerek csavar köti össze őket jobbra fent, ahol a két nyél kezdődik.",
+			"A fém halvány és kopott, és a háttér fekete és sötétlila."
+		]
+	},
+	"tool_b_n_01": {
+		"text": [
+			"Favéső fekszik átlósan egy sötétkék felületen.",
+			"Széles, lapos acélpengéje ferde éllel, és rövid, kerek, sárga fa nyele van."
+		]
+	},
+	"violet_07": {
+		"text": [
+			"Fehér és lila fénysugár ér a talajra jobbra fentről.",
+			"A talaj balra lent fekete darabokra törik, a repedésekben fehér fénnyel.",
+			"A darabok egy része a levegőbe repül."
+		]
+	},
+	"violet_24": {
+		"text": [
+			"Vastag, halványkék vízsugár ömlik egyenesen lefelé a kép közepén.",
+			"Kiszélesedik, ahol az aljához ér.",
+			"Nagy cseppek hullanak mindkét oldalán, és a háttér sötét."
+		]
+	},
+	"violet_24_modified": {
+		"text": [
+			"Vastag, narancsarany folyadéksugár ömlik egyenesen lefelé a kép közepén.",
+			"Kiszélesedik, ahol az aljához ér.",
+			"Nagy cseppek hullanak mindkét oldalán, és a háttér sötét."
+		]
+	},
+	"violet_25": {
+		"text": [
+			"Nagy, ívelt, lila karom vagy szemfog, balra lefelé mutat.",
+			"A felülete repedezett.",
+			"Vastag kék nyálka csöpög az alsó széléről hosszú cseppekben.",
+			"A háttér fekete."
+		]
+	},
+	"violet_27": {
+		"text": [
+			"Élénkrózsaszín fénygömb majdnem fehér közepével, lila szálakból álló kerek hálóban.",
+			"A szálak töröttek és egyenetlenek.",
+			"Sötétlila sávok kavarognak az egész körül."
+		]
+	},
+	"violet_29": {
+		"text": [
+			"Izzó, nyitott kéz nyúl ki balra lentről, ujjai szélesen széttárva.",
+			"Az ujjbegyek hosszúak, kerekek és majdnem fehérek, és a kar élénkrózsaszín.",
+			"A háttér sötétlila."
+		]
+	},
+	"wd_b_02": {
+		"text": [
+			"Görbe, barna faág, a közepén megtörve.",
+			"Egyetlen rövid vesszőágacska nő ki belőle, a csúcsán néhány sárgásbarna levéllel.",
+			"Vékony, éles, letört darab áll ki balra.",
+			"A háttér fekete."
+		]
+	},
+	"winch_b": {
+		"text": [
+			"Fém tekerőkar egy kis fa hordó tetején.",
+			"A tekerőkar hajlított szürke rúd piros fa fogantyúval, a fedél közepén lévő kerek fém lemezhez rögzítve.",
+			"A fedél világosbarna, és a széle mentén repedezett."
+		]
+	},
+	"yellow_09": {
+		"text": [
+			"Élénksárga fénycsík, lekerekített kanyarokkal kanyarog jobbra fentről balra lent.",
+			"Vastag felhők veszik körül, a fény közelében sárgák, távolabb sötét narancsbarnák."
+		]
+	},
+	"yellow_29": {
+		"text": [
+			"Csatabárd nagy, ívelt, szürke fém pengével és rövid tüskével a feje hátulján.",
+			"A penge élén több csorba van.",
+			"A nyél sötétbarna fa, és két vékony zsinór lóg le róla.",
+			"Arany fény izzik a bárd körül."
+		]
+	},
+	"yellow_47": {
+		"text": [
+			"Egy hatalmas, húsevő dinoszaurusz koponyája, jobbra néz, tátott szájjal.",
+			"Éles, ívelt fogak sorai szegélyezik mindkét állkapcsot.",
+			"A csont krémszínű, az orr mögött nagy lyukakkal.",
+			"További csontok látszanak a sötétben mögötte, alatta vörösesbarna fénnyel."
+		]
+	}
+}

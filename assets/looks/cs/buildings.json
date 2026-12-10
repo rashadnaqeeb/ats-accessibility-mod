@@ -1,0 +1,2671 @@
+{
+	"Academy": {
+		"text": [
+			"Malý hrad z modrošedého kamene, s vysokou věží uprostřed zadní strany a nižší věží v každém předním rohu.",
+			"Všechny tři věže mají strmé, špičaté modré střechy se zaoblenými šindeli a tenkou měděnou špicí na vrcholu.",
+			"Kolem spodního okraje každé střechy vede řada měděných hrotů, s vyšším, ozubeným hrotem v každém rohu.",
+			"Každá přední věž má špičaté vitrážové okno vysoké téměř dvě patra, jasně červené, s černými liniemi, které se po něm větví.",
+			"Mezi těmito věžemi vedou ze tří stran nahoru široké kamenné schody k úzkým, tmavě červeným dvoukřídlým dveřím ve vlnitém měděném rámu.",
+			"Nad dveřmi je stříbrošedý řezaný reliéf netopýra, nakloněného dopředu, se zdviženými křídly a vztyčenýma dlouhýma ušima.",
+			"Vzadu se modrá střecha lemovaná mědí svažuje po obou stranách vysoké věže, nad dvojicí malých červených oken."
+		]
+	},
+	"Advanced Rain Catcher": {
+		"text": [
+			"Dlouhá dřevěná kůlna na krátkých, tlustých sloupech, s plochou střechou a dvěma velkými, kulatými nádržemi z modrého kovu na pravém konci.",
+			"Nádrže mají mosazné pásy a jsou přibližně stejně vysoké jako kůlna.",
+			"Na vrcholu zadní nádrže je široký, otevřený trychtýř s jasně modrou vodou.",
+			"Z vrcholu přední nádrže se tlustá roura ohýbá ke střeše kůlny.",
+			"Střecha je z prken a podél jejího zadního okraje jsou dva kulaté bazénky zářivě modré vody, zakryté zakřivenými kovovými pruty.",
+			"Stěny jsou ze žlutých prken s pruhem zelené barvy dole.",
+			"Na levém konci přední strany vede krátký dřevěný žebřík nahoru na malou verandu s červenými dveřmi pod šikmou červenou stříškou.",
+			"Vpravo od verandy vycházejí ze stěny dvě modré roury a ohýbají se dolů do země, vedle dvou sudů s modrou vodou a několika zelených sklenic.",
+			"Na zadní stěně jsou trubice z modrého skla, malý mosazný a modrý motor a velké červené ventilové kolo."
+		]
+	},
+	"Alchemist Hut": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Nízká, obdélníková bílá budova s fialovou střechou a velmi tlustou modrou rourou, která vede z vrcholu střechy dolů do kovové nádrže vpravo.",
+			"Střecha se mírně zvedá ze všech čtyř stran k malému plochému vrcholu s lesklou mosaznou kopulí.",
+			{
+				"working=yes": "Vedle spodku kopule vychází bílá pára."
+			},
+			"Potrubí vychází vedle kopule, vede do strany kolem červeného ventilového kola a ohýbá se rovně dolů do nádrže.",
+			"Nádrž je kulatý sud z matného modrého kovu ležící na boku, zdobený mosaznými žabími obličeji s jasně modrýma očima a širokými ústy.",
+			{
+				"working=yes": "Z ohnuté roury na předním konci nádrže vychází bílá pára."
+			},
+			"Tmavě modré trubky spojené mosazí vedou kolem celého okraje střechy.",
+			"Stěny mají nahoře vzor bledé modrozelené barvy a v rozích mosazná žebra, která se dole zakřivují ven.",
+			"Přední dveře jsou úzký špičatý oblouk, se dvěma skleněnými válci s jasně modrou vodou na stěně vedle nich.",
+			"Vzadu jsou dvě úzká, tmavá okna v mosazném rámu."
+		]
+	},
+	"Altar": {
+		"text": [
+			"Vysoký, kulatý kamenný chrám, částečně zřícený, s prstencem tlustých sloupů dole, dvěma kulatými patry nad nimi a rozbitou kupolí nahoře.",
+			"Kámen je mechový a modrozelený, s pásy a okraji zašlé mědi.",
+			"Sloupy stojí na široké, kulaté podlaze z bledých dlaždic, vykládané zakřivenými čarami z mědi.",
+			"Drží spodní patro, široký prstenec zdi.",
+			"Horní patro je užší, s několika špičatými okny v měděném rámu, a zakřivená kamenná žebra se k němu naklánějí z vrcholu spodní zdi.",
+			"Další kamenná žebra se zakřivují vzhůru kolem kupole a končí, aniž by se nahoře setkala.",
+			"Mezi nimi zbyly jen zubaté plochy bledě zelených cihel kupole.",
+			"Vzadu stojí v otvoru v kupoli deska ze světle hnědého kamene s černým sluncem s vlnitými paprsky a zářícím oranžovým středem."
+		]
+	},
+	"Apothecary": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Bílá budova se zaoblenými konci a fialovou střechou a velmi tlustou modrou rourou, která vychází nahoře a ohýbá se dolů k zemi vpředu.",
+			"Střecha stoupá v měkkých, zaoblených vrstvách, každá menší než ta pod ní, k malému plochému vrcholu.",
+			"Kolem spodku střechy je široký okraj z mosazi a bledé tyrkysové barvy s kusy tmavě modré trubky v něm.",
+			"Na plochém vrcholu stojí mosazná kopule na kulaté modré základně.",
+			{
+				"working=yes": "Z vrcholu kopule stoupá šedý kouř."
+			},
+			"Potrubí vychází vedle kopule a zakřivuje se přes okraj, s červeným ventilovým kolem na části, která vede dolů podél zdi.",
+			"Mosazná žebra stojí u bílých stěn a dole se zakřivují ven.",
+			"Dveřní otvor vpředu je úzký špičatý oblouk, nad ním je nahozená sytě fialová látka a vedle něj dřevěná cedule.",
+			"Kolem dveřního otvoru stojí sud zářivě modré vody, kulaté modré sklenice, a bedna s košíkem bledých hub navrchu.",
+			"Na zadní stěně leží nad sebou dva modré válce s mosaznými víky a pod nimi je kulatý modrý drahokam.",
+			{
+				"working=yes": "Vedle drahokamu na zadní stěně vychází proud bílé páry."
+			}
+		]
+	},
+	"Artisan": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Dílna s bílými stěnami a zaoblenou střechou vyrobenou většinou z vitrážového skla.",
+			"Sklo se zakřivuje dolů vzadu a na obou koncích, ve vypouklých tabulích se vzorem modré, fialové a limetkově zelené barvy, držených v mřížce z mosazi.",
+			"Vpředu střecha končí plochou bílou stěnou s malým panelem z modrého skla uprostřed.",
+			"Úplný vrchol je plochý a tmavý a stojí na něm mosazná kopule a vyšší skleněný válec plný jasně modré vody, se špičatým mosazným víkem.",
+			{
+				"working=yes": "Z kopule stoupá šedý kouř a na spodku skleněného válce vychází bílá pára."
+			},
+			"Modré trubky vedou kolem spodního okraje střechy a mosazná žebra podél stěn se dole zakřivují ven.",
+			{
+				"storm=no": "Nad špičatým předním vchodem je fialová markýza složená na kloubových mosazných ramenech a pod ní jsou naskládané bedny a sud zářivě modré vody.",
+				"storm=yes": "Nad špičatým předním vchodem je fialová markýza daleko roztažená na kloubových mosazných ramenech, která zakrývá několik naskládaných beden a sud vody."
+			},
+			"Na pravém konci přední stěny vede roura ze střechy dolů do tlustého, svislého modrého kotle s kulatým modrým drahokamem.",
+			{
+				"working=yes": "Vedle kotle vychází bílá pára."
+			}
+		]
+	},
+	"Bakery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Bílá kamenná chalupa o třech částech: prkenná terasa vlevo, místnost s plochou střechou uprostřed a vyšší část se strmou modrou střechou vpravo.",
+			"Na terase stojí klenutá pec na chleba z modrošedých cihel, s rozžhavenými uhlíky v otvoru a krátkým kamenným komínem zakončeným oranžovým jílem.",
+			"Vedle pece vedou červené dveře do prostřední místnosti.",
+			"Krátké kamenné schody vedou nahoru k přední straně terasy a vedle nich visí na dlouhém konzolovém rameni dřevěná cedule ve tvaru štítu.",
+			"Plochá střecha prostřední místnosti je navršená pytli, bednami a štípanými poleny a mezi nimi stojí tlustý modrý kovový komín.",
+			{
+				"working=yes": "Z kovového komínu i z komína pece stoupá šedý kouř."
+			},
+			"Strmá střecha je pokrytá mechovými břidlicemi a dole se zakřivuje ven, s tlustými zakřivenými trámy po obou okrajích.",
+			{
+				"working=no": "Bílé kamenné stěny mají špičatá okna s jantarovým sklem a tmavými, rozvětvenými mřížemi.",
+				"working=yes": "Ze špičatých oken v bílých kamenných stěnách svítí oranžové světlo."
+			},
+			"Celá chalupa stojí na nízkých obloucích z tmavého kamene."
+		]
+	},
+	"Bat House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Vysoká, úzká věž z tmavého modrošedého kamene lemovaná mědí, se dvěma nižšími křídly, jedním vpředu a jedním z boku.",
+			"Střecha věže je dole široká a strmě stoupá do dlouhého, tenkého hrotu.",
+			"Je pokrytá sytě modrými šindeli se zaoblenými konci a měděné okraje na jejích čtyřech rozích se zakřivují nahoru do háků.",
+			"Ostré měděné hroty stojí na rozích křídel a úzká, špičatá okna jsou jasně červená.",
+			{
+				"level=0,1": "Přední křídlo má vlastní malou modrou střechu, se špičatým měděným obloukem vpředu.",
+				"level=2": "Přední křídlo má vlastní malou modrou střechu, s černými železnými hroty podél vrcholu a špičatým měděným obloukem vpředu."
+			},
+			"Pod tímto obloukem je vchod, dvojice tmavě červených dveří ve vlnitém, špičatém měděném rámu.",
+			{
+				"level=2": "Po obou stranách dveří visí dlouhé, jasně červené prapory se špičatými konci."
+			},
+			{
+				"level=0": "Na ploché střeše bočního křídla leží tlustý měděný kotel.",
+				"level=1,2": "Na ploché střeše bočního křídla leží tlustý měděný kotel, z něhož stoupá tenčí roura ke špičatému víku."
+			},
+			{
+				"level=0": "V rohu mezi oběma křídly stojí nízká, kulatá měděná výheň, s oranžovým ohněm prosvítajícím jejími štěrbinami a tmavým víkem se vzorem půlměsíců.",
+				"level=1,2": "V rohu mezi oběma křídly stojí kulatá měděná výheň s oranžovým ohněm prosvítajícím jejími štěrbinami a z ní stoupá tlustý měděný komín, kolem spodního okraje střechy věže, k okraji ve tvaru čtyřcípé hvězdy."
+			}
+		]
+	},
+	"Bath House": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Bílá budova se zaoblenými rohy, dvoupatrová vlevo a jednopatrová vpravo.",
+			"Vysoká část má nízkou, šikmou fialovou střechu.",
+			"Na této střeše stojí tři věci: zářící modrý skleněný válec se špičatým mosazným víkem, malá mosazná kopule a krátká modrá roura ohnutá do oblouku.",
+			"Nízká část má zaoblenou střechu z vitrážového skla, s modrými, fialovými a jasně zelenými tabulemi v mosazném rámu.",
+			{
+				"storm=no": "Nad skleněnou střechou visí napůl složený baldachýn z fialové látky na mosazných tyčích.",
+				"storm=yes": "Nad skleněnou střechou je široce rozepjatý baldachýn z fialové látky na mosazných tyčích."
+			},
+			"Kolem horního okraje každého patra vede mosazný žlab s modrou rourou v něm.",
+			{
+				"storm=no": "Podél přední strany, na úrovni země, je řada dveřních otvorů a nad nimi fialová markýza složená ke zdi na ohnutých mosazných ramenech.",
+				"storm=yes": "Podél přední strany, na úrovni země, je řada dveřních otvorů pod fialovou markýzou, která je daleko roztažená na mosazných ramenech."
+			},
+			"K levé koncové stěně jsou opřeny naskládané tlusté modré roury a na pravé jsou připevněny dvě trubice zářícího modrého skla."
+		]
+	},
+	"Bats Shrine": {
+		"text": [
+			"Malý, úzký hrad z tmavého modrošedého kamene, se čtvercovým přízemím a dvěma čtvercovými věžemi nahoře, z nichž jedna je mnohem vyšší než druhá.",
+			"Vysoká věž stojí v zadním rohu a nízká v předním rohu, úhlopříčně naproti ní.",
+			"Každá věž má strmou, špičatou střechu z modrých šupin, s dlouhým měděným hrotem na vrcholu a dalším v každém rohu.",
+			"Vysoká věž má dlouhé, špičaté okno z tmavě červeného skla v každé ze svých dvou vnějších stěn a nízká má menší, jasně červená okna, všechna v měděném rámu.",
+			"Po obou stranách nízké věže se svažuje malá modrá střecha k měděné špici pokryté trny.",
+			"Pod těmito střechami jsou obě přední stěny přízemí otevřené, každá s řadou nízkých kamenných oblouků.",
+			"Pod nízkou věží se z rohu vyklání kamenný chrlič s rohy a netopýřími křídly.",
+			"Pod chrličem a pod oběma trnitými špicemi visí úzké červené prapory."
+		]
+	},
+	"Beanery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Malý dřevěný dům se zaoblenou zelenou střechou a otevřenou terasou vpravo, na níž stojí dva velké kotle.",
+			"Podél vrcholu střechy vede široký pás bledě zeleného kamene, vyřezaný jemnými kruhy a kosočtverci.",
+			"Pod ním je střecha pokrytá jasně zelenými šindeli ve tvaru listů a třásně stejných šindelů visí přes stěny.",
+			"Uprostřed přední strany střechy je síť pokroucených hnědých kořenů se zasazenými zářícími modrými ovály.",
+			"Na levém konci stoupá ze zadní části střechy modrý kovový komín se špičatým víkem.",
+			{
+				"working=yes": "Z komína stoupá šedý kouř."
+			},
+			"Stěny jsou ze šedomodrého dřeva mezi křivými kmeny stromů a přední kmeny mají modré skleněné koule.",
+			{
+				"working=no": "Malá, špičatá okna mají vzorované modré sklo s trochou oranžové barvy.",
+				"working=yes": "Z malých, špičatých oken svítí jasné tyrkysové světlo."
+			},
+			"Přední dveře jsou malý špičatý oblouk s bledými mřížemi, ve vlastní malé verandě.",
+			"Kotle na terase jsou z tmavého kovu s víky a jejich spodní poloviny matně červeně září.",
+			"Dům a terasa mají společný kamenný základ vyřezaný propletenými popínavými rostlinami."
+		]
+	},
+	"Beaver House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Malý, čtvercový dřevěný dům s tlustou, zaoblenou střechou a velmi širokým pařezem nahoře.",
+			"Pařez je bledý, se zubatým okrajem a viditelnými letokruhy uvnitř a obklopují ho mechové balvany a listnaté rostliny.",
+			{
+				"level=1,2": "Svazky nařezaných klád, svázané kovovými pásy, jsou opřeny o pařez ze dvou stran."
+			},
+			"Pod pařezem se střecha rozšiřuje v rozcuchaných vrstvách dřevěných šindelů, nahoře rezavě oranžových a dole bledě šedohnědých.",
+			{
+				"level=1,2": "Vpředu na střeše je malé podkrovní okno se zaobleným vrškem, uvnitř tmavé, pod tlustým dřevěným obloukem."
+			},
+			{
+				"level=0": "Obrovské načervenalé klády s ostře zašpičatělými konci leží podél předního a zadního okraje střechy a na přední je vyřezán malý půlkruh s krátkými paprsky.",
+				"level=1,2": "Obrovské načervenalé klády s ostře zašpičatělými konci, stažené modrým kovem, leží podél předního a zadního okraje střechy a na přední je vyřezán malý půlkruh s krátkými paprsky."
+			},
+			"Čtyři celé kmeny stromů drží rohy domu, s ostrými pahýly ulomených větví a kořeny, které se rozprostírají po zemi.",
+			"Stěny mezi nimi jsou ze šedohnědých prken, s pruhy dřeva propletenými do klikatého vzoru dole.",
+			"Přední dveře jsou nízké a kulaté, z modrozelených prken s tlustým dřevěným okrajem.",
+			{
+				"level=2": "Nad dveřmi visí markýza z oranžové látky se žlutými vírami a modrými kosočtverci a vedle dveří stojí sud jasně modré vody, hliněná sklenice a sekera."
+			}
+		]
+	},
+	"Big Shelter": {
+		"states": {
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Dvoupatrový dřevěný dům, prostý a ošoupaný počasím, s balkonem na jedné straně.",
+			"Vpředu vede dlouhá, šikmá střecha z vrcholu domu téměř až ke dveřím, pokrytá nerovnými šindeli vyblednuté modrozelené a světle hnědé barvy.",
+			{
+				"livedin=no": "Jedno malé okno s vlastní špičatou stříškou vyčnívá ze svahu a kolem domu je více malých oken, všechna s jantarovým sklem.",
+				"livedin=yes": "Jedno malé okno s vlastní špičatou stříškou vyčnívá ze svahu a kolem domu je více malých oken, ze všech svítí oranžové světlo."
+			},
+			"Za svahem je vrch domu téměř plochý a pokrytý prkny a na jednom konci stojí tlustý modrošedý kovový komín se širokým okrajem.",
+			"Stěny jsou ze svislých šedohnědých prken mezi těžkými trámy, s čtvercovými červenými dveřmi vpředu.",
+			"Balkon stojí na tlustých sloupech, v úrovni horního patra.",
+			"Druhé červené dveře se na něj otevírají, pod malou markýzou s klikatým vzorem, a dole jsou uložené bedny a zelené sklenice."
+		]
+	},
+	"Biome Black Market": {
+		"text": [
+			"Velký dřevěný vůz se zaoblenou střechou, zaparkovaný mezi čtyřmi skupinami zašpičatělých kůlů.",
+			"Střecha je z jasně červených prken a boky pod ní jsou tmavě modré, malované bílými stuhami, které se kolem sebe stáčejí.",
+			"Modrozelená látka leží přes střed střechy a z ní visí po každé straně špičatý zelený praporek.",
+			"Vůz má nízký okraj ze žlutavých prken a čtyři velká kola s paprsky.",
+			"Na jednom konci vedou nahoru ke kulatým dřevěným dveřím několik schodů a nad nimi na trámu oranžově září železná lucerna.",
+			"Vedle jedné dlouhé strany stojí vysoká klec z černých železných prutů, s otevřenými dvířky a prázdná.",
+			"Kůly jsou tlusté sloupy s bledými hroty a ostnatými kovovými obojky a u každého rohu vozu je jedna skupina.",
+			"Mezi kůly a vozem jsou bedny, pytel, necky s jasně modrou vodou a zavřená truhla s pokladem."
+		]
+	},
+	"Biome Grass Spawner": {
+		"text": [
+			"Hustá plocha vysoké, divoké trávy.",
+			"Stébla jsou široká, špičatá a mírně zakřivená, u kořenů tmavě zelená a na koncích světle zelená.",
+			"Rostou tak blízko u sebe, že mezi nimi není vidět žádná zem, a naklánějí se na všechny strany, přičemž nejvyšší stojí vzpřímeně uprostřed."
+		]
+	},
+	"Biome Perk Crafter": {
+		"text": [
+			"Kovárna z černého kamene lemovaného zlatem, ve tvaru L, s jedním křídlem napříč vzadu a jedním vpředu vpravo.",
+			"Na předním křídle stojí tlustá, osmiboká věž a z jejího otevřeného vrcholu stoupá vysoký žlutý a oranžový plamen.",
+			"Dlouhé, úzké štěrbiny po stranách věže září žlutě a kolem spodku věže je střecha černá mříž, kterou prosvítá oheň.",
+			"Vpředu na tomto křídle vedou schody nahoru do širokého vchodu osvětleného oranžovým světlem.",
+			"Nad vchodem je velká dračí hlava s úzkýma oranžovýma očima, stříbrným čenichem namířeným dolů a vějířem zlatých destiček, který se rozprostírá od jejího čela dozadu.",
+			"Zadní křídlo má zaoblenou střechu z těžkých, tmavě šedých šindelů, s řadou zářících štěrbin.",
+			"Za věží stoupá z této střechy tmavě červený komín, nahoře užší, se zlatými destičkami kolem krku, a podél střechy za ním vede tlustá černá roura.",
+			"Malá okna ve zlatých rámech září oranžově ve stěnách."
+		]
+	},
+	"Biome Poro": {
+		"text": [
+			"Obrovské, těžké stvoření s tělem medvěda a krátkým, tmavým zobákem, stojící vzpřímeně na zadních nohách v malé ohradě.",
+			"Jeho hladká srst je na hlavě a ramenou bílá a na nohách světle modrá, se širokou skvrnou zlatožluté barvy po břiše.",
+			"Hlava je kulatá, s malým chocholkem nahoře, malýma kulatýma ušima a tmavým, špičatým chomáčem visícím vedle každé tváře.",
+			"Má velké, tmavé, mírné oči, s trochou žluté mezi nimi a zobákem.",
+			"Jeho paže jsou dlouhé a tlusté, s tmavými drápy na tlapách, a nohy jsou krátké.",
+			"Oplocené jsou jen rohy ohrady, s nízkými laťami mezi tlustými, vyřezávanými dřevěnými sloupy.",
+			"V jednom rohu je dřevěný žlab plný velkých zelených listů a větví a v jiném jsou žlab s jasně modrou vodou a kulatý hrnec."
+		]
+	},
+	"Blight Post": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Dvoupatrová budova se strmou červenou střechou, čtvercovou strážní věží vyčnívající ze střechy a vyvýšenou dřevěnou terasou podél jedné strany.",
+			"Spodní stěny jsou z bílého kamene a horní stěny ze žlutých prken mezi těžkými trámy.",
+			"Na vrcholu věže je otevřená plošina se zábradlím.",
+			"Vpředu, pod hřebenem střechy, visí kulatý štít z tmavého kovu mezi dvěma úzkými červenými praporky.",
+			"Pod štítem vedou široké schody nahoru na otevřenou verandu plnou kulatých modrých lahví s korkovými zátkami.",
+			"Terasa stojí na sloupech, v úrovni horního patra, a pod ní je uloženo mnoho dalších lahví, vedle dvou vysokých modrých nádrží.",
+			{
+				"working=yes": "Na spodku nádrží vychází bílá pára."
+			},
+			"Jeden hrubý žebřík vede od země na terasu a další z terasy na vrchol věže.",
+			{
+				"level=0": "Na terase stojí dřevěná bedna a několik lahví.",
+				"level=1": "Na terase leží opřená o bednu těžká zbraň s dlouhými modrozelenými hlavněmi a hadicí, s několika lahvemi kolem.",
+				"level=2": "Na terase leží opřená o bednu těžká zbraň s dlouhými modrozelenými hlavněmi a hadicí, vedle velké dřevěné truhly se železnými pásy."
+			},
+			"Na opačné straně budovy vede podél zdi tlustá modrá roura s mosaznými objímkami a červeným ventilovým kolem.",
+			{
+				"working=no": "Pod rourou jsou dvě úzká, špičatá okna z jantarového skla.",
+				"working=yes": "Pod rourou svítí z dvou úzkých, špičatých oken oranžové světlo."
+			}
+		]
+	},
+	"Brewery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Malý bílý kamenný dům se strmou modrou střechou a obrovským kotlem stojícím vlevo, jehož okraj je téměř ve stejné výši jako horní okraje stěn.",
+			"Kotel je z tmavého kovu, dole matně červeně žhne a je plný jasně modré, bublající tekutiny.",
+			{
+				"working=yes": "Z tekutiny v kotli stoupá řídká pára."
+			},
+			"Pod kotlem je kulatá železná výheň, s červeným světlem prosvítajícím jejími mřížemi, a z jejího zadního konce vede do země modrá roura.",
+			{
+				"working=yes": "Z roury za výhní vychází bílá pára."
+			},
+			"Tlustší modrá roura vychází ze zadní strany střechy a ohýbá se k zadní straně kotle, s červeným ventilovým kolem blízko svého konce.",
+			"Střecha je pokrytá mechovými břidlicemi a dole se zakřivuje ven, s tlustými zakřivenými trámy po obou okrajích.",
+			"Nad vrcholem střechy leží obrovská vydlabaná kláda, na konci u kotle nízká a na druhém konci stoupající do oblouku, kde ji podpírá dřevěný sloup.",
+			"Vpředu vedou kamenné schody s hladkými, zakřivenými boky nahoru k červeným dveřím a vlevo od nich stojí tři sudy a zelený hrnec.",
+			{
+				"working=no": "V zadní a pravé stěně jsou špičatá okna s jantarovým sklem.",
+				"working=yes": "Ze špičatých oken v zadní a pravé stěně svítí oranžové světlo."
+			}
+		]
+	},
+	"Brick Oven": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Nízká, obdélníková kamenná chalupa s plochou střechou z prken a krátkou věží připojenou k její zadní straně, s velkou klenutou cihlovou pecí nahoře.",
+			"Pec je postavená z modrošedých cihel a z vrcholu kopule stoupá vysoký kamenný komín s tlustým víkem z oranžového jílu.",
+			{
+				"working=yes": "Z jílového víka stoupá řídký šedý kouř."
+			},
+			"Věž pod pecí je z bílého kamene a trámů, s mnoha plochými stranami a červeným ventilovým kolem vzadu.",
+			"Tlustá modrá roura vychází z přední strany pece, vede přes střechu chalupy a ohýbá se dolů skrz prkna, s dalším červeným ventilovým kolem na ní.",
+			"Chalupa má bílé kamenné stěny a tlusté dřevěné sloupy.",
+			"Vpředu jsou červené dveře pod malou látkovou markýzou krémové, žluté a zelené barvy.",
+			{
+				"working=no": "Vpředu i vzadu je jedno vysoké, špičaté okno s jantarovým sklem a zakřivenými tmavými mřížemi.",
+				"working=yes": "Z vysokého, špičatého okna vpředu a dalšího vzadu svítí oranžové světlo."
+			}
+		]
+	},
+	"Brickyard": {
+		"text": [
+			"Čtvercový kamenný dvůr s nízkým kamenným zábradlím kolem dokola, branou vpředu a malou chatrčí se strmou střechou v pravém zadním rohu.",
+			"Brána je tvořena dvěma sloupy, dole natřenými modře, které drží dlouhý kamenný žlab plný jasně modré vody.",
+			"Chatrč má stěny z tmavého kamene a otevřený oblouk obrácený k bráně.",
+			"Nad obloukem vyhlíží z přední strany střechy žabí hlava vyřezaná z bledě zeleného kamene, s těžkými víčky a otevřenými širokými ústy.",
+			"Za žábou je střecha pokrytá sytě modrými šindeli, přes které roste žlutozelený mech, a úplně nahoře vede úzký žlábek modré vody.",
+			"Markýza z oranžové a nebesky modré látky se vzorem vírů se rozpíná nad dvorem od levé strany chatrče.",
+			"Na nazelenalé dlažbě dvora leží obrovský blok šedého kamene s krumpáčem navrchu a několik tmavých, hladkých hrud na dřevěných prknech."
+		]
+	},
+	"Brineworks": {
+		"text": [
+			"Malá budova z tmavého modrošedého kamene se strmou modrou střechou a řadou sloupů přes otevřenou přední stranu.",
+			"Střecha je pokrytá velkými, sytě modrými šindeli se zaoblenými konci a nahoře vede černý železný plot se špičatými tyčemi.",
+			"Tlustý měděný okraj vede po každém konci střechy nahoru do špičky.",
+			"Nízko na přední straně střechy je malý kamenný trojúhelník v měděném rámu, mezi dvěma tenkými měděnými hroty.",
+			"Pod ním vedou tmavé kamenné schody nahoru ke sloupům, které mají měděné základny.",
+			"Za sloupy jsou naskládané pytle, hrnec, zazátkovaná láhev a vysoký sud jasně modré vody.",
+			"Oba konce budovy jsou také otevřené, každý s červenou oponou svázanou přes horní část, a o jeden přední roh je opřená lopata.",
+			"Zadní stěna je z pevného kamene a vycházejí z ní dvě tlusté modré roury, které se ohýbají dolů k zemi, každá s červeným ventilovým kolem."
+		]
+	},
+	"Butcher": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Dřevěná hala ve tvaru L se strmými červenými střechami, zdobená vyřezávanými hadími hlavami a kly.",
+			"Jedno křídlo vede zepředu dozadu vpravo a druhé vede od něj doleva.",
+			"Obě střechy jsou pokryté špičatými šupinami červené a popelavě šedé barvy, se žlutozelenou barvou prosvítající mezi nimi.",
+			"Na každém konci střechy pravého křídla se vyřezávaná prkna kříží na hřebeni a končí dvěma hadími hlavami s otevřenými tlamami.",
+			"Podél vrcholu střechy levého křídla stojí dva dřevěné trámy, které se na vnějších koncích zakřivují nahoru.",
+			"Dlouhé, bledé kly vyčnívají zpod střechy podél pravé strany a vzadu.",
+			"Rohové sloupy jsou celé vyřezávané a lemované malými bílými hroty a stěny mezi nimi jsou z hnědých prken a skvrn bílé omítky.",
+			"Široká rampa z prken vede nahoru do otevřeného předního konce pravého křídla, pod černým, zakřiveným obloukem.",
+			"Levé křídlo má nízké červené dveře a vedle nich visí dřevěná cedule.",
+			{
+				"working=no": "Vzadu stoupá tlustý modrý kovový komín.",
+				"working=yes": "Vzadu stoupá tlustý modrý kovový komín a vychází z něj řídký šedý kouř."
+			}
+		]
+	},
+	"Cannery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Dlouhá, nízká kamenná budova s modrou střechou a věží na levém konci s obří vyřezávanou žabí hlavou nad malým bazénkem na střeše.",
+			"Žába je z bledého kamene, umístěná pod kulatým obloukem na vrcholu věže, s těžkými, napůl zavřenými očima a otevřenými širokými ústy.",
+			"Z oblouku stoupají dva obrovské zakřivené kamenné rohy, jeden na každou stranu.",
+			"Pod hlavou visí tmavě zelený mech dolů k bazénku, který je čirý a jasně modrý, s nízkým kamenným zábradlím kolem dokola.",
+			"Dlouhá střecha vedle věže je pokrytá zaoblenými, jasně modrými šindeli, se žlutozeleným mechem podél dolních okrajů.",
+			"Pás čtvercových, sytě modrých dlaždic vede kolem celé budovy pod střechou a bazénkem.",
+			"Pod pásem je přední strana otevřená mezi čtvercovými kamennými sloupy, s oranžovými oponami visícími uvnitř.",
+			"Sudy, bedny, láhve a velké kamenné urny stojí na bledé dlážděné podlaze.",
+			{
+				"working=no": "Na pravém konci stojí kamenná nádrž sytě modré vody pod suchým výtokem.",
+				"working=yes": "Na pravém konci padá clona modré vody z výtoku do kamenné nádrže."
+			},
+			{
+				"working=no": "Vzadu se modrá roura s červeným ventilovým kolem ohýbá dolů z klenutého výklenku.",
+				"working=yes": "Vzadu se modrá roura s červeným ventilovým kolem ohýbá dolů z klenutého výklenku a vedle něj je slabý obláček páry."
+			}
+		]
+	},
+	"Carpenter": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Srub s vysokou, zaoblenou střechou a druhou, nižší střechou, která se svažuje ven z jeho pravé strany nad terasou z prken.",
+			"Dům stojí na čtyřech celých kmenech stromů, jednom v každém rohu, s krátkými, špičatými pahýly větví a kořeny rozprostřenými po zemi.",
+			"Obrovské oranžovohnědé klády leží přes vrcholy kmenů, s bledými konci seříznutými do špiček.",
+			"Hlavní střecha spočívá na těchto kládách a je pokrytá vrstvami hrubých dřevěných šindelů, nahoře rezavě oranžových a dole bledých, se zakřivenými pásy tmavého kovu přes ně.",
+			{
+				"working=no": "Úplně nahoře je čtvercový otvor, z něhož vyčnívá velké kolo s lopatkami z modrého kovu a ostrými dřevěnými hroty, nehybné.",
+				"working=yes": "Úplně nahoře je čtvercový otvor, z něhož vyčnívá velké kolo s lopatkami z modrého kovu a ostrými dřevěnými hroty, které se plynule otáčí, a přes něj stéká bledě modrá voda."
+			},
+			"Vpředu, mezi dvěma kmeny, jsou malé, kulaté zelené dveře v tlustém dřevěném kruhu.",
+			"Boční střecha je hladký, vydutý oblouk ze světle hnědých šindelů a vychází z ní tlustá modrá roura s červeným ventilovým kolem a zase se do ní vrací.",
+			{
+				"working=yes": "Z roury vedle ventilového kola vychází bílá pára."
+			},
+			{
+				"working=no": "Pod boční střechou leží nad terasou naplocho modrá kovová kola s dřevěnými lamelami, nehybná.",
+				"working=yes": "Pod boční střechou leží nad terasou naplocho modrá kovová kola s dřevěnými lamelami, a otáčejí se."
+			},
+			"Na vzdáleném konci terasy jsou navršené tmavé, mechové balvany a kapradiny."
+		]
+	},
+	"Cellar": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Malý, nízký dřevěný dům pod jednou zaoblenou střechou, která se vpředu i vzadu zakřivuje až k zemi.",
+			"Střecha je z tlustých desek dřeva s hrubými okraji, uprostřed oranžovohnědých a směrem ke koncům bledých.",
+			"Přes její střed vedou dva široké pásy šedozeleného kovu.",
+			"Uprostřed přední strany vyčnívá střechou malá veranda, orámovaná obloukem z hrubých bloků krémové barvy.",
+			"Uvnitř verandy jsou kulaté dveře ze zelených prken, s mechem dole a tlustým kruhem hnědého dřeva kolem.",
+			"Levý a pravý konec domu jsou ploché stěny ze žlutých prken, každá s malým, kulatým, zamřížovaným oknem.",
+			"Blízko pravého konce střechy stojí tlustý modrý kovový komín s tmavým, špičatým víkem.",
+			{
+				"working=yes": "Zpod víka komína stoupá světle šedý kouř."
+			},
+			"Přes zadní stranu vychází ze střechy tlustá modrá roura a zase se rovnou vrací dovnitř, s červeným ventilovým kolem uprostřed.",
+			{
+				"working=yes": "Na jednom konci roury vychází proud bílé páry."
+			}
+		]
+	},
+	"Clan Hall": {
+		"text": [
+			"Velká, čtvercová dřevěná hala s plochou střechou a menším domem stojícím na ní, směrem dozadu.",
+			"Zbytek ploché střechy je terasa z prken s nízkým zábradlím.",
+			"Malý dům má vysokou, strmou střechu z překrývajících se, špičatých šindelů, červených a našedle fialových.",
+			"Vrch této střechy se uprostřed prohýbá a trámy podél jejích okrajů se na koncích stáčejí ven.",
+			"Hala pod ním má stěny z bílé omítky a červených prken, zarámované modročernými trámy na tmavém kamenném základu, a její rohové sloupy jsou posázené malými bílými hroty.",
+			"Každá boční stěna má jedno tmavé okno ve tvaru slzy.",
+			"Vpředu vedou z obou stran nahoru krátké dřevěné schody k vyvýšené verandě a červeným dveřím.",
+			"Podél vnějšího okraje verandy stojí dva tlusté černé sloupy, spojené nahoře zakřiveným červeným panelem.",
+			"Z každého sloupu visí dlouhý červený prapor malovaný špičatými bílými vzory."
+		]
+	},
+	"Clay Pit Workshop": {
+		"text": [
+			"Malá kamenná chatrč s vysokou, strmou modrou střechou a vlevo od ní otevřená jáma mokrého, červenohnědého jílu s nízkým kamenným zábradlím kolem dokola.",
+			"Chatrč a zábradlí stojí na krátkých sloupech, s tímtéž červeným jílem pod nimi.",
+			"Střecha je vyšší než místnost pod ní a na každém konci se dva tlusté kamenné trámy opírají o sebe a tvoří špičku.",
+			"Její šindele jsou nahoře jasně modré, s dolů stále větším množstvím žlutozeleného mechu přes ně, a po hřebeni vede úzký pás modré vody.",
+			"Místnost má šedé kamenné stěny, se širokými oblouky vpředu i vzadu.",
+			"Na její bledě zelené kamenné podlaze jsou sudy plné modré vody, velké zelené hrnce a naskládané bedny.",
+			"Kamenný chodník se sloupky se čtvercovými hlavicemi vede podél přední strany chatrče a jámy.",
+			"Nad jámou visí pás látky krémové, žluté a zelené barvy mezi ohnutými dřevěnými tyčemi, které vyčnívají z boku chatrče."
+		]
+	},
+	"Clothier": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Malý dům ve fialové, bílé a zlaté barvě, se strmou střechou, zaoblenou přední stranou a jasnou látkou visící venku vlevo.",
+			"Střecha je fialová a podél jejího vrcholu leží tlustý mosazný válec, překřížený kratším, s modrými drahokamy zasazenými v koncích.",
+			"Střed přední stěny se vyklenuje ven do půlkruhu, s úzkým špičatým dveřním otvorem v něm a kopulí z modrého, fialového a limetkově zeleného vitrážového skla nahoře.",
+			"Stěny jsou bílé s pásem bledé modrozelené barvy a tmavě modré trubky vedou kolem nich těsně pod střechou.",
+			{
+				"storm=no": "Na levé straně je fialová markýza složená těsně ke zdi na zakřivených mosazných ramenech, nad hromadou pytlů, beden a sudem, s rolí fialové látky navrchu.",
+				"storm=yes": "Na levé straně sahá fialová markýza daleko ven na kloubových mosazných ramenech, nad hromadou pytlů, beden a sudem, s rolí fialové látky navrchu."
+			},
+			"Kolem hromady visí pásy fialové a modré látky z lan natažených mezi dřevěnými sloupy.",
+			"Vzadu jsou dvě úzká, tmavá okna a ze zadní části střechy stoupá vysoký modrý kovový komín se špičatým víkem.",
+			{
+				"working=yes": "Z komína stoupá bledě šedý kouř."
+			}
+		]
+	},
+	"Cobbler": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Dřevěná chalupa se zaoblenou zelenou střechou a rámem z pokroucených větví, s dlouhým hlavním křídlem a kratším křídlem, které vpředu vyčnívá.",
+			"Široký pás bledě zeleného kamene, vyřezaný kruhy a kosočtverci, vede podél vrcholu střechy každého křídla a jasně zelené šindele ve tvaru listů pokrývají strany.",
+			"Nahoře, kde se obě křídla setkávají, sedí velký, špičatý modrý krystal ve tvaru slzy.",
+			"Uzlovité větve vedou podél každého okraje střech a v rozích se stáčejí nahoru a dvě nejvyšší, na obou koncích hlavního křídla, drží zářící modré koule.",
+			"Tenký modrý kovový komín s černým, špičatým víkem stoupá ze zadní části střechy.",
+			{
+				"working=yes": "Zpod víka komína stoupá světle šedý kouř."
+			},
+			"Stěny jsou ze světle šedozeleného dřeva mezi pokroucenými kmeny, na kamenném podstavci s vyřezanými vinoucími se úponky.",
+			{
+				"working=no": "Strany a zadní stěna mají špičatá okna ze vzorovaného modrého skla.",
+				"working=yes": "Ze špičatých oken podél stran a zadní stěny svítí jasné tyrkysové světlo."
+			},
+			"Přední dveře jsou malý špičatý oblouk s bledými mřížemi, v konci kratšího křídla, s dlouhým zeleným praporkem po každé straně.",
+			"V rohu mezi křídly je malá terasa z prken s nataženou jasně zelenou látkou, kde nad pytli, bednami a sklenicemi visí oranžová látka."
+		]
+	},
+	"Cookhouse": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Dlouhý, nízký dům z bílého kamene a trámů, levá polovina pod strmou modrou střechou a pravá polovina nahoře plochá.",
+			"Strmá střecha je pokrytá mechovými břidlicemi a dole se zakřivuje ven, s tlustými zakřivenými trámy po obou okrajích.",
+			"Na jejím levém konci stojí vysoký modrý kovový komín s tmavým, špičatým víkem.",
+			"Plochá polovina je pokrytá prkny a má zvýšený dřevěný okraj, s pytli a bednami navršenými kolem druhého komína se širokým vrškem.",
+			{
+				"working=yes": "Z obou komínů stoupá šedý kouř."
+			},
+			"Vpředu, pod strmou střechou, vedou kamenné schody s hladkými, zakřivenými boky nahoru k červeným dveřím.",
+			"Vlevo od schodů jsou sud jasně modré vody a modrý hrnec plný suchých stébel barvy slámy, pod visící dřevěnou cedulí.",
+			{
+				"working=no": "Špičatá okna ve stěnách mají jantarové sklo a tmavé, rozvětvené mříže.",
+				"working=yes": "Ze špičatých oken ve stěnách svítí oranžové světlo."
+			},
+			"U pravé koncové stěny kryje malá střecha z jasně zelených prken další sudy, sklenice a pytle, za jednoduchým plotem z tyčí.",
+			"Celý dům stojí na nízkých obloucích z tmavého kamene."
+		]
+	},
+	"Cooperage": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Bílá dílna se strmou fialovou střechou uprostřed a nižším, zakřiveným pásem vitrážového skla po každé její straně.",
+			"Úplně nahoře leží dlouhý mosazný válec, s kulatým modrým drahokamem na každém konci.",
+			"Fialové svahy strmě klesají od válce a pod nimi se oba pásy skla vypuklé ven, v modré, fialové a limetkově zelené barvě.",
+			"Modré trubky vedou kolem celého spodního okraje střechy.",
+			"Bílá omítka na stěnách se místy otloukla až na cihly a rohy mají sloupy fialové a zlaté barvy.",
+			"Přední dveře jsou úzký špičatý oblouk a v zadní a levé stěně jsou úzká, tmavá okna v mosazném rámu.",
+			"Na levé straně stoupá z okraje střechy vysoký modrý kovový komín se špičatým víkem.",
+			{
+				"working=yes": "Zpod víka komína stoupá světle šedý kouř."
+			},
+			{
+				"working=no": "U pravé stěny je skupina velkých modrých kovových kol s dřevěnými zuby, některá stojící a jedno ležící naplocho, všechna nehybná, vedle ohnuté modré roury.",
+				"working=yes": "U pravé stěny je skupina velkých modrých kovových kol s dřevěnými zuby, některá stojící a jedno ležící naplocho, všechna se otáčejí, vedle ohnuté modré roury."
+			}
+		]
+	},
+	"Crude Workstation": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Nízká, hrubě postavená dřevěná kůlna s plochou střechou z prken a otevřenou přední stranou.",
+			"Dva tlusté, tmavé, mírně zakřivené trámy vedou podél předního a zadního okraje střechy.",
+			{
+				"working=no": "Na pravém konci střechy je mezera, z níž vyčnívá horní polovina velkého dřevěného kola se širokými lamelami, nehybná.",
+				"working=yes": "Na pravém konci střechy je mezera, z níž vyčnívá horní polovina velkého dřevěného kola se širokými lamelami, které se plynule otáčí, a přes něj stříká bledě modrá voda."
+			},
+			"Stěny jsou ze žlutých prken se zelenými panely blízko země a tlusté rohové sloupy stojí na blocích šedého kamene.",
+			"Přes otevřenou přední stranu visí látková markýza krémové a žluté barvy, s jasně zeleným pruhem uprostřed.",
+			"Před markýzou stojí dřevěný stůl s tlustou deskou a na něm palice a malé necky.",
+			"Kulaté zelené hrnce s modrým pruhem stojí pod markýzou a kolem pravého rohu, vedle naskládaných beden a dvou velkých sudů."
+		]
+	},
+	"Distillery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Dřevěná hala se zaoblenými zelenými střechami a dvěma křídly: hlavní křídlo se stěnami, vedoucí zepředu dozadu, a boční křídlo vpravo, které stojí otevřené na sloupech nad velkými kovovými nádržemi.",
+			"Pás bledě zeleného kamene, vyřezaný kruhy a listy, vede podél vrcholu každé střechy, nad zelenými šindeli ve tvaru listů.",
+			"Lesklá mosazná kopule sedí tam, kde se obě střechy setkávají, a křivé větve se stáčejí nahoru z rohů střech.",
+			"Modrý kovový komín s černým, špičatým víkem stoupá z levé strany hlavní střechy.",
+			{
+				"working=yes": "Z komína stoupá šedý kouř."
+			},
+			"Stěny hlavního křídla jsou z bledého dřeva s vířivou kresbou, mezi kmeny stromů pokrytými suky.",
+			{
+				"working=no": "Malá špičatá okna mají vzorované modré a fialové sklo.",
+				"working=yes": "Z malých špičatých oken svítí jasné tyrkysové světlo."
+			},
+			"Křivé stonky s jasně modrými pupeny stojí po obou stranách úzkých, špičatých předních dveří.",
+			"Vysoko na zadní stěně je velký panel z fialového a modrého skla s tmavými mřížemi, které se směrem nahoru větví.",
+			"Na konci bočního křídla vyhlíží zpod střechy vyřezaná liščí hlava, s ostrým čenichem a dlouhýma ušima.",
+			"Pod tímto křídlem leží na boku kovová nádrž, zdobená mosaznými žabími obličeji s modrýma očima, a vedle ní stojí tlustý, svislý modrý kotel s červeným ventilovým kolem.",
+			{
+				"working=yes": "Z ohnuté roury na zadním konci nádrže vychází bílá pára."
+			}
+		]
+	},
+	"Druid": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Malý dřevěný dům se zaoblenou zelenou střechou a velkým zakřiveným trámem stoupajícím z každého konce střechy.",
+			"Oba trámy se zakřivují ven a nahoru a pak se na koncích vracejí k sobě.",
+			"Pás bledého vyřezávaného kamene vede podél vrcholu střechy, nad jasně zelenými šindeli ve tvaru listů.",
+			"Na každém konci domu je stěna pod střechou tmavá síť kořenů se zasazenými lesklými modrými ovály, jedním velkým a ostatními malými.",
+			"Pod těmito sítěmi visí shluky tenkých, nebesky modrých okvětních lístků.",
+			"Spodní stěny jsou z bledého dřeva mezi pokroucenými kmeny stromů a křivý stonek se stočeným modrým pupenem je opřen o každý přední roh.",
+			{
+				"working=no": "V přední a zadní stěně jsou špičatá okna z modrého a fialového skla.",
+				"working=yes": "Ze špičatých oken v přední a zadní stěně svítí jasné tyrkysové světlo."
+			},
+			"Nad předním oknem vlevo vyčnívá ze střechy malý špičatý štít vyplněný další sítí modrých oválů.",
+			"Vpravo od tohoto okna vedou kamenné schody s hladkými, zakřivenými boky pod střechu k tmavým, vyřezávaným dveřím, s košíkem bledých hub vedle nich."
+		]
+	},
+	"Farmfield": {
+		"states": {
+			"crop": [
+				"none",
+				"planted",
+				"ready"
+			],
+			"plant": [
+				"Swamp Wheat",
+				"Berries",
+				"Crystal Tree",
+				"Flax",
+				"Herbs",
+				"Maggots",
+				"Roots",
+				"Moss Broccoli",
+				"Mushrooms",
+				"Resin Tree",
+				"Salt Plant"
+			],
+			"plowed": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Malý čtverec červenohnědé zeminy v hrubých brázdách, s rozpadlými okraji a několika bledými oblázky.",
+			{
+				"crop=none": "Na poli nic neroste.",
+				"crop=planted&plant=Swamp Wheat": "Na poli rostou čtyři nízké sazeničky se zubatými listy bledé slámově žluté barvy.",
+				"crop=ready&plant=Swamp Wheat": "Pole vyplňují husté chomáče vysokých, zubatých hnědých listů, nad nimiž stoupají tenké zlaté klasy.",
+				"crop=planted&plant=Berries": "Na poli rostou čtyři nízké sazeničky se zubatými listy, které jsou na okrajích žlutozelené a podél středu modrozelené.",
+				"crop=ready&plant=Berries": "Uprostřed pole roste jeden kulatý, huňatý zelený keř, celý pokrytý shluky lesklých červených bobulí.",
+				"crop=planted&plant=Crystal Tree": "Na poli rostou čtyři nízké rostliny, každá se šedozelenými listy kolem shluku jasně modrých krystalů.",
+				"crop=ready&plant=Crystal Tree": "Na poli roste malý, pokroucený strom s kmenem, který je u kořenů hnědý a nahoře bledě modrý, s ostrými modrými krystaly po celých větvích a několika rozcuchanými, bledě modrými listy.",
+				"crop=planted&plant=Flax": "Na poli rostou čtyři nízké sazeničky s hladkými modrozelenými listy s bílým okrajem.",
+				"crop=ready&plant=Flax": "Na poli stojí těsně vedle sebe vysoké zelené stonky, zakončené mnoha měkkými modrými květy, každý s pěti okvětními lístky.",
+				"crop=planted&plant=Herbs": "Čtyři nízké sazeničky se širokými, hladkými, jednobarevně zelenými listy skoro pokrývají pole.",
+				"crop=ready&plant=Herbs": "Z pole vyrůstají tlusté zelené stonky, které se nahoře ohýbají, a z každého visí velký fialový květ ve tvaru zvonku.",
+				"crop=planted&plant=Maggots": "Po poli jsou rozházené zakřivené, duté slupky s krémovými a hnědými kroužky, z nichž se každá zužuje do špičky.",
+				"crop=ready&plant=Maggots": "Na poli leží stočené tlusté, bledé larvy s kroužkovanými, lesklými těly, která jsou na jednom konci krémová a na druhém šedá.",
+				"crop=planted&plant=Roots": "Na poli rostou čtyři nízké sazeničky s rozcuchanými zelenými listy u země a dlouhými, tenkými stébly, které se nad nimi obloukem rozevírají.",
+				"crop=ready&plant=Roots": "Z pole vyčnívají tlusté, bledě žluté kořeny, otočené kolem sebe, s dlouhými, tenkými, stočenými konci.",
+				"crop=planted&plant=Moss Broccoli": "Na poli rostou čtyři nízké sazeničky s listy, které jsou uprostřed tmavě modrozelené a na okrajích žlutozelené.",
+				"crop=ready&plant=Moss Broccoli": "Na poli roste velká hromada svraštělých zelených kuliček, s kulatými, plochými listy rozprostřenými pod ní.",
+				"crop=planted&plant=Mushrooms": "Pole pokrývá mnoho drobných hub s krémově zbarvenými třeněmi a klobouky skvrnitými tmavě hnědou a oranžovou barvou.",
+				"crop=ready&plant=Mushrooms": "Na poli stojí shluk tlustých hub se žebrovanými, krémově zbarvenými třeněmi a širokými klobouky skvrnitými tmavě hnědou a oranžovou barvou.",
+				"crop=planted&plant=Resin Tree": "Na poli rostou čtyři nízké rostliny s modrozelenými listy s bílým okrajem a za nimi vyčnívá několik holých, rozvětvených hnědých větviček.",
+				"crop=ready&plant=Resin Tree": "Na poli stojí malá jedle ve tvaru kužele, se zelenými větvemi v rozcuchaných patrech.",
+				"crop=planted&plant=Salt Plant": "Na poli rostou čtyři tuhé malé rostliny se špičatými listy, které jsou uprostřed tmavě šedé a na okrajích bílé.",
+				"crop=ready&plant=Salt Plant": "Na poli rostou husté chomáče křídově bílých hrotů s tupými konci."
+			},
+			{
+				"plowed=yes": "Nad půdou se třpytí malé zlaté hvězdy se čtyřmi cípy."
+			}
+		]
+	},
+	"Feast Hall": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Dlouhá, nízká bílá hala se zaoblenými rohy, uprostřed otevřená k nebi a částečně zakrytá velkým fialovým baldachýnem.",
+			"Baldachýn je půlkruh látky, který se rozpíná směrem dopředu od modrého sloupu vzadu na dlouhých, špičatých mosazných žebrech.",
+			"Pod ním je otvorem ve střeše vidět podlaha z dřevěných prken.",
+			"Kolem tohoto otvoru je střecha na obou koncích z fialových prken a podél přední a zadní strany vede zaoblená řada vitrážového skla, v modré, fialové a jasně zelené barvě.",
+			"Široký mosazný žlab s modrou rourou v něm vede kolem spodku střechy, nad hladkými bílými stěnami s pruhem modrozelené barvy nahoře.",
+			{
+				"storm=no": "V přední stěně je v řadě pět otevřených dveřních otvorů a nad nimi fialová markýza složená ke zdi na ohnutých mosazných ramenech.",
+				"storm=yes": "V přední stěně je v řadě pět otevřených dveřních otvorů pod fialovou markýzou, která je daleko roztažená na mosazných ramenech."
+			},
+			"Na každém konci přední strany stojí v kamenném květináči špičatý zelený cypřiš a každá boční stěna má velký panel z vitrážového skla."
+		]
+	},
+	"Field Kitchen": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Malá dřevěná bouda se zelenou střechou a otevřenou přední stranou, s velkým kotlem vpravo a vysokým komínem v levém zadním rohu.",
+			"Střecha je plochá, z jasně zelených prken, s černými železnými pásy podél předního a zadního okraje.",
+			"Přední stranu orámovávají dva tlusté, zakřivené sloupy, které se dole naklánějí ven, s tmavě zelenou látkou nahozenou mezi nimi.",
+			"Na podlaze z prken uvnitř jsou hrubá lavice z rozpůlené klády a nějaké kovové hrnce na vaření.",
+			"Ostatní stěny jsou ze žlutých prken se zelenými panely blízko země.",
+			"Kotel je z tmavého kovu s víkem, dole matně červeně žhne a stojí na kulaté železné výhni, s červeným světlem prosvítajícím mřížemi.",
+			"Komín je modrý kovový sloup, mnohem vyšší než bouda, s tmavým, špičatým víkem.",
+			{
+				"working=yes": "Zpod víka komína stoupá světle šedý kouř."
+			},
+			"Modrá roura s červeným ventilovým kolem vede po zemi za boudou ke spodku komína."
+		]
+	},
+	"Finesmith": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Kamenná dílna o několika úrovních, s vysokou místností vlevo pod zakřivenou střechou, nízkou terasou vpředu vpravo a vyšší terasou za ní.",
+			"Kamenné schody vedou nahoru k nízké terase, kde blízko červených dveří stojí několik beden.",
+			"Dveře vedou do přízemí, které má bílé kamenné stěny orámované tlustými trámy, a vyšší terasa je jeho plochá střecha.",
+			"Na vyšší terase jsou klenutá cihlová pec plná rozžhavených uhlíků a dvě necky modré vody.",
+			{
+				"working=no": "Těžké kladivo se čtvercovou kovovou hlavou visí nehybně nad černou kovadlinou na vyšší terase, na rameni spojeném s velkým kulatým setrvačníkem.",
+				"working=yes": "Těžké kladivo se čtvercovou kovovou hlavou buší nahoru a dolů nad černou kovadlinou na vyšší terase, poháněné velkým kulatým setrvačníkem."
+			},
+			"Setrvačník je připevněn na boku vysoké místnosti, která má střechu uprostřed červenou a na okrajích šedobílou, s krátkým komínem nahoře.",
+			{
+				"working=yes": "Z komína pece a z krátkého komína na vysoké místnosti stoupá řídký šedý kouř."
+			},
+			{
+				"working=no": "Velká modrá kola s krátkými dřevěnými lopatkami stojí nehybně před vysokou místností, za ní a pod okrajem vyšší terasy.",
+				"working=yes": "Velká modrá kola s krátkými dřevěnými lopatkami se otáčejí před vysokou místností, za ní a pod okrajem vyšší terasy."
+			},
+			{
+				"working=no": "Blízko země vychází z přední stěny tlustá modrá roura s červeným ventilovým kolem a ohýbá se zpět dovnitř.",
+				"working=yes": "Blízko země vychází z přední stěny tlustá modrá roura s červeným ventilovým kolem a ohýbá se zpět dovnitř, a vychází z ní bílá pára."
+			},
+			"Ve stranách a vzadu jsou špičatá okna s jantarovým sklem."
+		]
+	},
+	"Fishing Hut": {
+		"text": [
+			"Krytý vůz se zaoblenou střechou z lesklých rybích šupin, markýzou podél jedné strany a rybami visícími kolem dokola.",
+			"Šupiny jsou velké, modré a tyrkysové a překrývají se mezi klenutými dřevěnými žebry.",
+			"Markýza je vyrobena ze stejných šupin, natažených ke dvěma vysokým tyčím, s rozcuchaným okrajem.",
+			"Žluté a modré ryby visí v řadě na laně pod markýzou a pod nimi jsou sud plný dalších ryb, nějaké bedny a malý hrnec.",
+			"Z jedné z tyčí visí za otevřenou tlamu obrovská ryba, skoro tak vysoká jako vůz, s jasně oranžovým hřbetem a bílým břichem.",
+			"Pod jejím ocasem leží menší ryba na nízkém dřevěném stole.",
+			"Na tom konci vozu visí kotva, rybářský prut a dlouhé harpuny.",
+			"Další řada ryb visí podél protilehlé strany, nad koly s paprsky."
+		]
+	},
+	"Flame Altar": {
+		"text": [
+			"Kulatý, otevřený chrám z bledého, nazelenalého kamene, s velkým ohněm hořícím uprostřed.",
+			"Jeho základnu tvoří sada širokých kruhových schodů, na nichž stojí prstenec tlustých, hladkých sloupů.",
+			"Na vrcholech sloupů spočívá těžký kamenný prstenec, stupňovitý stejným způsobem.",
+			"Sloupy jsou šedozelené, protkané fialovými pruhy.",
+			"Uprostřed podlahy mezi nimi je mělká kulatá jáma se zlatými stěnami a tmavým dnem, ozdobená zakřivenými měděnými čarami.",
+			"V jámě sedí kulatá kamenná nádrž a vystupují z ní vysoké žluté a oranžové plameny, s jiskrami a trochou černého kouře.",
+			"Nad ohněm není žádná střecha, jen široký kulatý otvor v kamenném prstenci, lemovaný matným zlatem a s nízkým kamenným zábradlím kolem okraje.",
+			"Oranžové světlo z ohně svítí mezi sloupy ven."
+		]
+	},
+	"Flawless Brewery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Malý bílý kamenný dům se strmou modrou střechou a obrovským kotlem stojícím vlevo, jehož okraj je téměř ve stejné výši jako horní okraje stěn.",
+			"Kotel je z tmavého kovu, dole matně červeně žhne a je plný jasně modré, bublající tekutiny.",
+			{
+				"working=yes": "Z tekutiny v kotli stoupá řídká pára."
+			},
+			"Pod kotlem je kulatá železná výheň, s červeným světlem prosvítajícím jejími mřížemi, a z jejího zadního konce vede do země modrá roura.",
+			{
+				"working=yes": "Z roury za výhní vychází bílá pára."
+			},
+			"Tlustší modrá roura vychází ze zadní strany střechy a ohýbá se k zadní straně kotle, s červeným ventilovým kolem blízko svého konce.",
+			"Střecha je pokrytá mechovými břidlicemi a dole se zakřivuje ven, s tlustými zakřivenými trámy po obou okrajích.",
+			"Nad vrcholem střechy leží obrovská vydlabaná kláda, na konci u kotle nízká a na druhém konci stoupající do oblouku, kde ji podpírá dřevěný sloup.",
+			"Vpředu vedou kamenné schody s hladkými, zakřivenými boky nahoru k červeným dveřím a vlevo od nich stojí tři sudy a zelený hrnec.",
+			{
+				"working=no": "V zadní a pravé stěně jsou špičatá okna s jantarovým sklem.",
+				"working=yes": "Ze špičatých oken v zadní a pravé stěně svítí oranžové světlo."
+			},
+			"Tenké, slabé pruhy modrého světla stoupají vzduchem kolem domu a mezi nimi se vznášejí drobné modré jiskry."
+		]
+	},
+	"Flawless Cellar": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Malý, nízký dřevěný dům pod jednou zaoblenou střechou, která se vpředu i vzadu zakřivuje až k zemi.",
+			"Střecha je z tlustých desek dřeva s hrubými okraji, uprostřed oranžovohnědých a směrem ke koncům bledých.",
+			"Přes její střed vedou dva široké pásy šedozeleného kovu.",
+			"Uprostřed přední strany vyčnívá střechou malá veranda, orámovaná obloukem z hrubých bloků krémové barvy.",
+			"Uvnitř verandy jsou kulaté dveře ze zelených prken, s mechem dole a tlustým kruhem hnědého dřeva kolem.",
+			"Levý a pravý konec domu jsou ploché stěny ze žlutých prken, každá s malým, kulatým, zamřížovaným oknem.",
+			"Blízko pravého konce střechy stojí tlustý modrý kovový komín s tmavým, špičatým víkem.",
+			{
+				"working=yes": "Zpod víka komína stoupá světle šedý kouř."
+			},
+			"Přes zadní stranu vychází ze střechy tlustá modrá roura a zase se rovnou vrací dovnitř, s červeným ventilovým kolem uprostřed.",
+			{
+				"working=yes": "Na jednom konci roury vychází proud bílé páry."
+			},
+			"Vysoké, slabé pruhy modrého světla stoupají vzduchem kolem domu a mezi nimi se vznášejí jasně modré jiskry."
+		]
+	},
+	"Flawless Cooperage": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Čtvercová dílna s nízkými bílými stěnami a velkou střechou ve třech pásech: strmý fialový hřeben uprostřed a zaoblený pás vitrážového skla po každé straně.",
+			"Podél vrcholu hřebene leží tlustá mosazná trubka s kulatým knoflíkem z modrého skla na každém konci.",
+			"Sklo po stranách se zakřivuje dolů mezi mosaznými žebry, ve vzoru modré, fialové a limetkově zelené barvy.",
+			"Na spodku střechy vede kolem celé budovy modrá roura s mosaznými objímkami.",
+			"V levém zadním rohu střechy stojí vysoký modrý komín se špičatým víkem.",
+			{
+				"working=yes": "Zpod víka komína stoupá světle šedý kouř."
+			},
+			"Stěny pod ní jsou z oprýskané omítky, s vyblednutým okrajem modrozelené barvy nahoře.",
+			"Uprostřed přední strany je úzký dveřní otvor se špičatým vrškem.",
+			{
+				"working=no": "U pravé stěny stojí těžká ozubená kola nehybně mezi hromadou beden a ohnutou modrou rourou.",
+				"working=yes": "U pravé stěny se otáčejí těžká ozubená kola mezi hromadou beden a ohnutou modrou rourou."
+			},
+			"Kolem budovy se vznášejí slabé závoje modrého světla a u země plují drobné, jasně modré jiskry."
+		]
+	},
+	"Flawless Druid": {
+		"text": [
+			"Malá chalupa z bledého vyřezávaného kamene, s křivými kmeny stromů jako rohovými sloupy a vysokou, zaoblenou zelenou střechou.",
+			"Dřevěný trám podél vrcholu střechy vyčnívá za oba konce a každý konec se zakřivuje nahoru do dlouhého háku.",
+			"Těsně pod trámem je střecha z bledého kamene vyřezaného popínavými rostlinami a pod tím je pokrytá velkými, jasně zelenými šindeli ve tvaru listů.",
+			"Menší špičatá střecha směřuje dopředu na levé polovině přední strany.",
+			"Tmavé, suky pokryté dřevo vyplňuje prostor pod touto střechou a pod oběma konci hlavní střechy, se zasazenými hladkými, oválnými modrými kameny.",
+			"Velké, průhledné modré listy s jemnými žilkami visí pod každým koncem hlavní střechy.",
+			"Okna jsou nahoře špičatá, s modrým a stříbrným sklem.",
+			"Na pravé polovině přední strany vedou bílé kamenné schody pod střechu k tmavým dveřím.",
+			"Na každém předním rohovém sloupu je připevněn tyrkysový kámen vyřezaný ve tvaru spirály.",
+			"Kolem budovy se vznášejí slabé závoje modrého světla a u země plují drobné, jasně modré jiskry."
+		]
+	},
+	"Flawless Leatherworks": {
+		"text": [
+			"Trámový srub ve tvaru písmene L, se strmými červenými střechami.",
+			"Dlouhá část je hlavní hala, která leží napříč vzadu, a krátká část vyčnívá dopředu vlevo a obsahuje vchod.",
+			"Vrch střechy haly se uprostřed prohýbá a na obou jejích koncích se okrajová prkna kříží a končí vyřezávanými hadími hlavami.",
+			"Tlusté dřevěné trámy vedou podél vrcholu menší střechy nad vchodem a zakřivují se nahoru.",
+			"Obě střechy jsou pokryté špičatými, překrývajícími se šindeli, nahoře jasně červenými a dole našedle růžovými, se žlutozelenou barvou mezi nimi.",
+			"Stěny jsou nahoře z bílé omítky a dole z červených prken a rohové sloupy jsou obalené těžkým, tmavým kamenem.",
+			"Vpředu ve vchodové části jsou široké, nízké červené dveře pod těžkým dřevěným trámem a nad nimi visí cedule ve tvaru štítu.",
+			"Vpravo od vchodu nemá hala stěny, jen sloupy.",
+			"Pod její střechou tam visí červené kůže na lanech mezi tyčemi, vedle beden, pytlů, modrého hrnce a sudu jasně modré vody.",
+			"Kolem budovy se vznášejí slabé závoje modrého světla a u země plují drobné, jasně modré jiskry."
+		]
+	},
+	"Flawless Rain Mill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Vysoká, úzká věž se třemi dřevěnými vodními koly nad sebou na pravé straně a nízkým křídlem s plochou střechou vlevo.",
+			"Na vrcholu věže se dlouhý, zakřivený dřevěný žlab svažuje zleva doprava a končí těsně nad nejvyšším kolem.",
+			"Horní kolo je vyšší než dveře, kolo pod ním je menší a nejnižší je velké asi jako sud.",
+			{
+				"working=no": "Žádné z kol se nepohybuje.",
+				"working=yes": "Všechna tři kola se otáčejí a přes ně stéká bledě modrá voda."
+			},
+			"Horní patro věže je z hnědých prken a patra pod ním jsou z bílých kamenných bloků mezi tlustými trámy.",
+			{
+				"working=no": "Těch pár oken je malých a nahoře špičatých, s jantarovým sklem.",
+				"working=yes": "Těch pár oken je malých a nahoře špičatých a z nich svítí jasné oranžové světlo."
+			},
+			"Vpředu na věži vedou kamenné schody nahoru k červeným dveřím, pod žlutozelenou markýzou.",
+			"Střecha křídla je terasa se zábradlím, kde stojí hromada pytlů pod druhou markýzou.",
+			"O přední stranu křídla je opřený křivý žebřík, a dole jsou bedny a otevřený sud jasně modré vody.",
+			"Celá budova stojí na nízkých kamenných obloucích.",
+			"Kolem budovy se vznášejí slabé závoje modrého světla a u země plují drobné, jasně modré jiskry."
+		]
+	},
+	"Flawless Smelter": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Malá, dvoupatrová budova z hrubého, tmavě šedého kamene se strmou modrou střechou a obrovským měděným komínem stojícím v jejím předním pravém rohu.",
+			"Komín je vyšší než budova a je vyrobený z překrývajících se měděných plátů, se zlatým ústím ve tvaru hvězdy nahoře a prstencem štěrbin kolem své základny, uvnitř červeně žhnoucích.",
+			"Vlevo od komína je nízká veranda s úzkými, tmavě červenými dveřmi ve vlnitém zlatém rámu.",
+			"Hlavní hala se zvedá za verandou, pod střechou z tmavě modrých šindelů.",
+			"Široký měděný lem orámovává střechu vpředu i vzadu, nahoře špičatý, s velkými háky vyčnívajícími po stranách, a v rozích stojí tenké měděné špice.",
+			"Kulatý měděný kotel vyčnívá z přední strany haly nad verandou, se špičatým odvzdušněním na konci.",
+			{
+				"working=yes": "Z obrovského komína, z odvzdušnění na kotli a z druhého odvzdušnění na pravé straně střechy stoupá šedý kouř."
+			},
+			"Okna haly jsou malá a nahoře špičatá, s jasně červeným sklem.",
+			"Podél pravé strany haly, za komínem, je vyvýšená terasa se zakřivenými zlatými zábradlími, kde štěrbinami malých klenutých kamen prosvítá oheň.",
+			{
+				"working=yes": "Z vrcholu kamen vychází bílá pára."
+			},
+			"Kolem budovy se vznášejí slabé závoje modrého světla a u země plují drobné, jasně modré jiskry."
+		]
+	},
+	"Forager's Camp": {
+		"text": [
+			"Dřevěný vůz se zaoblenou střechou z jasně zelené látky, s markýzou a pracovním prostorem na jedné straně a bednami s rostlinami na druhé.",
+			"Látka leží přes dřevěné oblouky a je označena žlutými kosočtverci.",
+			"Markýza jsou dva dlouhé pásy téže látky, sahající ke dvojici vysokých tyčí, a konec každého pásu je srolovaný a svázaný.",
+			"Na zemi pod ní jsou nízký stůl se srpem na něm, lavice, lopata, modrý hrnec suché trávy a bedna pokroucených kořenů.",
+			"Na druhé straně jsou k vozu připevněny dvě řady beden, naplněné listnatými modrozelenými rostlinami a suchými hnědými stébly.",
+			"Na jednom konci vozu se svažuje k zemi rampa z prken, pod menším zeleným přístřeškem s úzkými pásy látky visícími z něj.",
+			"Nízký plot vede podél strany s bednami na rostliny a kolem druhého konce."
+		]
+	},
+	"Forum": {
+		"text": [
+			"Kamenná budova ve tvaru podkovy, vpředu otevřená, s vysokou, kulatou fontánou na nádvoří uvnitř oblouku.",
+			"Střecha budovy je jasně sytě modrá se skvrnami žlutozeleného mechu a kolem jejího okraje vede dokola žlábek jasně modré vody.",
+			"Podél vrcholu střechy stojí zakřivená řada bledých kamenných oblouků.",
+			"Fontána je kulatá kamenná nádrž s nízkým zábradlím, držená ve výši okraje střechy prstencem sloupů, které jsou částečně natřeny modře.",
+			"V nádrži se víří bledě modrá voda a pod ní, mezi sloupy, je druhý bazének.",
+			"Země na otevřené přední straně je vydlážděná bledým kamenem, se štíhlým, špičatým cypřišem v květináči po každé straně.",
+			"Na každém konci podkovy vede několik schodů nahoru k oblouku, ověšenému zeleným mechem.",
+			"Vzadu je zakřivená zeď z hnědého kamene s řadou zazděných oblouků."
+		]
+	},
+	"Fox House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Malá, čtvercová chalupa se zaoblenou střechou pokrytou velkými zelenými listy.",
+			"Střecha má dvě poloviny, které se setkávají v pravém úhlu, jedna se svažuje dolů nad přední stěnou a druhá nad boční stěnou.",
+			"Listy se překrývají v řadách, vrch střechy je z bledého, stříbřitého kamene a přes okraje se klenou měděnohnědé trámy.",
+			{
+				"level=0": "V boční straně střechy je mezera v listech, s propletenými kořeny a ovály z modrého skla mezi nimi.",
+				"level=1": "V boční straně střechy je mezera v listech, s propletenými kořeny a ovály z modrého skla mezi nimi, a v přední straně je špičaté podkrovní okno s bledými, rozvětvenými mřížemi.",
+				"level=2": "Ze střechy vyčnívají dvě špičatá podkrovní okna, jedno v přední straně s bledými, rozvětvenými mřížemi a vyšší v boční straně s modrým a fialovým vitrážovým sklem."
+			},
+			"Rohové sloupy chalupy jsou pokroucené kmeny stromů, stojící na základně ze šedozeleného kamene vyřezaného propletenými popínavými rostlinami a modrými ovály.",
+			"Mezi sloupy jsou stěny měkké modrozelené barvy, malované vířivými čárami.",
+			"Úzké přední dveře jsou fialovošedé, pod špičatým krytem, s malou tabulkou ve tvaru kosočtverce.",
+			"Další dvě stěny, na koncích střechy, mají modré a fialové vitrážové sklo, ve dvou špičatých oknech dole a velkém zakřiveném vzoru nahoře.",
+			{
+				"level=1": "V rohu mezi přední a boční stěnou roste na stonku jasně modrý květový pupen, s bledě modrými okvětními lístky pod ním.",
+				"level=2": "Obrovské, bledě modré okvětní lístky se rozprostírají pod oběma podkrovními okny a v rohu mezi nimi rostou jasně modré květové pupeny."
+			}
+		]
+	},
+	"Frog House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2",
+				"3",
+				"4"
+			]
+		},
+		"text": [
+			"Čtvercový kamenný dům s plaveckým bazénem na ploché střeše a malým pavilonem nad jedním rohem bazénu.",
+			"Bazén zabírá téměř celou střechu, s jasnou, bledě modrou vodou a rezavě červeným dřevěným zábradlím kolem dokola.",
+			{
+				"level=3,4": "Na okraji bazénu stojí dva štíhlé, špičaté cypřiše."
+			},
+			"Pavilon stojí na kamenných sloupech a jeho strmá střecha je pokrytá sytě modrými šindeli, přes které roste žlutozelený mech.",
+			{
+				"level=0,1,2,3": "Na každém konci vrcholu střechy pavilonu stojí čtvercový kamenný sloupek.",
+				"level=4": "Na každém konci vrcholu střechy pavilonu stojí kamenný sloupek, který drží kulatou nádrž s modrou vodou."
+			},
+			{
+				"level=0": "Přední strana střechy pavilonu, pod jejím hřebenem, je z hladkého, bledého kamene.",
+				"level=1": "Velká kamenná žabí hlava vyplňuje přední stranu střechy pavilonu, pod jejím hřebenem, s vypoulenýma očima a širokými ústy.",
+				"level=2,3,4": "Velká kamenná žabí hlava vyplňuje přední stranu střechy pavilonu, pod jejím hřebenem, s vypoulenýma očima, a z jejích širokých úst se do bazénu line clona modré vody."
+			},
+			"Pod bazénem vede kolem domu pás tmavě modrých glazovaných dlaždic a pod ním jsou tlusté šedé sloupy a oblouky z hnědého kamene.",
+			{
+				"level=0": "Vchod je oblouk vpředu se zeleným mechem visícím v něm, pod hladkým, zakřiveným kamenným krytem.",
+				"level=1,2,3,4": "Vchod je oblouk vpředu se zeleným mechem visícím v něm, pod trojúhelníkovým kamenným krytem."
+			},
+			{
+				"level=0,1,2,3": "Vedle vchodu je jeden roh přízemí otevřená veranda vydlážděná bledým kamenem.",
+				"level=4": "Vedle vchodu je jeden roh přízemí otevřená veranda vydlážděná bledým kamenem, s nádrží s vodou a velkými kamennými urnami."
+			},
+			{
+				"level=2,3,4": "Za rohem od vchodu stéká po zdi malý vodopád do kamenné nádrže."
+			}
+		]
+	},
+	"Furnace": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Malý dům s vysokou červenou střechou a kulatou cihlovou pecí stojící u jeho pravé strany.",
+			"Vrch střechy se uprostřed prohýbá a okrajová prkna se na každém konci kříží a končí vyřezávanými hadími hlavami.",
+			"Šindele jsou špičaté a překrývají se, červené a špinavě růžové, se žlutozelenou barvou mezi nimi.",
+			"Krátká modrá roura s červeným ventilovým kolem vychází z přední strany střechy a ohýbá se zpět do ní a vysoký modrý komín se špičatým víkem stoupá ze zadní strany.",
+			{
+				"working=yes": "Z dolního konce roury vychází bílá pára a zpod víka komína stoupá šedý kouř."
+			},
+			"Pod střechou je přední stěna z bílé omítky mezi hnědými trámy, s nízkými červenými dveřmi v těžkém dřevěném rámu dole.",
+			"Rohové sloupy jsou obalené tmavým, hrubým kamenem.",
+			"Pec je kopule z modrých cihel, s úzkým cihlovým komínem s mosazným vrškem.",
+			{
+				"working=yes": "Z komína pece stoupá šedý kouř."
+			},
+			"Rozžhavené uhlí prosvítá mřížemi na přední straně pece a vrhá oranžovou záři na kamenný okraj kolem ní.",
+			"Za pecí kryje nízká boční střecha se stejnými červenými šindeli polena a bedny."
+		]
+	},
+	"Granary": {
+		"text": [
+			"Malá, pevná stodola zvednutá na kamenném základu, s vysokou břidlicovou střechou a otevřenou verandou v levé polovině přední strany.",
+			"Střecha se strmě svažuje dopředu i dozadu a dole se zakřivuje ven.",
+			"Tři tlusté dřevěné trámy sledují oblouk střechy, jeden na každém konci a jeden uprostřed, s okousanými modrošedými břidlicemi a trochou mechu mezi nimi.",
+			"Stěny nemají žádná okna a jsou ze zlatohnědých prken, s pásem zelených panelů blízko podlahy.",
+			"Bílé kamenné schody se zakřivenými boky vedou nahoru na verandu mezi dvěma sloupy.",
+			"Na verandě jsou tři velké zelené hliněné nádoby, bedna a nějaké sudy.",
+			"V kamenném základu je řada nízkých oblouků."
+		]
+	},
+	"Greenhouse Workshop": {
+		"text": [
+			"Dlouhá budova z vitrážového skla se zaoblenou střechou, která je nahoře plochá.",
+			"Podél ploché horní části vede pás fialových prken mezi dvěma tlustými modrými rourami, které končí kulatými knoflíky z modrého skla.",
+			"Po každé straně pásu se střecha zakřivuje dolů v panelech skla v mosazném rámu, se vzorem tyrkysové, fialové a limetkově zelené barvy.",
+			"Boční stěny pod ní jsou z tmavě modrého vitrážového skla se vzorem růžových listů, nad nízkým bílým základem.",
+			"Přední a zadní strana vypadají stejně, každá je bílá a modrozelená stěna se třemi otevřenými oblouky, nahoře špičatými a orámovanými zašlou mosazí.",
+			"Nad oblouky vede přes stěnu modrá roura a nad rourou je nízké, špičaté okno z modrých, zelených a fialových skleněných listů.",
+			"Skrz oblouky je vidět, že podlaha je holá, načervenalá zem, zorána do brázd."
+		]
+	},
+	"Grill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Malá budova z tmavého kamene o dvou částech: uzavřená místnost vlevo a nižší místnost s otevřenými stranami vpravo.",
+			"Obě části mají strmé střechy s modrými šindeli, lemované mědí, a na vrcholu každé vede černý železný plot se špičatými tyčemi.",
+			"Z uzavřené místnosti vyčnívají tři kovové kouřovody se špičatými měděnými víky, jeden z přední strany střechy, jeden ze zadní a jeden z levé stěny.",
+			{
+				"working=yes": "Ze všech tří kouřovodů stoupá šedý kouř."
+			},
+			"V přední stěně uzavřené místnosti jsou úzké, tmavě červené dveře a jasně červené okno, obojí nahoře špičaté.",
+			"Otevřená místnost má kamenné sloupy v rozích a uvnitř stojí dvě velká měděná kamna, s ohněm prosvítajícím štěrbinami v jejich bocích."
+		]
+	},
+	"Grove": {
+		"text": [
+			"Malá, čtvercová dřevěná chatrč s vysokou klenutou střechou, držená v rozích čtyřmi tlustými kmeny stromů.",
+			"Kopule je vyrobena z tlustých, rozcuchaných vrstev dřevěných šindelů, dole bledých a výše rezavě oranžových, s mechem mezi nimi.",
+			"Přes ni se zakřivují ploché pásy modrošedého kovu a na samém vrcholu roste listnatá zelená rostlina.",
+			"Kopule spočívá na čtverci těžkých načervenalých klád se špičatými konci a malé listnaté rostliny rostou tam, kde se klády kříží.",
+			"Kmeny pod rohy mají ostré pahýly ulomených větví a jejich kořeny se rozprostírají po zemi.",
+			"Stěny mezi kmeny jsou nízké, s bledými prkny nahoře a pásy dřeva propletenými do klikatého vzoru dole.",
+			"Vpředu je široký, otevřený dveřní otvor se sekerou opřenou vedle něj a uvnitř jsou dřevěný sud, zelený hrnec a hromada pytlů."
+		]
+	},
+	"Guild House": {
+		"text": [
+			"Velký srub z klád a kůry, s vysokým hlavním domem vpravo, nižším křídlem vlevo a třemi obrovskými pařezy na hlavní střeše.",
+			"Největší pařez stojí vzpřímeně vzadu, s bledým, zubatým okrajem, a vyrůstá z něj malá kulatá dřevěná věžička se špičatou střechou.",
+			"Další dva pařezy se vpředu naklánějí ven a ukazují své letokruhy, s mechovými kameny mezi nimi.",
+			"Pod pařezy se střecha vypuklá ven v hrubých vrstvách, nahoře oranžových a dole světle hnědých.",
+			"Nižší křídlo má plochý vrch, který je terasou z prken se zábradlím a dvěma lavicemi.",
+			"Ve výši terasy vedou kolem celého srubu tlusté načervenalé klády a jejich bledé konce jsou vyřezané do podoby bobřích hlav s velkými nosy, velkými předními zuby a zlobně svraštělým čelem.",
+			"Pod kládami stojí v každém rohu kmen stromu s trny a rozprostřenými kořeny a ve stěnách jsou malá kulatá okna.",
+			"Vpředu na nižším křídle jsou kulaté modrozelené dveře pod světle hnědou markýzou se zeleným a modrým pruhem, se sudem jasně modré vody vlevo a hromadou beden vpravo."
+		]
+	},
+	"Hallowed Herb Garden": {
+		"text": [
+			"Nízká, široká dřevěná bouda s mírně šikmou střechou a otevřenou přední stranou.",
+			"Jedna velmi tlustá kláda s hrubou oranžovou kůrou vede podél vrcholu střechy zepředu dozadu a její špičaté konce vyčnívají za stěny.",
+			"Po každé straně klády vede svah z ošoupaných světle hnědých šindelů se skvrnami mechu dolů k těžkému okraji z modrošedého kovu.",
+			"Vyřezávaná vlčí hlava visí pod předním koncem klády, se šikmýma bledýma očima, dlouhýma špičatýma ušima a huňatým plnovousem.",
+			"Pod hlavou jsou přes otevřenou přední stranu stažené jasně zelené záclony.",
+			"Na jedné straně otvoru drží dvě tyče zelenou markýzu se žlutým kosočtvercem, nad malou dřevěnou lavicí se srpem na ní.",
+			"Uvnitř boudy jsou sudy, modrý hrnec listnatých bylinek, hnědý vak a hromada bílých pytlů.",
+			"Ostatní tři stěny jsou z oranžových prken mezi tmavými sloupy, ozdobené půlměsíci z tmavého kovu.",
+			"Kolem boudy stoupají tenké pruhy a závoje bledě modrého světla a ve vzduchu plují jasně modré jiskry."
+		]
+	},
+	"Hallowed SmallFarm": {
+		"text": [
+			"Velmi malá dřevěná chata s vysokou, zaoblenou střechou a malým oploceným dvorkem podél jedné strany.",
+			"Vrch střechy je pokrytý jasně zelenými šindeli a její strmé dolní okraje jsou z bledě šedého kamene, držené tenkými železnými pásy.",
+			"Stěny jsou ze žlutooranžových prken, s řadou zelených panelů blízko země.",
+			"Na předním konci obklopuje otevřený dveřní otvor tlustý oblouk z tmavého dřeva a uvnitř jsou sud a dvě naskládané bedny.",
+			"Dřevěná cedule se špičatým spodkem visí z těžkého trámu nad obloukem.",
+			"Na jedné straně dveřního otvoru stojí zelená sklenice a na druhé jsou malé necky s bledou, kulatou zeleninou.",
+			"Dvorek je uzavřen laťovým plotem mezi dvěma tlustými sloupy a částečně zakrytý látkovou markýzou se žlutými a šedými klikatými čarami a zeleným a modrým pruhem.",
+			"Pod markýzou a kolem ní jsou velký sud, další zelená sklenice, hnědý džbán a bílé pytle.",
+			"Kolem celé chaty se ve vzduchu chvějí vysoké, tenké vlečky modrého světla a mezi nimi plují jasně modré jiskry."
+		]
+	},
+	"Harpy House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"choice": [
+				"0",
+				"1"
+			]
+		},
+		"text": [
+			"Malý dům s bílými stěnami, vysokou, strmou fialovou střechou a půlkopulí z vitrážového skla na jednom konci.",
+			"Kopule sedí nad zaobleným koncem domu a protilehlý konec je plochý.",
+			"Její sklo je modré, fialové a limetkově zelené, mezi zakřivenými mosaznými žebry.",
+			"Střecha je z fialových prken a podél jejího vrcholu leží tlustý mosazný válec, s modrým sklem na koncích a špičatými mosaznými sponami visícími z něj.",
+			{
+				"level=1,2": "Zakřivená mosazná žebra dělí svahy střechy a vysoká trubice z modrého skla stojí u plochého konce, naproti kopuli."
+			},
+			"Široký mosazný žlab vede dokola kolem domu pod střechou, uvnitř zelený stářím a částečně naplněný modrými rourami.",
+			"Stěny pod ním jsou bílé, s pásem vyblednuté modrozelené barvy nahoře, a dlouhé panely tmavě modré a mosazné ozdobují rohy.",
+			"Vpředu je špičatý dveřní otvor orámovaný mosazí a ostatní stěny mají štíhlá, špičatá okna.",
+			{
+				"level=1": "Vedle dveřního otvoru jsou nízká dřevěná lavice, zelená sklenice, volný kus modré roury a bedna s malým hrncem na ní.",
+				"level=2&choice=0": "Nad dveřním otvorem visí fialovomodrá markýza s potiskem bledých květových pupenů.",
+				"level=2&choice=1": "Nad dveřním otvorem visí fialová markýza na kloubových mosazných ramenech, napůl složená, s předním okrajem svěšeným dolů."
+			},
+			{
+				"level=2": "Vedle dveřního otvoru jsou zelená sklenice, volný kus modré roury, bedna, sud jasně modré vody a nízká lavice s rolí fialové látky na ní a další fialová látka visí na plochém konci a na zadní stěně."
+			}
+		]
+	},
+	"Harvester Camp": {
+		"text": [
+			"Otevřený vůz stojící pod širokým baldachýnem z oranžové látky, který drží čtyři vysoké dřevěné tyče.",
+			"Látka je vzorovaná žlutými víry a modrými a červenými kosočtverci, se zubatými pruhy nebesky modré barvy podél okrajů.",
+			"Jeden dlouhý pás se klene nad vozem zepředu dozadu a dva další ho kříží ze strany na stranu a prověšují se mezi tyčemi.",
+			"Vůz je plošina s nízkými bočnicemi z prken a velkými koly s paprsky.",
+			"Vpředu stojí tlustý dřevěný oblouk se dvěma úzkými oranžovými stuhami visícími v něm a skrz něj vede nahoru široká rampa z prken.",
+			"Na plošině jsou zelená sklenice, bedna a nějaké pytle.",
+			"Na zemi kolem vozu jsou bedna rákosu, sud, hromada beden, další pytle a srp opřený o kolo."
+		]
+	},
+	"Herb Garden": {
+		"text": [
+			"Nízká, široká dřevěná bouda s mírně šikmou střechou a otevřenou přední stranou.",
+			"Jedna velmi tlustá kláda s hrubou oranžovou kůrou vede podél vrcholu střechy zepředu dozadu a její špičaté konce vyčnívají za stěny.",
+			"Po každé straně klády vede svah z ošoupaných světle hnědých šindelů se skvrnami mechu dolů k těžkému okraji z modrošedého kovu.",
+			"Vyřezávaná vlčí hlava visí pod předním koncem klády, se šikmýma bledýma očima, dlouhýma špičatýma ušima a huňatým plnovousem.",
+			"Pod hlavou jsou přes otevřenou přední stranu stažené jasně zelené záclony.",
+			"Na jedné straně otvoru drží dvě tyče zelenou markýzu se žlutým kosočtvercem, nad malou dřevěnou lavicí se srpem na ní.",
+			"Uvnitř boudy jsou sudy, modrý hrnec listnatých bylinek, hnědý vak a hromada bílých pytlů.",
+			"Ostatní tři stěny jsou z oranžových prken mezi tmavými sloupy, ozdobené půlměsíci z tmavého kovu."
+		]
+	},
+	"Herbalist's Camp": {
+		"text": [
+			"Dřevěný vůz se zaoblenou střechou ze sytě fialové látky, která se na jedné straně rozpíná jako markýza.",
+			"Látka leží přes obloukovitá dřevěná žebra a jsou na ni přišity čtverce fialovomodré barvy, každý s bledým obrysem květového pupenu mezi dvěma listy.",
+			"Markýza visí mezi dvěma vysokými tyčemi a pod ní je natažených několik prázdných lan.",
+			"Na zemi pod markýzou jsou bedny, hliněné nádoby, lopata a dřevěná bedna tlustých oranžových hub.",
+			"Těsně za jednou z tyčí stojí na nízkém stole velký modrošedý hrnec bílých květů a srp.",
+			"Na tom konci vozu se k zemi svažuje rampa z prken.",
+			"Podél protilehlé strany plní další oranžové houby řadu beden nad koly s paprsky."
+		]
+	},
+	"Holy Market": {
+		"text": [
+			"Malý, čtvercový tržní dvůr s nízkým dřevěným plotem kolem dokola a stánkem v každém rohu.",
+			"Vstup je vpředu, mezi dvěma šedými sloupy s dlouhou, tmavou, prázdnou cedulí přes vrchol.",
+			"Dva ze stánků jsou dřevěné boudy se zaoblenými červenými střechami, šedými trámovými rámy a stěnami ze žlutých prken se zelenými panely podél spodku.",
+			"Menší bouda je v předním levém rohu, s malou látkovou markýzou nad vyřezávanou lavicí na její pravé straně.",
+			"Větší bouda je v zadním pravém rohu, s červenou dřevěnou klapkou podepřenou otevřenou na straně obrácené ke dvoru a cedulí ve tvaru štítu visící na tyči.",
+			"Další dva stánky jsou stoly, každý zastíněný světle hnědou látkou na čtyřech tyčích, se zlatými klikatými čarami a zeleným a modrým pruhem.",
+			"Na předním pravém stole jsou sekera, kladivo a dřevěná mísa, s naskládanými bednami vedle něj.",
+			"Na zadním levém stole jsou zakřivené bílé kly, malé kosti a plná dřevěná mísa, se sudy a zelenými sklenicemi vedle něj.",
+			"Mlžná modrá záře vyplňuje střed dvora a vystupují z ní vysoké závoje modrého světla."
+		]
+	},
+	"Holy Temple": {
+		"text": [
+			"Malý kostel z bílého kamene a hnědých trámů, se strmou střechou a kulatou věží, která vyčnívá ze střechy blízko přední strany.",
+			"Věž má úzká jantarová okna, špičatou střechu z modrošedé břidlice a po stranách dlouhé červené prapory s bílými vzory.",
+			"Hlavní střecha je z modrošedé břidlice s trochou mechu a každá strana klesá ve dvou stupních, které se dole zakřivují ven.",
+			"Na předním a zadním konci střechy sledují tyto oblouky tlusté dřevěné trámy a na koncích se stáčejí nahoru.",
+			"Stěny jsou z velkých bloků bílého kamene mezi tmavými trámy, na široké základně ze šedých cihel.",
+			"Vysoká, špičatá okna z jantarového skla ve zlatých rámech jsou ve stěnách, tři podél každé strany, jedno vzadu a jedno vpředu.",
+			"Pod předním oknem vedou kamenné schody k širokému, nízkému oblouku bez dveří s podlahou z prken uvnitř.",
+			"Hladká, úzká rampa z bílého kamene vede dolů středem schodů.",
+			"Kolem spodku stěn se vznáší několik malých modrých jisker."
+		]
+	},
+	"Homestead": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Vysoký, úzký, třípatrový statek s verandou vpředu, skladovou verandou na jedné straně a velkým mlýnským kolem upevněným vysoko na zdi nad skladovou verandou.",
+			"Stěny jsou z bílého kamene mezi hnědými trámy.",
+			"Dům a obě verandy mají každý střechu z modrošedé břidlice, která je nahoře strmá a dole se zakřivuje ven, s tlustými dřevěnými trámy podél okrajů.",
+			"Dlouhý, zakřivený trám vede podél samého vrcholu domu a na jednom konci vysoko stoupá.",
+			{
+				"working=no": "Mlýnské kolo je dřevěné, se širokými lamelami kolem obvodu, a neotáčí se.",
+				"working=yes": "Mlýnské kolo je dřevěné, se širokými lamelami kolem obvodu, a otáčí se a přes ně stéká bledě modrá voda."
+			},
+			{
+				"working=no": "V bílých stěnách jsou malá, špičatá okna s jantarovým sklem.",
+				"working=yes": "V bílých stěnách jsou malá, špičatá okna a z nich svítí oranžové světlo."
+			},
+			"Na přední verandu vedou široké schody z prken a mezi oběma verandami jsou nízké červené dveře.",
+			"Na skladové verandě jsou uloženy bedny, pytle, sud a velký srp."
+		]
+	},
+	"Human House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Malá, čtvercová, jednopatrová kamenná chaloupka se strmou střechou, která se dole stáčí směrem ven.",
+			"Střecha je pokrytá modrošedými břidlicovými taškami a mezi nimi je trochu mechu.",
+			"Silné dřevěné trámy sledují oblouk střechy na její přední a zadní hraně.",
+			{
+				"level=2": "Na jedné straně střechy stojí kulatý modrý komín se špičatou kovovou stříškou."
+			},
+			"Stěny jsou z velkých bloků světlého kamene mezi hnědými trámy a stojí na podstavci z nízkých kamenných oblouků.",
+			"V přední stěně je vlevo okno a vpravo červené dveře a k nim vede pár kamenných schodů.",
+			{
+				"livedin=no": "Okna ve všech čtyřech stěnách jsou nahoře zašpičatělá, s jantarovým sklem a zakřivenými černými příčkami.",
+				"livedin=yes": "Okna ve všech čtyřech stěnách jsou nahoře zašpičatělá, se zakřivenými černými příčkami, a svítí z nich oranžové světlo."
+			},
+			{
+				"level=1": "Z přední stěny nad oknem a dveřmi vyčnívají tři dřevěné konzoly zakončené modrým kovem.",
+				"level=2": "Nad předním oknem visí béžová markýza se zeleným a modrým pruhem a u dveří září oranžově lucerna na konzole."
+			},
+			{
+				"level=1": "Na zemi pod předním oknem stojí dřevěná bedna, velká zelená sklenice a prázdná lavice.",
+				"level=2": "Na zemi pod markýzou stojí dřevěná bedna, velká zelená sklenice a lavice se srpem a malým modrým hrnkem."
+			}
+		]
+	},
+	"Hydrant": {
+		"text": [
+			"Malá, kulatá nádrž z modrého kovu, zvednutá nad zem čtyřmi silnými dřevěnými sloupky.",
+			"Nádrž má hladké, klenuté víko a mosazné pásy nahoře i dole a z její levé strany vyčnívá velké červené ventilové kolo.",
+			"Vpředu se dolů ohýbá krátký výtok.",
+			"Z pravé strany se k zemi stáčí silnější trubka s menším červeným kolem.",
+			"Na zemi před touto trubkou stojí kulatá modrá láhev se zátkou v hrdle."
+		]
+	},
+	"Kiln": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Malá dílna s jednou strmou červenou střechou nad dvěma polovinami: uzavřenou místností vlevo a otevřenou místností s výhní vpravo.",
+			"Vrchol střechy se uprostřed prohýbá a štítová prkna se na každém konci kříží a končí vyřezávanými hlavami hadů.",
+			"Šindele jsou špičaté a překrývají se, červené a špinavě růžové, se žlutozelenou barvou mezi nimi.",
+			"Silná modrá roura vychází z přední strany střechy, vede přes ni a ohýbá se zpět dovnitř.",
+			"Nad střechou se tyčí dva vysoké modré komíny, jeden vzadu se špičatou stříškou a druhý na pravém konci, který je nahoře otevřený.",
+			{
+				"working=yes": "Z obou komínů stoupá šedý kouř."
+			},
+			"Uzavřená místnost má stěny z bílé omítky a červených prken na kamenném podstavci a vpředu nízké červené dveře v silném dřevěném rámu.",
+			"Otevřená místnost nemá stěny, jen sloupky obalené hrubým tmavým kamenem.",
+			{
+				"working=no": "Mezi sloupky stojí na modré kovové podlaze dvě kulatá železná kamna, jedno za druhým, s červenými štěrbinami po stranách a bez plamenů nahoře.",
+				"working=yes": "Mezi sloupky stojí na modré kovové podlaze dvě kulatá železná kamna, jedna za druhou, a nahoře na nich hoří vysoké oranžové plameny."
+			}
+		]
+	},
+	"Leatherworks": {
+		"text": [
+			"Srubová hala ve tvaru písmene L se strmými červenými střechami.",
+			"Dlouhá část je hlavní sál, který leží napříč vzadu, a krátká část vybíhá dopředu vlevo a je v ní vchod.",
+			"Vrchol střechy sálu se uprostřed prohýbá a na obou jejích koncích se štítová prkna kříží a končí vyřezávanými hlavami hadů.",
+			"Silné dřevěné trámy vedou po vrcholu menší střechy nad vchodem a zahýbají se nahoru.",
+			"Obě střechy jsou pokryté špičatými, překrývajícími se šindeli, nahoře jasně červenými a níž našedle růžovými, se žlutozelenou barvou mezi nimi.",
+			"Stěny jsou nahoře z bílé omítky a dole z červených prken a rohové sloupy jsou obalené těžkým tmavým kamenem.",
+			"V přední části vchodu jsou široké nízké červené dveře pod těžkým dřevěným trámem a nad nimi visí cedule ve tvaru štítu.",
+			"Vpravo od vchodu nemá sál stěny, jen sloupy.",
+			"Pod jeho střechou tam visí červené kůže na provazech mezi tyčemi, vedle beden, pytlů, modrého hrnce a sudu s jasně modrou vodou."
+		]
+	},
+	"Lizard House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Malý, čtvercový dřevěný dům, vyšší než široký, se strmou střechou a vyřezávanými hlavami hadů na obou koncích střechy.",
+			"Vrchol střechy se uprostřed prohýbá a vpředu a vzadu se zvedá nahoru, kde se prkna podél jejích okrajů setkávají a končí dvojicí hadích hlav, které se dívají od sebe s otevřenými tlamami.",
+			"Střecha je pokrytá překrývajícími se špičatými šindeli, červenými a našedle fialovými, mezi nimiž prosvítá žlutozelená barva.",
+			{
+				"level=0": "Středem každé strany střechy vede jednoduchý rovný trám.",
+				"level=1,2": "Středem každé strany střechy vede vyřezávaný trám, který se nahoře i dole stáčí ven."
+			},
+			{
+				"level=1,2": "Těsně pod střechou vyčnívá z každé stěny řada dlouhých, zakřivených bílých klů."
+			},
+			"Stěny jsou nahoře z bílé omítky, uprostřed z červených prken a dole z tmavého kamene, mezi modročernými rohovými sloupy posetými malými bílými hroty.",
+			{
+				"level=2": "V rozích visí dlouhé červené prapory malované špičatými bílými vzory a přes boční stěny je přehozená červená látka."
+			},
+			{
+				"level=0,1": "Uprostřed přední stěny jsou malé červené dveře s černými železnými pásy pod silným prknem.",
+				"level=2": "Uprostřed přední stěny jsou malé červené dveře s černými železnými pásy pod silným prknem a červenou markýzou."
+			},
+			"Nad dveřmi jsou vedle sebe dvě tmavá okna ve tvaru slzy.",
+			{
+				"level=0,1": "Nad okny, pod štítem střechy, je trojúhelník z bílé omítky s jedním svislým trámem.",
+				"level=2": "Nad okny, pod štítem střechy, visí velká lebka zvířete, světle zelená, s čenichem namířeným dolů."
+			},
+			{
+				"level=0": "Zadní stěna má další dvě okna ve tvaru slzy a žádné dveře.",
+				"level=1,2": "Zadní stěna má další dvě okna ve tvaru slzy, nad nimi jedno větší, a žádné dveře."
+			}
+		]
+	},
+	"Lumbermill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Malá pila, otevřená vpředu i vzadu, s velkým vodním kolem, které vyčnívá nahoře skrz střechu.",
+			"Obě dlouhé strany tvoří stěny z naskládaných klád a nad každým otevřeným koncem stojí silný, kulatý dřevěný oblouk.",
+			"Mezi oblouky není žádná střecha a horní polovina kola vyčnívá touto mezerou.",
+			{
+				"working=no": "Kolo má modré kovové lopatky a podél každého okraje řadu dřevěných hrotů a netočí se.",
+				"working=yes": "Kolo má modré kovové lopatky a podél každého okraje řadu dřevěných hrotů a pomalu se točí a přes ně stéká světle modrá voda."
+			},
+			"Jeho osa je vyřezávaná kláda, která vede přes celou budovu a spočívá na vysokém rozvidleném kmeni stromu venku u každé stěny.",
+			{
+				"working=no": "Uvnitř předního oblouku stojí svisle velká kotoučová pila s dlouhými zubatými ocelovými zuby mezi dvěma tmavými trámy na zemi a netočí se.",
+				"working=yes": "Uvnitř předního oblouku se svisle točí velká kotoučová pila s dlouhými zubatými ocelovými zuby mezi dvěma tmavými trámy na zemi a po nich k ní klouže kláda."
+			},
+			"Na zemi vpředu leží vlevo tři silné klády a vpravo pár nařezaných prken.",
+			"Podél vrcholu každé stěny vede trám, který na obou koncích vyčnívá, a každý ze čtyř konců je vyřezaný do podoby hlavy zamračeného bobra s dlouhými předními zuby.",
+			"Rohové sloupy pod hlavami jsou hrubé pařezy s kořeny rozloženými po zemi."
+		]
+	},
+	"Main Storage (not-buildable)": {
+		"text": [
+			"Velký, dlouhý dřevěný sklad se zaoblenou střechou, zvednutý nad zem na krátkých, silných sloupech.",
+			"Střecha je z prken, nahoře červených a níž šedobílých, a jsou přes ni železné pásy.",
+			"Nahoře uprostřed stojí malá místnost s vlastní zaoblenou červenou střechou.",
+			"Vpředu vede široká rampa nahoru na otevřenou palubu.",
+			"Na každé straně rampy je veranda s malou zaoblenou střechou a nízkým zábradlím.",
+			"Nad palubou mezi oběma verandami visí pruhovaná markýza z krémové, žluté a zelené látky.",
+			"Na palubě a ve verandách jsou naskládané bedny, sudy, pytle, zelené hliněné hrnce a bloky šedého kamene.",
+			"Štítové stěny jsou ze žlutých prken a na každé je připevněné tmavé kolo s paprsky a zadní stěna je ze žlutých prken se zelenými panely podél spodní části."
+		]
+	},
+	"Makeshift Post": {
+		"text": [
+			"Malý dřevěný stánek, vpředu otevřený, s nízkou, zaoblenou červenou střechou.",
+			"Střed střechy tvoří jasně červená prkna, dolní okraje jsou ze světlých, ošoupaných prken a krátké pásky z modrého železa je drží pohromadě.",
+			"Ostatní tři strany tvoří stěny z oranžovohnědých prken se zelenými panely podél spodní části.",
+			"V otevřeném předku stojí hrubý stůl s malou dřevěnou kádí a za ním jsou bedny, sud a zelená hliněná sklenice.",
+			"U levého sloupku vyčnívá kousek plotu.",
+			"Na pravé straně stánku kryje menší, šikmá červená střecha další bedny, druhý sud a další zelenou sklenici s modrým pásem."
+		]
+	},
+	"Manufactory": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Dvoupatrová dílna s bílými stěnami, fialovými střechami a mosaznými a modrými rourami podél každé hrany.",
+			"Přízemí je široké a horní patro je menší blok v jeho zadní části pod nízkou, klenutou fialovou střechou s mosaznými pásy.",
+			{
+				"working=no": "Polovina velkého ozubeného kola vyčnívá štěrbinou v horní části kopule a netočí se.",
+				"working=yes": "Polovina velkého ozubeného kola vyčnívá štěrbinou v horní části kopule, pomalu se točí a stříká z něj světle modrá voda."
+			},
+			"Před horním patrem kryje strmá fialová střecha přední část přízemí nad dveřmi a podél jejího vrcholu leží silná mosazná trubka s modrým skleněným koncem.",
+			"Vlevo od horního patra má přízemí dlouhou, zakřivenou střechu z modrého a zeleného vitrážového skla.",
+			"Okna ve stěnách jsou úzká, nahoře zašpičatělá a zarámovaná mosazí.",
+			{
+				"storm=no": "V levém předním rohu jsou na malé dřevěné palubě naskládané sudy a nad nimi visí napůl složený fialový přístřešek na mosazných tyčích.",
+				"storm=yes": "V levém předním rohu jsou na malé dřevěné palubě naskládané sudy a nad nimi je na mosazných tyčích rozevřený široký fialový přístřešek."
+			}
+		]
+	},
+	"Market": {
+		"text": [
+			"Malé, čtvercové tržní nádvoří s nízkým dřevěným plotem kolem dokola a stánkem v každém rohu.",
+			"Vchod je vpředu mezi dvěma šedými sloupky s dlouhou, tmavou, prázdnou tabulí nahoře.",
+			"Dva ze stánků jsou dřevěné boudy se zaoblenými červenými střechami, šedými trámovými rámy a stěnami ze žlutých prken se zelenými panely podél spodní části.",
+			"Menší bouda je v levém předním rohu a na její pravé straně je nad vyřezávanou lavicí malá látková markýza.",
+			"Větší bouda je v pravém zadním rohu, s červenou dřevěnou klapkou vyklopenou na straně k nádvoří, a na tyči visí cedule ve tvaru štítu.",
+			"Další dva stánky jsou stoly, každý zastíněný béžovou látkou na čtyřech tyčích, se zlatými klikatými čárami a zeleným a modrým pruhem.",
+			"Na stole vpravo vpředu leží sekera, kladivo a dřevěná miska a vedle jsou naskládané bedny.",
+			"Na stole vlevo vzadu jsou zakřivené bílé kly, malé kosti a plná dřevěná miska a vedle jsou sudy a zelené sklenice."
+		]
+	},
+	"Mine": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Malá srubová bouda s obrovským vrtákem uvnitř a řadou tří velkých kovových kol nalevo od ní.",
+			"Bouda má zaoblenou červenou střechu se světlými dřevěnými okraji a modrými kovovými pásy.",
+			"Střed její přední stěny je otevřený a visí tam vrták namířený dolů na jámu z rozrušené země.",
+			"Vrták je silný šedomodrý kovový kužel se zkroucenými čepelemi.",
+			"Napravo od otvoru vychází ze střechy silná modrá roura s mosaznými kroužky a ohýbá se dolů k zemi před boudou, s červeným ventilovým kolem blízko svého konce.",
+			"Ta tři kola stojí jedno za druhým, od předku dozadu.",
+			{
+				"working=no": "První dvě jsou ozubená kola z mosazi a modrého kovu, menší a větší, každé stojí nehybně mezi dvěma vyřezávanými dřevěnými sloupky.",
+				"working=yes": "První dvě jsou ozubená kola z mosazi a modrého kovu, menší a větší, každé se točí mezi dvěma vyřezávanými dřevěnými sloupky."
+			},
+			"Třetí kolo vzadu je nejširší, s plochými kovovými lopatkami mezi dvěma silnými mosaznými obručemi, a jeho spodní polovina je zapuštěná do tmavého kovového podstavce.",
+			{
+				"working=yes": "Mezi nejširším kolem a boudou vychází bílá pára."
+			},
+			"Na zemi mezi koly a otvorem boudy jsou dvě bedny, sud s jasně modrou vodou, lopata a krumpáč."
+		]
+	},
+	"Monastery": {
+		"text": [
+			"Dvoupatrový dům z hnědého dřeva a bílého kamene se silnou, kulatou věží na pravé straně, blízko zadní části.",
+			"Věž je o něco vyšší než dům a má špičatou střechu z modrošedé břidlice s dřevěným okrajem.",
+			"Její stěny jsou nahoře z prken a dole z bílého kamene, se dvěma pásy hrubých kamenných bloků kolem dokola.",
+			"Hlavní střecha je ze stejné modrošedé břidlice, strmá a trochu porostlá mechem, s boky, které se dole stáčejí ven.",
+			"Na předním a zadním konci střechy sledují oblouk dřevěné trámy a vyčnívají nad její vrchol.",
+			"Pod vrcholem střechy visí na každém konci dlouhý červený prapor se špičatými bílými vzory.",
+			"V horním patře jsou úzká, zašpičatělá okna z jantarového skla.",
+			"Při zemi v přední stěně jsou široké, nízké červené dveře.",
+			"Před věží stojí vyřezávaná lavice s malým modrým hrnkem a za ní stojí sud a bedna."
+		]
+	},
+	"Pantry": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Dvoupatrový dům ze světlého šedozeleného kamene se strmou modrou střechou.",
+			"Jeho pravý přední roh je otevřený v obou podlažích, s balkonem nahoře a verandou dole.",
+			"Šindele na střeše jsou jasně modré a dolní z nich porůstá hustý žlutozelený mech.",
+			"Vpředu i vzadu obklopují špičatý konec střechy těžké kamenné trámy.",
+			"Vzadu na střeše stojí modrý kovový komín se špičatou stříškou.",
+			{
+				"working=yes": "Zpod stříšky komína vychází světle šedý kouř."
+			},
+			"Balkon má červenohnědé dřevěné zábradlí a jsou na něm uloženy sudy a hliněné nádoby pod oranžovou látkou s vířivým vzorem.",
+			"Mezi podlažími vede kolem celého domu kamenný žlab plný jasně modré vody.",
+			"Veranda dole má dlážděnou podlahu s pytli, modrým hrncem a bednami a nalevo od ní je tmavý oblouk, v němž visí rozcuchaný zelený mech.",
+			"Okna jsou prosté otvory, nahoře zaoblené a uvnitř černé."
+		]
+	},
+	"Path": {
+		"text": [
+			"Malý, plochý čtverec holé hnědé země, se světlejšími skvrnami suchého bahna uprostřed.",
+			"Podél jeho okrajů leží malé bílé a šedé oblázky.",
+			"Tam, kde se setká několik čtverců, spojí se v jednu udusanou cestu s oblázky po obou stranách."
+		]
+	},
+	"Paved Road": {
+		"text": [
+			"Čtverec světlé modrošedé dlažby se zaoblenými rohy, položený rovně v zemi.",
+			"Hladké, lehce nafialovělé bloky tvoří kolem dokola široký okraj.",
+			"Uvnitř okraje jsou ošoupané, čtvercové dlažební kostky, těsně k sobě přiléhající a k okrajům tmavší."
+		]
+	},
+	"Plantation": {
+		"text": [
+			"Malá hospodářská kolna se zaoblenou, jasně červenou střechou a látkovou markýzou rozepjatou z jedné strany.",
+			"Střecha je z červených prken a přes ni se z jedné strany na druhou klenou černé pásy.",
+			"Na každém konci, pod obloukem střechy, je k dřevu připevněna tmavá kovová ozdoba z kroucených listů.",
+			"Stěny pod ní jsou ze žlutohnědých prken s pruhem zelených panelů u země.",
+			"Přední konec je otevřený mezi dvěma tmavými sloupky, s bednami na jedné straně a zelenými hrnci na druhé.",
+			"Markýza sahá od boční stěny ke dvěma tyčím a její látka je krémová se žlutými a šedými klikatými čárami a zeleným a modrým okrajem.",
+			"Za tyčemi visí k zemi jednoduchý hnědý konec látky.",
+			"Pod markýzou jsou sudy, bílé pytle a další zelený hrnec."
+		]
+	},
+	"Port": {
+		"text": [
+			"Dřevěné molo se dvěma chatrčemi s červenými střechami vedle sebe vzadu a úzkou lávkou vybíhající z levé části předku.",
+			"Chatrč vpravo je vysoká a úzká, se strmou šindelovou střechou, stěnami ze žlutých prken a rámem ze světlých trámů.",
+			"Její předek je otevřený, s červenými závěsy, dvěma harpunami opřenými vedle otvoru a železnou lucernou s oranžovou září, která visí nahoře.",
+			"Podél její levé stěny stojí dvě vyřezávané lavice, obrácené k druhé chatrči.",
+			"Chatrč vlevo je nižší, se zaoblenou střechou drženou dvěma tmavými kovovými pásy a záplatovanou červenou markýzou na tyčích před předkem.",
+			"Před markýzou je káď s modrými a žlutými rybami a truhla s kovovými pásy.",
+			"Na pravém okraji mola před vysokou chatrčí visí na sloupku za čelist velká oranžová ryba ve tvaru žraloka a vedle ní je modrošedá kotva.",
+			"Molo i lávka stojí na kulatých kamenných pilířích s tmavými, klenutými hlavicemi a z obou pilířů na konci lávky visí těžké řetězy."
+		]
+	},
+	"Press": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Nízká, široká kamenná budova se strmou modrou střechou nad levou částí a dvěma měděnými stroji stojícími na ploché střeše její pravé části.",
+			"Strmá střecha má jasně modré šindele, z poloviny pokryté žlutozeleným mechem, a na každém konci se pár kamenných trámů setkává pod čtvercovým blokem.",
+			"Stroje na ploché střeše jsou zaoblené a klenuté a stojí uvnitř nízké bílé zdi.",
+			"Kamenný žlab s jasně modrou vodou vede kolem celé budovy v horní části stěn.",
+			"Stěny jsou z hnědého a zlatého kamene mezi šedozelenými pilíři, s malými černými okny nahoře zaoblenými.",
+			"Levý přední roh je otevřená veranda se světlou dlážděnou podlahou a oranžovými staženými závěsy a uvnitř stojí hliněné nádoby.",
+			"Na pravém konci přední stěny a uprostřed zadní stěny je hromada tří silných modrých válců s měděnými konci a kulatým knoflíkem z modrého skla.",
+			{
+				"working=yes": "Vedle skleněných knoflíků vychází bílá pára."
+			}
+		]
+	},
+	"Primitive Fishing Hut": {
+		"text": [
+			"Malý vůz na paprskových kolech, s otevřenými boky a zaoblenou střechou z lesklých rybích šupin.",
+			"Šupiny jsou velké, modré a tyrkysové a překrývají se mezi obloukovitými dřevěnými žebry, s mezerami podél jejich rozedraných dolních okrajů.",
+			"Otevřenými boky je vidět na prkenné podlaze vozu zelené hrnce, záplatované pytle a bedny.",
+			"Podél jedné strany visí nad koly z prověšeného provazu pět tlustých ryb se žlutými bříšky.",
+			"Na zemi pod nimi je sud s jasně modrou vodou, z něhož trčí další ryby, a dvě bedny s hákovitou čepelí a malým hrncem nahoře.",
+			"Vedle beden leží na nízkém dřevěném stole jedna velká ryba.",
+			"Na konci vozu nejblíže ke stolu visí na háku těžká železná kotva vedle dlouhé harpuny s ostny."
+		]
+	},
+	"Primitive Forager's Camp": {
+		"text": [
+			"Malý dřevěný vůz s krátkou, zaoblenou střechou ze zelené látky a otevřenými boky.",
+			"Střecha je jediný pás jasně zelené látky, napnutý přes čtyři dřevěné oblouky a malovaný žlutými kosočtverci.",
+			"Po vrcholu vede silný, hranatý trám, který na obou koncích vyčnívá.",
+			"Vůz má nízké prkenné stěny a přes ně je uvnitř vidět sud, několik beden a modrý hrnec se suchými stonky.",
+			"Na jednom konci sjíždí k zemi prkenná rampa.",
+			"Na zemi podél jedné strany jsou dva naskládané pytle se srpem nahoře, nízká lavice s lopatou a druhý hrnec se suchými stonky vedle drobného prázdného.",
+			"Nízký laťkový plot vede podél protilehlé strany a přes konec odvrácený od rampy."
+		]
+	},
+	"Primitive Herbalist's Camp": {
+		"text": [
+			"Malý dřevěný vůz s otevřenými boky a zaoblenou střechou z jasně fialové látky.",
+			"Látka je napnutá přes čtyři obloukovitá žebra a části jejího dolního okraje jsou na obou koncích vyhrnuté a svázané.",
+			"Po vrcholu vede těžký trám, který vpředu i vzadu vyčnívá.",
+			"Vůz má nízké stěny z tmavých prken a přes ně je uvnitř vidět zelené hrnce, světlý pytel, bedny a krabici tlustých oranžových hub.",
+			"Na jednom konci vozu sjíždí k zemi rampa z prken a kovových pásků.",
+			"Na zemi vedle kol s paprsky stojí kulatý modrošedý hrnec s drobnými bílými květy.",
+			"Vedle hrnce leží srp přes dvě bedny a na nízké dřevěné lavici je opřená lopata."
+		]
+	},
+	"Primitive Trapper's Camp": {
+		"text": [
+			"Těžký dřevěný vůz postavený jako klec pro zvířata, vpředu otevřený a vzadu uzavřený železnými mřížemi.",
+			"Jeho rám je z tlustých světle oranžových trámů s modrošedým kovem ve spojích a jeho čtyři kola jsou z plného kovu.",
+			"Železné mříže se klenou přes střed střechy a dolů po obou stranách.",
+			"Před těmito mřížemi i za nimi leží přes střechu pruhy červené kůže s pavučinou světlých prasklin a visí dolů v potrhaných špicích.",
+			"Hned uvnitř otevřeného předku leží na prknech podlahy zkřížené dvě velké bílé kosti a vzadu jsou naskládané bedny.",
+			"Na zemi vedle vozu jsou malé prázdné železné klece, velká sekera, ocelová past se zubatými zuby a malá káď s několika světle zelenými vejci."
+		]
+	},
+	"Provisioner": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Dřevěná dílna se širokou, zaoblenou střechou, vlevo uzavřená a vpravo otevřená.",
+			"Střecha je z jasně červených a ošoupaných bílých prken, drží ji pásky z modrého železa a její střední pruh je o něco výš než boky.",
+			"Z tohoto pruhu vystupuje modrý kovový komín se špičatou stříškou.",
+			{
+				"working=yes": "Zpod stříšky komína vychází světle šedý kouř."
+			},
+			"Pod střechou je rám z tlustých, světle šedých trámů, který dělí přední stranu na tři části.",
+			"Levá část má stěny ze zlatohnědých prken, vysoko kulaté okno s lamelami a dole široké červené dveře pod žlutozelenou látkovou markýzou.",
+			"Prostřední část má dole stěnu z prken a zelených panelů a nahoře otevřené podkroví, kde jsou vedle spodní části komína naskládané sudy.",
+			{
+				"working=no": "Pravá část je otevřená od podlahy až po střechu a jsou v ní bedny, zelené hliněné nádoby, obrovská železná kovadlina a pár velkých ozubených kol, která se netočí.",
+				"working=yes": "Pravá část je otevřená od podlahy až po střechu a jsou v ní bedny, zelené hliněné nádoby, obrovská železná kovadlina a pár velkých ozubených kol, která se točí."
+			}
+		]
+	},
+	"Purged Bat House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Úzká věž z tmavého modrošedého kamene se dvěma nižšími částmi, které k ní přiléhají: jedna vpředu, kde jsou dveře, a druhá na levé straně.",
+			"Střecha věže je vysoká a špičatá, s boky, které se prohýbají dovnitř, a je pokrytá velkými, zaoblenými modrými šindeli.",
+			"Měděné hřebeny vedou dolů po rozích této střechy a končí zahnutými háky.",
+			"Měděné pásy obepínají stěny a na rozích obou nižších částí stojí tenké měděné hroty.",
+			"Všechna okna jsou malá, zašpičatělá a jasně červená.",
+			"V přední části je úzký pár tmavě červených dveří zasazený do špičatého měděného rámu s vlnitými okraji.",
+			{
+				"level=2": "Po každé straně dveří visí dlouhý červený prapor se špičatým koncem."
+			},
+			"Nad dveřmi má přední část malou, strmou modrou střechu.",
+			{
+				"level=2": "Podél vrcholu malé modré střechy vedou černé železné hroty."
+			},
+			{
+				"level=0": "V rohu mezi oběma nižšími částmi stojí kulatá měděná výheň s tmavým víkem a štěrbinami v její boční straně je vidět oheň.",
+				"level=1,2": "V rohu mezi oběma nižšími částmi stojí kulatá měděná výheň, štěrbinami v její boční straně je vidět oheň a z výhně vychází silný měděný komín, který stoupá do poloviny střechy věže."
+			},
+			{
+				"level=0": "Na plochém vrcholu levé části leží na boku kulatá měděná nádrž.",
+				"level=1,2": "Na plochém vrcholu levé části leží na boku kulatá měděná nádrž a z ní vychází malá trubka se špičatou stříškou."
+			},
+			"Kolem věže stoupají slabé prameny modrého světla a u země se vznášejí malé, jasně modré jiskry."
+		]
+	},
+	"Purged Beaver House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Nízká, čtvercová chata z klád a kůry se silnou, zaoblenou střechou a obrovským pařezem, který stojí nahoře.",
+			"Pařez je světlý, s rozeklaným okrajem a uvnitř jsou vidět letokruhy, a kolem jeho spodní části jsou listy, tráva a mechem porostlé modrošedé kameny.",
+			{
+				"level=1,2": "K levé a pravé straně pařezu jsou opřeny svazky nařezaných klád."
+			},
+			"Pod pařezem se střecha vyklenuje ven ve vrstvách hrubých šindelů, nahoře oranžových a dole béžových.",
+			{
+				"level=1,2": "Vpředu na střeše je pod širokým dřevěným obloukem malý, tmavý otvor se zaoblenou horní částí."
+			},
+			{
+				"level=0": "Čtyři silné, načervenalé klády obepínají spodní část střechy a přední a zadní z nich vyčnívají za rohy, s konci seříznutými do špiček.",
+				"level=1,2": "Čtyři silné, načervenalé klády s modrými kovovými pásy obepínají spodní část střechy a přední a zadní z nich vyčnívají za rohy, s konci seříznutými do špiček."
+			},
+			"Klády spočívají v každém rohu na kmeni stromu s krátkými, špičatými pahýly větví a s kořeny rozloženými po zemi.",
+			"Mezi kmeny jsou stěny nahoře ze šedých prken a dole z pletených dřevěných pásků, s malým kulatým oknem v každé boční stěně.",
+			"Kulaté modrozelené dveře v silném dřevěném rámu jsou nízko v přední stěně.",
+			{
+				"level=2": "Nad dveřmi visí oranžová markýza se vzorem zlatých vírů a modrých kosočtverců a na zemi leží vlevo od dveří sekera a hliněná sklenice a vpravo od dveří stojí sud s jasně modrou vodou."
+			},
+			"Kolem chaty stoupají slabé prameny modrého světla a u země se vznášejí malé, jasně modré jiskry."
+		]
+	},
+	"Purged Fox House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Malý, čtvercový dům se dvěma zaoblenými střechami, které se setkávají v pravém úhlu.",
+			"Každá střecha má nahoře široký pruh světlého vyřezávaného kamene a po stranách překrývající se zelené listy.",
+			"Podél okrajů střech vedou zakřivené trámy z červenohnědého dřeva.",
+			"Stěny jsou tyrkysové, vyřezávané vířivými čarami, mezi silnými, zkroucenými rohovými sloupy z hnědého dřeva.",
+			"Kolem spodní části domu vede pás šedozeleného kamene, vyřezaného propletenými křivkami.",
+			"Uprostřed přední stěny jsou úzké fialovošedé dveře s kosočtvercovou tabulkou, v tmavém, špičatém rámu se zakřivenými stranami.",
+			{
+				"level=1": "Nad dveřmi je ve střeše zasazené zašpičatělé okno se světlými, rozvětvenými příčkami.",
+				"level=2": "Nad dveřmi je ve střeše zasazené zašpičatělé okno se světlými, rozvětvenými příčkami a pod ním visí velké, světle modré okvětní lístky."
+			},
+			{
+				"level=0,1": "Na pravé straně střechy je mezera mezi listy, vyplněná tmavými kořeny a kousky modrého skla.",
+				"level=2": "Na pravé straně střechy je vysoké, zašpičatělé okno z modrého a fialového skla a pod ním jsou velké, světle modré okvětní lístky."
+			},
+			{
+				"level=1": "V pravém předním rohu vyrůstá ze sloupu modrý poupě květu.",
+				"level=2": "V pravém předním rohu vyrůstají ze sloupu dvě modrá poupata květů."
+			},
+			"Levá stěna a zadní stěna mají každá dvě zašpičatělá okna z modrého a fialového skla a nad nimi velké okno ve tvaru květu.",
+			"Kolem domu stoupají slabé prameny modrého světla a u země se vznášejí malé, jasně modré jiskry."
+		]
+	},
+	"Purged Frog House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2",
+				"3",
+				"4"
+			]
+		},
+		"text": [
+			"Malá, čtvercová budova ze šedého kamene s otevřeným bazénkem jasně modré vody na plochém vrcholu.",
+			"Bazének obklopuje červenohnědé dřevěné zábradlí a kolem vnější strany zábradlí vede úzký kanál s vodou.",
+			{
+				"level=3,4": "Těsně uvnitř zábradlí vpravo rostou dva štíhlé, špičaté cypřiše."
+			},
+			"Nad levým zadním rohem bazénku stojí na pilířích strmá modrá střecha, jejíž spodní polovinu porůstá žlutozelený mech.",
+			{
+				"level=0,1,2,3": "Na každém konci vrcholu modré střechy vyčnívá čtvercový kamenný sloupek.",
+				"level=4": "Na každém konci vrcholu modré střechy drží kamenný sloupek kulatou mísu s vodou."
+			},
+			{
+				"level=0": "Přední strana modré střechy je trojúhelník z hladkého kamene.",
+				"level=1": "Na přední straně modré střechy je velká žabí hlava vytesaná v kameni, s těžkými víčky a širokým úsměvem.",
+				"level=2,3,4": "Na přední straně modré střechy je velká žabí hlava vytesaná v kameni, s těžkými víčky a širokou tlamou a z tlamy padá do bazénku proud modré vody."
+			},
+			"Pod bazénkem vede kolem budovy široký pás tmavě modrých glazovaných čtverců nad silnými šedými pilíři s hnědými kamennými oblouky mezi nimi.",
+			{
+				"level=0": "Vlevo v přední stěně je dveřní otvor, v němž visí rozcuchaný zelený mech, pod půlkruhem z hladkého kamene.",
+				"level=1,2,3,4": "Vlevo v přední stěně je dveřní otvor, v němž visí rozcuchaný zelený mech, pod špičatým kamenným štítkem."
+			},
+			{
+				"level=0,1,2,3": "Pravý přední roh je otevřená, prázdná veranda s podlahou ze světlých kamenných desek.",
+				"level=4": "Pravý přední roh je otevřená veranda s podlahou ze světlých kamenných desek, kde stojí kamenná nádrž a široké urny plné vody."
+			},
+			{
+				"level=2,3,4": "Na levé straně budovy padá voda ze zdi do kamenné nádrže."
+			},
+			"Kolem budovy stoupají slabé prameny modrého světla a u země se vznášejí malé, jasně modré jiskry."
+		]
+	},
+	"Purged Harpy House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"choice": [
+				"0",
+				"1"
+			]
+		},
+		"text": [
+			"Malý bílý dům, na levém konci plochý a na pravém zaoblený, s vysokou, strmou střechou z jasně fialových prken.",
+			"Podél vrcholu střechy leží silná mosazná trubka s modrými skleněnými konci a pod ní visí na každém svahu tři špičaté mosazné pláty.",
+			{
+				"level=1,2": "Tenká mosazná žebra vedou dolů přes fialová prkna a u plochého konce střechy stojí svislý modrý skleněný válec."
+			},
+			"Fialová střecha končí před zaobleným koncem, který kryje polovina kopule z vitrážového skla v modré, fialové a jasně zelené barvě.",
+			"Široký mosazný žlab vede kolem celé budovy na spodním okraji střech a leží v něm lesklé modré roury.",
+			"Pod žlabem mají bílé stěny nahoře pruh tyrkysové barvy a v rozích stojí na čtvercových hnědých blocích vysoké panely z mosazi a tmavě modré barvy.",
+			"V přední stěně je úzký, zašpičatělý dveřní otvor.",
+			{
+				"level=2&choice=0": "Nad dveřním otvorem visí fialovomodrá markýza se světlými obrysy poupat květů.",
+				"level=2&choice=1": "Nad dveřním otvorem visí fialová markýza, zčásti složená na kloubových mosazných ramenech."
+			},
+			{
+				"level=1": "Podél přední stěny stojí lavice, zelená sklenice, kus modré roury a bedna s malým hrncem nahoře.",
+				"level=2": "Podél přední stěny stojí lavice s rolí fialové látky, zelená sklenice, kus modré roury, bedna s malým hrncem nahoře a sud s jasně modrou vodou."
+			},
+			{
+				"level=2": "Přes stěnu na plochém konci je přehozena fialová látka a na zadní stěně visí dva dlouhé, špičaté fialové prapory."
+			},
+			"Kolem domu stoupají slabé prameny modrého světla a u země se vznášejí malé, jasně modré jiskry."
+		]
+	},
+	"Purged Human House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Malá, čtvercová, jednopatrová kamenná chaloupka se strmou střechou, která se dole stáčí směrem ven.",
+			"Střecha je pokrytá modrošedými břidlicovými taškami a mezi nimi je trochu mechu.",
+			"Silné dřevěné trámy sledují oblouk střechy na její přední a zadní hraně.",
+			{
+				"level=2": "Na jedné straně střechy stojí kulatý modrý komín se špičatou kovovou stříškou."
+			},
+			"Stěny jsou z velkých bloků světlého kamene mezi hnědými trámy a stojí na podstavci z nízkých kamenných oblouků.",
+			"V přední stěně je vlevo okno a vpravo červené dveře a k nim vede pár kamenných schodů.",
+			{
+				"livedin=no": "Okna ve všech čtyřech stěnách jsou nahoře zašpičatělá, s jantarovým sklem a zakřivenými černými příčkami.",
+				"livedin=yes": "Okna ve všech čtyřech stěnách jsou nahoře zašpičatělá, se zakřivenými černými příčkami, a svítí z nich oranžové světlo."
+			},
+			{
+				"level=1": "Z přední stěny nad oknem a dveřmi vyčnívají tři dřevěné konzoly zakončené modrým kovem.",
+				"level=2": "Nad předním oknem visí béžová markýza se zeleným a modrým pruhem a u dveří září oranžově lucerna na konzole."
+			},
+			{
+				"level=1": "Na zemi pod předním oknem stojí dřevěná bedna, velká zelená sklenice a prázdná lavice.",
+				"level=2": "Na zemi pod markýzou stojí dřevěná bedna, velká zelená sklenice a lavice se srpem a malým modrým hrnkem."
+			},
+			"Kolem domu stoupají slabé prameny modrého světla a u země se vznášejí malé, jasně modré jiskry."
+		]
+	},
+	"Purged Lizard House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Malý, čtvercový dřevěný dům, vyšší než široký, se strmou střechou a vyřezávanými hlavami hadů na obou koncích střechy.",
+			"Vrchol střechy se uprostřed prohýbá a vpředu a vzadu se zvedá nahoru, kde se prkna podél jejích okrajů setkávají a končí dvojicí hadích hlav, které se dívají od sebe s otevřenými tlamami.",
+			"Střecha je pokrytá překrývajícími se špičatými šindeli, červenými a našedle fialovými, mezi nimiž prosvítá žlutozelená barva.",
+			{
+				"level=0": "Středem každé strany střechy vede jednoduchý rovný trám.",
+				"level=1,2": "Středem každé strany střechy vede vyřezávaný trám, který se nahoře i dole stáčí ven."
+			},
+			{
+				"level=1,2": "Těsně pod střechou vyčnívá z každé stěny řada dlouhých, zakřivených bílých klů."
+			},
+			"Stěny jsou nahoře z bílé omítky, uprostřed z červených prken a dole z tmavého kamene, mezi modročernými rohovými sloupy posetými malými bílými hroty.",
+			{
+				"level=2": "V rozích visí dlouhé červené prapory malované špičatými bílými vzory a přes boční stěny je přehozená červená látka."
+			},
+			{
+				"level=0,1": "Uprostřed přední stěny jsou malé červené dveře s černými železnými pásy pod silným prknem.",
+				"level=2": "Uprostřed přední stěny jsou malé červené dveře s černými železnými pásy pod silným prknem a červenou markýzou."
+			},
+			"Nad dveřmi jsou vedle sebe dvě tmavá okna ve tvaru slzy.",
+			{
+				"level=0,1": "Nad okny, pod štítem střechy, je trojúhelník z bílé omítky s jedním svislým trámem.",
+				"level=2": "Nad okny, pod štítem střechy, visí velká lebka zvířete, světle zelená, s čenichem namířeným dolů."
+			},
+			{
+				"level=0": "Zadní stěna má další dvě okna ve tvaru slzy a žádné dveře.",
+				"level=1,2": "Zadní stěna má další dvě okna ve tvaru slzy, nad nimi jedno větší, a žádné dveře."
+			},
+			"Kolem domu stoupají slabé prameny modrého světla a u země se vznášejí malé, jasně modré jiskry."
+		]
+	},
+	"Rain Catcher": {
+		"text": [
+			"Malý vodní stroj o dvou částech: vpředu otevřená dřevěná chatrč a za ní silný kovový buben s obrovským modrým trychtýřem nahoře.",
+			"Trychtýř je otevřený k nebi, s oklepaným okrajem, a uvnitř září jasně modrá voda.",
+			"Buben leží na boku a z každého jeho konce se k zemi ohýbá silná modrá roura s mosaznými kroužky.",
+			"Nalevo od chatrče vyrůstá ze země vyšší roura a ohýbá se na střechu chatrče.",
+			"Chatrč má plochou střechu z prken, šikmé sloupky a boční stěny ze žlutých a zelených prken.",
+			"Uvnitř jsou dva sudy a několik kulatých zelených sklenic a vpravo od ní stojí další dva sudy plné modré vody.",
+			"Na zadní straně bubnu je mosazná tvář s kudrnatými obočími, kulatýma modrýma očima a velmi širokým modrým úšklebkem."
+		]
+	},
+	"Rain Mill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Vysoká, úzká věž se třemi dřevěnými vodními koly nad sebou na pravé straně a nízkým křídlem s plochou střechou na levé straně.",
+			"Na vrcholu věže se od levé strany k pravé svažuje dlouhý, zakřivený dřevěný žlab a končí těsně nad nejvyšším kolem.",
+			"Horní kolo je vyšší než dveře, kolo pod ním je menší a nejnižší je velké asi jako sud.",
+			{
+				"working=no": "Žádné z kol se nehýbe.",
+				"working=yes": "Všechna tři kola se točí a přes ně stéká světle modrá voda."
+			},
+			"Horní patro věže je z hnědých prken a patra pod ním jsou z bílých kamenných bloků mezi silnými trámy.",
+			{
+				"working=no": "Těch několik oken je malých, nahoře zašpičatělých, s jantarovým sklem.",
+				"working=yes": "Těch několik oken je malých, nahoře zašpičatělých, a svítí z nich jasné oranžové světlo."
+			},
+			"Vpředu na věži vedou kamenné schody k červeným dveřím pod žlutozelenou markýzou.",
+			"Střecha křídla je terasa se zábradlím, kde stojí hromada pytlů pod druhou markýzou.",
+			"Křivý žebřík je opřený o přední stranu křídla a dole u něj jsou bedny a otevřený sud s jasně modrou vodou.",
+			"Celá budova stojí na nízkých kamenných obloucích."
+		]
+	},
+	"Rainpunk Foundry": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Dřevěná kolna s obrovskými ozubenými koly, která vyčnívají z jejího otevřeného vrcholu, a velkým modrým kotlem na zemi vlevo od ní, spojeným s ní silnou rourou.",
+			{
+				"working=no": "Kola jsou z modrého kovu se dřevěnými zuby, stojí těsně jedno za druhým a netočí se.",
+				"working=yes": "Kola jsou z modrého kovu se dřevěnými zuby, stojí těsně jedno za druhým a pomalu se točí."
+			},
+			"Stěny kolny jsou ze zlatohnědých prken se zeleným pruhem dole, orámované tmavým železem, a kolna stojí na krátkých, silných sloupech.",
+			"Vpředu vede pár dřevěných schodů na palubu a k červeným dveřím, nad nimiž je zakřivená modrá roura.",
+			"Na pravé stěně je modrý komín, nahoře otevřený.",
+			{
+				"working=yes": "Z komína stoupá šedý kouř."
+			},
+			"Kotel má tvar sudu a leží na boku, se žhnoucími červenými štěrbinami v zaoblené modré přední straně.",
+			{
+				"working=yes": "Nad červenými štěrbinami kotle vychází bílá pára."
+			},
+			"Kolem středu kotle vede široký zlatý pás s tváří ropuchy na každé straně a oči i široká, ušklíbající se tlama jsou jasně modré.",
+			"Za kotlem stojí vysoká modrá nádrž s trychtýřem nahoře, v němž je trochu jasně modré vody.",
+			{
+				"working=yes": "Z trychtýře stoupají prameny páry."
+			}
+		]
+	},
+	"Ranch": {
+		"text": [
+			"Čtvercová ohrada s jednoduchým laťkovým plotem, malým zastřešeným přístřeškem v pravém zadním rohu a třemi velkými, podivnými zvířaty ležícími na zemi.",
+			"Zvířata mají hladká, těžká těla jako kapustňák, se dvěma širokými předními ploutvemi a plochým, rozdvojeným ocasem.",
+			"Jejich kůže je lesklá tyrkysová, s prstencovitými záhyby směrem ke krku.",
+			"Nemají tvář, jen tupý, rudohnědý čenich, který končí kulatou tlamou s malými zuby.",
+			"Jedno zvíře natahuje krk k prázdnému dřevěnému žlabu u zadního plotu, jedno leží u branky a jedno leží pod přístřeškem.",
+			"Přístřešek je strmá malá střecha na čtyřech sloupcích obalených tmavým kamenem.",
+			"Její šindele jsou červené a růžové a štítová prkna se na obou koncích kříží a končí vyřezávanými hlavami hadů.",
+			"Branka je uprostřed předku a její laťky jsou světlejší než zbytek plotu."
+		]
+	},
+	"Reinforced Road": {
+		"text": [
+			"Malá kulatá plocha dlažby, položená rovně v zemi.",
+			"Uprostřed leží jeden kulatý, modrozelený kámen, kolem něj dva prstence zakřivených, těsně přiléhajících desek a podél vnější strany několik drsnějších, šedějších kusů.",
+			"Pruhy jasně oranžové mědi vedou přes desky a podél jejich okrajů."
+		]
+	},
+	"Scribe": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Malá, nízká chata postavená z obrovských klád, s hlavou bobra vyčnívající z každého předního rohu střechy.",
+			"Hlavy jsou světlé, vyřezané konce dvou silných oranžovohnědých klád, které vedou podél stran, a mají zamračená obočí, velké kulaté nosy a dlouhé přední zuby.",
+			"Mezi nimi je přední strana střechy jediný strmý svah ze světlých šindelů porostlých mechem v rámu z tenčích klád.",
+			"Zadní část střechy je zaoblená a z hnědých prken a vychází z ní modrý kovový komín se špičatou stříškou.",
+			{
+				"working=yes": "Zpod stříšky komína stoupá světle šedý kouř."
+			},
+			"Čtyři rohy drží trnité pařezy s rozloženými kořeny.",
+			"Uprostřed předku jsou nízké, kulaté dveře z modrozelených prken pod stříškou z krátkých, uříznutých klád položených vedle sebe.",
+			"U pravé strany chaty je mezi tyčemi napnutá oranžová a modrá látka nad dřevěnou truhlou, bednami a několika pytli."
+		]
+	},
+	"Seal High Diff": {
+		"text": [
+			"Obrovská kulatá jáma s velkým rudým okem uvnitř, které se dívá vzhůru.",
+			"Jámu obklopuje zeď z kamenných sloupů a zakřivených šedých drápů a venku za zdí stojí čtyři vysoké sochy s kápěmi.",
+			"Oko vyplňuje jámu od jedné strany ke druhé, tmavě červené a vlhké, se zářící oranžovou duhovkou a černou zornicí, která je na obou koncích kulatá a uprostřed úzká.",
+			"Okraj jámy lemují dva bronzové obruče s krátkými, vlnitými hroty, které míří dovnitř nad oko.",
+			"Na okraji leží rozbité kusy kulatého víka, černého se zlatými klikatými čárami a červenými drahokamy, s jasně tyrkysovou barvou podél zlomených hran.",
+			"Sloupy kolem nich jsou šestiboké, modrošedé a nestejně vysoké a mezi nimi se zvedají drápy, vyšší než sloupy.",
+			"Všechny sochy se dívají k jámě, v dlouhých rouchách, která jsou dole tmavá a na ramenou světle zlatá.",
+			"Jejich kápě jsou černé a uvnitř prázdné.",
+			"Za každou hlavou je velká zlatá obruč, nahoře otevřená, s dlouhými zlatými pery kolem vnějšího okraje."
+		]
+	},
+	"Sealed Biome Shrine": {
+		"text": [
+			"Silná, kulatá věž se širokou modrou střechou kolem ní blízko vrcholu a velkým ohněm, který hoří nad střechou uvnitř kruhu dřevěných trámů.",
+			"Trámy se zakřivují nahoru a ven a navzájem se kříží, s mezerami mezi nimi.",
+			"Oranžové a žluté plameny stoupají vysoko nad jejich konce, z podlahy ze světle zeleného kamene.",
+			"Střecha se svažuje dolů a ven na všechny strany, je pokrytá modrými břidlicemi porostlými mechem a vedou po ní zakřivená prkna, které se na koncích zvedají.",
+			"Pod střechou je pás hnědých prken a konzol a pod ním široká dřevěná římsa.",
+			"Od římsy dolů jsou stěny z bílého kamene, orámované sloupky z tmavého dřeva, obručemi a šikmými vzpěrami, na silném šedém kamenném podstavci.",
+			"Vpředu vedou kamenné schody s hladkými, zakřivenými boky k nízkým červeným dveřím s tlustým obloukovým trámem nad nimi.",
+			"Na ostatních stranách jsou těsně nad podstavcem malá zašpičatělá okna, z nichž svítí jasné oranžové světlo."
+		]
+	},
+	"Shelter": {
+		"states": {
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Mírně nakřivo stojící dřevěný dům ve tvaru L, se čtvercovou, dvoupatrovou věží v rohu a dvěma nízkými křídly, jedním vpředu a jedním vpravo.",
+			"Stěny jsou z ošlehaných šedohnědých prken.",
+			"Věž má plochý vrchol z prken, orámovaný čtyřmi silnými trámy.",
+			"Těsně pod těmito trámy se nad každým křídlem sklání střecha, nahoře strmá a dole plošší.",
+			"Šindele jsou silné a nerovné, tyrkysové, ošoupané do slámově žluté, s rozedranými dolními okraji.",
+			{
+				"livedin=no": "Ze střechy každého křídla vyčnívá malé okno s obloukovým dřevěným stínítkem a ve stěnách jsou další malá okna, všechna se žlutými tabulkami.",
+				"livedin=yes": "Ze střechy každého křídla vyčnívá malé okno s obloukovým dřevěným stínítkem a ve stěnách jsou další malá okna, všechna zářící žlutým světlem."
+			},
+			"Na konci předního křídla jsou široké, nízké červené dveře se dvěma tmavými kovovými pásy přes ně.",
+			"Rohové sloupy křídel stojí na hladkých blocích šedého kamene."
+		]
+	},
+	"Small Hearth": {
+		"states": {
+			"hub": [
+				"0",
+				"1",
+				"2",
+				"3"
+			],
+			"fire": [
+				"lit",
+				"out",
+				"corrupted"
+			],
+			"sacrifice": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Obrovská kamenná socha zvířete, napůl želvy a napůl draka, nakloněná nad kulatým ohništním kamenem.",
+			"Je z modrozelené skály a je několikrát vyšší než vesničan.",
+			"Zvíře má vysoký, klenutý krunýř, vytesaný uzly a spirálami a s okem na každé straně.",
+			"Hlava rohatého draka na silném krku vyčnívá zpod přední části krunýře nad ohništní kámen, se zakřivenými kly a malýma oranžovýma očima.",
+			"Půlkruh hrubých stojících kamenů drží zvíře nahoře, ohýbá se kolem ohništního kamene a nechává přední stranu otevřenou.",
+			"Na každé straně hlavy spočívá na těchto kamenech široká, plochá přední noha s vybledlými oranžovými víry.",
+			{
+				"hub=0": "Pod hlavou zvířete leží ohništní kámen na holé zemi.",
+				"hub=1,2,3": "Pod hlavou zvířete je ohništní kámen zasazený do kulaté kamenné podlahy z modré a oranžové barvy, se širokým zlatým kruhem kolem něj."
+			},
+			{
+				"fire=lit": "Ohništní kámen září bílozlatě, oranžové plameny z něj stoupají k bradě draka a kolem dračích rohů se vznáší řídký kouř.",
+				"fire=out": "Na ohništním kameni nehoří žádný oheň, je studený a modrošedý, s vytesanými kruhy.",
+				"fire=corrupted": "Na ohništním kameni hoří jasně modrý oheň a z tmavého kouře kolem něj se vzhůru vinou černá chapadla."
+			},
+			{
+				"hub=1,2,3": "Napříč otevřeným předkem stojí čtyři štíhlé modré sloupy, vnější dva vysoké a vnitřní dva nízké, každý zakončený zlatým půlměsícem."
+			},
+			{
+				"hub=2,3": "Olistěné zelené keře s velkými červenými květy pokrývají stojící kameny na obou stranách a kolem zadní části krunýře rostou kapradiny."
+			},
+			{
+				"hub=3": "Za krunýřem stojí dva zavalité podstavce vytesané spirálami, každý nese širokou zlatou mísu se třemi malými zlatými miskami a po podlaze jsou rozmístěné malé vytesané kameny."
+			},
+			{
+				"sacrifice=yes": "Kolem zvířete visí ve vzduchu velký, tenký kruh oranžového ohně."
+			}
+		]
+	},
+	"SmallFarm": {
+		"text": [
+			"Velmi malá dřevěná chata s vysokou, zaoblenou střechou a malým oploceným dvorkem podél jedné strany.",
+			"Vrch střechy je pokrytý jasně zelenými šindeli a její strmé spodní okraje jsou ze světle šedého kamene, přidržované tenkými železnými pásky.",
+			"Stěny jsou ze žlutooranžových prken s řadou zelených panelů u země.",
+			"Na předním konci obklopuje otevřený dveřní otvor silný oblouk z tmavého dřeva a uvnitř jsou sud a dvě naskládané bedny.",
+			"Z těžkého trámu nad obloukem visí dřevěná cedule se špičatým spodním koncem.",
+			"Na jedné straně dveřního otvoru stojí zelená sklenice a na druhé malá káď se světlou, kulatou zeleninou.",
+			"Dvorek je uzavřený latí mezi dvěma silnými sloupky a zčásti zakrytý látkovou markýzou se žlutými a šedými klikatými čárami a zeleným a modrým pruhem.",
+			"Pod markýzou a kolem ní jsou velký sud, další zelená sklenice, hnědý džbán a bílé pytle."
+		]
+	},
+	"Smelter": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Malá, dvoupatrová budova z hrubého, tmavě šedého kamene se strmou modrou střechou a obrovským měděným komínem v jejím pravém předním rohu.",
+			"Komín je vyšší než budova a je z překrývajících se měděných plátů, s hvězdicovitým zlatým ústím nahoře a kruhem štěrbin kolem své paty, které uvnitř září červeně.",
+			"Nalevo od komínu je nízká veranda s úzkými tmavě červenými dveřmi ve vlnitém zlatém rámu.",
+			"Hlavní sál se zvedá za verandou, pod střechou z tmavě modrých šindelů.",
+			"Široká měděná obruba lemuje střechu vpředu i vzadu, nahoře zašpičatělá, s velkými háky vyčnívajícími po stranách, a v rozích stojí tenké měděné věžičky.",
+			"Z přední strany sálu nad verandou vyčnívá kulatý měděný kotel se špičatým odvětráním na konci.",
+			{
+				"working=yes": "Z obrovského komínu, z odvětrání na kotli a z druhého odvětrání na pravé straně střechy stoupá šedý kouř."
+			},
+			"Okna sálu jsou malá, nahoře zašpičatělá, s jasně červeným sklem.",
+			"Podél pravé strany sálu, za komínem, je vyvýšená terasa se zakřivenými zlatými zábradlími, kde je štěrbinami malých klenutých kamen vidět oheň.",
+			{
+				"working=yes": "Z vrcholu kamen stoupá bílá pára."
+			}
+		]
+	},
+	"Smithy": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Tmavá kamenná kovárna se strmou modrou střechou a širokým otevřeným vchodem vpředu a obřím kladivem, které stojí na její pravé straně.",
+			"Hlavní střecha má tmavě modré šindele a je o dvou stupních, nízká část nad vchodem a vyšší část za ní, každá s černým železným plotem ze špičatých latí nahoře.",
+			"Široká měděná obruba lemuje přední stranu každé části, s vysokým hrotem nahoře, a velké háky vyčnívají po stranách té vyšší.",
+			"V předních rozích stojí dvě tenké měděné věžičky a z levé strany střechy vystupuje modrý kovový komín se špičatou stříškou.",
+			{
+				"working=yes": "Zpod stříšky komína vychází světle šedý kouř."
+			},
+			"U vchodu, pod červeným oknem ve tvaru kosočtverce, vedou široké tmavé schody mezi kamennými pilíři do otevřeného sálu.",
+			{
+				"working=no": "Na pravé straně sálu, pod nižší modrou střechou na sloupech, je obří kladivo zvednuté nad velkou kovadlinou, nehybné, s rozžhavenými štěrbinami v hlavě.",
+				"working=yes": "Na pravé straně sálu, pod nižší modrou střechou na sloupech, obří kladivo dopadá na velkou kovadlinu, s rozžhavenými štěrbinami v hlavě."
+			},
+			{
+				"working=no": "Dvě ozubená kola vyplňují otvory v zadní stěně pod silnou modrou rourou s červeným ventilem.",
+				"working=yes": "Dvě ozubená kola, mokrá od světle modré vody, se točí v otvorech v zadní stěně pod silnou modrou rourou s červeným ventilem a vedle nich vychází bílá pára."
+			}
+		]
+	},
+	"Smokehouse": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Malá chaloupka se strmou červenou střechou na tmavém kamenném podstavci, se dvěma silnými modrými komíny nad ní a modrou rourou, která se od střechy ohýbá dolů k železným kamnům vpředu.",
+			"Vrchol střechy se uprostřed prohýbá a štítová prkna se na každém konci kříží a končí vyřezávanými hlavami hadů.",
+			"Šindele jsou špičaté a překrývají se, červené a špinavě růžové, se žlutozelenou barvou mezi nimi.",
+			"Jeden komín vystupuje ze zadní části střechy a má špičatou kovovou stříšku a druhý vychází z pravého konce a je nahoře otevřený.",
+			{
+				"working=yes": "Z obou komínů stoupá šedý kouř."
+			},
+			"Roura vpředu vede dolů kolem červeného ventilového kola do kamen, která jsou nízká a kulatá, s ohněm zářícím červeně za malými mřížkami.",
+			"Nalevo od kamen vedou světlé kamenné schody se zakřivenými boky k červeným dveřím.",
+			"Stěny jsou z úzkých červených a hnědých prken pod pruhem bílé omítky.",
+			"Na levé straně chaloupky je malý oplocený dvorek s kládami, sudy a zelenými sklenicemi, zčásti zakrytý žlutozelenou markýzou."
+		]
+	},
+	"Stamping Mill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Úzká věž ze světlého kamene porostlého mechem s obří žabí hlavou nahoře a vodním kolem a dvěma obrovskými kladivy na levé straně.",
+			"Žabí hlava je vytesaná ze šedozeleného kamene, dívá se dopředu, s těžkými víčky a širokou, napůl otevřenou tlamou.",
+			"Je zasazená do kulatého oblouku na předním konci zaoblené střechy z jasně modrých šindelů.",
+			"Těsně pod střechou vede kolem věže žlab plný jasně modré vody.",
+			{
+				"working=no": "Vodní kolo je dřevěné a stojí nehybně v půli výšky věže, pod suchým kamenným výtokem ve střeše.",
+				"working=yes": "Vodní kolo je dřevěné a otáčí se v půli výšky věže, zatímco na něj z kamenného výtoku ve střeše dopadá proud vody."
+			},
+			{
+				"working=no": "Pod kolem leží vedle sebe na tmavé plošině dvě kladiva s modrými železnými hlavami, připojená k silným bubnům obepnutým zlatem.",
+				"working=yes": "Pod kolem dvě kladiva s modrými železnými hlavami buší nahoru a dolů na tmavou plošinu, poháněná silnými bubny obepnutými zlatem."
+			},
+			"Napravo od kladiv vedou kamenné schody se šikmými zábradlími k oblouku ve věži, v němž visí rozcuchaný zelený mech.",
+			"Po zadní straně věže vede dolů modrá roura s červeným ventilem.",
+			{
+				"working=yes": "Z roury vychází bílá pára."
+			}
+		]
+	},
+	"Stonecutter's Camp": {
+		"text": [
+			"Dlouhý, těžký vůz se zaoblenou střechou z jasně modrého plátna, které se na jedné straně rozšiřuje jako markýza.",
+			"Plátno leží přes pět dřevěných oblouků a po vrcholu vede silný trám.",
+			"Markýza sahá ke dvěma vysokým tyčím a mezi nimi visí dolů rozedraným okrajem.",
+			"Vůz má nízké stěny z prken s okrajem z tmavého kovu a na jeho podlaze stojí bedny a velké, hrubé balvany.",
+			"Kola jsou plné dřevěné kotouče se silnými kovovými obručemi.",
+			"Pod markýzou leží na několika prknech načervenalě hnědý a šedozelený balvan a je o něj opřený krumpáč.",
+			"O jedno kolo je opřená lopata a u druhého je malá dřevěná bedýnka s kusem tmavého kamene."
+		]
+	},
+	"Storage (buildable)": {
+		"text": [
+			"Malý dřevěný přístřešek s otevřenými boky a velkou zaoblenou střechou, zvednutý nad zem na čtyřech krátkých, silných sloupech.",
+			"Střecha tvoří asi polovinu výšky přístřešku.",
+			"Je z prken, nahoře jasně červených, pak šedobílých a dole tmavě hnědých, s černými železnými pásy přes ně.",
+			"Silné, světlé trámy sledují oblouk střechy na obou koncích a prostor pod obloukem vyplňují žlutá prkna.",
+			"Pod střechou nejsou žádné stěny, jen sloup v každém rohu a pár zábradlí kolem prkenné podlahy.",
+			"Na podlaze stojí sudy, bedny, vysoké zelené hrnce, pytle, hromada šedých kamenů, čtvercové modrošedé kameny a otevřená bedna kamenů.",
+			"Vpředu vede dolů k zemi krátká rampa z prken."
+		]
+	},
+	"Supplier": {
+		"text": [
+			"Dvoupatrový sklad, dole kamenný a nahoře dřevěný, s terasou z prken kolem přední a pravé strany horního patra.",
+			"Horní patro má strmou, jasně červenou střechu a stěny ze zlatohnědých prken a zelených panelů.",
+			"Vpředu vedou červené dveře pod vlastní malou červenou střechou na terasu, která má dřevěné zábradlí.",
+			"Na pravé straně terasy je na tyčích napnutá žlutozelená látka nad pytli, sudem a zelenými hliněnými sklenicemi.",
+			"Přízemí je z bílého kamene mezi světlými trámy, s okny z jantarového a oranžového skla, nahoře zašpičatělými.",
+			"Uprostřed jeho přední strany vede pár kamenných schodů k tmavě červeným dveřím pod zakřiveným dřevěným trámem.",
+			"Napravo od těchto dveří, pod terasou, je otevřený sklad s bednami, sklenicemi a velkými sudy a vede k němu rampa z prken.",
+			"Vedle rampy visí na zakřivené dřevěné konzole lucerna zářící oranžově a celá budova stojí na nízkých kamenných obloucích."
+		]
+	},
+	"Tavern": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Vysoký, úzký kamenný dům, dvoupatrový, s krytou verandou na pravé straně.",
+			"Střecha domu je strmá, modrošedá a trochu porostlá mechem a její přední a zadní svah se dole zakřivují ven.",
+			"Silné dřevěné trámy vedou po levém a pravém okraji střechy a vyčnívají nad její vrchol.",
+			"Na zadním svahu stojí kulatý modrý komín s mosazným kroužkem a špičatou kovovou stříškou.",
+			{
+				"working=yes": "Zpod stříšky komína vychází světle šedý kouř."
+			},
+			"Stěny jsou z bílého kamene v hnědém trámovém rámu, na podstavci z nízkých kamenných oblouků.",
+			{
+				"working=no": "Okna v obou podlažích jsou nahoře zašpičatělá, s jantarovým sklem a zakřivenými černými příčkami.",
+				"working=yes": "Okna v obou podlažích jsou nahoře zašpičatělá a svítí z nich oranžové světlo."
+			},
+			"Několik kamenných schodů vede k červeným předním dveřím a nalevo od nich stojí na bedně malý hrnec.",
+			"Střecha verandy se od boku domu sklání ke dvěma sloupkům a z jejího předního rohu visí prázdná dřevěná cedule.",
+			"Pod střechou verandy jsou druhé červené dveře a stůl z prken s lavicemi.",
+			"Hned před verandou stojí zelená sklenice a dva velké sudy s jasně modrou vodou."
+		]
+	},
+	"Tea Doctor": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Jednopatrový dům ve tvaru L s velkým kotlem na střeše.",
+			"Dlouhá část domu leží napříč vzadu a od jejího levého konce vybíhá dopředu krátké křídlo.",
+			"Obě části mají zaoblené střechy, se světlým vyřezávaným kamenem nahoře, překrývajícími se zelenými listy po stranách a zakřivenými trámy z červenohnědého dřeva podél okrajů.",
+			"Kotel stojí uprostřed dlouhé střechy, modrošedý a plný zářící fialové tekutiny.",
+			"Za ním vystupuje tenký komín a od boku kotle vede po střeše a dolů po zadní stěně silná roura.",
+			{
+				"working=yes": "Z kotle stoupá tyrkysová pára, z komína se vznáší šedý kouř a z roury vzadu tryská proud bílé páry."
+			},
+			{
+				"working=no": "Stěny jsou tyrkysové, s malými, zašpičatělými okny z modrého a fialového skla.",
+				"working=yes": "Stěny jsou tyrkysové, s malými, zašpičatělými okny, která září jasně modrým světlem."
+			},
+			"Na přední stěně krátkého křídla je vyřezaná hlava lišky se dvěma dlouhými rohy a rohové sloupy po obou jejích stranách jsou zakončené modrými poupaty květů.",
+			"Vchod je v dlouhé části, napravo od křídla, pod markýzou z velkých, světle modrých okvětních lístků.",
+			"Mezi vchodem a křídlem stojí na malých železných kamnech druhý kotel s fialovou tekutinou, s výlevkou na boku.",
+			{
+				"working=yes": "Z druhého kotle stoupá tyrkysová pára."
+			}
+		]
+	},
+	"Tea House": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Malá chaloupka s klenutou střechou z velkých zelených listů a kotlem, který stojí venku napravo od ní.",
+			"Listy jsou jasně zelené a špičaté, překrývají se v řadách a nejnižší z nich vyčnívají nad stěny.",
+			"Měděnohnědé trámy se klenou přes kopuli z jejích čtyř rohů a nahoře se kříží, nad čepicí ze světlého vyřezávaného kamene.",
+			"Z levé strany kopule vyčnívá modrý kovový komín se špičatou stříškou.",
+			{
+				"working=yes": "Z komína stoupá šedý kouř."
+			},
+			"Střechu drží zkroucené kmeny stromů a mezi nimi jsou tyrkysové stěny malované vířivými vzory, na kamenném podstavci vytesaném propletenými liánami.",
+			{
+				"working=no": "Nízká okna jsou nahoře zašpičatělá, s modrým a fialovým vitrážovým sklem.",
+				"working=yes": "Nízká okna jsou nahoře zašpičatělá a svítí z nich jasné, světle modré světlo."
+			},
+			"Na pravé straně předku jsou úzké, zašpičatělé dveře s tmavými štěrbinami pod vlastní malou střechou z listů.",
+			"Za rohem od dveří je velká modrá kovová nádrž s červeným ventilovým kolem.",
+			"Za nádrží stojí na kamenné plošině kotel, který je kulatý, železný a plný jasně fialové tekutiny.",
+			{
+				"working=yes": "Z kotle stoupá řídká pára."
+			}
+		]
+	},
+	"Temple": {
+		"text": [
+			"Malý kostel z bílého kamene a hnědého dřeva, se strmou střechou a kulatou věží, která vystupuje ze střechy blízko předku.",
+			"Věž má úzká jantarová okna, špičatou střechu z modrošedé břidlice a po stranách dlouhé červené prapory s bílými vzory.",
+			"Hlavní střecha je z modrošedé břidlice s trochou mechu a každá její strana klesá ve dvou stupních, které se dole zakřivují ven.",
+			"Na předním a zadním konci střechy sledují tyto křivky silné dřevěné trámy a na koncích se zvedají.",
+			"Stěny jsou z velkých bloků bílého kamene mezi tmavými trámy, na širokém podstavci ze šedých cihel.",
+			"Ve stěnách jsou zasazená vysoká, zašpičatělá okna z jantarového skla ve zlatých rámech, tři podél každé strany, jedno vzadu a jedno vpředu.",
+			"Pod předním oknem vedou kamenné schody k širokému, nízkému oblouku bez dveří a uvnitř je podlaha z prken.",
+			"Středem schodů vede hladká, úzká rampa z bílého kamene."
+		]
+	},
+	"Temporary Engineering Station": {
+		"text": [
+			"Malá kovárna na dřevěné palubě, s malou chatrčí na levé polovině a klenutou cihlovou výhní pod širým nebem na pravé polovině.",
+			"Paluba je zvednutá nad zem na krátkých, silných sloupech z modrošedého kovu.",
+			"Chatrč má nízkou, zaoblenou střechu z prken, uprostřed jasně červených a po stranách ošoupaných do světle šedé.",
+			"Její levá a zadní stěna jsou ze žlutých prken nad pásem zelené barvy a strana k výhni je otevřená.",
+			"Vpředu u chatrče vedou tři dřevěné schody k otevřenému dveřnímu otvoru a v levém rohu visí lucerna zářící jantarově.",
+			"Uvnitř jsou bedny, kulaté sklenice a sud s jasně modrou vodou.",
+			"Výheň je kopule z modrošedých cihel, se žhavým uhlím zářícím červeně za roštem a cihlovým komínem s měděným vrškem.",
+			"Před výhní stojí černá kovadlina.",
+			"Pod palubou je dlouhá modrá nádrž s kulatým červeným ventilem vzadu."
+		]
+	},
+	"Temporary Hearth (buildable)": {
+		"states": {
+			"hub": [
+				"0",
+				"1",
+				"2",
+				"3"
+			],
+			"fire": [
+				"lit",
+				"out"
+			]
+		},
+		"text": [
+			"Malý kamenný přístřešek s klenutou střechou, vpředu otevřený, postavený kolem ohně.",
+			"Střecha stojí na silných, hrubých sloupech z modrozeleného kamene, rozmístěných v půlkruhu kolem zadní a bočních stran ohně, s mezerami mezi nimi.",
+			"Přes vrcholy sloupů leží dlouhé, těžké kameny a na nich spočívá kopule.",
+			"Na zadní straně kopule jsou vytesány dvě dračí hlavy, obrácené od sebe, s otevřenými čelistmi a vyceněnými zuby.",
+			{
+				"hub=0": "Uprostřed přístřešku leží na holé zemi nízký, kulatý ohništní kámen s vytesanými zakřivenými čarami.",
+				"hub=1,2,3": "Uprostřed přístřešku je nízký, kulatý ohništní kámen s vytesanými zakřivenými čarami zasazený do široké kamenné podlahy z modré a oranžové barvy, se širokým zlatým kruhem kolem něj."
+			},
+			{
+				"fire=lit": "Z ohništního kamene šlehají oranžové plameny.",
+				"fire=out": "Na ohništním kameni nehoří žádný oheň, je studený a modrošedý."
+			},
+			{
+				"hub=1,2,3": "Napříč otevřeným předkem stojí čtyři štíhlé modré sloupy, vnější dva vysoké a vnitřní dva nízké, každý zakončený zlatým půlměsícem."
+			},
+			{
+				"hub=2,3": "Olistěné zelené keře s velkými červenými květy pokrývají sloupy na obou stranách a podél zadní strany roste řada kapradin."
+			},
+			{
+				"hub=3": "Za přístřeškem stojí dva zavalité podstavce vytesané spirálami, každý nese širokou zlatou mísu se třemi malými zlatými miskami a po podlaze jsou rozmístěné malé vytesané kameny."
+			}
+		]
+	},
+	"Tinctury": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Malá chýše se zaoblenou střechou, která na obou stranách sahá až k podlaze, zvednutá na krátkých kovových sloupech, se čtyřmi silnými modrými rourami, které z ní vyčnívají.",
+			"Střecha je nahoře z jasně červených prken a níž z ošoupaných bílých prken.",
+			"Přední strana je rovná stěna ze zlatohnědých prken pod silným dřevěným obloukem.",
+			"Uprostřed ní jsou červené dveře s malou verandou a třemi dřevěnými schody.",
+			"Nalevo od dveří vychází první roura z vrcholu střechy, ohýbá se přes okraj a vede dolů k zemi kolem červeného ventilového kola.",
+			{
+				"working=yes": "Vedle roury s ventilem vychází bílá pára."
+			},
+			"Napravo od dveří vychází ze stěny kratší roura a ohýbá se dolů.",
+			"Na levé straně střechy stojí třetí roura rovně nahoru.",
+			{
+				"working=yes": "Ze svislé roury stoupá šedý kouř."
+			},
+			"Na pravé straně střechy vyčnívá čtvrtá roura, ohýbá se dolů a její široké ústí míří k zemi.",
+			"Na zemi kolem chýše stojí zelené sklenice, bedny a sudy a dva ze sudů jsou plné jasně modré vody."
+		]
+	},
+	"Tinkerer": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Malý, tmavý kamenný dům se strmou modrou střechou, ozubenými koly na přední stěně a obřím mechanickým kladivem, které stojí u jeho pravé strany.",
+			"Střecha je z tmavě modrých šindelů mezi třemi zakřivenými měděnými žebry, s černým železným plotem ze špičatých latí nahoře.",
+			"Podél jejího dolního okraje stojí na všech stranách krátké měděné hroty a vzadu vystupuje modrý kovový komín se špičatou stříškou.",
+			{
+				"working=yes": "Zpod stříšky komína vychází světle šedý kouř."
+			},
+			"V přední stěně z těžkých šedomodrých bloků jsou úzké tmavě červené dveře ve vlnitém, špičatém měděném rámu.",
+			{
+				"working=no": "Napravo od dveří jsou dvě ozubená kola z modrého kovu a mosazi, jedno velké a jedno malé, zaklesnutá do sebe a nehybná.",
+				"working=yes": "Napravo od dveří se na stěně točí společně dvě ozubená kola z modrého kovu a mosazi, jedno velké a jedno malé."
+			},
+			{
+				"working=no": "Kladivo je upevněné na cihlovém podstavci, mezi dvěma silnými mosaznými disky, a jeho obrovská hlava je zvednutá, nehybná, nad obrovskou kovadlinou.",
+				"working=yes": "Kladivo je upevněné na cihlovém podstavci, mezi dvěma silnými mosaznými disky, a jeho obrovská hlava dopadá na obrovskou kovadlinu."
+			},
+			"Na bocích hlavy kladiva září rozžhavené štěrbiny.",
+			"Na levé stěně domu jsou dvě zašpičatělá okna, uvnitř červená, a přes zadní stěnu vede silná modrá roura.",
+			{
+				"working=yes": "Z roury vychází bílá pára."
+			}
+		]
+	},
+	"Toolshop": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Tmavá kamenná dílna se strmou modrou střechou a plochou kamennou terasou vpravo, jíž prochází obrovský měděný komín.",
+			"Střecha je pokrytá tmavě modrými šindeli a její dolní okraje jsou vykrojené do širokých oblouků s ostrými hroty mezi nimi.",
+			"Zakřivené měděné obruby lemují střechu na obou koncích, nahoře vede černý železný plot ze špičatých latí a vzadu vystupuje tenká měděná kamnová roura se špičatou stříškou.",
+			"Pod předním okrajem střechy vedou nízké schody k tmavě červeným dveřím ve vlnitém měděném rámu, s jasně červeným špičatým oknem nalevo od nich.",
+			"Terasa má železné zábradlí a kolem komína na ní stojí sudy s jasně modrou vodou.",
+			"Komín se k vrcholu zužuje a má hvězdicovité zlaté ústí.",
+			{
+				"working=yes": "Z komína a z kamnové roury stoupá šedý kouř."
+			},
+			"Pod terasou je budova otevřená mezi silnými kamennými pilíři a je tam vidět výheň na spodním konci komína, s ohněm zářícím oranžově štěrbinami, a před ní kovadlinu."
+		]
+	},
+	"Trading Post": {
+		"text": [
+			"Malé tržiště u cesty, s malovaným vozem a dřevěným stánkem vedle sebe.",
+			"Vůz je kajuta s kulatým vrškem na čtyřech velkých kolech s paprsky, se třemi schody k obloukovým dřevěným dveřím na předním konci.",
+			"Jeho střecha je červená a jeho tmavě modré boky jsou malované smyčkovými bílými stuhami.",
+			"Přes vrch vozu leží zelená látka s tyrkysovým středem a visí dolů na obě strany.",
+			"Stánek je malá chýše ze žlutých prken se zaoblenou střechou, nahoře zelenou a níž šedobílou.",
+			"Strana obrácená k vozu je nad pultem otevřená a na pultu jsou pytle a bedna.",
+			"Střechou stánku vyčnívá silný sloup a dřevěné rameno na něm drží cedule ve tvaru štítu nad pultem.",
+			"Z obou konců stánku vede nízký laťkový plot, podél něhož stojí sudy, bedny a zelené hrnce.",
+			"Na předním konci plotu je křivý rozcestník, nahoře se špičatou kovovou šipkou a pod ní lucernou zářící oranžově."
+		]
+	},
+	"Trapper's Camp": {
+		"text": [
+			"Těžký vůz postavený jako klec pro zvířata, ze dřeva a železa, s velkou zvířecí lebkou vpředu a hroty na kolech.",
+			"Lebka je připevněná nad předními mřížemi a je světle zelenobílá, se zahnutým zobákem, hlubokými důlky očí a dlouhými, zakřivenými zuby, které visí dolů.",
+			"Za ní leží přes střechu mezi zakřivenými železnými mřížemi pruhy červené kůže s pavučinou světlých prasklin a na zadním konci stojí malá kulatá klec.",
+			"Svislé železné mříže uzavírají oba konce vozu a skrz ně je vidět bedny, velké bílé kosti a káď s jedním světlým vejcem.",
+			"Kola jsou z modrošedého kovu, vzadu větší, s ostrými hroty kolem celých obručí.",
+			"Nízko přes přední stranu visí silný, ostnatý řetěz.",
+			"Na jedné straně se dlouhý pruh červené kůže natahuje od střechy přes ohnutou tyč a dolů k zemi.",
+			"V prostoru pod ním jsou hromada železných klecí, sekera a ocelové pasti se zubatými zuby."
+		]
+	},
+	"Water Extractor": {
+		"states": {
+			"water": [
+				"Drizzle Water",
+				"Clearance Water",
+				"Storm Water"
+			]
+		},
+		"text": [
+			"Vysoký, kulatý stroj z modrého kovu, mosazi a skla, dole široký, s úzkým sloupem vystupujícím ze středu.",
+			"Stojí na silném, promáčknutém mosazném kruhu.",
+			"Nejnižší část je pás z nýtovaných modrých plátů a nad ním je široká skleněná kopule s mosaznými žebry.",
+			"Sloup vystupuje z vrcholu kopule, s kulatou skleněnou baňkou v polovině výšky uvnitř mosazných tyčí a modrým komínem nahoře, který se k okraji rozšiřuje.",
+			"Kolem kopule jsou rozmístěné tři menší skleněné koule s mosaznými víčky, spojené se sloupem ohnutými modrými rourami.",
+			{
+				"water=Drizzle Water": "Jasně limetkově zelená tekutina se žlutými víry vyplňuje baňku, kopuli i koule.",
+				"water=Clearance Water": "Jantarově oranžová tekutina se zlatožlutými víry vyplňuje baňku, kopuli i koule.",
+				"water=Storm Water": "Jasně modrá tekutina se světlejšími víry vyplňuje baňku, kopuli i koule."
+			},
+			"Vpředu vyčnívá z modrých plátů široká mosazná kápě, se dvěma krátkými rourami nahoře, které míří vzhůru a ven.",
+			"Zpod kápě vychází silná hnědá výlevka a šikmo se sklání k zemi."
+		]
+	},
+	"Weaver": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Dřevěný dům o dvou částech, vysoké vpravo a nízké vlevo, s jasně červenými střechami nad oběma.",
+			"Modrošedý železný trám vede podél každé strany vyšší střechy, blízko jejího dolního okraje.",
+			"Vysoká část má dvě podlaží a žádnou přední stěnu, takže obě podlaží jsou vidět.",
+			"Nahoře je podkroví s podlahou z prken a zábradlím, kde z trámu pod hrotem střechy visí dřevěná cedule ve tvaru štítu.",
+			"Dole jsou bílé pytle, zelené hliněné nádoby a bedny.",
+			"Nízká část má široké červené dveře a před nimi stojí jediný sloup s tenkými, povolenými provazy nataženými od něj k domu.",
+			"Stěny jsou ze zlatohnědých prken nad zelenými panely, vše orámované tmavým dřevem.",
+			{
+				"working=no": "Po stranách a vzadu jsou malá okna se žlutými tabulkami, každé pod vlastní malou dřevěnou stříškou.",
+				"working=yes": "Po stranách a vzadu jsou malá okna, každé pod vlastní malou dřevěnou stříškou, a svítí z nich oranžové světlo."
+			}
+		]
+	},
+	"Woodcutters Camp": {
+		"text": [
+			"Dřevěný vůz s vysokou, zaoblenou střechou z červených prken, vpředu otevřený a naložený kládami uvnitř i zvenku.",
+			"Stojí na čtyřech plných dřevěných kolech se železnými obručemi a silné modrošedé železné obruče se klenou přes střechu.",
+			"Celé březové kmeny s hrubě zašpičatělými konci jsou přivázány zvenku, jeden podél vrcholu a další podél boků.",
+			"Přední strana je vysoký železný oblouk a na každé jeho straně je přivázaný svazek štípaného dřeva.",
+			"Nahoře na oblouku jsou zkřížené dvě velmi velké sekery a pod nimi září oranžově lucerna.",
+			"Krátká rampa z prken vede skrz oblouk nahoru k hromadě silných klád, která téměř zaplňuje vůz.",
+			"Na zemi vedle vozu jsou dvě bedny, hromada tmavých klád a pařez se sekerou zaraženou nahoře."
+		]
+	},
+	"Workshop": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Nízká, těžká srubová budova ve tvaru písmene L, se dvěma vodními koly a silnou rourou, které vyčnívají z její střechy.",
+			"Dlouhá část písmene L vybíhá dopředu vlevo a krátká část sahá vzadu doprava.",
+			{
+				"working=no": "Větší kolo je napůl zapuštěné do střechy dlouhé části, s modrými kovovými lopatkami a špičatými dřevěnými zuby, a netočí se.",
+				"working=yes": "Větší kolo je napůl zapuštěné do střechy dlouhé části, s modrými kovovými lopatkami a špičatými dřevěnými zuby, a točí se a přes ně stéká světle modrá voda."
+			},
+			"Na každé straně kola je ve světlém dřevě uprostřed vyřezána přísná tvář s dlouhým nosem.",
+			"Za tímto kolem vychází modrá roura ze střechy a ohýbá se zpět do ní a menší kolo je ve střeše krátké části.",
+			{
+				"working=yes": "Přes menší kolo stříká světle modrá voda."
+			},
+			"Kolem kol je střecha zaoblená a pokrytá rozedranými vrstvami kůry, nahoře porostlými mechem a rezavě zbarvenými a níž světlými.",
+			"Podél jejího dolního okraje leží obrovské načervenalé klády s konci seříznutými do tupých špiček.",
+			"Stěny jsou z naskládaných klád mezi trnitými pařezy, s nízkými, kulatými dveřmi z modrozelených prken v přední části dlouhé části.",
+			{
+				"working=no": "Krátká část je dole otevřená a visí tam nehybně obrovský, zubatý pilový list nad dvěma dlouhými, tmavými trámy na zemi.",
+				"working=yes": "Krátká část je dole otevřená a točí se tam obrovský, zubatý pilový list nad dvěma dlouhými, tmavými trámy na zemi."
+			}
+		]
+	}
+}

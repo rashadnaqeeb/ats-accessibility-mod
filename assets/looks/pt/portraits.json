@@ -1,0 +1,252 @@
+{
+	"Altar_Portrait": {
+		"text": [
+			"O rosto de uma mulher de capuz, visto de frente, metade bonito e metade deformado.",
+			"A metade esquerda tem pele lisa e clara, uma bochecha rosada e um olho azul-violeta contornado de vermelho, com ondas de cabelo cor de cobre ao lado.",
+			"À direita, a carne é azul-acinzentada e retorcida.",
+			"Um olho inchado, sem pálpebras, sai dela num pedúnculo grosso e enrugado, branco-amarelado, com uma pequena pupila vermelha.",
+			"Abaixo desse olho, uma fileira de dentes finos, afiados como agulhas, corta a bochecha.",
+			"O lábio de cima é vermelho e o de baixo é azul brilhante, e a boca é puxada de lado, torta, em direção ao lado retorcido.",
+			"Ela usa um capuz roxo opaco, e um tentáculo azul-claro se enrola perto do ombro."
+		]
+	},
+	"Bat": {
+		"text": [
+			"Um rosto com capuz azul, visto bem de perto, com uma máscara de metal sobre o nariz e a boca, olhando de lado para quem vê.",
+			"O capuz tem uma borda dourada, cortada em curvas fundas que se encontram numa ponta afiada ao lado do olho.",
+			"O rosto tem forma humana, com pele lisa cinza-arroxeada e uma sobrancelha escura e pesada.",
+			"Só um olho aparece, vermelho-vivo com contorno preto, e o olhar é frio e atento.",
+			"A máscara é de metal escuro e em forma de cunha, com uma crista afiada na frente, e duas presas longas de aço pendem da borda de baixo.",
+			"Cabelo azul brilhante cai sobre a testa e pende em cachos ao lado da máscara."
+		]
+	},
+	"Bat widePortrait": {
+		"text": [
+			"Um morcego com um rosto quase humano, com capuz azul e máscara de metal, de braços longos abertos diante de um céu vermelho de tempestade.",
+			"O morcego está à esquerda e olha de lado para quem vê.",
+			"A pele é cinza-arroxeada, e o único olho que aparece é vermelho-vivo.",
+			"A máscara pontiaguda cobre o nariz e a boca e tem duas presas longas.",
+			"O capuz tem borda dourada, com um bico dourado e curvo sobre a testa.",
+			"Uma orelha grande, cinza por fora e vermelha por dentro, fica em pé ao lado do capuz, e mechas de cabelo azul esvoaçam ao vento.",
+			"Uma armadura dourada cobre o peito, com uma bola brilhante laranja-avermelhada encaixada nela.",
+			"Os braços são nus e cinza-claros, e pele de asa vermelho-escura pende do braço que se levanta para a direita."
+		]
+	},
+	"Beaver": {
+		"text": [
+			"O rosto de um castor velho sob um capuz verde-escuro, visto bem de perto.",
+			"A pele é marrom-avermelhada e cheia de rugas, com bolsas sob os olhos pequenos, escuros e meio fechados.",
+			"As sobrancelhas grossas estão franzidas de modo desigual, o que lhe dá um ar desconfiado.",
+			"No meio do rosto há um nariz grande, redondo e brilhante, azul-preto.",
+			"Um bigode branco e grosso se abre dos dois lados, com uma ponta enrolada para cima.",
+			"Abaixo dele ficam um lábio inferior escuro e uma barba branca e cheia.",
+			"Ele segura a haste fina e amarela de um cachimbo no canto da boca."
+		]
+	},
+	"Beaver widePortrait": {
+		"text": [
+			"Um castor velho com um grande capuz verde-escuro, fumando um cachimbo numa luz azul fraca.",
+			"Ele está à esquerda, com a cabeça inclinada para um lado, e olha para quem vê com desconfiança.",
+			"O rosto é marrom-avermelhado e enrugado, com olhos pequenos e estreitos sob sobrancelhas grossas e um nariz redondo e brilhante, azul-preto.",
+			"Ele tem um bigode branco e largo, enrolado para cima numa ponta, e uma barba branca e cheia.",
+			"À direita do rosto, a mão marrom e grossa segura o cachimbo.",
+			"O cachimbo tem um fornilho grosso de madeira amarela e uma haste longa que chega ao canto da boca.",
+			"Uma luz quente cai sobre as bochechas e os nós dos dedos dele, e o lado direito da imagem some no preto."
+		]
+	},
+	"Fain_Portrait": {
+		"text": [
+			"O rosto de um inseto enorme, visto de frente, coberto por uma carapaça dura e polida, cor de areia, com olhos vermelho-vivos.",
+			"A carapaça é larga no alto e se estreita até um focinho rombo embaixo.",
+			"Cada lado sobe até uma ponta alta no alto, e entre as pontas há um entalhe fundo, preenchido com carne vermelho-escura e manchada.",
+			"Os olhos têm pupilas em fenda e se inclinam para baixo, em direção ao focinho, por isso o rosto parece zangado.",
+			"Duas grandes pinças pretas e curvas pendem sob as bochechas, e as pontas delas se cruzam abaixo do queixo.",
+			"Um corpo marrom, grosso e com sulcos aparece na sombra, atrás."
+		]
+	},
+	"Foxes": {
+		"text": [
+			"O rosto de uma raposa, visto bem de perto e de frente, com olhos azuis brilhantes e sem pupilas.",
+			"O pelo é amarelo-dourado no meio e laranja intenso nas bochechas, e na testa cresce em tufos em forma de folha.",
+			"Parte do rosto é feita de madeira.",
+			"Sob o olho da direita, a pele é uma casca preta e enrugada, e uma raiz cinza sobe atravessando a testa acima dele.",
+			"O nariz é azul-petróleo escuro, com luz azul dentro das narinas.",
+			"Abaixo dele, a boca se curva para baixo com ar severo, com pequenos dentes nas bordas.",
+			"Ganchos cinza e espinhosos saem em curva da mandíbula e das orelhas."
+		]
+	},
+	"Foxes widePortrait": {
+		"text": [
+			"A cabeça e os ombros de uma raposa, de frente, com olhos azuis brilhantes, numa floresta azul-escura.",
+			"Pelo laranja e dourado se projeta em pontas em volta de todo o rosto, com tufos em forma de folha sobre as sobrancelhas.",
+			"Sob o olho da direita, a pele é uma casca preta e enrugada, e uma raiz retorcida sobe pela testa acima dele.",
+			"Luz azul brilha nas narinas, e a boca abaixo se curva para baixo com ar severo.",
+			"Ganchos escuros e gavinhas saem em curva das bochechas.",
+			"Sob o queixo há uma mancha de pelo claro, e de cada ombro um grande chifre cinza, com sulcos, se curva para fora até uma ponta.",
+			"Atrás da raposa, dos dois lados, troncos de árvore tortos se perdem numa névoa azul."
+		]
+	},
+	"Frog": {
+		"text": [
+			"A cabeça e o ombro de um grande sapo verde, vistos de perto e de lado, virado para a direita.",
+			"Ele parece calmo e muito satisfeito consigo mesmo.",
+			"O olho é laranja-avermelhado com uma pupila escura, afundado em dobras de pele azul-pretas.",
+			"De cima do olho sai um chifre grosso que aponta direto para trás, verde na base, depois amarelo, depois laranja, e a ponta vermelha de um segundo chifre aparece atrás dele.",
+			"A boca longa se curva num leve sorriso, aberta só o bastante para mostrar vermelho por dentro.",
+			"Abaixo da boca, uma enorme garganta clara pende em muitas dobras pesadas.",
+			"O ombro embaixo dela é verde-vivo com manchas mais escuras.",
+			"O fundo é de um creme liso."
+		]
+	},
+	"Frog widePortrait": {
+		"text": [
+			"Um enorme sapo com chifres sob chuva forte, visto de lado, com montanhas cinza atrás dele.",
+			"O sapo está à esquerda, virado para a direita, com o queixo levantado e um olhar calmo e orgulhoso.",
+			"Os chifres apontam para trás a partir de cima dos olhos, verdes na base, depois amarelos, laranja e vermelhos.",
+			"O olho é vermelho-vivo, com pálpebras escuras e enrugadas, e a boca longa e clara se curva num sorriso leve e presunçoso.",
+			"Abaixo da boca, a garganta branca pende em dobras grossas, até um ombro verde e manchado, com grandes músculos.",
+			"As costas largas são azul-ardósia.",
+			"Riscos de chuva cruzam um céu azul-escuro, e as montanhas irregulares à direita se perdem na sombra."
+		]
+	},
+	"Harpy": {
+		"text": [
+			"O rosto de uma jovem de pele azul-celeste, visto bem de perto, olhando para baixo com olhos cor de âmbar.",
+			"Ela parece distante e um pouco triste.",
+			"A pele em volta dos olhos é preta, e uma faixa de penas brancas e desgrenhadas passa embaixo deles e pela ponte do nariz.",
+			"Penas menores ficam deitadas sobre a testa e as bochechas.",
+			"A ponta do nariz é marrom, e os lábios são escuros em cima e rosados embaixo.",
+			"Cabelo solto, cinza-prateado, cai em volta do rosto e sobre uma sobrancelha, sob a borda clara de um capuz."
+		]
+	},
+	"Harpy widePortrait": {
+		"text": [
+			"Uma mulher de pele azul, com um grande capuz cor de creme, olhando para baixo, para quem vê, com uma expressão fria e triste.",
+			"Os olhos são cor de âmbar e a pele em volta deles é preta, e penas brancas se espalham embaixo deles, pelo nariz e pelas bochechas.",
+			"A ponta do nariz é marrom, os lábios são rosados, e cabelo prateado e ondulado pende dos dois lados do rosto.",
+			"O capuz é forrado de bege-dourado.",
+			"A frente dele avança muito sobre a cabeça dela, numa longa ponta que se dobra para baixo na extremidade.",
+			"Penas claras cobrem os ombros, e longas penas pretas se erguem atrás dela.",
+			"O céu é de um roxo e azul de tempestade, e escurece até preto à direita."
+		]
+	},
+	"Human": {
+		"text": [
+			"O rosto de uma jovem pálida com um capuz de chuva amarelo, visto de perto, olhando de lado para quem vê.",
+			"Ela parece cansada, mas sem medo.",
+			"Ela tem pálpebras pesadas, olhos castanho-escuros com sombras embaixo e um nariz longo, um pouco rosado.",
+			"Uma das sobrancelhas pretas e grossas está um pouco levantada, e a boca pequena e rosada está fechada.",
+			"Cabelo preto e úmido pende em mechas onduladas dos dois lados do rosto.",
+			"O capuz é gasto e amassado, com pontos grosseiros ao longo de uma costura.",
+			"Atrás dele se curva o interior vermelho-amarronzado escuro de uma grande concha de madeira que ela carrega nas costas."
+		]
+	},
+	"Human widePortrait": {
+		"text": [
+			"Uma jovem com uma capa de chuva amarela, com uma grande concha de madeira nas costas, numa floresta escura e enevoada.",
+			"Ela está à esquerda e olha para quem vê de baixo do capuz, cansada e calma.",
+			"A pele é pálida, o nariz é longo e um pouco rosado, e há sombras sob os olhos castanhos.",
+			"Mechas molhadas de cabelo preto pendem sobre uma gola larga e virada para cima.",
+			"A capa é amassada e brilhante, com uma costura de pontos grosseiros no capuz.",
+			"Uma tira grossa de couro escuro sobre o ombro segura a concha, e o interior vermelho-amarronzado dela se curva para cima atrás da moça, mais alto que a cabeça.",
+			"À direita, uma luz azul-esverdeada brilha entre troncos de árvore desfocados."
+		]
+	},
+	"Lizard": {
+		"text": [
+			"A cabeça de um lagarto com um chapéu largo e marrom-escuro, vista de lado, com a boca aberta.",
+			"O olho pequeno e claro dele olha com raiva sob uma sobrancelha pesada e furiosa.",
+			"A parte longa de cima do focinho é de pele marrom enrugada, com uma placa amarela e lisa sobre a ponta.",
+			"Fileiras de dentes pequenos e afiados alinham a boca.",
+			"A mandíbula de baixo é clara e carnuda, com um músculo grosso na bochecha, e uma barba preta e fina pende do queixo numa ponta molhada.",
+			"O pescoço é longo, com rugas profundas.",
+			"Uma chuva inclinada cai diante de um céu cinza-ardósia."
+		]
+	},
+	"Lizard widePortrait": {
+		"text": [
+			"A cabeça de um lagarto velho e barbado, com um chapéu enorme, redondo e marrom-escuro, sob chuva forte à noite.",
+			"Ela está à esquerda, vista de lado, com o focinho longo apontando para a direita.",
+			"A pele é marrom e curtida, com dobras em volta de um pequeno olho furioso, e uma placa amarela e lisa cobre a ponta do focinho.",
+			"A boca está aberta, com fileiras de dentes pequenos e pontiagudos, alguns manchados de marrom.",
+			"A mandíbula de baixo é branca, com uma barba preta e desgrenhada embaixo, e a garganta é cinza-rosada e muito enrugada.",
+			"Cabelo preto pende atrás do pescoço.",
+			"O lado direito da imagem é um céu cinza-escuro e vazio."
+		]
+	},
+	"Newcomers_Portrait": {
+		"text": [
+			"A cabeça de uma criatura muito velha e de cabelo comprido, com um rosto enrugado, quase humano, e um bico largo e achatado como o de um ornitorrinco.",
+			"Ela está virada para a direita e franze a testa.",
+			"O bico é azul-acinzentado e quadrado na ponta, e é todo entalhado com espirais enroladas.",
+			"Acima dele, pele rosada e solta pende em dobras profundas pela testa e em volta do único olho que aparece.",
+			"Esse olho brilha em turquesa-vivo sob uma sobrancelha preta e desgrenhada.",
+			"Cabelo longo e escuro, com mechas cinza-amarronzadas, pende em volta do rosto, e uma barba cinza, grossa e desgrenhada cresce sob o bico.",
+			"O fundo é de um cinza liso e enevoado."
+		]
+	},
+	"Portrait Kontai 256x256": {
+		"text": [
+			"Uma cabeça grande, redonda e careca, sem olhos e com um sorriso muito largo, cercada de pelo vermelho grosso.",
+			"A pele é cor de areia e curtida, coberta de rachaduras e pequenos calombos, com sombras azuladas.",
+			"Onde deveria haver um olho, a pele se ergue numa grande espiral.",
+			"Abaixo disso há uma boca enorme, uma fenda torta que atravessa a cabeça e se curva para cima numa ponta.",
+			"Dentro dela há muitos dentes amarelos e desiguais, apertados uns contra os outros, acima de um lábio inferior grosso, azul-acinzentado.",
+			"A cabeça está inclinada para a frente, e o sorriso é malicioso."
+		]
+	},
+	"Portrait Malzor Stonespine 256x256": {
+		"text": [
+			"A cabeça de um homem meio dragão, numa luz vermelha enfumaçada.",
+			"A cabeça está baixa, e ele sorri de leve, seguro de si e cruel.",
+			"Escamas grossas, pontiagudas e sobrepostas cobrem a cabeça no lugar de cabelo, azul-aço com bordas cor de ferrugem.",
+			"Sobre as sobrancelhas elas se erguem em pontas irregulares, e uma crista delas desce entre os olhos até a ponta do nariz.",
+			"Os olhos brilham em laranja.",
+			"Abaixo das escamas o rosto é humano, pálido e magro, com maçãs do rosto altas, lábios finos e mandíbula forte.",
+			"Algumas pequenas escamas azuis crescem ao longo da mandíbula."
+		]
+	},
+	"Portrait Seal Keeper": {
+		"text": [
+			"A cabeça de uma morsa velha e imensa, erguida diante de um céu azul frio.",
+			"A morsa olha para baixo, por cima do nariz, severa e orgulhosa.",
+			"Os olhos pequenos brilham em azul-claro sob uma sobrancelha branca e pesada, e uma pelagem branca, curta e dura, cobre o alto da cabeça.",
+			"Duas presas grossas pendem do lábio de cima, passando da borda de baixo da imagem, dourado-claro onde a luz cai sobre elas.",
+			"As bochechas enormes têm bigodes e cicatrizes antigas, e um anel de ouro atravessa o nariz.",
+			"A pele do pescoço é cinza-azulada escura e pende em dobras pesadas, acima das bordas curvas de uma armadura de bronze opaco."
+		]
+	},
+	"Portrait Zhera Mossback": {
+		"text": [
+			"A cabeça de um sapo verde-vivo com óculos pequenos e redondos, olhando para a direita com leve desaprovação.",
+			"Os óculos ficam baixos no focinho, e uma tira de couro sobe deles entre os olhos.",
+			"As lentes são turvas, e uma está rachada.",
+			"Atrás da lente rachada, e não coberto por ela, fica um grande olho vermelho com uma pupila preta vertical e uma pálpebra grossa e escura.",
+			"Dois chifres altos e pontiagudos se erguem acima dos olhos, com bordas vermelhas e irregulares, e o lado de dentro de um deles é azul profundo.",
+			"A boca larga está bem fechada, e o lábio inferior e a garganta são vermelho-tijolo.",
+			"Em volta do pescoço há um colarinho branco.",
+			"O fundo é verde profundo."
+		]
+	},
+	"Potato Portrait": {
+		"text": [
+			"O rosto de um homem barbado com um chapéu muito grande, com uma lente mecânica sobre um dos olhos.",
+			"Ele parece calmo e um pouco desconfiado.",
+			"O chapéu é grosso, irregular e marrom-amarelado, e a aba preenche todo o alto da imagem.",
+			"Sob ele, o homem usa um capuz laranja-avermelhado.",
+			"O rosto tem rugas leves, com um bigode aparado e uma barba curta e escura, ficando grisalha no queixo.",
+			"Um olho castanho olha através de metade de um par de óculos retangulares pretos.",
+			"No lugar da outra lente há um curto tubo de aço com um vidro brilhante laranja-avermelhado na ponta, preso por uma tira de couro que sobe pela testa."
+		]
+	},
+	"Raven_Portrait": {
+		"text": [
+			"A cabeça de um corvo, vista de lado e virada para a direita, azul-preta, com um olho laranja brilhante.",
+			"O bico é longo e pesado, e se curva para baixo até uma ponta afiada.",
+			"Acima do olho, penas com bordas prateadas se curvam para trás.",
+			"Em volta e abaixo do olho, o rosto é coberto de placas lisas, azul-pretas, e mais placas descem pela garganta em longas cristas.",
+			"Atrás do olho há uma orelha longa e pontiaguda, cinza-violeta, que se projeta para trás, saindo de penas pretas e grossas.",
+			"O corpo se perde na escuridão, e atrás do corvo uma luz cinza-azulada clara cai em riscos."
+		]
+	}
+}

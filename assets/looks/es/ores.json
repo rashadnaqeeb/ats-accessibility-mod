@@ -1,0 +1,26 @@
+{
+	"Coal Ore": {
+		"text": [
+			"Un montón bajo de grandes rocas oscuras, unas casi negras y otras de un gris verdoso apagado.",
+			"Las negras son el carbón. Son brillantes y onduladas, y reflejan un azul oscuro donde les da la luz.",
+			"Las gris verdoso son roca corriente, redondeadas, con líneas más oscuras que las atraviesan.",
+			"Unas pocas piedras estrechas y puntiagudas de ambos tipos se alzan verticales en el montón."
+		]
+	},
+	"Copper Ore": {
+		"text": [
+			"Un montón bajo de grandes rocas, en parte de piedra azul oscuro y en parte de cobre de un naranja vivo.",
+			"El cobre cubre la parte superior de las rocas más grandes, ondulado y brillante, y más abajo se ven franjas de piedra oscura.",
+			"Entre ellas se alzan gruesos cristales puntiagudos de cobre macizo, algunos con vetas de pátina verde.",
+			"Piedras azules más pequeñas y lisas llenan los huecos y quedan por el borde."
+		]
+	},
+	"Salt Ore": {
+		"text": [
+			"Un montón bajo de grandes rocas, en parte de piedra azul oscuro y en parte de sal blanca.",
+			"La sal cubre la parte superior de las rocas más grandes, de un blanco calcáreo con sombras grises y tenues vetas amarillas, y más abajo se ven franjas azul oscuro de piedra.",
+			"Entre ellas se alzan gruesos cristales lisos y puntiagudos de sal blanca.",
+			"Piedras azules más pequeñas y lisas llenan los huecos y quedan por el borde."
+		]
+	}
+}

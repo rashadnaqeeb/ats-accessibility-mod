@@ -1,0 +1,79 @@
+{
+	"Blight Cyst": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"storm=no": "Un bocciolo di fiore grasso e rotondo, grigio-blu e ben chiuso, con un anello di punte blu scuro in cima e cinque foglie verdi aperte sotto.",
+				"storm=yes": "Un enorme fiore blu e viola, completamente aperto, con una bocca dotata di zanne al centro."
+			},
+			{
+				"storm=no": "Il bocciolo è avvolto da petali sovrapposti, coperti di file di creste in rilievo, chiare e a forma di V.",
+				"storm=yes": "I petali sono lunghi e appuntiti, e le loro punte blu scuro si arricciano verso l'esterno."
+			},
+			{
+				"storm=no": "Le punte scure in cima sono le punte dei petali, che si arricciano verso l'esterno.",
+				"storm=yes": "All'esterno i petali sono grigio-viola, con file di creste in rilievo, chiare e a forma di V."
+			},
+			{
+				"storm=no": "Tra le punte c'è una piccola apertura, e all'interno si vede un po' di rosso e turchese.",
+				"storm=yes": "All'interno i petali sono viola, e ognuno ha un gruppo di macchie turchesi circondate di rosso."
+			},
+			{
+				"storm=yes": "La bocca ha spesse labbra viola intorno a una gola scura, con zanne curve color avorio che sporgono in tutte le direzioni e qualcosa di lucido e blu avvolto in mezzo."
+			},
+			{
+				"storm=no": "Le foglie sono larghe e appuntite, verdi al centro e gialle ai bordi.",
+				"storm=yes": "Sotto il fiore si vede solo la punta di una foglia verde."
+			}
+		]
+	},
+	"Blight Fighter Automaton": {
+		"text": [
+			"Un uomo di metallo alto e sottile in un'armatura ammaccata blu-verde, con un cannone corto che sporge dritto dal centro del petto.",
+			"Sulla testa c'è un imbuto di metallo aperto, largo in alto e pieno di acqua turchese brillante.",
+			"Il viso sotto l'imbuto è una maschera di ferro stretta con due occhi verdi rotondi e luminosi.",
+			"Assi rotte sono fissate su entrambi i lati del collo, e una piastra di metallo frastagliata si alza da ogni spalla.",
+			"Le braccia sono sottili, con altre assi legate intorno agli avambracci, e terminano in spesse dita di metallo snodate.",
+			"Le gambe sono sottili fino al ginocchio, con larghe protezioni rivettate sugli stinchi.",
+			"Sulla schiena c'è una grande caldaia rotonda di metallo blu e rame, con tubi a gancio che sporgono tutt'intorno."
+		]
+	},
+	"Cat": {
+		"text": [
+			"Metà gattino e metà squalo: un animale robusto e senza pelo su quattro gambe spesse, con una pinna di squalo sulla schiena e una coda di squalo.",
+			"La pelle liscia è arancione dorato con macchie più scure color ruggine, e il mento, la gola e la pancia sono bianchi.",
+			"La testa è larga, con due piccole orecchie a forma di pinna e grandi occhi azzurri con linee scure intorno.",
+			"Lentiggini marroni punteggiano le guance, con una fila di fessure branchiali curve dietro ciascuna, e la bocca larga si piega in un sorriso.",
+			"La pinna si alza tra le spalle, alta e affilata.",
+			"Le gambe diventano marrone scuro verso il basso e finiscono in grandi zampe rotonde.",
+			"La spessa coda si protende dietro e termina in due lobi appuntiti."
+		]
+	},
+	"Hauler Cart": {
+		"text": [
+			"Un piccolo carro profondo su quattro ruote, aperto in alto e davanti, con quattro sottili braccia di metallo che sporgono dal davanti.",
+			"Il suo telaio è di metallo ammaccato grigio-blu, con un bordo spesso in alto e un robusto montante a ogni angolo.",
+			"I lati sono assi irregolari marrone-arancio con le estremità scheggiate e uno spazio tra di loro, e ordinate tavole verticali chiudono il retro.",
+			"L'interno è scuro, e due fasce di metallo curve attraversano la parte alta del davanti aperto.",
+			"Ogni braccio ha diverse articolazioni e termina in un unico artiglio lungo e curvo. Un braccio sale oltre il bordo, e gli altri tre pendono bassi davanti.",
+			"Le ruote sono spesse e a otto lati, e sporgono bene in fuori dal corpo."
+		]
+	},
+	"Large Woodcutter Automaton": {
+		"text": [
+			"Un uomo di metallo alto e sottile in un'armatura consumata blu-verde, con un'enorme sega circolare al posto della mano sinistra.",
+			"Sulla testa c'è un imbuto di metallo aperto, largo in alto e pieno di acqua turchese.",
+			"Il viso sotto l'imbuto è una maschera di ferro stretta con due occhi verdi rotondi e luminosi.",
+			"Il petto è una pentola rotonda di ferro con una fila di fessure verticali, e una piastra di metallo frastagliata si alza da ogni spalla.",
+			"La sega pende quasi fino a terra, un disco di acciaio brillante con lunghi denti a gancio e una pesante protezione arrotondata sulla metà superiore.",
+			"Il braccio destro termina in spesse dita di metallo, e il polso è avvolto da assi scheggiate.",
+			"Le gambe sono sottili, con protezioni rivettate sugli stinchi.",
+			"Sulla schiena c'è una grande caldaia rotonda di metallo blu e rame, con tubi corti e appuntiti che sporgono tutt'intorno."
+		]
+	}
+}

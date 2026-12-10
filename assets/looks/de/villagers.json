@@ -1,0 +1,163 @@
+{
+	"Bat female": {
+		"text": [
+			"Eine große, schlanke Fledermaus, die auf zwei Beinen steht, in Dunkelblau gekleidet, mit Flügeln als Armen und einem zweiten Armpaar aus Messing.",
+			"Zwei kurze, spitze Ohren stehen von ihrer Kapuze ab, die einen hellblauen Rand hat.",
+			"In der Kapuze sind zwei rote Augen, ein spitzes Stück Silber auf ihrer Stirn und eine graue Metallmaske mit zwei langen Fangzähnen, die Nase und Mund bedeckt.",
+			"Ihre Schultern sind frei, und dort beginnen die Flügel: lange graue Arme mit hakenförmigen Krallen und dunkelroter Haut, die zwischen den Fingerknochen gespannt ist.",
+			"Eine Messingplatte ist um ihre Taille geschnallt, mit einer runden roten Linse, die in der Mitte leuchtet.",
+			"Die Messingarme sind an den Seiten der Platte befestigt und haben dicke, kastenförmige Manschetten und gebogene Zangen als Hände.",
+			"Ihre Hose ist blau, und ihre hohen schwarzen Stiefel enden in Krallen."
+		]
+	},
+	"Bat male": {
+		"text": [
+			"Eine hagere Fledermaus, die auf zwei Beinen steht, mit langen Flügeln als Armen und einem zweiten Armpaar aus Messing.",
+			"Er trägt eine rote Kapuze, die sich zu einem kurzen Umhang mit mattgoldenem Rand erweitert, und zwei hohe, schmale graue Ohren ragen oben durch sie hindurch.",
+			"In der Kapuze bedeckt eine graue Metallmaske mit Atemlöchern und zwei langen weißen Fangzähnen sein Gesicht.",
+			"Die Flügel kommen unter dem Umhang hervor: lange, hellgraue Arme mit schieferblauen Krallen und dunkelroter Haut, die zwischen den Fingerknochen gespannt ist.",
+			"Eine Messingplatte bedeckt die Vorderseite seines Körpers, mit einer runden roten Linse, die in der Mitte leuchtet.",
+			"Die Messingarme sind an den Seiten der Platte befestigt und haben dicke, kastenförmige Manschetten und gebogene Zangen als Hände.",
+			"Seine Hose ist braun, und seine dunklen Stiefel enden in Krallen."
+		]
+	},
+	"Beaver female": {
+		"text": [
+			"Ein kleiner, kräftiger Biber, der auf zwei Beinen steht, in einer leuchtend grünen Kapuze.",
+			"Ihr rundes, pelziges Gesicht ist an den Wangen goldorange und um die Augen und über dem Mund weiß.",
+			"Sie hat braune Augen mit dunklen Wimpern, eine schmale blaugraue Nase und einen kleinen Mund, dessen Winkel nach unten zeigen.",
+			"Die Kapuze geht über ihren Schultern in einen kurzen, ausgefransten Umhang über, darunter sind grüne Ärmel und lange braune Handschuhe.",
+			"Sie trägt ein blaues, gestepptes Oberteil und über dem Bauch ein braunes Lederkorsett, vorn geschnürt.",
+			"Darunter sind ein breiter Gürtel mit silberner Schnalle, eine braune Lederhose und schlammige graue Stiefel.",
+			"Ein langer grüner Rock hängt hinten vom Gürtel herab, vorn offen, und ein breiter, flacher grauer Schwanz mit Schuppenmuster ragt unter seinem Saum hervor."
+		]
+	},
+	"Beaver male": {
+		"text": [
+			"Ein kleiner, sehr breiter alter Biber, der auf zwei Beinen steht, in einem langen grünen Mantel mit tiefer Kapuze.",
+			"Sein Gesicht ist mit orangebraunem Fell bedeckt, mit kleinen Augen, einer glänzenden blaugrauen Nase und einem finsteren Blick.",
+			"Er hat einen dicken weißen Schnurrbart und einen langen cremefarbenen Bart, der unterhalb seiner Brust spitz zuläuft.",
+			"Der Mantel hängt offen über einem dunkelbraunen Hemd, und ein brauner Ledergürtel hält ihn in der Taille zusammen.",
+			"Die Ärmel des Mantels sind mit groben Stichen genäht, und schwere Lederhandschuhe bedecken seine Hände und Unterarme.",
+			"Seine Beine sind kurz und dick, in schwarzen Hosen und großen braunen Stiefeln mit runden Spitzen.",
+			"Ein breiter, flacher grauer Schwanz ragt hinten unter dem Mantel hervor."
+		]
+	},
+	"Foxes female": {
+		"text": [
+			"Eine schlanke Füchsin, die auf zwei Beinen steht, in Grün gekleidet, mit langen, gebogenen Dornen, die aus ihren Unterarmen und Waden wachsen.",
+			"Ihr Gesicht ist oben orange und unten weiß, mit schrägen, leuchtenden, hellblauen Augen und einem blauen Fleck unter jedem.",
+			"Ihre türkisen Ohren sind lang, steif und nach hinten gerichtet.",
+			"Ihr Haar besteht aus großen orangen Blättern mit weißen Spitzen, in Schichten bis zu den Schulterblättern.",
+			"Sie trägt ein kurzes grünes Oberteil mit Blattmuster, das ihre rotbraune Taille frei lässt, und eine Platte auf der rechten Schulter.",
+			"Unter ihrem Gürtel sind braune Hüftplatten und enge grüne Leggings.",
+			"Ihre Arme haben helles, zottiges Fell, das an den Händen zu Schwarz nachdunkelt, und ihre nackten Füße sind schwarz.",
+			"Ein dicker oranger Schwanz hängt hinter ihr bis zum Boden, mit grünen Pfeilspitzen in der Mitte und einer weißen Spitze."
+		]
+	},
+	"Foxes male": {
+		"text": [
+			"Ein hagerer Fuchs, der auf zwei Beinen steht, in türkise und kupferfarbene Rüstung gekleidet, mit langen, gebogenen Dornen, die aus seinen Unterarmen und Waden wachsen.",
+			"Sein Gesicht ist oben orange und unten weiß, mit einer blauschwarzen Nase und schrägen, leuchtenden, hellblauen Augen.",
+			"Seine türkisen Ohren sind lang, steif und nach hinten gerichtet, und darunter wachsen zwei gebogene graue Hörner aus seinem Nacken.",
+			"Breite, spitze Platten bedecken seine Schultern, mit türkisen Federn, die unter der rechten herabhängen, und sein türkiser Brustpanzer hat ein Blattmuster.",
+			"Er trägt weite türkise und braune Hosen, die am Knie zusammengerafft sind.",
+			"Seine Arme haben weißes Fell, das an den Händen zu Schwarz nachdunkelt, und seine Schienbeine sind rostrot, über nackten schwarzen Füßen.",
+			"Ein langer oranger Schwanz hängt hinter ihm bis zum Boden, mit türkisen Pfeilspitzen in der Mitte und einer weißen Spitze."
+		]
+	},
+	"Frog female": {
+		"text": [
+			"Eine kräftige Frosch-Frau mit breiten Hüften, die auf zwei Beinen steht, mit einem scharfen roten Horn über jedem Auge, in einem kurzen, hellblauen Kleid.",
+			"Ihr Kopf ist glatt und grün, mit einem breiten, blassen Mund, dessen Winkel leicht nach unten zeigen, und roten Augen mit schweren Lidern und schwarzen Rändern.",
+			"Die Hörner sind dünn und biegen sich nach oben und außen.",
+			"Kleine gelbe Flecken sprenkeln ihre Wangen, und rote Streifen laufen über ihren Hinterkopf hinab.",
+			"Das Kleid hat keine Ärmel.",
+			"Es hat einen breiten goldenen Kragen, der vorn spitz zuläuft, und einen goldenen Gürtel mit einer runden Schließe in Form eines Seerosenblatts.",
+			"Gold- und braune Bänder umgeben ihre Oberarme, Handgelenke und Knöchel.",
+			"Ihre Unterarme sind dick und kräftig, mit großen blauen Händen, und ihre muskulösen Beine sind mattgrün, mit langen, flachen, nackten Füßen."
+		]
+	},
+	"Frog male": {
+		"text": [
+			"Ein riesiger, schwerer Frosch, der auf zwei Beinen steht, mit einem Horn über jedem Auge, einem großen runden Bauch und sehr muskulösen Armen.",
+			"Sein Kopf ist breit und flach, ohne Hals, und sein breiter Mund zeigt nach unten über einem Doppelkinn.",
+			"Seine Augen sind leuchtend rot, seine Hörner sind dick und grün mit blauschwarzen Spitzen, und an jeder Seite des Kopfes sitzt als Ohr eine blasse Scheibe.",
+			"Sein Rücken und seine Arme sind leuchtend grün, und seine Brust und sein Bauch sind nackt, blass und glatt.",
+			"Er trägt nur einen kurzen, gefalteten weißen Kilt, an dem dunkelrote, golden gesäumte Lappen hängen, geschnürte dunkelrote Schützer an den Unterarmen und dunkelrote Wickel um die Schienbeine.",
+			"Seine großen Hände sind blau, mit dicken, stumpfen Fingern.",
+			"Seine nackten Füße sind blaugrün, lang und flach und an den Zehen breit."
+		]
+	},
+	"Harpy female": {
+		"text": [
+			"Eine große, schlanke Frau mit blauer Haut, gefiederten Armen und den langen, dünnen Beinen eines Vogels, in einer weißen Kapuze und einem weißen Mantel.",
+			"Die Kapuze ragt über ihrer Stirn in einer langen Spitze vor, geformt wie ein Schnabel, mit einem kleinen blauen Kamm oben darauf und goldenem Futter.",
+			"Darin rahmt weißes Haar ein zartes menschliches Gesicht mit dunklen, gewölbten Brauen, bernsteinfarbenen Augen und einem kleinen, dunklen Mund.",
+			"Sie trägt ein enges violettes Mieder mit goldener Borte und dunkelviolette Leggings mit goldenen Bändern.",
+			"Der weiße Mantel ist vorn offen und weitet sich hinter ihr aus.",
+			"Weiße Federn bedecken ihre Arme bis hinab zu den blauen Händen.",
+			"Längere Federn hängen hinter den Händen bis unter ihre Knie, an den Spitzen schieferblau.",
+			"Unterhalb der Leggings sind ihre Beine schwarz und sehr dünn, mit großen graublauen Vogelfüßen."
+		]
+	},
+	"Harpy male": {
+		"text": [
+			"Ein großer, dünner Mann mit blauer Haut, gefiederten Armen und den Beinen eines Vogels, in einer weißen Kapuze und einem Frack.",
+			"Die Kapuze ragt über seiner Stirn in einer langen Spitze vor, geformt wie ein Schnabel, mit einem kleinen blauen Kamm oben darauf.",
+			"Darin ist ein schmales menschliches Gesicht mit dunklen Brauen, eingesunkenen rotbraunen Augen und einem Mund ohne Lächeln, und auf jeder Seite hängt eine lange weiße Haarsträhne.",
+			"Der helle Frack hat dunkle Revers mit Goldborte und ist über einer roten Weste offen.",
+			"Dicke weiße Federn bedecken seine Arme bis hinab zu den rotbraunen Händen.",
+			"Längere Federn hängen hinter den Händen bis unter seine Knie, von Weiß zu Schieferblau übergehend.",
+			"Seine blauvioletten Hosen sind unter dem Knie zusammengerafft.",
+			"Von dort abwärts sind seine Beine schwarz und sehr dünn, mit großen blaugrauen Vogelfüßen."
+		]
+	},
+	"Human female": {
+		"text": [
+			"Eine junge Frau in einem langen gelben Mantel, mit einem hölzernen Gehäuse auf dem Rücken, das fast so hoch ist wie sie selbst.",
+			"Das Gehäuse hat die Form eines halben Eis, mit der Spitze oben und der hohlen Seite ihr zugewandt.",
+			"Es besteht aus verwitterten Brettern und über Kreuz liegenden Holzstreifen.",
+			"Seine Oberseite ragt vorn über ihren Kopf, und seine Seiten wölben sich um sie, sodass man von hinten nur ihren Saum und ihre Stiefel sieht.",
+			"Unter ihrer gelben Kapuze fällt dunkler Pony über ein blasses, schmales Gesicht mit braunen Augen und spitzem Kinn.",
+			"Dunkles Leder bedeckt einen großen Teil des Mantels: eine genietete Weste auf ihrer Brust, ein Korsett mit Stahlschnallen, ein dicker brauner Gürtel und Einsätze an den Seiten des Rocks.",
+			"Die Ärmel enden in weiten Manschetten, und der Saum ist schlammig.",
+			"Ihre Handschuhe und Stiefel sind schwarz."
+		]
+	},
+	"Human male": {
+		"text": [
+			"Ein kräftig gebauter Mann in einem langen gelben Regenmantel, mit einem riesigen hölzernen Gehäuse, das auf seinen Rücken geschnallt ist.",
+			"Das Gehäuse hat die Form eines halben Eis, mit der Spitze oben und der hohlen Seite ihm zugewandt.",
+			"Seine Oberseite ragt vorn über seinen Kopf, seine Seiten wölben sich um ihn, und es reicht fast bis zu seinen Stiefeln hinab.",
+			"Die Außenseite besteht aus verwitterten Brettern und über Kreuz liegenden Holzstreifen, sodass er von hinten fast völlig verdeckt ist.",
+			"Unter seiner gelben Kapuze ist ein blasses, dünnes, müdes Gesicht, mit gesenkten braunen Brauen, grauen Bartstoppeln und einem Mund, dessen Winkel nach unten zeigen.",
+			"Die dunklen Riemen des Gehäuses laufen über den kurzen, geknöpften Umhang des Mantels.",
+			"Der Mantel hat grobe Nähte an den Ärmeln, weite Manschetten, einen rotbraunen Gürtel und einen schlammigen Saum.",
+			"Er trägt braune Handschuhe und graue Gummistiefel."
+		]
+	},
+	"Lizard female": {
+		"text": [
+			"Eine kräftige Echse, die auf zwei Beinen steht, in einem breiten, flachen Strohhut mit Stahlspitze.",
+			"Sie hat eine glatte hellbraune Schnauze, einen blassen Unterkiefer und goldene Augen.",
+			"Langes, glattes rotes Haar fällt unter dem Hut über ihren Rücken.",
+			"Sie trägt eine kurze schwarze Jacke mit weißem Pelzbesatz über einem leuchtend roten Oberteil, das an der Taille geschnürt ist.",
+			"Ihre Leggings sind vorn rot und an den Seiten dunkel, mit demselben weißen Pelz gesäumt.",
+			"Ihre Hände sind dunkel, und ihre hohen dunklen Stiefel haben eine helle Platte über den Zehen.",
+			"Ein dicker hellbrauner Schwanz biegt sich hinter ihr nach unten, fast bis zum Boden."
+		]
+	},
+	"Lizard male": {
+		"text": [
+			"Eine gedrungene Echse, die auf zwei Beinen steht, in einem breiten Strohhut, mit gebeugtem Rücken und angewinkelten Knien.",
+			"Der Hut ist ein breiter, flacher Kegel mit Stahlspitze und sitzt so tief, dass er seine Augen verdeckt.",
+			"Unter der Krempe ist eine schwere, stumpfe Schnauze, oben orangebraun und unten cremefarben, mit einem langen, welligen, geschlossenen Mund.",
+			"Ein zottiger rotbrauner Pelz steht um seinen dicken Hals ab und hängt seinen Rücken hinab bis zu einer zerfransten Spitze.",
+			"Er trägt eine dunkle blauviolette Tunika, über der Brust gewickelt und mit braunem Gürtel gehalten, mit gezackten Spitzen an den Schultern und kurzen hellbraunen Ärmeln.",
+			"Graue Bandagen sind um seine Unterarme und Hände gewickelt.",
+			"Seine weiten Hosen stecken in hohen schwarzen Stiefeln.",
+			"Ein langer, dicker Schwanz hängt hinter ihm, von einem Ende zum anderen in graue Bandagen gewickelt."
+		]
+	}
+}

@@ -1,0 +1,231 @@
+{
+	"Bay": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Una foresta di alghe giganti e di piante carnivore giganti, su sabbia e muschio.",
+			"Le alghe sono verde vivo e alte come alberi, con foglie lunghe, larghe e ondulate, e crescono così fitte da formare un unico groviglio.",
+			"Le piante carnivore crescono in mezzo alle alghe e in grandi gruppi tutti loro.",
+			"Ognuna è un otre grasso e cavo, con spesse labbra rosso-brune intorno a un'ampia apertura.",
+			"Una lunga foglia verde si curva sopra l'apertura come un coperchio, con una striscia rosso-arancione lungo il centro.",
+			"Le radure sono coperte di alghe e muschio verde oliva, con strisce di sabbia arancione e chiazze più scure di blu-verde.",
+			{
+				"season=Drizzle": "Cade una pioggia leggera, e la luce è tenue e grigiastra, con verdi più intensi.",
+				"season=Clearance": "L'aria è limpida, e una luce calda e giallastra illumina le foglie verdi e la sabbia arancione.",
+				"season=Storm": "Cade una pioggia forte in una penombra fredda e blu, le alghe sono verde-azzurro scuro e le labbra rosse delle piante carnivore risaltano."
+			}
+		]
+	},
+	"Cave": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Una foresta di alberi spogli che reggono grandi massi al posto delle foglie.",
+			"I tronchi e le radici sono contorti e grigio-bruni, e stringono le rocce blu-grigie tenendole sollevate da terra.",
+			"Molte rocce salgono fino a una punta aguzza, quindi il bosco è una folla di pietre frastagliate e appuntite.",
+			"Altri tronchi crescono tra le pietre in lunghe punte senza foglie.",
+			"Non ci sono foglie, solo muschio verde-giallo vivo nelle crepe delle rocce.",
+			"Nelle radure, chiazze di ardesia scura affiorano dalla terra marrone.",
+			"Un'erba sottile e muschiosa copre il resto, in verde oliva e verde-giallo.",
+			{
+				"season=Drizzle": "Cade una pioggia leggera, e nella luce grigia e spenta le rocce sono di un blu-grigio freddo, con un lucido bagnato lungo i bordi.",
+				"season=Clearance": "Una luce limpida e calda mostra ogni spigolo della pietra, le rocce diventano di un grigio più chiaro e il terreno spoglio è marrone chiaro.",
+				"season=Storm": "Cade una pioggia forte, e tutto è di un blu scuro e freddo."
+			}
+		]
+	},
+	"Coral Forest": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Una foresta di coralli dai colori vivaci, conchiglie e foglie enormi, che cresce sulla terraferma.",
+			"Qui crescono tre tipi di albero, ciascuno in boschetti tutti suoi.",
+			"I primi sono coralli magenta vivo, ognuno con un grosso fusto verde-azzurro e una corona di rami dritti e appuntiti.",
+			"I secondi sono pile di conchiglie giganti, vongole a strisce e gusci di lumaca a spirale, in grigio, viola e blu.",
+			"Alcune di queste conchiglie sono aperte e viola scuro all'interno, e da esse cresce un corallo lilla chiaro con rami biforcuti.",
+			"I terzi hanno foglie molto grandi e pendenti su steli blu curvi, verde vivo con chiazze viola.",
+			"Alghe verde-azzurro scuro crescono intorno alla base degli alberi.",
+			"Il terreno aperto è un miscuglio a spirali di fango marrone, muschio verde e chiazze verde-azzurre.",
+			{
+				"season=Drizzle": "Cade una pioggia leggera, e nella luce tenue e fioca il magenta dei coralli è un po' più scuro.",
+				"season=Clearance": "La luce è brillante e limpida, e il rosa, il viola e il verde sono al massimo dell'intensità.",
+				"season=Storm": "Cade una pioggia forte in un buio blu, e i colori diventano freddi e spenti."
+			}
+		]
+	},
+	"Cursed Royal Woodlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Una foresta morta, grigio chiaro, di alberi contorti senza una sola foglia, intorno a radure di terreno scuro.",
+			"Gli alberi sono storti e piegati, con rami nudi e curvi che finiscono in punte aguzze e uncinate.",
+			"Crescono così vicini che il bosco è un unico fitto groviglio di rami chiari.",
+			"Alcuni tronchi hanno una chiazza di giallo spento, l'unico colore caldo del bosco.",
+			"Felci blu gelido crescono lungo i bordi delle radure.",
+			"Il terreno aperto è blu ardesia molto scuro, quasi nero.",
+			"In alcuni punti affiorano i ciottoli di un'antica pavimentazione, disposti in file curve.",
+			{
+				"season=Drizzle": "Cade una pioggia leggera, e nella luce grigia i rami chiari spiccano contro l'ombra profonda.",
+				"season=Clearance": "La luce è limpida ma fredda, e tutta la foresta diventa blu-verde chiaro.",
+				"season=Storm": "Cade una pioggia forte, e tutto è di un blu notte profondo, con un lucido pallido sui rami nudi."
+			},
+			"La terra ha un aspetto triste e ostile."
+		]
+	},
+	"Moorlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Una foresta di fiori giganteschi, rosso scuro e grigio chiaro, intorno a radure di terra color ruggine.",
+			"Ogni fiore ha le dimensioni di una chioma d'albero, e crescono così vicini che dall'alto nascondono tutto ciò che sta sotto.",
+			"I fiori rossi e quelli chiari crescono mescolati in gruppi.",
+			"I fiori rossi hanno petali appuntiti, rosso vivo ai bordi e più scuri verso il centro.",
+			"I fiori chiari sono di un lilla grigiastro argenteo, con i bordi più chiari su ogni petalo.",
+			"Spessi steli grigi e spinosi si attorcigliano sul terreno ai bordi delle radure.",
+			"Il terreno aperto è terra ruvida rosso ruggine e arancione, striata di blu-grigio.",
+			{
+				"season=Drizzle": "Cade una pioggia leggera, e la luce attenuata spegne sia i fiori rossi sia quelli chiari.",
+				"season=Clearance": "Una luce calda e dorata illumina la terra, i fiori rossi sono vividi e quelli chiari sembrano color crema.",
+				"season=Storm": "Cade una pioggia forte in una penombra scura blu-viola, i fiori chiari sono blu ardesia e quelli rossi sono di un rosso scuro e profondo."
+			}
+		]
+	},
+	"Poro Biome": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Una fitta foresta di bambù verde che si estende a perdita d'occhio.",
+			"Ogni albero è un alto ciuffo di foglie lunghe, strette e pendenti che si restringe in una punta, verde vivo in alto e verde intenso in basso.",
+			"Sottili canne a nodi si vedono qua e là ai bordi della foresta.",
+			"Gli alberi crescono vicini, e gli spazi tra di loro sono in ombra verde scuro.",
+			"Il terreno aperto è muschio verde morbido a chiazze chiare e scure, con strisce di terra arancione-bruna e alcune lastre di pietra blu-grigia.",
+			"La foresta ha un aspetto tranquillo e riparato.",
+			{
+				"season=Drizzle": "Cade una pioggia leggera, e nella luce tenue le foglie sembrano fresche e bagnate.",
+				"season=Clearance": "L'aria è limpida, e una luce calda dà alle cime degli alberi un tocco di giallo, sopra ombre blu intenso.",
+				"season=Storm": "Cade una pioggia forte, i bordi della foresta sono neri, e solo le foglie più vicine prendono una luce fredda blu-verde."
+			}
+		]
+	},
+	"Royal Woodlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Una foresta fitta, verde scuro, dove grandi alberi dalla cima tonda e abeti appuntiti crescono fianco a fianco.",
+			"Gli alberi tondi hanno tronchi spessi, grigi e nodosi, e le loro chiome sono piene e lisce, quasi cupole perfette.",
+			"Gli abeti tra di loro hanno strati di rami irregolari. Alcuni arrivano fino a terra, altri iniziano in alto su un tronco spoglio e rossastro.",
+			"Piante a foglie larghe e piccoli arbusti spogli crescono all'ombra intorno alle radici.",
+			"Il bosco si stringe intorno a ogni radura.",
+			"Il terreno aperto ha erba corta e rigogliosa, chiazze consumate di terra marrone e chiazze di piccoli fiori blu.",
+			"Qua e là i ciottoli di un'antica strada affiorano dall'erba, muschiosi e irregolari, e scompaiono sotto gli alberi.",
+			{
+				"season=Drizzle": "Cade una pioggia leggera, e la luce è tenue e grigia, con i bordi della foresta in ombra.",
+				"season=Clearance": "Una luce mite e dorata scalda le cime degli alberi e rende più vivo il verde dell'erba.",
+				"season=Storm": "Cade una pioggia forte, gli alberi sono sagome blu-nere e le radure sono in una luce blu fredda e fioca."
+			}
+		]
+	},
+	"Sealed Biome": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Una foresta da incubo di alberi blu-neri che hanno occhi e denti.",
+			"Gli alberi stanno fitti l'uno all'altro, lisci e scuri, con lunghe spine sottili che sporgono da essi.",
+			"Molti sono alti cappucci appuntiti con un volto sotto il cappuccio: gruppi di occhi rotondi azzurro chiaro e una bocca aperta o piena di zanne.",
+			"Altri sono gobbe curve coperte da gruppi degli stessi occhi chiari.",
+			"In alcuni punti grandi piante bianche con l'interno rosso si aprono tra gli alberi scuri, e piccole piante rosso scuro crescono tra i tronchi.",
+			"Il terreno nelle radure è blu scuro e grigio, attraversato da sottili radici chiare, con forme di felci piumose blu-grigie e chiazze di foglie color ruggine.",
+			{
+				"season=Drizzle": "Cade una pioggia leggera, e una luce blu fredda brilla sugli alberi bagnati.",
+				"season=Clearance": "La luce è limpida e tinta di viola, il terreno diventa viola scuro e le sagome nere degli alberi si vedono bene.",
+				"season=Storm": "Cade una pioggia forte, e la foresta è quasi del tutto nera, con una luce blu fredda nelle radure."
+			}
+		]
+	},
+	"The Marshlands": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Una foresta di funghi blu giganti su un terreno freddo e chiaro.",
+			"I funghi sono grandi come alberi, e i loro cappelli sono punteggiati di buchi rotondi e neri.",
+			"Alcuni hanno cappelli larghi e frastagliati, alcuni sono piatti in cima, e alcuni si aprono verso l'alto a imbuto, con gruppi di piccoli funghi blu vivo dalla testa rotonda che crescono all'interno.",
+			"Enormi scarabei chiari stanno su molti cappelli con le lunghe ali ambra sollevate.",
+			"Qua e là, tra i funghi, ci sono conchiglie azzurro chiaro con punte alte e sottili in cima.",
+			"Il terreno nelle radure è duro e liscio, striato di bianco, grigio e turchese, con cerchi di pietre posate in alcuni punti.",
+			"Chiazze di lichene arancione dorato crescono sopra, con piccole macchie di verde.",
+			{
+				"season=Drizzle": "Cade una pioggia leggera in una luce fioca blu-verde, e tutto sembra bagnato.",
+				"season=Clearance": "Una luce limpida e mite rende il terreno aperto di un turchese chiaro color crema e il lichene dorato.",
+				"season=Storm": "Cade una pioggia forte, i funghi sono blu notte e il terreno spoglio ha un lucido freddo e chiaro."
+			},
+			"La terra ha un aspetto gelido, umido e strano."
+		]
+	},
+	"Wasteland": {
+		"states": {
+			"season": [
+				"Drizzle",
+				"Clearance",
+				"Storm"
+			]
+		},
+		"text": [
+			"Una foresta mezza in rovina, dove alberi giallo-oliva stanno tra enormi ceppi spezzati.",
+			"Gli alberi vivi sono coni di lunghe foglie pendenti a strati, senape e oliva in alto e più scuri sotto.",
+			"I ceppi sono grigio chiaro e cavi, spezzati in cima in un anello di lunghe schegge.",
+			"Nelle crepe sui lati di alcuni ceppi, qualcosa brilla di un rosso-arancione vivo.",
+			"Le radure hanno erba verde oliva, chiazze più scure di muschio e strisce di fango marrone.",
+			{
+				"season=Drizzle": "Cade una pioggia leggera in una luce piatta e fioca, e le foglie olivastre sembrano opache.",
+				"season=Clearance": "L'aria è limpida e calda, e le foglie sono di un giallo oro vivo.",
+				"season=Storm": "Cade una pioggia forte, le foglie sono quasi nere, il legno morto è grigio-viola e il bagliore rosso-arancione risalta nel buio."
+			},
+			"La terra ha un aspetto bruciato e malinconico."
+		]
+	}
+}

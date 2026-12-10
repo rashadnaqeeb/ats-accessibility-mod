@@ -1,0 +1,103 @@
+{
+	"ST_HEAD_ANGRY 1": {
+		"text": [
+			"A cabeça está levemente virada para o lado, e ela lança um olhar frio de lado, com a testa franzida e os lábios apertados."
+		]
+	},
+	"ST_HEAD_ANGRY 2": {
+		"text": [
+			"Ela olha com raiva para a frente, com a sobrancelha baixada com força sobre o olho esquerdo azul-claro e os lábios entreabertos, numa fala ríspida."
+		]
+	},
+	"ST_HEAD_ANGRY 3": {
+		"text": [
+			"Ela grita com raiva, com a boca bem aberta e o olho esquerdo em um olhar furioso sob uma testa muito franzida."
+		]
+	},
+	"ST_HEAD_ANGRY 4": {
+		"text": [
+			"Ela olha de lado, com os dentes cerrados e à mostra, e o rosto inteiro tenso de raiva."
+		]
+	},
+	"ST_HEAD_HAPPY": {
+		"text": [
+			"Ela ri alto, com o olho esquerdo também bem fechado e a boca aberta num sorriso largo e alegre."
+		]
+	},
+	"ST_HEAD_NEUTRAL 1": {
+		"text": [
+			"O olho esquerdo azul-claro olha para você com calma, e ela dá um pequeno sorriso de lábios fechados, como quem sabe de algo."
+		]
+	},
+	"ST_HEAD_NEUTRAL 2": {
+		"text": [
+			"Ela sorri de modo relaxado e simpático, com os lábios um pouco entreabertos."
+		]
+	},
+	"ST_HEAD_NEUTRAL 3": {
+		"text": [
+			"A cabeça está virada para o lado, e ela olha de lado com um sorriso discreto e suave e uma sobrancelha levantada."
+		]
+	},
+	"ST_HEAD_NEUTRAL 4": {
+		"text": [
+			"Ela inclina a cabeça e sorri com simpatia, com o olho esquerdo um pouco semicerrado."
+		]
+	},
+	"ST_HEAD_PROUD 1": {
+		"text": [
+			"Ela olha para você por baixo da pálpebra esquerda abaixada, com um sorriso confiante e satisfeito."
+		]
+	},
+	"ST_HEAD_PROUD 2": {
+		"text": [
+			"Ela sorri de orgulho, com o olho esquerdo também fechado e o sorriso largo, e pequenas estrelas douradas brilham ao redor da cabeça."
+		]
+	},
+	"ST_HEAD_SAD 1": {
+		"text": [
+			"A testa está franzida de preocupação, a pálpebra esquerda está caída e os cantos da boca estão virados para baixo."
+		]
+	},
+	"ST_HEAD_SAD 2": {
+		"text": [
+			"Ela parece sentir dor e pesar, com a sobrancelha contraída para cima e os lábios entreabertos."
+		]
+	},
+	"ST_HEAD_SHOCK": {
+		"text": [
+			"O olho esquerdo está bem aberto sob uma sobrancelha alta, e ela sorri com surpresa feliz."
+		]
+	},
+	"ST_HEAD_SHOCK 2": {
+		"text": [
+			"Ela encara com susto, com o olho esquerdo bem aberto, a sobrancelha levantada e os lábios entreabertos."
+		]
+	},
+	"ST_HEAD_THINKING": {
+		"text": [
+			"A cabeça está virada e levemente baixa, e ela olha para baixo, séria e pensativa."
+		]
+	},
+	"ST_HEAD_THINKING 2": {
+		"text": [
+			"A cabeça está virada e levemente baixa, e o olho esquerdo também está fechado, enquanto ela pensa em silêncio."
+		]
+	},
+	"ST_HEAD_THINKING 3": {
+		"text": [
+			"A cabeça está virada e levemente baixa, mas ela olha para cima por baixo de uma sobrancelha levantada, pensativa e um pouco triste."
+		]
+	},
+	"body": {
+		"text": [
+			"Uma mulher com uma capa vermelho-vivo, forte e ereta, com o crânio de uma fera como armadura no ombro direito.",
+			"O cabelo é longo, ondulado e azul-esverdeado, e cai além dos ombros e sobre parte do rosto.",
+			"Sob o cabelo, cicatrizes vermelhas, ásperas e escamosas cercam o olho direito, que está fechado.",
+			"O crânio no ombro é enorme e azul-aço, com órbitas redondas e pretas e um focinho pontudo.",
+			"Entre o crânio e o pescoço há uma gola grossa de penas, vermelho-escuras nas pontas e laranja-vivo na altura da garganta.",
+			"A capa cai de baixo do crânio até abaixo da cintura e esconde esse braço.",
+			"No lado esquerdo, ela veste uma túnica justa azul-escura, de couro marrom com bordas douradas, e uma luva marrom longa, e essa mão está levantada ao lado do corpo, com a palma para cima."
+		]
+	}
+}

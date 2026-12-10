@@ -1,0 +1,44 @@
+{
+	"0_Square": {
+		"text": [
+			"Case storte a graticcio con tetti arancione vivo, strette l'una all'altra sotto un cielo blu.",
+			"Dietro c'è un'enorme torre di pietra grigia, così grande che nell'inquadratura se ne vede solo la base."
+		]
+	},
+	"1_Forge": {
+		"text": [
+			"Una torre spessa e quadrata di mattoni bianchi, con fasce di metallo scuro intorno e tubi di ottone lungo i lati.",
+			"Accanto alla torre c'è una casa a graticcio con un tetto blu intenso, e fumo nero passa nel cielo dietro la casa."
+		]
+	},
+	"2_Pionieer": {
+		"text": [
+			"Il lato di un edificio alto a graticcio, bianco tra le travi marroni, con un balcone di legno sotto un tetto blu.",
+			"Sulla destra ci sono tetti blu più bassi, davanti a una foresta verde nebbiosa e a un cielo grigio."
+		]
+	},
+	"3_Archives": {
+		"text": [
+			"Un grande ingresso di pietra grigia, sormontato da due spioventi curvi con il bordo dorato, uno sopra l'altro.",
+			"Ampi gradini salgono a una porta ad arco rossa, con una finestra color ambra luminosa su ogni lato, e piante verdi pendono sopra le sporgenze."
+		]
+	},
+	"4_Temple": {
+		"text": [
+			"Una chiesa di pietra bianca con torri spesse e quadrate e ripidi tetti azzurro chiaro.",
+			"Una luce arancione riempie la porta ad arco e le finestre a sesto acuto della chiesa, e il cielo dietro è di un grigio pesante."
+		]
+	},
+	"5_FirstDawn": {
+		"text": [
+			"Una grande sala a graticcio su un rialzo erboso, con un tetto blu e due torrette rotonde di legno.",
+			"Tre ruote di legno, la più grande alta la metà della sala, sono montate sul lato della sala."
+		]
+	},
+	"6_ResearchTower": {
+		"text": [
+			"Una torre nera e sottile su una roccia spoglia, con un fulmine blu che parte dalla cima.",
+			"Una luce blu brilla nelle strette finestre della torre e tra gli artigli curvi in cima, e lava arancione scorre lungo una montagna scura sullo sfondo."
+		]
+	}
+}

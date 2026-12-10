@@ -1,0 +1,44 @@
+{
+	"0_Square": {
+		"text": [
+			"Křivé hrázděné domy s jasně oranžovými střechami, namačkané těsně u sebe pod modrou oblohou.",
+			"Za nimi stojí obrovská šedá kamenná věž, tak velká, že se do záběru vejde jen její spodní část."
+		]
+	},
+	"1_Forge": {
+		"text": [
+			"Tlustá čtvercová věž z bílých cihel, ovinutá pásy tmavého kovu, s mosaznými trubkami podél boků.",
+			"Vedle ní stojí hrázděný dům se sytě modrou střechou a za ním se přes oblohu line černý kouř."
+		]
+	},
+	"2_Pionieer": {
+		"text": [
+			"Boční stěna vysoké hrázděné budovy, bílá mezi hnědými trámy, s dřevěným balkonem pod modrou střechou.",
+			"Vpravo leží nižší modré střechy před zamlženým zeleným lesem a šedou oblohou."
+		]
+	},
+	"3_Archives": {
+		"text": [
+			"Velký šedý kamenný vchod, nad nímž jsou dva zakřivené štíty střechy se zlatým okrajem, jeden nad druhým.",
+			"Široké schody vedou k červeným obloukovým dveřím, po jejichž stranách září jantarová okna, a přes římsy visí zelené rostliny."
+		]
+	},
+	"4_Temple": {
+		"text": [
+			"Bílý kamenný kostel s tlustými čtvercovými věžemi a strmými světle modrými střechami.",
+			"Oranžové světlo vyplňuje jeho obloukový vchod a špičatá okna a obloha za ním je těžká a šedá."
+		]
+	},
+	"5_FirstDawn": {
+		"text": [
+			"Velká hrázděná hala na travnatém vyvýšení, s modrou střechou a dvěma kulatými dřevěnými věžičkami.",
+			"Na jejím boku jsou připevněna tři dřevěná kola, největší z nich vysoké jako polovina haly."
+		]
+	},
+	"6_ResearchTower": {
+		"text": [
+			"Tenká černá věž na holé skále, z jejíhož vrcholu šlehá modrý blesk.",
+			"Modré světlo září v jejích úzkých oknech a mezi zakřivenými drápy na vrcholu a za ní stéká po tmavé hoře oranžová láva."
+		]
+	}
+}

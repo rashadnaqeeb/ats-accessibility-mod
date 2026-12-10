@@ -1,0 +1,378 @@
+{
+	"Modifier_2Races": {
+		"text": [
+			"Obří lebka ze světlé, modrošedé skály s tmavou jeskyní pod horními zuby.",
+			"Zadní část lebky spočívá na zemi jako hrubý, zaoblený pahorek a obličej je vpředu zvednutý.",
+			"Dolní čelist chybí. Z každé lícní kosti se svažuje k zemi tlustá skalní deska a jeskyně se otevírá mezi oběma deskami.",
+			"Nad krátkou řadou zubů je otvor po nose, zabarvený do tmavě červené, a dvě hluboké kulaté oční jamky.",
+			"Čelo nad nimi je pokryté dlouhými rýhami.",
+			"Po lících stékají pruhy žlutozeleného mechu a rezavě červené barvy.",
+			"Lebka stojí na šestiboké stupňovité plošině ze světlého, popraskaného kamene."
+		]
+	},
+	"Modifier_3Orders": {
+		"text": [
+			"Malá pevnost bez střechy: šestiboký kruh kamenné zdi kolem prázdného nádvoří se čtvercovou věží v jednom rohu.",
+			"Věž je nízká a tlustá, ale stoupá výrazně nad zeď.",
+			"Je z tmavé modrošedé cihly s úzkými, špičatými okny.",
+			"Její plochý vrchol je širší než věž sama a v každém rohu má velký kamenný blok.",
+			"Zeď je z tmavého, popraskaného kamene, nahoře zakončená světle zelenými deskami, a v každém z ostatních rohů ji podpírá tlustý pilíř.",
+			"Skrz její strany se otevírají špičaté oblouky bez dveří.",
+			"Pevnost stojí na šestiboké stupňovité plošině z ošlapaného modrozeleného kamene."
+		]
+	},
+	"Modifier_4Races": {
+		"text": [
+			"Pařez obrovského starého stromu s tváří smutného starého muže.",
+			"Vršek pařezu je odlomený našikmo a jasně zelený mech ho pokrývá tam, kde by měl vlasy.",
+			"Jeho husté obočí je také z mechu. Uprostřed se zdvíhá starostí nad malýma tmavýma očima s těžkými váčky pod nimi.",
+			"Má dlouhý, úzký nos a převislý knír ze zeleného mechu.",
+			"Pod knírem kůra stéká v hlubokých záhybech, které tvoří jeho bradu a rozšiřují se do paty pařezu.",
+			"Kůra obličeje je teple světle hnědá.",
+			"Z každé strany vyčnívá tenká, holá větev.",
+			"Pařez stojí uprostřed šestiboké stupňovité plošiny ze světlého modrozeleného kamene."
+		]
+	},
+	"Modifier_AbandonedSettlement": {
+		"text": [
+			"Tři drobné prázdné domy stojící v neuspořádaném trojúhelníku s tmavými balvany mezi nimi.",
+			"Každý má šedobílé omítnuté stěny mezi světlými sloupky a strmou, hluboce modrou střechu s tlustými vyvýšenými okraji.",
+			"Jeden dům je o trochu větší než ostatní a má na jedné straně krátké křídlo.",
+			"Domy se naklánějí pod různými úhly a jeden je zapadlý tak hluboko, že jeho stěny sotva vyčnívají nad zem.",
+			"Nemají dveře ani pořádná okna, jen několik malých černých děr v omítce.",
+			"Balvany jsou ostrohranné a modročerné a některé jsou dlouhé jako dům.",
+			"Všechno stojí na šestiboké stupňovité plošině z modrozeleného kamene se skvrnami nažloutlého mechu."
+		]
+	},
+	"Modifier_BanditCamp": {
+		"text": [
+			"Jediný otrhaný stan s černým praporem na kůlu vedle něj.",
+			"Stan je dlouhý a nízký, se dvěma šikmými stranami, které se nahoře stýkají, a visí mezi dvěma tlustými dřevěnými tyčemi, jednou na každém konci.",
+			"Strany jsou ze světlého, záplatovaného plátna.",
+			"Jasně červená skvrna se zubatými okraji stéká po nich shora a oba konce stanu jsou tmavě červené.",
+			"Krátká lana přivazují strany ke kolíkům.",
+			"Prapor visí z příčné tyče na tlustém kůlu, který je vyšší než stan. Je to jednoduchá černá látka, dole zastřižená do špičky.",
+			"Nic dalšího na plošině nestojí, a ta je šestiboká, stupňovitá a z popraskaného modrozeleného kamene."
+		]
+	},
+	"Modifier_BarrenGrounds": {
+		"text": [
+			"Obří lebka podobná lidské, s rozzlobeným výrazem, ležící mezi skalami.",
+			"Kost je stará a zežloutlá a vršek lebky je široký, hladký a klenutý.",
+			"Hluboké rýhy vedou po čele vzhůru mezi dvěma ostře šikmými obočími nad prázdnými černými oční jamkami.",
+			"Nos je tmavý trojúhelníkový otvor a pod ním spočívá na zemi řada velkých horních zubů.",
+			"Dolní čelist chybí.",
+			"Kusy tmavého modrošedého kamene leží u boků a zadní části lebky a sahají zhruba do výšky lícních kostí.",
+			"Lebka a skály leží na šestiboké stupňovité plošině ze světlého, popraskaného kamene s několika skvrnami mechu."
+		]
+	},
+	"Modifier_CornerstoneLimit": {
+		"text": [
+			"Obří mořská mušle, dokořán otevřená, s perlou velkou jako balvan uvnitř.",
+			"Spodní lastura leží naplocho a po celém jejím okraji vyčnívají ostré hroty.",
+			"Horní lastura stojí za perlou a zakřivuje se dopředu nad ní a její okraj má tupé, zahnuté hroty.",
+			"Uvnitř jsou obě lastury jasně zářivě oranžové.",
+			"Perla je krémově bílá a velmi lesklá.",
+			"Vnější strana mušle je matně slonovinová, vzadu zelenější, kde od závěsu vybíhají nahoru dlouhá žebra.",
+			"Mušle spočívá na šestiboké stupňovité plošině z modrozeleného kamene."
+		]
+	},
+	"Modifier_DangerousLands": {
+		"text": [
+			"Holá žebra a zlomená páteř velkého zvířete, napůl zasypaná v zemi.",
+			"Páteř je zakřivená řada tlustých, světlých kostí, která leží přes střed, s mezerou v ní.",
+			"Na obou stranách vyčnívají ze země dlouhá, ostrá žebra a zakřivují se k sobě.",
+			"Některá jsou vysoká a jiná jsou krátká nebo téměř celá zasypaná.",
+			"Lebka chybí.",
+			"Kolem kostí leží ostrohranné, modročerné skály.",
+			"Pod nimi je šestiboká stupňovitá plošina z modrozeleného kamene se skvrnami žlutého mechu."
+		]
+	},
+	"Modifier_ForbiddenLands": {
+		"text": [
+			"Hrubá zábrana z naostřených kůlů s prázdnou cedulí na kůlu vedle něj.",
+			"Zábrana je jeden dlouhý trám, držený nad zemí třemi dvojicemi zkřížených kůlů.",
+			"Každý kůl je tlustá dřevěná tyč seříznutá do ostré špičky, s modrým pásem pod hrotem.",
+			"V každé dvojici je jeden kůl vyšší a sahá výrazně nad trám.",
+			"Cedule je jednoduché prkno připevněná ke svému kůlu, bez jakéhokoli nápisu.",
+			"Tmavé, hranaté balvany leží u paty kůlů a kolem sloupku.",
+			"Všechno stojí na šestiboké stupňovité plošině z mechem porostlého modrozeleného kamene."
+		]
+	},
+	"Modifier_FretileMeadows": {
+		"text": [
+			"Jedna velmi velká zlatá rostlina, hustý trs obrovských listů rostoucích z jednoho místa.",
+			"Listy jsou široké a tuhé, s hlubokými, špičatými zuby podél okrajů, a mnoho špiček je zahnutých do háčků.",
+			"Nejvyšší stojí vzpřímeně uprostřed.",
+			"Ostatní se naklánějí ven ve vrstvách, až k malým, zmačkaným listům dole kolem.",
+			"Mají světlou, teplou zlatou barvu, která uvnitř trsu přechází do oranžovohnědé.",
+			"Rostlina roste uprostřed šestiboké stupňovité plošiny z modrozeleného kamene."
+		]
+	},
+	"Modifier_Frosts": {
+		"text": [
+			"Skupina vysokých, ostrých ledových hrotů, vyčnívajících přímo vzhůru z kamenné plošiny.",
+			"Jsou jasně, zářivě tyrkysové, dokonale hladké a každý se zužuje do velmi jemné špičky.",
+			"Nejvyšší stojí u jednoho okraje plošiny a je několikrát vyšší než nejmenší.",
+			"Ostatní stojí rozptýleně po zbytku plošiny, všech velikostí.",
+			"Dole se větší hroty rozšiřují do tlustého, hrbolatého ledu, který se rozlévá po kameni.",
+			"Pod nejvyšším hrotem sahá tento led přes stupně plošiny.",
+			"Plošina je šestiboká a z matného šedozeleného kamene."
+		]
+	},
+	"Modifier_GatheringStorm": {
+		"text": [
+			"Tři velké prstence z tmavě modrého kamene, které se otáčejí ve vzduchu kolem zářící koule, s modrými blesky kolem nich.",
+			"Nic je nedrží ani nespojuje.",
+			"Prstence jsou jeden uvnitř druhého, každý nakloněný pod jiným úhlem.",
+			"Dva vnější prstence jsou úzké a hladké, ve směsi odstínů černé, modrozelené a jasně modré.",
+			"Vnitřní prstenec je široký a plochý, tvořený čtyřmi segmenty, se zakřivenými runami, které svítí jasně modře.",
+			"Koule uprostřed je vyřezaná spirálou a svítí stejnou modrou.",
+			"Z prstenců vybíhají rozvětvené blesky a šlehají po zemi, kolem nich je modré světlo a kolem poletují kulaté bílé jiskry.",
+			"Dole je holá, šestiboká stupňovitá plošina ze světlého, mechem porostlého kamene."
+		]
+	},
+	"Modifier_HostilityPeople": {
+		"text": [
+			"Velký hrb holé šedé skály s nízkou, tmavou jeskyní na jednom konci a krátkou dřevěnou palubou před ní.",
+			"Skála je nejvyšší nad ústím jeskyně a za ním se svažuje dolů.",
+			"Její povrch je zvrásněný a zvlněný, se skvrnami zeleného a nažloutlého mechu.",
+			"Paluba se skládá z několika zakřivených hnědých prken.",
+			"Její vnitřní konec je zaklíněný v jeskyni a vnější konec spočívá na dvou tlustých dřevěných sloupech s modrými pásy blízko vrcholu.",
+			"Menší balvany leží u boků skály.",
+			"Všechno stojí na šestiboké stupňovité plošině z modrozeleného kamene."
+		]
+	},
+	"Modifier_InitialHostility": {
+		"text": [
+			"Dva obří kamenné meče zapíchnuté hrotem dolů do země.",
+			"Naklánějí se na různé strany, jeden je větší než druhý a spodní část každé čepele je zasypaná.",
+			"Jílce jsou ze světlého, ošlapaného kamene, s dlouhými kulatými rukojeťmi, koulí na konci a širokými, vyštípanými záštitami.",
+			"Čepele jsou široké a ocelově modré, s vruby podél okrajů a tmavým, rezavě zbarveným pásem uprostřed.",
+			"Přes větší čepel blízko země vede trhlina napříč.",
+			"Modročerné balvany leží kolem mečů na šestiboké stupňovité plošině z mechem porostlého modrozeleného kamene."
+		]
+	},
+	"Modifier_InitialImpatience": {
+		"text": [
+			"Těsný shluk velmi velkých modrých krystalů, které se ze středu naklánějí na všechny strany.",
+			"Dva z nich jsou mnohem vyšší než ostatní, u paty tlusté a zužující se do ostré špičky.",
+			"Menší rostou kolem spodní části těchto dvou.",
+			"Krystaly jsou jasně, čistě modré se sítí světlejších čar po celém povrchu a ke špičkám tmavnou do námořnické modři.",
+			"Jejich strany jsou ploché, s ostrými hranami mezi nimi.",
+			"Rostou ze středu šestiboké stupňovité plošiny z matného šedozeleného kamene."
+		]
+	},
+	"Modifier_LandOfGreed": {
+		"text": [
+			"Obrovská, tlustá, zlatá ropucha, která sedí se složenýma nohama a spokojeným výrazem ve tváři.",
+			"Její oteklá brada se vpředu vyboulí a zabírá téměř polovinu těla.",
+			"Nad bradou je velmi široká tlama se rty pevně stisknutými a staženými dolů v koutcích.",
+			"Nad ní jsou dvě kulatá světlá oka s tmavými štěrbinami zornic, napůl zakrytá těžkými víčky.",
+			"Záda se za ní hladce svažují a nohy jsou jednoduché zaoblené hrudky po jejích bocích.",
+			"Zlato je sytě lesklé, s hnědými stíny v záhybech, namodralými skvrnami a sítí jasnějších čar přes bradu.",
+			"Ropucha sedí uprostřed šestiboké stupňovité plošiny z modrozeleného kamene."
+		]
+	},
+	"Modifier_Move": {
+		"text": [
+			"Vysoký zelený menhir, který se vznáší ve vzduchu a je držen dole řetězy.",
+			"Kámen je nejširší o něco nad středem. Nahoře se zužuje do vysokého vrcholu a dole do tupé špičky a tato spodní špička se vznáší těsně nad zemí.",
+			"Je smaragdově zelený s nádechem tyrkysové.",
+			"Přední strana je vyřezaná zakřivenými liniemi: nahoře malé oko ve tvaru kosočtverce, z něj dolů se stáčejí dvě stopky a pod nimi široký půlměsíc s konci namířenými nahoru.",
+			"Pod půlměsícem obepíná kámen tlustá, tmavá železná obruč.",
+			"Tři těžké, modročerné řetězy se z obruče svažují ke krátkým dřevěným kolíkům.",
+			"Kolíky stojí na okraji holé, šestiboké stupňovité plošiny ze světlého modrozeleného kamene."
+		]
+	},
+	"Modifier_NoControl": {
+		"text": [
+			"Malý, pevný klášter o dvou podlažích s velkými balvany nakupenými kolem jeho zdí.",
+			"Horní podlaží je mnohem menší než dolní a stojí uprostřed jeho střechy.",
+			"Každé podlaží má strmou, hluboce modrou střechu se dvěma šikmými stranami.",
+			"Stěny jsou hladká omítka světlé šedofialové barvy a spodní rohy podpírají tlusté pilíře, které se k zemi rozšiřují.",
+			"Nejsou vidět žádné dveře ani okna, jen několik drobných tmavých děr.",
+			"Balvany jsou tmavě šedé a modrozelené a skrývají spodní část stěn.",
+			"Pod nimi je šestiboká stupňovitá plošina z modrozeleného kamene."
+		]
+	},
+	"Modifier_NoGeysers": {
+		"text": [
+			"Obří sup, stojící se zdviženým krkem a napůl rozepjatými křídly.",
+			"Jeho holá hlava je jasně červená, s malýma černýma očima a tlustým, zahnutým, modročerným zobákem.",
+			"Dlouhý, holý krk je svraštělý, matněji červený.",
+			"Hruď pokrývá světle modré peří, které k ocasu tmavne do černé.",
+			"Křídla jsou rozepjatá od ramen, černá a modrá, se zaoblenými konci a rozcuchaným zadním okrajem.",
+			"Sup stojí na dvou růžových nohách s drápy a hledí přímo před sebe.",
+			"Na šestiboké stupňovité plošině ze světlého, popraskaného zeleného kamene už nic jiného není."
+		]
+	},
+	"Modifier_NoGladeInfo": {
+		"text": [
+			"Čtyři tmavé náhrobky, stojící těsně vedle sebe mezi zubatými šedými balvany.",
+			"Jeden stojí vzadu, mnohem vyšší než ostatní, s trojúhelníkovým vrcholem.",
+			"Tři před ním jsou tlusté desky se zaoblenými vrcholy na těžkých podstavcích a každá se naklání pod jiným úhlem.",
+			"Všechny jsou z modrozeleného kamene, na okrajích vyštípané, s hlubokým tmavým polem vsazeným do přední strany.",
+			"Na polích nejsou žádná jména, jen slabé skvrny rezavě červené barvy.",
+			"Plošina pod nimi je šestiboká a stupňovitá, ze stejného chladného, mechem porostlého kamene."
+		]
+	},
+	"Modifier_NoGoodsRefund": {
+		"text": [
+			"Světlý vír, který se točí nad holou kamennou plošinou a je dost široký, aby zakryl většinu z ní.",
+			"Vítr je poloprůhledný, mléčně, prašně bílý.",
+			"Při pohledu shora tvoří prstence uvnitř prstenců s prázdným místem uprostřed.",
+			"Jemné, jasné čáry prostupují prstence a kolem vnějšího okraje létají světlé tečky.",
+			"Pod větrem leží u okraje plošiny několik ostrohranných, modrošedých balvanů.",
+			"Plošina je šestiboká, stupňovitá a modrozelená, s mělkou prohlubní uprostřed a několika žlutými skvrnami."
+		]
+	},
+	"Modifier_NoHostility": {
+		"text": [
+			"Tlustá, čtvercová kamenná strážní věž s jasně modrou střechou nad otevřeným rozhledem nahoře.",
+			"Stěny jsou z tmavě šedé cihly a v každém rohu se tlustý cihlový pilíř ve stupních rozšiřuje k zemi.",
+			"Mezi těmito pilíři má každá strana jedno úzké, špičaté okno, uvnitř černé.",
+			"Nahoře se stěny rozšiřují, aby nesly podlahu rozhledny, která má v každém rohu velký blok světlého kamene.",
+			"Na každém bloku stojí krátký dřevěný sloup a čtyři sloupy drží střechu, jehlan z modrých břidlic.",
+			"Rozhledna je prázdná.",
+			"Několik hranatých balvanů leží kolem paty věže na šestiboké stupňovité plošině z modrozeleného kamene."
+		]
+	},
+	"Modifier_NoLeaving": {
+		"text": [
+			"Stupňovitá pyramida ze světlého kamene, shora vidět ve tvaru hvězdy.",
+			"Stoupá v patrech, každé menší než to pod ním, a okraj každého patra se klikatí dovnitř a ven v ostrých rozích.",
+			"Kolem římsy každého patra vede kanál tyrkysové vody.",
+			"Stěny mezi kanály jsou krémově bílé, s malými tmavými dírami, a místy po nich visí jasně zelené popínavé rostliny.",
+			"Nahoře je hladká, špičatá pyramida, téměř bílá, s tenkým tmavým pásem kolem a řadou úzkých štěrbin pod pásem.",
+			"Chrám stojí na šestiboké stupňovité plošině z modrozeleného kamene."
+		]
+	},
+	"Modifier_NoOrders": {
+		"text": [
+			"Malý kruh hrubých stojících kamenů s dlouhými deskami ležícími přes jejich vrcholy.",
+			"Stojící kameny jsou nízké, tlusté sloupy z tmavé modrošedé skály, popraskané a hrubě hranaté.",
+			"Desky jsou světlejší šedé, s ošlapanými, zaoblenými konci, a každá spočívá na dvou sloupech.",
+			"Kruh je téměř úplný, ale jsou v něm mezery, nad kterými žádná deska není.",
+			"Uvnitř je jen několik volných tmavých balvanů a na zemi trochu žlutého mechu.",
+			"Kruh stojí na šestiboké stupňovité plošině z modrozeleného kamene."
+		]
+	},
+	"Modifier_OminousPresence": {
+		"text": [
+			"Shluk obrovských chapadel, vyčnívajících z kaluže černé mlhy.",
+			"Nejtlustší stojí uprostřed a na konci se ohýbají.",
+			"Dole jsou téměř černá a nahoře lesklá modrozelená.",
+			"Po jejich hřbetech vede vzor hrotů šípů a pod konci je skvrna jasné purpurové barvy.",
+			"Kolem nich se stáčejí tenčí, jednodušší chapadla s kulatými černými dírami blízko konců.",
+			"Mlha dole je černá s nádechem fialové a není v ní vidět žádné tělo.",
+			"Chapadla a mlha pokrývají větší část šestiboké stupňovité plošiny ze světlého, popraskaného kamene."
+		]
+	},
+	"Modifier_OneInitialVillagerPerRace": {
+		"text": [
+			"Obří truhla s pokladem a vysokým oranžovým praporem opřeným za ní.",
+			"Truhla je z červenohnědého dřeva s vysokým, zaobleným víkem a tlustými pásy stříbřité oceli vedoucími přes víko.",
+			"Na přední straně víka je kulatá kovová deska s tváří rozzlobeného lva, který má zářivě oranžové oči.",
+			"Víko drží zavřené dva těžké zámky, jeden na každé straně pod tváří.",
+			"Prapor vyčnívá zpoza jednoho rohu na černé železné tyči s hrotem kopí nahoře.",
+			"Jeho látka je jednoduchá, tmavě oranžová, visí z příčné tyče v měkkých záhybech a dole je zastřižená do dvou dlouhých špiček.",
+			"Obojí stojí na šestiboké stupňovité plošině z modrozeleného kamene."
+		]
+	},
+	"Modifier_OnePerk": {
+		"text": [
+			"Obří kamenná socha postavy v kápi, která ukazuje nad zemí jen hlavu, ramena a hruď.",
+			"Kápě je vysoká a úzká, se širokým otvorem vpředu.",
+			"Uvnitř není žádný obličej, jen plná čerň se dvěma malýma šikmýma očima, které svítí oranžově.",
+			"Pod kápí plášť pokrývá kulatá, těžká ramena a stéká v hlubokých záhybech po hrudi.",
+			"Kámen je modrošedý, vzadu hladký a vpředu popraskaný a nejsou vidět žádné paže ani ruce.",
+			"Kusy skály leží kolem sochy na šestiboké stupňovité plošině z mechem porostlého modrozeleného kamene."
+		]
+	},
+	"Modifier_OvergrownLibrary": {
+		"text": [
+			"Malá kamenná budova ve tvaru starověkého chrámu: dlouhá, strmá střecha na čtyřech nárožních sloupech, s uzavřenou místností odsazenou pod ní.",
+			"Střecha je pokrytá tlustými, nestejnými břidlicemi tmavě modrozelené barvy se skvrnkami žlutozeleného mechu mezi nimi.",
+			"Sloupy stojí na pevném podstavci ze šedých bloků a mezi nimi jsou vidět stěny místnosti.",
+			"Vpředu vedou po podstavci nahoru široké schody mezi dvěma šikmými zdmi.",
+			"Nahoře na schodech jsou dveře místnosti. Jsou tmavé, se svislými pruty, v modrošedém rámu s malým špičatým vrcholem.",
+			"Budova stojí na šestiboké stupňovité plošině ze světlého kamene se skvrnami mechu."
+		]
+	},
+	"Modifier_PauseBlock": {
+		"text": [
+			"Čtyři vysoké, rozlomené desky ze světlého, téměř bílého kamene, stojící vedle sebe v nerovné řadě.",
+			"Mezi dvěma prostředními chybí velký, kulatý kus.",
+			"Vyšší z těchto dvou je vyříznutá v hlubokém oblouku a její vrchol vyčnívá nad mezeru.",
+			"Ta vedle ní je vyříznutá ve stejném oblouku, takže spolu tvoří část kruhu.",
+			"Podél oblouku jsou na obou vyryty hranaté runy.",
+			"Dvě vnější desky jsou nižší, popraskané a prázdné, se šikmými, zlomenými vrcholy.",
+			"Tmavě modré balvany leží dole kolem, na šestiboké stupňovité plošině z modrozeleného kamene se skvrnou žlutého mechu."
+		]
+	},
+	"Modifier_PetrifiedNecropolis": {
+		"text": [
+			"Obří štít ze zlata a tyrkysu ve tvaru rakve, který se vznáší nad holou kamennou plošinou.",
+			"Visí svisle, trochu nakloněný, a dole se zužuje do špičky těsně nad zemí.",
+			"Rám je tlustý, ošlapané zlato, se zářezem v každém horním rohu.",
+			"Uvnitř rámu je štít jasně tyrkysový s tmavými, stáčejícími se trhlinami.",
+			"Ze středu vyčnívá zlatá hlava příšery s těžkým, zlým obočím, jasně modrýma očima a dlouhým, úzkým čenichem, který míří přímo dolů.",
+			"Druhá strana štítu má stejnou hlavu.",
+			"Plošina pod ním je šestiboká, stupňovitá a z modrozeleného kamene."
+		]
+	},
+	"Modifier_RandomizeSeasonsDuration": {
+		"text": [
+			"Úzká věž z ocelově modrého kamene se čtyřmi vysokými hroty nahoře a prstencem nižších hrotů dole.",
+			"Věž je kulatá, s těžkými kamennými pásy kolem, a pokrytá vyřezávanými vířivými rýhami.",
+			"Zhruba v polovině výšky svítí několik úzkých oken jasně červeně.",
+			"Vrchol se rozšiřuje do ploché střechy, vyřezané znakem ve tvaru hvězdy.",
+			"Čtyři hroty stojí kolem okraje této střechy, tenké a zubaté, s rezavě červenými skvrnami.",
+			"Dole se prstenec kamenných hrotů naklání ven, pryč od věže.",
+			"Všechno stojí na šestiboké stupňovité plošině ze světle zeleného kamene."
+		]
+	},
+	"Modifier_Ruins": {
+		"text": [
+			"Zřícenina kamenného domu, z něhož zůstal stát jen jeden roh a nad ním vlaje červená vlajka.",
+			"Dvě zdi z velkých, tmavě modrošedých bloků se setkávají v rohu. Tam jsou nejvyšší a na obě strany se snižují.",
+			"Na rohu nese tenká tyč dlouhou červenou vlajku s rozeklaným koncem.",
+			"Uvnitř rohu se naklánějí pod podivnými úhly zlomené oranžovohnědé trámy a dva křivé dřevěné schody vedou nahoru k nízkému kamennému bloku.",
+			"Vpředu stojí nepoškozená lampa: štíhlý modrý sloupek s malou oranžovou lucernou nahoře, pod širokou střechou s vyhnutými rohy.",
+			"Všechno stojí na šestiboké stupňovité plošině ze světlého modrozeleného kamene."
+		]
+	},
+	"Modifier_SmallMap": {
+		"text": [
+			"Obří mosazný zeměměřičský přístroj: dalekohled nesený na čtyřech dlouhých nohách, s kompasem ležícím pod ním.",
+			"Nohy stojí na široké mosazné základně, dvě na každé straně, a nahoře je spojuje příčka.",
+			"Dalekohled leží přes tuto příčku.",
+			"Je to tlustá zlatá trubice s tmavou skleněnou čočkou na předním konci a štíhlejší trubice je připevněná podél jejího vrchu.",
+			"Vedle dalekohledu visí z příčky zakřivený mosazný oblouk pro měření úhlů.",
+			"Kompas leží na základně mezi nohami. Má kulatý bílý ciferník a tlustou červenou střelku ve tvaru kosočtverce.",
+			"Základna stojí na stupňovité, šestiboké plošině z modrozeleného kamene."
+		]
+	},
+	"Modifier_TraderAttack": {
+		"text": [
+			"Malá kamenná pevnost o dvou částech: široký, nízký blok a menší čtvercová věž na jeho střeše.",
+			"Cimbuří ze čtvercových kamenných bloků vede kolem vrcholu obou částí.",
+			"Věž stojí směrem k jednomu konci střechy a nahoře má podlahu z hnědých prken.",
+			"Stěny jsou světle modrošedé s malými tmavými dírami, u země zabarvené do zelena a do žluta.",
+			"Každý roh spodní části podpírá tlustý blok tmavého kamene se šikmými stranami.",
+			"Jednoduché dřevěné dveře v jedné z jejích dlouhých stěn jsou zavřené.",
+			"Velké, ostrohranné balvany leží u stěn na šestiboké stupňovité plošině z modrozeleného kamene."
+		]
+	},
+	"Modifier_UntamedWilds": {
+		"text": [
+			"Jeden obrovský zelený kořen, který vyrůstá ze země, s prstencem menších kořenů kolem své paty.",
+			"Velký kořen je dole tlustý jako kmen stromu.",
+			"Stoupá vzhůru, nahoře se celý ohýbá a natahuje se do strany a zužuje se do ostré, zakřivené špičky.",
+			"Je olivově zelený, s hlubokými rýhami a uzly, a směrem ke špičce přechází do jasně modrozelené.",
+			"Některé z menších kořenů leží podél kamene a jiné zvedají své konce a stáčejí je do spirál.",
+			"Všechny rostou z jednoho místa uprostřed šestiboké stupňovité plošiny ze světlého modrozeleného kamene."
+		]
+	}
+}

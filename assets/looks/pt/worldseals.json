@@ -1,0 +1,161 @@
+{
+	"0 Normal Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Uma runa enorme, verde-vivo, flutuando na vertical acima de uma moldura preta de seis lados, com bordas finas de bronze dourado, com terra aparecendo dentro dela.",
+				"fog=yes": "Uma runa enorme, verde-vivo, flutuando na vertical acima das nuvens."
+			},
+			"A metade esquerda da runa é um crescente grosso de bordas irregulares, aberto para a direita.",
+			"O crescente tem uma ponta romba no alto, e a extremidade de baixo se estreita em direção à direita.",
+			"Da parte de cima do crescente, um braço se estende para a direita e afunda um pouco no caminho.",
+			"Na ponta, o braço se vira para cima em um gancho fino e curvo.",
+			"Um pequeno losango separado flutua abaixo do braço, à direita da extremidade de baixo do crescente.",
+			"Uma luz verde brilha em volta da runa.",
+			"Um círculo mágico de linhas finas e verdes fica atrás da runa.",
+			"Pequenas faíscas verdes flutuam em volta dela, e um feixe de luz verde-clara e fraco sobe da runa, reto para cima."
+		]
+	},
+	"1 Hard Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Uma runa enorme, ciano vivo, flutuando na vertical acima de uma moldura preta de seis lados, com bordas finas de bronze dourado, com terra aparecendo dentro dela.",
+				"fog=yes": "Uma runa enorme, ciano vivo, flutuando na vertical acima das nuvens."
+			},
+			"A runa é uma forma larga e irregular, com pontas em forma de gancho em volta da borda.",
+			"No lado esquerdo, um gancho grande se curva para baixo no alto, um menor sai abaixo dele, e uma ponta larga sai na parte de baixo.",
+			"À direita, um braço grosso termina em duas pontas que se viram para baixo.",
+			"Um entalhe grande e redondo é cortado no lado inferior direito.",
+			"Abaixo do entalhe, a runa termina em um canto afiado na parte de baixo e uma ponta longa para a direita.",
+			"O brilho em volta dela é azul-escuro.",
+			"Um círculo mágico de linhas finas e azuis fica atrás da runa."
+		]
+	},
+	"13 Ascension X Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Uma runa enorme, azul-vivo, em forma de um anel grosso e partido, flutuando na vertical acima de uma moldura preta de seis lados, com bordas finas de bronze dourado, com terra aparecendo dentro dela.",
+				"fog=yes": "Uma runa enorme, azul-vivo, em forma de um anel grosso e partido, flutuando na vertical acima das nuvens."
+			},
+			"O lado de fora do anel tem cinco cantos, e a maioria deles sai em pontas afiadas.",
+			"O anel é aberto à direita, onde as duas extremidades se estreitam em pontas finas e quase se tocam.",
+			"O espaço no meio tem a borda irregular e está cheio de luz violeta.",
+			"A runa é ciano no alto e vai ficando violeta no ponto mais baixo, e o brilho em volta dela é roxo.",
+			"Um círculo mágico de linhas finas e azuis fica atrás da runa."
+		]
+	},
+	"18 Ascension XV Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Uma runa enorme, vermelho-vivo, em forma de taça com dois braços levantados, flutuando na vertical acima de uma moldura preta de seis lados, com bordas finas de bronze dourado, com terra aparecendo dentro dela.",
+				"fog=yes": "Uma runa enorme, vermelho-vivo, em forma de taça com dois braços levantados, flutuando na vertical acima das nuvens."
+			},
+			"A taça é larga e pesada, com pontas afiadas pelo lado de fora.",
+			"O braço esquerdo termina em um chifre curvo, e o braço direito em uma lâmina larga e pontiaguda.",
+			"Três pontos pequenos flutuam no espaço entre os braços, e uma peça separada e pontiaguda fica na parte inferior direita da taça.",
+			"O chifre e a lâmina são vermelhos e maciços, enquanto a taça é transparente, com contornos vermelho-vivos.",
+			"Uma névoa vermelha e fraca cerca a runa.",
+			"Um círculo mágico de linhas finas e vermelhas fica atrás da runa."
+		]
+	},
+	"2 Very Hard Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Uma runa enorme, magenta vivo, em forma de um arco grosso com dois chifres, flutuando na vertical acima de uma moldura preta de seis lados, com bordas finas de bronze dourado, com terra aparecendo dentro dela.",
+				"fog=yes": "Uma runa enorme, magenta vivo, em forma de um arco grosso com dois chifres, flutuando na vertical acima das nuvens."
+			},
+			"Os chifres são afiados e apontam direto para cima, um de cada lado do arco, e o da esquerda é mais alto.",
+			"A perna esquerda do arco é longa, com um pé largo e pontiagudo. A perna direita é curta e se estreita até uma ponta.",
+			"No espaço sob o arco flutua uma curva separada, fina no alto e grossa e redonda embaixo.",
+			"Ao longo das bordas, a runa tem um segundo contorno, mais fraco, e o brilho em volta dela é azul-violeta-escuro.",
+			"Um círculo mágico de linhas finas e roxas fica atrás da runa."
+		]
+	},
+	"23 Ascension XX Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Uma runa enorme, branco-prateada, em forma de um coração irregular, flutuando na vertical acima de uma moldura preta de seis lados, com bordas finas de bronze dourado, com terra aparecendo dentro dela.",
+				"fog=yes": "Uma runa enorme, branco-prateada, em forma de um coração irregular, flutuando na vertical acima das nuvens."
+			},
+			"O coração é uma faixa grossa, pontuda na parte de baixo e aberta na parte de cima.",
+			"Os dois cantos de cima saem em pontas afiadas, e o da direita é mais alto que o da esquerda.",
+			"Desses cantos, as pontas da faixa se viram para dentro, se estreitam em pontas longas e finas e se inclinam uma na direção da outra, com um pequeno vão entre elas.",
+			"O brilho em volta da runa é um rosa-carmesim forte, e é mais intenso dentro do coração.",
+			"Um círculo mágico de linhas finas e rosa-claro fica atrás da runa."
+		]
+	},
+	"3 Impossible Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Uma runa enorme, amarelo-vivo, em forma de um arco grosso, flutuando na vertical acima de uma moldura preta de seis lados, com bordas finas de bronze dourado, com terra aparecendo dentro dela.",
+				"fog=yes": "Uma runa enorme, amarelo-vivo, em forma de um arco grosso, flutuando na vertical acima das nuvens."
+			},
+			"Pontas grandes e afiadas saem ao longo do alto e do lado direito do arco.",
+			"A perna esquerda é fina e irregular, e termina em uma ponta.",
+			"A perna direita é larga e arredondada, e se curva até uma ponta afiada na parte inferior direita.",
+			"Uma pequena peça separada, com três cantos, flutua na parte superior esquerda.",
+			"O ar em volta da runa brilha em laranja e vermelho-escuro.",
+			"Um círculo mágico de linhas finas e douradas fica atrás da runa."
+		]
+	},
+	"8 Ascension V Seal": {
+		"states": {
+			"fog": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"fog=no": "Uma runa enorme, branco-vivo, em forma de um portal, flutuando na vertical acima de uma moldura preta de seis lados, com bordas finas de bronze dourado, com terra aparecendo dentro dela.",
+				"fog=yes": "Uma runa enorme, branco-vivo, em forma de um portal, flutuando na vertical acima das nuvens."
+			},
+			"A runa tem duas pernas longas, cada uma se estreitando até uma ponta afiada na parte de baixo.",
+			"Uma viga grossa une as pernas no alto e afunda um pouco no meio.",
+			"As extremidades da viga passam além das pernas e se viram para cima em chifres, e o da direita é mais alto e mais grosso que o da esquerda.",
+			"A runa tem bordas azul-claras, e um brilho azul-esverdeado a cerca.",
+			"Um círculo mágico de linhas finas e branco-acinzentadas fica atrás da runa."
+		]
+	}
+}

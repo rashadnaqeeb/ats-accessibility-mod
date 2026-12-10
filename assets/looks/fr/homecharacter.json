@@ -1,0 +1,103 @@
+{
+	"ST_HEAD_ANGRY 1": {
+		"text": [
+			"Sa tête est légèrement tournée sur le côté, et elle lance un regard froid de biais, les sourcils froncés et les lèvres serrées."
+		]
+	},
+	"ST_HEAD_ANGRY 2": {
+		"text": [
+			"Elle fronce les sourcils en regardant droit devant elle, le sourcil baissé avec force sur son œil gauche bleu pâle et les lèvres entrouvertes, comme pour parler sèchement."
+		]
+	},
+	"ST_HEAD_ANGRY 3": {
+		"text": [
+			"Elle crie de colère, la bouche grande ouverte et l'œil gauche furieux sous un front très plissé."
+		]
+	},
+	"ST_HEAD_ANGRY 4": {
+		"text": [
+			"Elle regarde de biais, les dents serrées et découvertes, tout son visage tendu par la colère."
+		]
+	},
+	"ST_HEAD_HAPPY": {
+		"text": [
+			"Elle rit aux éclats, l'œil gauche lui aussi fermé très fort et la bouche ouverte en un large sourire ravi."
+		]
+	},
+	"ST_HEAD_NEUTRAL 1": {
+		"text": [
+			"Son œil gauche bleu pâle vous regarde calmement, et elle a un petit sourire entendu, les lèvres fermées."
+		]
+	},
+	"ST_HEAD_NEUTRAL 2": {
+		"text": [
+			"Elle sourit d'un air détendu et aimable, les lèvres un peu entrouvertes."
+		]
+	},
+	"ST_HEAD_NEUTRAL 3": {
+		"text": [
+			"Sa tête est tournée sur le côté, et elle regarde de biais avec un léger sourire tranquille et un sourcil levé."
+		]
+	},
+	"ST_HEAD_NEUTRAL 4": {
+		"text": [
+			"Elle penche la tête et sourit chaleureusement, l'œil gauche un peu plissé."
+		]
+	},
+	"ST_HEAD_PROUD 1": {
+		"text": [
+			"Elle vous regarde sous sa paupière gauche baissée, avec un sourire confiant et satisfait."
+		]
+	},
+	"ST_HEAD_PROUD 2": {
+		"text": [
+			"Elle rayonne de fierté, l'œil gauche lui aussi fermé et le sourire large, et de petites étoiles dorées brillent autour de sa tête."
+		]
+	},
+	"ST_HEAD_SAD 1": {
+		"text": [
+			"Son front est plissé d'inquiétude, sa paupière gauche tombe, et les coins de sa bouche sont tournés vers le bas."
+		]
+	},
+	"ST_HEAD_SAD 2": {
+		"text": [
+			"Elle a l'air peinée et désolée, les sourcils relevés et rapprochés et les lèvres entrouvertes."
+		]
+	},
+	"ST_HEAD_SHOCK": {
+		"text": [
+			"Son œil gauche est grand ouvert sous un sourcil haut, et elle sourit d'une surprise heureuse."
+		]
+	},
+	"ST_HEAD_SHOCK 2": {
+		"text": [
+			"Elle regarde avec effroi, l'œil gauche grand ouvert, le sourcil levé et les lèvres entrouvertes."
+		]
+	},
+	"ST_HEAD_THINKING": {
+		"text": [
+			"Sa tête est tournée et légèrement baissée, et elle regarde vers le bas, l'air sérieux et plongée dans ses pensées."
+		]
+	},
+	"ST_HEAD_THINKING 2": {
+		"text": [
+			"Sa tête est tournée et légèrement baissée, et son œil gauche est lui aussi fermé, pendant qu'elle réfléchit en silence."
+		]
+	},
+	"ST_HEAD_THINKING 3": {
+		"text": [
+			"Sa tête est tournée et légèrement baissée, mais elle regarde vers le haut sous un sourcil levé, l'air pensif et un peu triste."
+		]
+	},
+	"body": {
+		"text": [
+			"Une femme vêtue d'une cape rouge vif, forte et droite, avec le crâne d'une bête en guise d'armure sur l'épaule droite.",
+			"Ses longs cheveux ondulés sont bleu-vert, et ils tombent sous ses épaules et devant une partie de son visage.",
+			"Sous les cheveux, des cicatrices rouges, rugueuses et écailleuses entourent son œil droit, qui est fermé.",
+			"Le crâne sur son épaule est énorme et bleu acier, avec des orbites rondes et noires et un museau pointu.",
+			"Entre le crâne et son cou, il y a un épais col de plumes, rouge foncé au bout et orange vif à la gorge.",
+			"La cape descend de sous le crâne jusqu'en dessous de sa taille et cache ce bras.",
+			"Du côté gauche, elle porte une tunique ajustée bleu foncé, en cuir brun bordé d'or, et un long gant brun, et cette main est levée à côté d'elle, paume vers le haut."
+		]
+	}
+}

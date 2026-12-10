@@ -1,0 +1,125 @@
+{
+	"Abyssal Tree": {
+		"text": [
+			"Un monstruo marino brillante, de azul negruzco, con raíces en el suelo en lugar de un árbol.",
+			"Cada uno se apoya en un anillo de raíces gruesas y puntiagudas, extendidas en forma de estrella. Lo que sale del medio del anillo tiene varias formas.",
+			"Algunos son un par de mandíbulas enormes y largas, que apuntan directamente hacia arriba y están muy abiertas, con espinas largas y delgadas como dientes.",
+			"Algunos son conos altos y puntiagudos con el borde inferior dentado. En un lado del cono hay una ranura llena de dientes, o bien la cara de un pez con ojos saltones y una boca ancha que aúlla.",
+			"Otros son cabezas anchas y encapuchadas sobre cuellos gruesos, con una boca ancha y con colmillos al frente y un grupo de ojos brillantes y saltones detrás.",
+			"Unos pocos son tallos gruesos y con escamas que se abren en la parte superior en una flor roja, con los pétalos bordeados de dientes."
+		]
+	},
+	"Ashen Tree": {
+		"text": [
+			"Un árbol con corteza pálida, de color blanco ceniza, casi siempre bajo una copa puntiaguda de hojas grandes que se superponen.",
+			"Las hojas son de amarillo opaco o de verde oliva oscuro en la parte superior, y de verde azulado oscuro alrededor de la parte inferior de la copa.",
+			"Algunas copas son tan anchas y bajas que casi ocultan el tronco. Otras están en lo alto de un tronco desnudo con unas pocas ramas blancas y cortas, y algunas tienen una segunda punta más pequeña junto a la primera.",
+			"Unos pocos de estos árboles no tienen copa, y son solo tocones rotos, huecos y astillados en la parte superior.",
+			"Grietas dentadas que brillan en rojo y naranja bajan por los tocones y por algunos de los troncos.",
+			"Plantas verdes, harapientas y correosas crecen alrededor de las raíces."
+		]
+	},
+	"Basalt Tree": {
+		"text": [
+			"Un árbol extraño, mitad madera gris desnuda y mitad roca azul, casi siempre con una roca grande encima en lugar de hojas.",
+			"La roca es de azul vivo y abultada, con una o más cumbres afiladas y musgo de verde amarillento en las grietas.",
+			"Algunos de estos árboles tienen un tronco grueso y retorcido bajo la roca, con raíces largas que cuelgan a su alrededor.",
+			"Otros no tienen tronco, y la roca se sostiene en el aire sobre varias raíces delgadas y torcidas.",
+			"En unos pocos, la roca está sobre el suelo, y de ella salen hacia arriba ramas grises y desnudas.",
+			"Piedras lisas y azules están amontonadas alrededor de la parte inferior."
+		]
+	},
+	"Coppervein Tree": {
+		"text": [
+			"Un árbol espinoso con corteza de verde azulado y hojas anchas dispuestas en forma de flores grandes.",
+			"La mayoría tiene un tronco grueso y retorcido que se curva a lo largo del suelo y luego gira hacia arriba, con grandes espinas por todas partes.",
+			"Las hojas son anchas y puntiagudas, y crecen en círculos en capas en los extremos de las ramas. Son de rojo vivo con puntas violeta, o de lila grisáceo con bordes amarillo pálido.",
+			"Otros tienen un tronco recto y rígido con anillos dentados hasta arriba, y una sola bola grande de hojas superpuestas de gris morado en la parte superior.",
+			"Alrededor de la parte inferior hay raíces desnudas y nudosas, a menudo con tallos delgados de hojas de color óxido, o helechos rojos o de azul vivo."
+		]
+	},
+	"Crimsonreach Tree": {
+		"text": [
+			"Un coral rosa enorme sobre un tronco verde grueso, con forma de una mano ahuecada con los dedos hacia arriba.",
+			"El coral es un cuenco irregular, abierto en la parte superior, con puntas altas y romas que se elevan desde su borde, más largas en un lado.",
+			"Es de rosa oscuro y rojo, y se vuelve violeta por debajo, y el interior tiene vetas de lila pálido.",
+			"Un cuenco más pequeño del mismo coral sobresale de un costado.",
+			"El tronco es corto y liso, ancho en la parte inferior, de verde mar oscuro, y se vuelve morado donde se une con el coral.",
+			"Tallos erguidos de algas de verde oscuro con hojas ondulantes están alrededor."
+		]
+	},
+	"Dying Tree": {
+		"text": [
+			"Un árbol de aspecto muerto, de gris azulado, sin hojas, solo con madera desnuda y puntas afiladas.",
+			"Algunos tienen un solo tronco delgado que se angosta hasta terminar en punta en la parte superior, con dos o tres ramas cortas y espinosas y una mancha de amarillo dorado en la corteza, abajo.",
+			"Otros tienen un tronco grueso y con surcos profundos que se inclina hacia un lado y se divide en unas pocas ramas cortas y en forma de gancho.",
+			"Helechos con púas crecen alrededor de la parte inferior, de violeta oscuro con puntas azul vivo, entre una maraña de raíces pálidas y nudosas."
+		]
+	},
+	"Kelpwood": {
+		"text": [
+			"Una planta marina tan grande como un árbol, que crece de un anillo ancho de hojas largas de azul oscuro que están sobre el suelo.",
+			"Kelpwood tiene dos tipos bastante distintos.",
+			"Algunas plantas son matas altas de kelp, con hojas largas y onduladas de color verde alrededor de un tallo central. Las hojas pueden ser sueltas y angostas, cortas y con púas con unas pocas de amarillo dorado, o gruesas y caídas.",
+			"Otras son plantas jarro, con forma de un frasco gorda.",
+			"La frasco está abierta en la parte superior, con un labio grueso y acanalado de color café o rojo vivo y líquido turquesa en el interior, y una sola hoja se arquea sobre la abertura.",
+			"Su piel es de verde vivo, o de café anaranjado con manchas de gris azulado."
+		]
+	},
+	"Lush Tree": {
+		"text": [
+			"Un árbol de bosque de verde intenso, casi siempre un abeto alto y muy puntiagudo.",
+			"Las ramas de los abetos cuelgan en capas irregulares, de verde más claro arriba y más oscuro abajo.",
+			"Algunos abetos son rectos y frondosos, con ramas que llegan casi hasta el suelo. Otros tienen solo una copa pequeña y puntiaguda sobre un tronco largo y desnudo, que puede inclinarse o curvarse de un lado a otro, con ramas cortas, afiladas y quebradas.",
+			"Su corteza es de café oscuro, y se vuelve naranja en las raíces y en los nudos.",
+			"Unos pocos de los árboles no son abetos, sino árboles viejos y enormes, con una copa ancha de hojas en forma de cúpula y un tronco grueso, gris y con pliegues profundos.",
+			"Plantas verdes de hojas anchas y pequeños arbolitos desnudos crecen alrededor de la parte inferior."
+		]
+	},
+	"Mushwood": {
+		"text": [
+			"Casi siempre un hongo azul del tamaño de un árbol, con manchas de huecos oscuros.",
+			"Casi todos están rodeados por un anillo de lóbulos planos y redondeados, de verde azulado, que están sobre el suelo y tienen las mismas manchas oscuras.",
+			"Algunos tienen un sombrero caído de borde irregular, sobre un tallo grueso y gris con un cuello ondulado a su alrededor. En muchos de estos hay un insecto gigante de gris azulado con alas anaranjadas y con venas sobre el sombrero.",
+			"Algunos tienen un sombrero muy ancho y plano sobre un tallo delgado.",
+			"Otros se abren hacia arriba en un cuenco ancho y acanalado, del que crecen hongos pequeños de azul vivo sobre tallos largos y curvos.",
+			"Y algunos no son hongos en absoluto, sino enormes conchas de caracol de azul pálido, con espinas altas y delgadas que se elevan desde la parte superior."
+		]
+	},
+	"Musselsprout Tree": {
+		"text": [
+			"Una concha marina gigante que crece sobre un tronco de árbol corto y grueso.",
+			"El tronco es de verde mar, con surcos, y se ensancha en la parte inferior. A menudo cuelgan algas de verde oscuro alrededor de su parte superior.",
+			"La concha está hecha de dos mitades redondeadas, abiertas por un borde. Es mucho más ancha que el tronco, y de morado oscuro por dentro.",
+			"Algunas conchas tienen rayas en bandas curvas de verde, azul y rosa apagado, y otras son de verde pálido con una espiral en cada mitad.",
+			"Algunas están abiertas solo un poco. Las otras están más abiertas, con coral liso de color lila que sale de ellas, ramificado como astas.",
+			"A menudo una concha más pequeña, a veces de azul vivo, crece en el tronco o en la parte trasera de la grande."
+		]
+	},
+	"Overgrown Abyssal Tree": {
+		"text": [
+			"Un monstruo pálido y carnoso, con raíces en el suelo en lugar de un árbol, por un anillo de raíces gruesas, puntiagudas y de azul oscuro.",
+			"Su piel es blanco azulado, y tiene dos tipos.",
+			"Uno es un par de mandíbulas gigantes como las de un cocodrilo, que apuntan directamente hacia arriba y están muy abiertas, con una garganta arrugada e hinchada debajo. El interior es de rojo oscuro y está revestido de ganchos negros, y largas espinas oscuras sobresalen entre las mandíbulas.",
+			"El otro es un tallo grueso cubierto de escamas blancas, cada una delineada en negro. En la parte superior se abre en una flor grande de pétalos de rojo oscuro con borde blanco que terminan en largos hilos, alrededor de un hueco negro lleno de ramitas delgadas y con púas."
+		]
+	},
+	"Plateleaf Tree": {
+		"text": [
+			"Una planta del tamaño de un árbol con hojas enormes y redondas sobre tallos altos y doblados.",
+			"Cada tallo es de azul oscuro y liso, y se dobla en la parte superior, de modo que la hoja se inclina hacia un lado.",
+			"Las hojas tienen bordes ondulados y venas oscuras. Algunas son de verde vivo, y otras tienen un patrón de violeta, verde azulado y verde.",
+			"Un tipo tiene un solo tallo con una sola hoja morada y verde, y tallos erguidos de algas de verde oscuro alrededor de la parte inferior.",
+			"El otro tipo es un manojo de tallos, con hojas a todas las alturas y unas pocas hojas pequeñas y naranjas cerca de la parte inferior."
+		]
+	},
+	"Tearsap Bamboo": {
+		"text": [
+			"Una mata espesa de bambú, con su mitad superior oculta bajo largas hojas verdes que cuelgan.",
+			"Varias cañas gruesas y con anillos están juntas en el medio, de color verde, gris azulado o amarillento.",
+			"Las hojas son angostas y cuelgan en muchas capas superpuestas. Terminan en punta en la parte superior y se ensanchan más abajo, de modo que toda la planta tiene forma de cono.",
+			"Algunas son de verde vivo en la parte superior y otras de verde oscuro, y muchas se vuelven azul oscuro hacia el borde inferior.",
+			"Brotes más cortos y puntiagudos con unas pocas hojas sueltas están alrededor del exterior, y amplios abanicos de hojas de verde claro cubren el suelo debajo."
+		]
+	}
+}

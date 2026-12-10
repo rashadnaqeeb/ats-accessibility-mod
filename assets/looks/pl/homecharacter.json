@@ -1,0 +1,103 @@
+{
+	"ST_HEAD_ANGRY 1": {
+		"text": [
+			"Jej głowa jest lekko odwrócona w bok, a ona rzuca zimne spojrzenie z ukosa, ze zmarszczonymi brwiami i mocno zaciśniętymi ustami."
+		]
+	},
+	"ST_HEAD_ANGRY 2": {
+		"text": [
+			"Patrzy ze złością prosto przed siebie, z brwiami mocno opuszczonymi nad jasnoniebieskim lewym okiem i z rozchylonymi ustami, jakby mówiła ostro."
+		]
+	},
+	"ST_HEAD_ANGRY 3": {
+		"text": [
+			"Krzyczy ze złością, z szeroko otwartymi ustami, a jej lewe oko patrzy gniewnie spod głęboko zmarszczonych brwi."
+		]
+	},
+	"ST_HEAD_ANGRY 4": {
+		"text": [
+			"Patrzy z ukosa, z zaciśniętymi i odsłoniętymi zębami, a cała jej twarz jest napięta ze złości."
+		]
+	},
+	"ST_HEAD_HAPPY": {
+		"text": [
+			"Śmieje się głośno, jej lewe oko też jest mocno zmrużone, a usta są otwarte w szerokim, radosnym uśmiechu."
+		]
+	},
+	"ST_HEAD_NEUTRAL 1": {
+		"text": [
+			"Jej jasnoniebieskie lewe oko patrzy na ciebie spokojnie, a ona ma mały, znaczący uśmiech z zamkniętymi ustami."
+		]
+	},
+	"ST_HEAD_NEUTRAL 2": {
+		"text": [
+			"Uśmiecha się swobodnie i przyjaźnie, z lekko rozchylonymi ustami."
+		]
+	},
+	"ST_HEAD_NEUTRAL 3": {
+		"text": [
+			"Jej głowa jest odwrócona w bok, a ona spogląda w bok, z lekkim, cichym uśmiechem i uniesioną brwią."
+		]
+	},
+	"ST_HEAD_NEUTRAL 4": {
+		"text": [
+			"Przechyla głowę i uśmiecha się ciepło, a jej lewe oko jest lekko przymrużone."
+		]
+	},
+	"ST_HEAD_PROUD 1": {
+		"text": [
+			"Patrzy na ciebie spod opuszczonej lewej powieki, z pewnym siebie, zadowolonym uśmiechem."
+		]
+	},
+	"ST_HEAD_PROUD 2": {
+		"text": [
+			"Promienieje z dumy, jej lewe oko też jest zamknięte, uśmiech ma szeroki, a wokół jej głowy migoczą małe złote gwiazdki."
+		]
+	},
+	"ST_HEAD_SAD 1": {
+		"text": [
+			"Jej czoło jest zmarszczone z niepokoju, jej lewa powieka opada, a kąciki ust są skierowane w dół."
+		]
+	},
+	"ST_HEAD_SAD 2": {
+		"text": [
+			"Wygląda na pełną bólu i żalu, z brwiami ściągniętymi ku górze i rozchylonymi ustami."
+		]
+	},
+	"ST_HEAD_SHOCK": {
+		"text": [
+			"Jej lewe oko jest szeroko otwarte pod wysoko uniesioną brwią, a ona uśmiecha się z radosnego zdziwienia."
+		]
+	},
+	"ST_HEAD_SHOCK 2": {
+		"text": [
+			"Patrzy z przerażeniem, z szeroko otwartym lewym okiem, uniesioną brwią i rozchylonymi ustami."
+		]
+	},
+	"ST_HEAD_THINKING": {
+		"text": [
+			"Jej głowa jest odwrócona i lekko pochylona, a ona patrzy w dół, poważna i pogrążona w myślach."
+		]
+	},
+	"ST_HEAD_THINKING 2": {
+		"text": [
+			"Jej głowa jest odwrócona i lekko pochylona, a jej lewe oko też jest zamknięte, gdy cicho myśli."
+		]
+	},
+	"ST_HEAD_THINKING 3": {
+		"text": [
+			"Jej głowa jest odwrócona i lekko pochylona, ale ona patrzy w górę spod uniesionej brwi, zamyślona i trochę smutna."
+		]
+	},
+	"body": {
+		"text": [
+			"Kobieta w jaskrawoczerwonym płaszczu, silna i wyprostowana, z czaszką zwierzęcia jako zbroją na prawym ramieniu.",
+			"Jej długie, falowane włosy są niebieskozielone, opadają poniżej ramion i zasłaniają część twarzy.",
+			"Pod nimi szorstkie, czerwone, łuskowate blizny otaczają jej prawe oko, które jest zamknięte.",
+			"Czaszka na jej ramieniu jest ogromna i stalowoniebieska, z okrągłymi czarnymi oczodołami i spiczastym pyskiem.",
+			"Między czaszką a jej szyją jest gruby kołnierz z piór, ciemnoczerwonych na końcach i jaskrawopomarańczowych przy gardle.",
+			"Płaszcz opada spod czaszki poniżej talii i zasłania to ramię.",
+			"Po lewej stronie ma dopasowaną ciemnoniebieską tunikę, brązową skórę obszytą złotem i długą brązową rękawicę, a ta dłoń jest uniesiona przy jej boku, wnętrzem do góry."
+		]
+	}
+}

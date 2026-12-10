@@ -1,0 +1,44 @@
+{
+	"0_Square": {
+		"text": [
+			"Casas tortas de estrutura de madeira, com telhados laranja-vivo, amontoadas sob um céu azul.",
+			"Atrás das casas fica uma torre enorme de pedra cinza, tão grande que só a base cabe na vista."
+		]
+	},
+	"1_Forge": {
+		"text": [
+			"Uma torre grossa e quadrada de tijolo branco, com faixas de metal escuro em volta e canos de latão ao longo dos lados.",
+			"Ao lado da torre fica uma casa de estrutura de madeira com um telhado azul-escuro, e fumaça preta passa pelo céu atrás dela."
+		]
+	},
+	"2_Pionieer": {
+		"text": [
+			"A lateral de um prédio alto de estrutura de madeira, branca entre as vigas marrons, com uma sacada de madeira embaixo de um telhado azul.",
+			"Telhados azuis mais baixos ficam à direita, na frente de uma floresta verde enevoada e de um céu cinza."
+		]
+	},
+	"3_Archives": {
+		"text": [
+			"Uma entrada grande de pedra cinza, com duas pontas de telhado curvas e de borda dourada no alto, uma acima da outra.",
+			"Degraus largos levam a uma porta vermelha em arco, com uma janela âmbar brilhante de cada lado, e plantas verdes pendem sobre as saliências."
+		]
+	},
+	"4_Temple": {
+		"text": [
+			"Uma igreja de pedra branca, com torres grossas e quadradas e telhados azul-claro bem inclinados.",
+			"Luz laranja enche a porta em arco e as janelas pontiagudas da igreja, e o céu atrás dela é de um cinza pesado."
+		]
+	},
+	"5_FirstDawn": {
+		"text": [
+			"Um salão grande de estrutura de madeira sobre uma elevação gramada, com um telhado azul e duas torretas redondas de madeira.",
+			"Três rodas de madeira, a maior com metade da altura do salão, estão presas na lateral dele."
+		]
+	},
+	"6_ResearchTower": {
+		"text": [
+			"Uma torre preta e fina sobre uma rocha nua, com um raio azul saindo do alto.",
+			"Luz azul brilha nas janelas estreitas da torre e entre as garras curvas no alto dela, e lava laranja escorre por uma montanha escura ao fundo."
+		]
+	}
+}

@@ -1,0 +1,190 @@
+{
+	"Ancient Artifact": {
+		"text": [
+			"Na wewnętrznym rogu prawego stołu leży starożytny artefakt, gruby, płaski owal z matowego złota, zaostrzony z obu końców.",
+			"Pośrodku osadzony jest długi, wypolerowany, głęboko niebieski klejnot o tym samym kształcie."
+		]
+	},
+	"Board Game": {
+		"text": [
+			"Blisko wewnętrznego końca prawego stołu stoi duża figura z gry planszowej, wyrzeźbiona w kolorze niebieskoszarym.",
+			"Jest to krępy, zachmurzony mężczyzna w kapturze, z długimi, opadającymi wąsami i brodą sięgającą piersi, który trzyma kilof w poprzek ciała."
+		]
+	},
+	"Domesticated Sea Tiger": {
+		"text": [
+			"Przed ogniem leży mocno śpiący morski tygrys, tak duży, że wypełnia przestrzeń między stołami.",
+			"Jego kudłate futro jest bladozielone jak morze, z ciemnoniebieskimi pasami, jego broda spoczywa obok jednej dużej łapy z czarnymi pazurami, a jego ciało zwęża się w gruby ogon zakończony rozwidloną płetwą."
+		]
+	},
+	"Dueling Umbrella": {
+		"text": [
+			"Na prawej ścianie wisi parasol pojedynkowy ostrzem w dół, przymocowany do drewnianej tabliczki.",
+			"Ma zakrzywioną złotą rączkę, szeroki złoty jelec z niebieskim klejnotem i ciasno zwinięty niebieski materiał parasola, przytrzymywany okrągłą złotą klamrą i zakończony stalowym kolcem."
+		]
+	},
+	"Empty room": {
+		"text": [
+			"Słoneczny pokój zbudowany z grubych, starych belek, z kamiennym kominkiem pośrodku tylnej ściany, oknem po lewej i dwoma dużymi stołami na pierwszym planie.",
+			"Ciężkie belki biegną wzdłuż niskiego sufitu od przodu do tyłu i opierają się na rzeźbionych drewnianych wspornikach na górze tylnej ściany.",
+			"Ściany są z kremowego tynku, między bardzo grubymi, wygiętymi drewnianymi słupami.",
+			"W lewej ścianie małe okno ze sklepieniem łukowym stoi otwarte na bladoniebieskie niebo, a zielone rośliny zwisają nad jego parapetem, i słońce wpada przez nie na deski podłogi.",
+			"Kominek jest z ciemnoszarego kamienia, a jego komin zwęża się ku sufitowi.",
+			"Ogień pali się jasno pod okrągłym łukiem, barwiąc kamienie na czerwono i pomarańczowo, a rozłupane polana są ułożone na lewo od niego.",
+			"Dwoje surowych, skośnych oczu z pierzastymi brwiami jest wyrzeźbionych w kamieniu nad łukiem.",
+			"Na prawo od kominka stoi solidna, żółtobrązowa szafka, otwarta z przodu, z dwiema kolumnami półek.",
+			"Najbliżej ciebie stoją dwa ciężkie stoły z ciemnych, wypolerowanych desek, jeden po lewej i jeden po prawej, a szeroka przestrzeń między nimi prowadzi do ognia."
+		]
+	},
+	"Fishman Skull": {
+		"text": [
+			"Na dolnej prawej półce szafki stoi czaszka rybiego człowieka.",
+			"Jest gładka, kopulasta i złamanobiała, z dużym, okrągłym oczodołem i szerokimi szczękami pełnymi krzywych kłów."
+		]
+	},
+	"Ibex Rug": {
+		"text": [
+			"Duży okrągły dywan w kolorze czerwonym i złotym leży między dwoma stołami, przed kominkiem.",
+			"Pośrodku dywanu jest małe, ciemne słońce z falistymi złotymi promieniami i rzędami małych gwiazd, a wokół krawędzi biegnie szeroki pas kanciastych wzorów."
+		]
+	},
+	"Inscribed Slab": {
+		"text": [
+			"Złamana płyta z niebieskoszarego kamienia leży blisko przodu prawego stołu.",
+			"Jej krawędzie są wyszczerbione i wycięte, a wierzch jest pokryty wyrzeźbionymi kółkami, każde otoczone obwódką lub wypełnione maleńkimi, nieczytelnymi znakami."
+		]
+	},
+	"Landscape Painting": {
+		"text": [
+			"Szeroki obraz z krajobrazem w złotej drewnianej ramie wisi na tylnej ścianie, po stronie okna.",
+			"Przedstawia blady strumień płynący obok głazów do zielonego stawu pod czarnym niebem, z ciemnym lasem na dalekim brzegu i powykręcanym starym drzewem po prawej."
+		]
+	},
+	"Marshglow Fungite": {
+		"text": [
+			"Pod belkami sufitu tuż na prawo od komina wisi bagienny grzyb świetlisty, w kudłatych kępach ze zwiniętymi końcami.",
+			"Jedna kępa jest ciemnozielona, a pozostałe jaskrawoniebieskie, a wokół nich rosną małe niebieskie grzyby."
+		]
+	},
+	"Mole Trophy": {
+		"text": [
+			"Na kominie wisi głowa kreta, osadzona w spiczastej drewnianej ramie w kształcie łzy.",
+			"Płytki jaskrawoniebieskiej skóry pokrywają jej czoło, małe czerwone oczy patrzą groźnie, a pysk jest szeroko otwarty i pokazuje żebrowane czerwone usta pełne białych kłów."
+		]
+	},
+	"Painting of the Ancient Hearth": {
+		"text": [
+			"Blisko lewej strony komina wisi mały, pionowy obraz w złotej ramie, przedstawiający starożytne palenisko.",
+			"Na obrazie postać w ciemnej szacie z kapturem stoi z otwartą księgą przed gigantycznym kamiennym smokiem z rogami i kłami, w mglistej niebieskozielonej dolinie.",
+			"Ciało smoka wygina się nad jego głową w wysoki kamienny łuk."
+		]
+	},
+	"Plate of Food": {
+		"text": [
+			"Szeroka morskozielona miska pełna jedzenia stoi pośrodku prawego stołu.",
+			"Okrągłe pomarańczowe i czerwone owoce z jaskrawozielonymi liśćmi są ułożone w stos za zielonymi i ciemnoczerwonymi winogronami, obok okrągłego złotego bochenka z krzyżem naciętym na skórce."
+		]
+	},
+	"Reefbloom": {
+		"text": [
+			"Ogromny, kudłaty pęk rafokwiatu wisi z sufitu blisko okna, z ciemnozielonymi liśćmi, które na dole robią się limonkowozielone.",
+			"Grube różowe gałęzie, rozwidlone i zakończone pomarańczowo, sterczą spomiędzy liści, a dwa mniejsze, ciemniejsze pęki wiszą za nimi, nakrapiane na fioletowo."
+		]
+	},
+	"Rosevine": {
+		"text": [
+			"Grube pęki różanego pnącza, z zielonymi i niebieskimi liśćmi, wiszą z belek sufitu po prawej.",
+			"Trzy ogromne, jaskrawoczerwone kwiaty zwisają z nich, ze spiczastymi płatkami i ciemnymi środkami nakrapianymi bladym złotem."
+		]
+	},
+	"Sparkdew Crystal": {
+		"text": [
+			"Na dolnej lewej półce szafki leży kryształ skrzącej rosy, nieociosana bryła ciemnoniebieskiego kamienia.",
+			"Jedna strona jest przecięta, żeby pokazać gładką, jaskrawoturkusową ścianę."
+		]
+	},
+	"Storm Orb": {
+		"text": [
+			"Na zewnętrznym końcu prawego stołu stoi kula burzy, duża szklana kula pełna jaskrawoniebieskiego światła.",
+			"W jej wnętrzu cienkie białe błyskawice migoczą wokół ciemnoniebieskiego pióra, a złota podstawa ma kształt ptaka z długim, odchylonym do tyłu grzebieniem, którego skrzydło owija szkło."
+		]
+	},
+	"The Sparkcaster": {
+		"text": [
+			"Duża, ciężka broń palna z niebieskiej stali, mosiądzu i wypolerowanego drewna, Sparkcaster, leży w poprzek na wierzchu szafki.",
+			"Trzy lufy są zamocowane razem z przodu, gruby okrągły bęben znajduje się pod środkiem, a żebrowany wąż wygina się od bębna z powrotem do drewnianej kolby."
+		]
+	},
+	"Trade Contract": {
+		"text": [
+			"Blisko przedniej krawędzi prawego stołu leży umowa handlowa, kilka złożonych arkuszy pożółkłego pergaminu, z których wierzchni jest zamknięty okrągłą pieczęcią z jaskrawoczerwonego wosku."
+		]
+	},
+	"Uniform 0 - Standard Uniform": {
+		"text": [
+			"Za prawym stołem na drewnianej podstawie wystawowej stoi mundur: długi, musztardowożółty płaszcz przeciwdeszczowy, z obszyciem z brązu na szerokich klapach, dużymi, odwiniętymi mankietami i zwykłym ciemnym pasem.",
+			"Spiczasty kaptur jest założony, a w jego wnętrzu jest tylko czarny cień."
+		]
+	},
+	"Uniform 1 - Settler's Mask": {
+		"text": [
+			"Za prawym stołem na drewnianej podstawie wystawowej stoi mundur: długi żółty płaszcz przeciwdeszczowy ze spiczastym kapturem, ciemnym pasem i obszyciem z brązu na szerokich klapach.",
+			"W kapturze jest maska osadnika, zwykła biała, z ostrym grzbietem w miejscu nosa, bez ust i z dwiema ciemnymi szczelinami zamiast oczu."
+		]
+	},
+	"Uniform 2 - Pioneer's Mantle": {
+		"text": [
+			"Za prawym stołem na drewnianej podstawie wystawowej stoi mundur: długi, żółty płaszcz z paskiem i obszyciem z brązu oraz blada maska z ostrym nosem w jego spiczastym kapturze.",
+			"Na ramionach leży płaszcz pioniera, krótka peleryna z głęboko niebieskiego materiału ze sztywnym kołnierzem i wzorzystą srebrną krawędzią."
+		]
+	},
+	"Uniform 3 - Veteran's Shoulder Guard": {
+		"text": [
+			"Za prawym stołem na drewnianej podstawie wystawowej stoi mundur: długi, żółty płaszcz z paskiem, z szerokimi klapami obszytymi brązem i spiczastym kapturem.",
+			"W kapturze jest blada maska z ostrym nosem i ciemnymi szczelinami na oczy, a krótka niebieska peleryna obszyta srebrem zakrywa ramiona.",
+			"Na pelerynie, na jednym ramieniu, jest naramiennik weterana z dwóch zakrzywionych, nachodzących na siebie niebieskich płyt, rzeźbionych w kółka i obszytych srebrem."
+		]
+	},
+	"Uniform 4 - Viceroy's Cape": {
+		"text": [
+			"Za prawym stołem na drewnianej podstawie wystawowej stoi mundur: długi, żółty płaszcz z kapturem, z obszyciem z brązu i ciemnym pasem, oraz gładka biała maska w kapturze.",
+			"Krótka niebieska peleryna obszyta srebrem zakrywa ramiona, a ciężka niebieska zbroja okrywa jedno z nich.",
+			"Z drugiego ramienia zwisa peleryna wicekróla, głęboko niebieska, opadająca w grubych fałdach prawie do dolnego brzegu płaszcza."
+		]
+	},
+	"Uniform 5 - Decorated Belt": {
+		"text": [
+			"Za prawym stołem na drewnianej podstawie wystawowej stoi mundur: długi żółty płaszcz ze spiczastym kapturem i gładka, blada maska w kapturze.",
+			"Krótka niebieska peleryna obszyta srebrem zakrywa ramiona, z warstwową niebieską zbroją na jednym z nich i długą niebieską peleryną zwisającą z drugiego.",
+			"Szeroki niebieski pas biegnie skośnie przez pierś, zapięty dużym srebrnym krążkiem."
+		]
+	},
+	"Uniform 6 - Royal Visage": {
+		"text": [
+			"Za prawym stołem na drewnianej podstawie wystawowej stoi mundur: długi, żółty płaszcz z kapturem pod niebieską peleryną, z niebieską zbroją na jednym ramieniu i długą niebieską peleryną zwisającą z drugiego.",
+			"Niebieski pas ze srebrnym krążkiem przecina pierś.",
+			"W kapturze jest biała maska, królewskie oblicze, z oczami obrysowanymi złotem, czerwono-złotą gwiazdą między nimi i dalszym czerwono-złotym wzorem zwijającym się wzdłuż policzka."
+		]
+	},
+	"Uniform 7 - Stornshorud Attire": {
+		"text": [
+			"Za prawym stołem, na drewnianej podstawie wystawowej, stoi strój burzowego całunu, długi, srebrnoszary płaszcz z paskiem i spiczastym kapturem, obszyty jasnym złotem.",
+			"W kapturze jest biała maska ze znakiem czerwono-złotej gwiazdy.",
+			"Na płaszczu leżą niebieska peleryna, warstwowa niebieska zbroja na jednym ramieniu, długa niebieska peleryna zwisająca z drugiego oraz skośny niebieski pas z dużym srebrnym krążkiem."
+		]
+	},
+	"Uniform 8 - Crimson Cloak": {
+		"text": [
+			"Za prawym stołem na drewnianej podstawie wystawowej stoi mundur: długi srebrnoszary płaszcz i kaptur obszyte złotem, z białą maską, która ma czerwono-złotą gwiazdę między oczami.",
+			"Niebieska peleryna zakrywa ramiona, a niebieski pas ze srebrnym krążkiem przecina pierś.",
+			"Jedno ramię ma zbroję z niebieskich płyt obszytych srebrem, a z drugiego zwisa jaskrawoczerwony płaszcz, haftowany wyblakłym złotem w duży herb i zwinięte, liściaste gałązki."
+		]
+	},
+	"Uniform 9 - Queen's Hand Pauldron": {
+		"text": [
+			"Za prawym stołem na drewnianej podstawie wystawowej stoi mundur: długi srebrnoszary płaszcz i kaptur obszyte złotem oraz biała maska z czerwono-złotą gwiazdą między oczami.",
+			"Na jednym ramieniu jest naramiennik Dłoni Królowej, czaszka z ciemnej stali z pustymi oczodołami i haczykowatymi szczękami, a za nią sterczy gęsta kępa czerwonych i pomarańczowych piór.",
+			"Jaskrawoczerwony płaszcz haftowany złotem zwisa spod czaszki, niebieski pas ze srebrnym krążkiem przecina pierś, a warstwowa niebieska zbroja okrywa drugie ramię."
+		]
+	}
+}

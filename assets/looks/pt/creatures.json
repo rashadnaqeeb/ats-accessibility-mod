@@ -1,0 +1,79 @@
+{
+	"Blight Cyst": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			{
+				"storm=no": "Um botão de flor gordo e redondo, azul acinzentado e bem fechado, com um anel de pontas azul-escuro em cima e cinco folhas verdes abertas embaixo.",
+				"storm=yes": "Uma flor enorme azul e violeta, bem aberta, com uma boca com presas no centro."
+			},
+			{
+				"storm=no": "O botão é envolto por pétalas sobrepostas, cobertas de fileiras de relevos claros em forma de V.",
+				"storm=yes": "As pétalas são longas e pontiagudas, e as pontas azul-escuro se curvam para fora."
+			},
+			{
+				"storm=no": "As pontas escuras no alto são as pontas das pétalas, curvadas para fora.",
+				"storm=yes": "Por fora, as pétalas são cinza-violeta, com fileiras de relevos claros em forma de V."
+			},
+			{
+				"storm=no": "Entre as pontas há uma pequena abertura, onde se vê um pouco de vermelho e turquesa por dentro.",
+				"storm=yes": "Por dentro, as pétalas são violeta, e cada uma tem um grupo de manchas turquesa contornadas de vermelho."
+			},
+			{
+				"storm=yes": "A boca tem lábios grossos violeta em volta de uma garganta escura, com presas curvas cor de marfim saindo em todos os ângulos e algo brilhante e azul enrolado entre elas."
+			},
+			{
+				"storm=no": "As folhas são largas e pontiagudas, verdes no meio e amarelas nas bordas.",
+				"storm=yes": "Só a ponta de uma folha verde aparece embaixo da flor."
+			}
+		]
+	},
+	"Blight Fighter Automaton": {
+		"text": [
+			"Um homem de metal alto e magro, com armadura azul-esverdeada amassada, e um canhão curto que sai reto do meio do peito.",
+			"Na cabeça ele tem um funil de metal aberto, largo em cima e cheio de água turquesa-vivo.",
+			"O rosto, embaixo do funil, é uma máscara de ferro estreita com dois olhos redondos e brilhantes, verdes.",
+			"Tábuas quebradas estão presas dos dois lados do pescoço, e uma placa de metal irregular se ergue de cada ombro.",
+			"Os braços são finos, com mais tábuas amarradas em volta dos antebraços, e terminam em dedos grossos de metal articulados.",
+			"As pernas são finas até o joelho, com protetores largos e rebitados sobre as canelas.",
+			"Nas costas ele tem uma caldeira grande e redonda de metal azul e cobre, com canos curvos em gancho saindo em volta dela."
+		]
+	},
+	"Cat": {
+		"text": [
+			"Metade gatinho, metade tubarão: um animal robusto, sem pelo, com quatro patas grossas, uma nadadeira de tubarão nas costas e uma cauda de tubarão.",
+			"A pele lisa é laranja dourado, com manchas mais escuras cor de ferrugem, e o queixo, a garganta e a barriga são brancos.",
+			"A cabeça é larga, com duas orelhas pequenas em forma de nadadeira, e olhos grandes azul-claro com linhas escuras em volta.",
+			"Sardas marrons pontilham as bochechas, com uma fileira de fendas de brânquias curvas atrás de cada uma, e a boca larga se curva para cima num sorriso.",
+			"A nadadeira se ergue entre as omoplatas, alta e pontuda.",
+			"As patas ficam marrom-escuro perto de baixo e terminam em patas grandes e redondas.",
+			"A cauda grossa se estende para trás e termina em dois lóbulos pontudos."
+		]
+	},
+	"Hauler Cart": {
+		"text": [
+			"Um carrinho pequeno e fundo, com quatro rodas, aberto em cima e na frente, com quatro braços finos de metal saindo da frente.",
+			"A estrutura é de metal cinza-azulado amassado, com uma borda grossa em cima e um poste firme em cada canto.",
+			"As laterais são de tábuas marrom-alaranjadas irregulares, com extremidades esfiapadas e um vão entre elas, e tábuas retas e alinhadas na vertical fecham a parte de trás.",
+			"O interior é escuro, e duas faixas curvas de metal cruzam a parte de cima da frente aberta.",
+			"Cada braço tem várias articulações e termina em uma única garra longa e curva. Um braço se estende para cima, além da borda, e os outros três ficam baixos, na frente.",
+			"As rodas são grossas, de oito lados, e ficam bem afastadas do corpo."
+		]
+	},
+	"Large Woodcutter Automaton": {
+		"text": [
+			"Um homem de metal alto e magro, com armadura azul-esverdeada arranhada, e uma serra circular enorme no lugar da mão esquerda.",
+			"Na cabeça ele tem um funil de metal aberto, largo em cima e cheio de água turquesa.",
+			"O rosto, embaixo do funil, é uma máscara de ferro estreita com dois olhos redondos e brilhantes, verdes.",
+			"O peito é um pote redondo de ferro com uma fileira de fendas na vertical, e uma placa de metal irregular se ergue de cada ombro.",
+			"A serra pende quase até o chão, um disco de aço brilhante com dentes longos em gancho e um protetor pesado e arredondado sobre a metade de cima.",
+			"O braço direito termina em dedos grossos de metal, e o pulso é envolto em tábuas lascadas.",
+			"As pernas são finas, com protetores rebitados sobre as canelas.",
+			"Nas costas ele tem uma caldeira grande e redonda de metal azul e cobre, com canos curtos e pontudos saindo em volta dela."
+		]
+	}
+}

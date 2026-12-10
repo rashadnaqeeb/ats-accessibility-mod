@@ -1,0 +1,85 @@
+{
+	"construction": {
+		"text": [
+			{
+				"site=early": "何も覆われていない木製の足場があり、支柱の上に板材の床が組まれ、金属の継ぎ手で留められている。その周りには土ぼこりが舞っている。",
+				"site=middle": "背の高い木製の足場があり、支柱の上に板材の床が組まれ、金属の継ぎ手で留められている。足場の内側には、半分埋まった建物が地面から立ち上がっている。",
+				"site=late": "壁の周りに、低い木製の足場が立っている。"
+			}
+		]
+	},
+	"cysts": {
+		"text": [
+			{
+				"cysts=one&storm=no": "建物に、青みのある灰色の閉じたつぼみが一つ育っている。つぼみは鮮やかな緑の葉の輪の中にある。",
+				"cysts=many&storm=no": "建物に、青みのある灰色の閉じたつぼみが複数育っている。どのつぼみも鮮やかな緑の葉の輪の中にある。",
+				"cysts=one&storm=yes": "建物に、巨大な開いた花が一つ育っている。花びらは淡い紫で先は濃い青をしており、赤と青緑の斑点がある。",
+				"cysts=many&storm=yes": "建物に、巨大な開いた花が複数育っている。花びらは淡い紫で先は濃い青をしており、赤と青緑の斑点がある。"
+			}
+		]
+	},
+	"fog": {
+		"text": [
+			{
+				"biome=Bay&season=Drizzle": "濃い深い青緑の霧が空き地全体を覆い、縁を囲む木々のところまで達している。",
+				"biome=Bay&season=Clearance": "濃い明るい青緑の霧が空き地全体を覆い、縁を囲む木々のところまで達している。",
+				"biome=Bay&season=Storm": "濃い深い紺色の霧が空き地全体を覆い、縁を囲む木々のところまで達している。",
+				"biome=Cave&season=Drizzle": "濃いスチールブルーの霧が空き地全体を覆い、縁を囲む木々のところまで達している。",
+				"biome=Cave&season=Clearance": "濃い淡い青みのある灰色の霧が、ほとんど白に近い色で空き地全体を覆い、縁を囲む木々のところまで達している。",
+				"biome=Cave&season=Storm": "濃い深い青の霧が空き地全体を覆い、縁を囲む木々のところまで達している。",
+				"biome=Coral Forest&season=Drizzle": "濃い青紫の霧が、やや明るい青の斑を交えて空き地全体を覆い、縁を囲む木々のところまで達している。",
+				"biome=Coral Forest&season=Clearance": "濃い紫の霧が、マゼンタに近い色で空き地全体を覆い、縁を囲む木々のところまで達している。",
+				"biome=Coral Forest&season=Storm": "濃い深い青紫の霧が空き地全体を覆い、縁を囲む木々のところまで達している。",
+				"biome=Cursed Royal Woodlands&season=Drizzle": "濃い深い紺色の霧が空き地全体を覆い、縁を囲む木々のところまで達している。",
+				"biome=Cursed Royal Woodlands&season=Clearance": "濃い明るい青緑がかった青の霧が空き地全体を覆い、縁を囲む木々のところまで達している。",
+				"biome=Cursed Royal Woodlands&season=Storm": "濃い深いロイヤルブルーの霧が空き地全体を覆い、縁を囲む木々のところまで達している。",
+				"biome=Moorlands&season=Drizzle": "濃い淡い空色の霧が空き地全体を覆い、縁を囲む木々のところまで達している。",
+				"biome=Moorlands&season=Clearance": "濃い非常に淡い白っぽい青の霧が空き地全体を覆い、縁を囲む木々のところまで達している。",
+				"biome=Moorlands&season=Storm": "濃い中間の明るさの青の霧が空き地全体を覆い、縁を囲む木々のところまで達している。",
+				"biome=Poro Biome&season=Drizzle": "濃いシーグリーンの霧が空き地全体を覆い、縁を囲む木々のところまで達している。",
+				"biome=Poro Biome&season=Clearance": "濃い鮮やかな青緑の霧が空き地全体を覆い、縁を囲む木々のところまで達している。",
+				"biome=Poro Biome&season=Storm": "濃い暗い青緑の霧が、縁に向かって紺色になりながら空き地全体を覆い、縁を囲む木々のところまで達している。",
+				"biome=Royal Woodlands&season=Drizzle": "濃い青みのある灰色の霧が空き地全体を覆い、縁を囲む木々のところまで達している。",
+				"biome=Royal Woodlands&season=Clearance": "濃い淡い灰色の霧が、かすかなライラック色を帯びて空き地全体を覆い、縁を囲む木々のところまで達している。",
+				"biome=Royal Woodlands&season=Storm": "濃い深い青の霧が、かすかな紫を帯びて空き地全体を覆い、縁を囲む木々のところまで達している。",
+				"biome=Sealed Biome&season=Drizzle": "濃い鮮やかな青の霧が、やや明るい帯を交えて空き地全体を覆い、縁を囲む木々のところまで達している。",
+				"biome=Sealed Biome&season=Clearance": "濃いくすんだ紫の霧が空き地全体を覆い、縁を囲む木々のところまで達している。",
+				"biome=Sealed Biome&season=Storm": "濃い非常に暗い紺色の霧が、ほとんど黒に近い色で空き地全体を覆い、縁を囲む木々のところまで達している。",
+				"biome=Wasteland&season=Drizzle": "濃いほこりっぽい黄みのある茶色の霧が空き地全体を覆い、縁を囲む木々のところまで達している。",
+				"biome=Wasteland&season=Clearance": "濃い黄金色がかった黄土色の霧が、マスタードイエローに近い色で空き地全体を覆い、縁を囲む木々のところまで達している。",
+				"biome=Wasteland&season=Storm": "濃いくすんだ暗い茶色の霧が、わずかに薄紫を帯びて空き地全体を覆い、縁を囲む木々のところまで達している。",
+				"biome=The Marshlands&season=Drizzle": "淡い青みのある灰色の糸の網が空き地全体を覆い、縁を囲む木々のところまで達している。網の下の地面は、黒に近い暗い青で、隙間から錆びたオレンジ色がのぞいている。",
+				"biome=The Marshlands&season=Clearance": "淡い色の糸の網が空き地全体を覆い、縁を囲む木々のところまで達している。網の下の地面は藍色で、隙間から薄暗い錆びたオレンジ色がのぞいている。",
+				"biome=The Marshlands&season=Storm": "淡い青みのある灰色の糸の網が空き地全体を覆い、縁を囲む木々のところまで達している。網の下の地面は暗い紺色で、隙間からのぞく錆びたオレンジ色はわずかである。",
+				"biome=other": "濃い霧が空き地全体を覆い、縁を囲む木々のところまで達している。"
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "霧の表面はなめらかで、やや暗いかすかな筋が、長く斜めの帯になって横切っている。",
+				"biome=Cursed Royal Woodlands": "霧の表面を、黒に近い暗い筋が多数、長く斜めの帯になって横切っている。",
+				"biome=Moorlands": "霧の表面はなめらかで、やや暗いやわらかな雲の斑が横切っている。"
+			},
+			{
+				"biome=Bay,Cave,Coral Forest,Cursed Royal Woodlands,Moorlands,Poro Biome,Royal Woodlands,Sealed Biome,Wasteland,other": "霧の下の地面は、まったく見えない。"
+			},
+			{
+				"marker=dangerous": "空き地の中央の上に、淡い骨色の獣の頭骨が正面向きに浮かんでおり、鼻先は細長く、歯がむき出しになっている。濃い茶色の大きな二本の角が頭の左右に巻き出ており、先は固い渦巻きで、角には小さなとげがある。",
+				"marker=forbidden": "空き地の中央の上に、黒いとげのある盾が浮かんでおり、尖った耳のある狼の頭の形をして、縁には赤い光がある。盾の上には、うなる獣の淡い骨色の頭骨があり、目は赤く光り、額には暗い割れ目が走り、大きく開いた顎には長い牙が並んでいる。",
+				"marker=none&info=yes": "空き地の中央の上に、縁の暗い小さなオレンジ色の菱形が浮かんでおり、黒い文字のiがある。"
+			},
+			{
+				"marker=dangerous&info=yes": "右の角の先の横に、縁の暗い小さなオレンジ色の菱形があり、黒い文字のiがある。",
+				"marker=forbidden&info=yes": "盾の右上に、縁の暗い小さなオレンジ色の菱形があり、黒い文字のiがある。"
+			}
+		]
+	},
+	"worldfog": {
+		"text": [
+			"濃い青の嵐の雲が大地を覆っており、紺色とスレートグレーの重い渦巻く層になっている。",
+			"雲の中を細い雨の筋が降っており、かすかな暗いジグザグの線が数本、雲を横切っている。",
+			"雲の下の大地は、まったく見えない。",
+			{
+				"marker=object": "雲の上に、金色のクエスチョンマークが浮かんでいる。"
+			}
+		]
+	}
+}

@@ -1,0 +1,20 @@
+{
+	"BlueFaction": {
+		"text": [
+			"Plamen vytesaný ze světlého, žilkovaného kamene na jasně modrém podkladu.",
+			"Jeho spodní okraj je odříznutý podél zubaté čáry a pod ním a podél boku vedou klikaté blesky."
+		]
+	},
+	"GreenFaction": {
+		"text": [
+			"Plamen vytesaný ze světlého, žilkovaného kamene na jasně zeleném podkladu.",
+			"Jeho střed je vyříznutý do tvaru ostnité rostliny a kolem něj se vinou zakřivené trny a stonky."
+		]
+	},
+	"OrangeFaction": {
+		"text": [
+			"Plamen vytesaný ze světlého, žilkovaného kamene na tmavě oranžovém podkladu.",
+			"Zespodu do něj zasahují tři ostré, úzké mezery, prostřední z nich mnohem nejvyšší, a pod ním stojí špička kamenného jehlanu."
+		]
+	}
+}

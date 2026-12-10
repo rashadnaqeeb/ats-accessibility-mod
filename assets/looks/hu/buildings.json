@@ -1,0 +1,2671 @@
+{
+	"Academy": {
+		"text": [
+			"Egy kékesszürke kőből épült kis kastély, a hátsó oldal közepén magas toronnyal, és mindkét első sarkán egy-egy alacsonyabb toronnyal.",
+			"Mindhárom toronynak meredek, csúcsos kék teteje van lekerekített zsindelyekkel, és a csúcson egy vékony rézcsúcsdísz áll.",
+			"Réz tüskék sora fut körbe minden tető alján, minden sarkon egy magasabb, szakállas tüskével.",
+			"Mindkét első toronyban van egy csúcsíves, színes üvegablak, majdnem két emelet magas, élénkpiros, rajta fekete vonalak ágaznak szét.",
+			"E tornyok között széles kőlépcsők vezetnek fel három oldalról egy keskeny, sötétpiros kétszárnyú ajtóhoz, amelynek hullámos rézkerete van.",
+			"Az ajtó fölött egy denevér ezüstszürke faragása látható, előre dőlve, felemelt szárnyakkal és felmeredő hosszú fülekkel.",
+			"Hátul egy rézzel szegett kék tető lejt le a magas torony mindkét oldalán, két kis piros ablak fölött."
+		]
+	},
+	"Advanced Rain Catcher": {
+		"text": [
+			"Egy hosszú fa fészer rövid, vastag oszlopokon, lapos tetővel, és két nagy, kerek, kék fémtartály áll a jobb végénél.",
+			"A tartályokon sárgaréz abroncsok vannak, és nagyjából olyan magasak, mint a fészer.",
+			"A hátsó tartály tetején egy széles, nyitott tölcsér van, benne élénkkék vízzel.",
+			"Az első tartály tetejéről egy vastag cső hajlik át a fészer tetejére.",
+			"A tető deszkákból készült, a hátsó széle mentén két kerek, izzó kék vizű medence van, görbe fémrudakkal letakarva.",
+			"A falak sárga deszkák, alul zöld sávval.",
+			"Az eleje bal végén egy rövid fa létra vezet fel egy kis tornácra és egy piros ajtóhoz, lejtős piros tető alatt.",
+			"A tornác jobb oldalán két kék cső jön ki a falból és hajlik le a földbe, két kék vizes hordó és néhány zöld tégely mellett.",
+			"A hátsó falon egy kék üvegcső, egy kis sárgaréz és kék gép, és egy nagy piros szelepkerék van."
+		]
+	},
+	"Alchemist Hut": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy alacsony, téglalap alapú fehér épület lila tetővel, és egy nagyon vastag kék cső fut a tető tetejétől le egy jobb oldali fémtartályhoz.",
+			"A tető mind a négy oldalról enyhén emelkedik egy kis lapos tetőig, rajta fényes sárgaréz kupola.",
+			{
+				"working=yes": "Fehér gőz tör elő a kupola alapja mellett."
+			},
+			"A cső a kupola mellett lép ki, oldalra fut egy piros szelepkerék mellett, és egyenesen lehajlik a tartályba.",
+			"A tartály tompa kék fémből készült, oldalára fektetett kerek hordó, sárgaréz békaarcokkal díszítve, amelyeknek élénkkék szemük és széles szájuk van.",
+			{
+				"working=yes": "Fehér gőz tör elő a tartály elülső végén lévő hajlított csőből."
+			},
+			"Sárgarézzel összekötött sötétkék vékony csövek futnak körbe a tető szélén.",
+			"A falakon felül halvány kékeszöld minta fut, a sarkokon sárgaréz bordák vannak, amelyek alul kifelé ívelnek.",
+			"Az elülső ajtó keskeny csúcsíves boltív, mellette a falon két üveghenger van élénkkék vízzel.",
+			"Hátul két keskeny, sötét ablak van sárgaréz keretben."
+		]
+	},
+	"Altar": {
+		"text": [
+			"Egy magas, kerek, részben romos kőtemplom, alul vastag oszlopokból álló gyűrűvel, fölötte két kerek emelettel, a tetején pedig törött kupolával.",
+			"A kő mohás és kékeszöld, elszíneződött rézsávokkal és rézszegélyekkel.",
+			"Az oszlopok halvány kőlapokból álló széles, kerek padlón állnak, amelybe ívelt rézvonalak vannak beágyazva.",
+			"Ezek tartják az alsó emeletet, ami egy széles falgyűrű.",
+			"A felső emelet keskenyebb, néhány rézkeretes csúcsíves ablakkal, és ívelt kőbordák dőlnek felé az alsó fal tetejéről.",
+			"További kőbordák ívelnek fel a kupola körül, és nem érnek össze a tetején.",
+			"Köztük csak a kupola halványzöld téglájának szaggatott foltjai maradtak meg.",
+			"Hátul egy barnás kőlap áll a kupola egyik résében, rajta fekete nap hullámos sugarakkal és izzó narancssárga középponttal."
+		]
+	},
+	"Apothecary": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy fehér épület lekerekített végekkel és lila tetővel, és egy nagyon vastag kék cső jön ki a tetejéből, és hajlik le elöl a földig.",
+			"A tető lágy, kerek rétegekben emelkedik, mindegyik kisebb az alatta lévőnél, egy kis lapos tetőig.",
+			"A tető alján egy széles sárgaréz és halvány türkiz szegély van, benne sötétkék vékony csövek darabjaival.",
+			"A lapos tetőn egy sárgaréz kupola ül egy kerek kék talapzaton.",
+			{
+				"working=yes": "Szürke füst száll fel a kupola tetejéből."
+			},
+			"A cső a kupola mellett jön ki, és átível a szegélyen, a falon lefelé futó szakaszán egy piros szelepkerékkel.",
+			"Sárgaréz bordák állnak a fehér falakon, és alul kifelé ívelnek.",
+			"Elöl az ajtónyílás keskeny csúcsíves boltív, fölötte mélylila szövet van ráterítve, mellette egy fatábla.",
+			"Az ajtónyílás körül egy hordó izzó kék víz, kerek kék tégelyek, és egy láda áll, tetején egy kosár halvány gombával.",
+			"A hátsó falon két sárgaréz végű kék henger fekszik egymás fölött, alattuk egy kerek kék drágakővel.",
+			{
+				"working=yes": "Fehér gőzsugár tör elő a drágakő mellett a hátsó falon."
+			}
+		]
+	},
+	"Artisan": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy műhely fehér falakkal és egy lekerekített tetővel, amely nagyrészt színes üvegből készült.",
+			"Az üveg hátul és mindkét végén lehajlik, kék, ibolya és lime-zöld mintás, kidudorodó táblákból, sárgaréz rácsban tartva.",
+			"Elöl a tető egy lapos fehér falban végződik, amelynek közepén egy kis kék üvegtábla van.",
+			"A legtetején lapos és sötét, és rajta egy sárgaréz kupola és egy magasabb üveghenger áll, tele élénkkék vízzel, hegyes sárgaréz sapkával.",
+			{
+				"working=yes": "Szürke füst száll fel a kupolából, és fehér gőz csap ki az üveghenger tövénél."
+			},
+			"Kék vékony csövek futnak a tető alsó széle körül, és a falak mentén sárgaréz bordák alul kifelé ívelnek.",
+			{
+				"storm=no": "A csúcsíves bejárat fölött egy lila napellenző van összehajtva a tagolt sárgaréz karjain, alatta egymásra rakott ládák és egy hordó izzó kék víz áll.",
+				"storm=yes": "A csúcsíves bejárat fölött egy lila napellenző messze kinyúlik a tagolt sárgaréz karjain, és letakar néhány egymásra rakott ládát és egy hordó vizet."
+			},
+			"Az elülső fal jobb végén egy cső jön le a tetőről egy vastag, álló kék kazánba, amelyen egy kerek kék drágakő van.",
+			{
+				"working=yes": "Fehér gőz tör elő a kazán mellett."
+			}
+		]
+	},
+	"Bakery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy fehér kő házikó három részből: bal oldalon egy deszkaterasz, középen egy lapos tetejű szoba, jobb oldalon pedig egy magasabb rész meredek kék tetővel.",
+			"A teraszon kékesszürke téglából épült kupolás kenyérsütő kemence áll, nyílásában parázsló izzó szénnel és egy alacsony kőkéménnyel, amelyen narancssárga agyag sapka van.",
+			"A kemence mellett egy piros ajtó vezet a középső szobába.",
+			"Rövid kőlépcső vezet fel a terasz elejére, mellette egy pajzs alakú fatábla lóg egy hosszú konzolon.",
+			"A középső szoba lapos tetején zsákok, ládák és hasogatott farönkök vannak felhalmozva, közöttük egy vastag kék fémkémény áll.",
+			{
+				"working=yes": "Szürke füst száll fel a fémkéményből és a kemence kéményéből."
+			},
+			"A meredek tetőt mohás pala borítja, alul kifelé ível, mindkét szélén vastag ívelt gerendákkal.",
+			{
+				"working=no": "A fehér kőfalakon csúcsíves ablakok vannak borostyánszínű üveggel és sötét, ágazó rácsokkal.",
+				"working=yes": "Narancssárga fény ragyog ki a fehér kőfalak csúcsíves ablakaiból."
+			},
+			"Az egész házikó sötét kőből készült alacsony boltíveken áll."
+		]
+	},
+	"Bat House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Egy magas, keskeny torony sötét kékesszürke kőből, rézzel szegve, két alacsonyabb szárnnyal, az egyik elöl, a másik oldalt.",
+			"A torony teteje alul széles, és meredeken emelkedik egy hosszú, vékony csúcsig.",
+			"Mélykék, lekerekített végű zsindely borítja, és a négy sarkán a rézszegélyek horogban ívelnek fel.",
+			"Éles réztüskék állnak a szárnyak sarkain, és a keskeny, csúcsíves ablakok élénkpirosak.",
+			{
+				"level=0,1": "Az elülső szárnynak saját kis kék teteje van, elöl csúcsíves rézboltívvel.",
+				"level=2": "Az elülső szárnynak saját kis kék teteje van, a tetején fekete vastüskékkel, elöl csúcsíves rézboltívvel."
+			},
+			"E boltív alatt van a bejárat, egy pár sötétpiros ajtó hullámos, csúcsíves rézkeretben.",
+			{
+				"level=2": "Hosszú, élénkpiros, hegyes végű zászlók lógnak az ajtók két oldalán."
+			},
+			{
+				"level=0": "Az oldalsó szárny lapos tetején egy vastag rézkazán fekszik.",
+				"level=1,2": "Az oldalsó szárny lapos tetején egy vastag rézkazán fekszik, belőle egy vékonyabb cső emelkedik fel egy hegyes sapkáig."
+			},
+			{
+				"level=0": "A két szárny közötti sarokban egy alacsony, kerek rézkohó áll, narancssárga tűz látszik ki a réseiből, és sötét fedelét félholdak mintázzák.",
+				"level=1,2": "A két szárny közötti sarokban egy kerek rézkohó áll, narancssárga tűz látszik ki a réseiből, és egy vastag rézkémény emelkedik ki belőle a torony tetejének alsó széle mellett, egy négyágú csillag alakú pereméig."
+			}
+		]
+	},
+	"Bath House": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy fehér épület lekerekített sarkokkal, bal oldalán két emelet magas, jobb oldalán egy emelet magas.",
+			"A magas résznek alacsony, lejtős lila teteje van.",
+			"Ezen a tetőn három dolog áll: egy izzó kék üveghenger hegyes sárgaréz sapkával, egy kis sárgaréz kupola, és egy rövid kék cső, amely boltívvé van hajlítva.",
+			"Az alacsony résznek lekerekített, színes üvegből készült teteje van, kék, ibolya és élénkzöld táblákkal, sárgaréz keretben.",
+			{
+				"storm=no": "Az üvegtető fölött egy lila szövet napellenző lóg félig összehajtva sárgaréz rudakon.",
+				"storm=yes": "Az üvegtető fölött egy lila szövet napellenző van szélesre kiterítve sárgaréz rudakon."
+			},
+			"Sárgaréz vápa fut körbe mindkét emelet tetején, benne kék csövekkel.",
+			{
+				"storm=no": "Elöl, földszinten ajtónyílások sora van, fölöttük egy lila napellenző a falhoz hajtva, hajlított sárgaréz karokon.",
+				"storm=yes": "Elöl, földszinten ajtónyílások sora van, egy lila napellenző alatt, amely messze kinyúlik sárgaréz karokon."
+			},
+			"Vastag kék csövek vannak egymásra rakva a bal oldali végfalnál, és két izzó kék üvegcső van felszerelve a jobb oldalin."
+		]
+	},
+	"Bats Shrine": {
+		"text": [
+			"Egy kicsi, keskeny kastély sötét kékesszürke kőből, négyzet alakú földszinttel és két négyzet alakú toronnyal a tetején, az egyik sokkal magasabb a másiknál.",
+			"A magas torony a hátsó sarokban áll, az alacsony pedig az elülső sarokban, átlósan szemben vele.",
+			"Mindegyik toronynak meredek, csúcsos teteje van kék pikkelyekből, a csúcson egy hosszú réztüskével, és minden sarkon még egy-egy.",
+			"A magas toronynak mindkét külső falán van egy hosszú, csúcsíves, sötétpiros üvegű ablak, az alacsonynak pedig kisebb, élénkpiros ablakai vannak, mind rézkeretben.",
+			"Az alacsony torony két oldalán egy kis kék tető lejt le egy tüskékkel borított rézcsúcsdíszig.",
+			"E tetők alatt a földszint két elülső fala nyitott, mindegyiken alacsony kőboltívek sorával.",
+			"Az alacsony torony alatt egy szarvakkal és denevérszárnyakkal ellátott kő vízköpő hajol ki a sarokból.",
+			"Keskeny piros zászlók lógnak a vízköpő alatt és a két tüskés csúcsdísz alatt."
+		]
+	},
+	"Beanery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy kis faház lekerekített zöld tetővel, és a jobb oldalán egy nyitott terasz, rajta két nagy üsttel.",
+			"Egy széles halványzöld kősáv fut a tető tetején, finom körökkel és rombuszokkal faragva.",
+			"Alatta a tetőt élénkzöld, levél alakú zsindely borítja, és ugyanezekből a zsindelyekből egy rojt lóg ki a falak fölé.",
+			"Az elülső lejtő közepén csavarodott barna gyökerek hálója van, benne csillogó kék ovális alakokkal.",
+			"A bal végén egy hegyes sapkájú kék fémkémény emelkedik ki a tető hátuljából.",
+			{
+				"working=yes": "Szürke füst száll fel a kéményből."
+			},
+			"A falak szürkéskék fából vannak, görbe fatörzsek között, és az elülső törzseken kék üveggömbök vannak.",
+			{
+				"working=no": "A kis csúcsíves ablakokban mintás kék üveg van egy kis narancsszínnel.",
+				"working=yes": "Élénk türkiz fény ragyog ki a kis csúcsíves ablakokból."
+			},
+			"Az elülső ajtó egy kis csúcsíves boltív halvány rácsokkal, saját kis tornácban.",
+			"A teraszon lévő üstök sötét fémből vannak, fedelük van, és az alsó felük tompa pirosan izzik.",
+			"A ház és a terasz közös kőalapon áll, amelybe egymásba fonódó indákat faragtak."
+		]
+	},
+	"Beaver House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Egy kis, négyzet alakú faház vastag, lekerekített tetővel, és a tetején egy nagyon széles fatuskó áll.",
+			"A tuskó halvány, szaggatott szélű, belül az évgyűrűi látszanak, és mohás sziklatömbök és leveles növények veszik körül.",
+			{
+				"level=1,2": "Fémpántokkal összekötött, vágott farönkök kötegei dőlnek a tuskónak két oldalon."
+			},
+			"A tuskó alatt a tető rongyos rétegekben szélesedik fazsindelyekből, felül rozsdás narancssárga, alul halvány szürkésbarna.",
+			{
+				"level=1,2": "A tető elején egy kis padlásablak van lekerekített tetővel, belül sötét, vastag fa boltív alatt."
+			},
+			{
+				"level=0": "Hatalmas vöröses farönkök élesen csúcsos végekkel fekszenek a tető elülső és hátsó széle mentén, és az elülsőbe egy kis, rövid sugarakkal ellátott félkör van faragva.",
+				"level=1,2": "Hatalmas vöröses farönkök élesen csúcsos végekkel, kék fémmel átkötve, fekszenek a tető elülső és hátsó széle mentén, és az elülsőbe egy kis, rövid sugarakkal ellátott félkör van faragva."
+			},
+			"Négy egész fatörzs tartja a ház sarkait, letört ágak tüskés csonkjaival és a földön szétterülő gyökerekkel.",
+			"A köztük lévő falak szürkésbarna deszkák, alul cikcakkban beszőtt fa csíkokkal.",
+			"Az elülső ajtó alacsony és kerek, kékeszöld deszkákból készült, vastag fa kerettel.",
+			{
+				"level=2": "Az ajtó fölött egy narancssárga szövet napellenző lóg sárga kavargó mintákkal és kék rombuszokkal, és az ajtó mellett egy hordó élénkkék víz, egy agyagtégely és egy fejsze áll."
+			}
+		]
+	},
+	"Big Shelter": {
+		"states": {
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy kétemeletes faház, egyszerű és megviselt, az egyik oldalán erkéllyel.",
+			"Elöl egy hosszú, lejtős tető fut a ház tetejétől majdnem az ajtóig, fakó kékeszöld és barnás egyenetlen zsindelyekkel borítva.",
+			{
+				"livedin=no": "Egy kis ablak saját csúcsos tetővel áll ki a lejtőből, és a ház körül további kis ablakok vannak, mind borostyánszínű üveggel.",
+				"livedin=yes": "Egy kis ablak saját csúcsos tetővel áll ki a lejtőből, és a ház körül további kis ablakok vannak, mindegyikből narancssárga fény ragyog ki."
+			},
+			"A lejtő mögött a ház teteje majdnem lapos, deszkákkal borított, és az egyik végén egy vastag kékesszürke fémkémény áll széles peremmel.",
+			"A falak függőleges szürkésbarna deszkák nehéz gerendák között, elöl egy négyzet alakú piros ajtóval.",
+			"Az erkély vastag oszlopokon áll, az emeleti szinttel egy magasságban.",
+			"Egy második piros ajtó nyílik rá, egy cikcakk mintás kis napellenző alatt, alatta ládák és zöld tégelyek vannak tárolva."
+		]
+	},
+	"Biome Black Market": {
+		"text": [
+			"Egy nagy faszekér lekerekített tetővel, négy kiélezett cölöpcsoport között parkolva.",
+			"A tető élénkpiros deszkákból áll, az alatta lévő oldalak sötétkékek, egymás körül tekeredő fehér szalagokkal festve.",
+			"Egy kékeszöld szövet fekszik a tető közepén, és egy hegyes zöld zászló lóg le róla mindkét oldalon.",
+			"A szekérnek alacsony, sárgás deszkákból készült pereme és négy nagy küllős kereke van.",
+			"Az egyik végén néhány lépcsőfok vezet fel egy kerek faajtóhoz, és egy vas lámpás izzik narancssárgán egy gerendán fölöttük.",
+			"Az egyik hosszú oldal mellett fekete vasrudakból álló magas ketrec áll, nyitott ajtóval, és üres.",
+			"A cölöpök vastag oszlopok halvány csúcsokkal és tüskés fém gallérokkal, és a szekér minden sarkánál van egy csoport.",
+			"A cölöpök és a szekér között ládák, egy zsák, egy kád élénkkék víz és egy zárt kincsesláda van."
+		]
+	},
+	"Biome Grass Spawner": {
+		"text": [
+			"Egy magas, vad fű sűrű foltja.",
+			"A fűszálak szélesek, hegyesek és enyhén görbültek, a tövüknél sötétzöldek, a hegyüknél világoszöldek.",
+			"Olyan sűrűn nőnek, hogy nem látszik föld közöttük, és minden irányba hajlanak, a legmagasabbak a közepén állnak."
+		]
+	},
+	"Biome Perk Crafter": {
+		"text": [
+			"Arannyal szegett fekete kőből épült kovácsműhely, L alakú, egy szárnya hátul keresztben, egy pedig előre nyúlik a jobb oldalon.",
+			"Egy vastag, nyolcszögletű torony áll az elülső szárnyon, és magas sárga és narancssárga láng emelkedik fel nyitott tetejéből.",
+			"A torony oldalain hosszú, keskeny rések sárgán izzanak, és a torony alja körül a tető fekete rács, amelyen át tűz izzik.",
+			"E szárny elején lépcső vezet fel egy széles, narancssárga fénnyel megvilágított bejárathoz.",
+			"A bejárat fölött egy nagy sárkányfej van, keskeny narancssárga szemekkel, lefelé mutató ezüst orral, és homlokától hátrafelé arany lemezek legyezője terül szét.",
+			"A hátsó szárnynak lekerekített teteje van nehéz, sötétszürke zsindelyekből, benne izzó nyílások sorával.",
+			"A torony mögött egy sötétpiros kémény emelkedik ki ebből a tetőből, a teteje felé keskenyebb, a nyakán arany lemezekkel, és egy vastag fekete cső fut a tetőn mellette.",
+			"A falakban arany keretes kis ablakok izzanak narancssárgán."
+		]
+	},
+	"Biome Poro": {
+		"text": [
+			"Egy hatalmas, nehéz lény medve testtel és rövid, sötét csőrrel, egy kis karámban a hátsó lábain egyenesen állva.",
+			"Sima bundája a fején és a vállán fehér, a lábán világoskék, a hasán széles aranysárga folttal.",
+			"A feje kerek, a tetején egy kis bojttal, kis kerek füllel, és mindkét arca mellett egy sötét, hegyes bojt lóg.",
+			"Nagy, sötét, szelíd szeme van, közte és a csőr között egy kevés sárgával.",
+			"A karjai hosszúak és vastagok, a mancsain sötét karmokkal, a lábai pedig rövidek.",
+			"A karámnak csak a sarkai vannak bekerítve, alacsony korlátokkal vastag, faragott faoszlopok között.",
+			"Az egyik sarokban egy fa vályú van tele nagy zöld levelekkel és ágakkal, egy másikban pedig egy vályú élénkkék víz és egy kerek fazék."
+		]
+	},
+	"Blight Post": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy kétemeletes épület meredek piros tetővel, a tetőn áthaladó négyzet alakú őrtoronnyal, és az egyik oldala mentén egy megemelt faterasszal.",
+			"Az alsó falak fehér kőből vannak, a felső falak pedig sárga deszkák nehéz gerendák között.",
+			"A torony tetején egy nyitott, korlátos emelvény van.",
+			"Elöl, a tető csúcsa alatt, egy kerek sötét fém pajzs lóg két keskeny piros zászló között.",
+			"A pajzs alatt széles lépcső vezet fel egy nyitott tornácra, amely tele van parafa dugós kerek kék lombikokkal.",
+			"A terasz oszlopokon áll, az emeleti szinttel egy magasságban, és alatta még sok lombik van tárolva, két magas kék tartály mellett.",
+			{
+				"working=yes": "Fehér gőz csap ki a tartályok alján."
+			},
+			"Egy durva létra vezet a földről a teraszra, egy másik pedig a teraszról a torony tetejére.",
+			{
+				"level=0": "Egy fa láda és néhány lombik áll a teraszon.",
+				"level=1": "A teraszon egy nehéz fegyver, hosszú kékeszöld csövekkel és egy tömlővel, egy ládának támasztva fekszik, körülötte néhány lombikkal.",
+				"level=2": "A teraszon egy nehéz fegyver, hosszú kékeszöld csövekkel és egy tömlővel, egy ládának támasztva fekszik, mellette egy nagy, vaspántos fa tárolóláda."
+			},
+			"Az épület átellenes oldalán egy vastag kék cső sárgaréz gallérokkal és egy piros szelepkerékkel fut a fal mentén.",
+			{
+				"working=no": "A cső alatt két keskeny, csúcsíves borostyánszínű üvegű ablak van.",
+				"working=yes": "A cső alatt narancssárga fény ragyog ki két keskeny, csúcsíves ablakból."
+			}
+		]
+	},
+	"Brewery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy kis fehér kőház meredek kék tetővel, és egy hatalmas üst áll a bal oldalán, pereme majdnem egy magasságban van a falak tetejével.",
+			"Az üst sötét fémből van, alul tompa pirosan izzik, és tele van élénkkék, buborékoló folyadékkal.",
+			{
+				"working=yes": "Vékony gőz száll fel az üstben lévő folyadékból."
+			},
+			"Az üst alatt egy kerek vaskohó van, piros fény látszik ki a rácsain, és egy kék cső fut ki a hátsó részéből a földbe.",
+			{
+				"working=yes": "Fehér gőz tör elő a kohó mögötti csőből."
+			},
+			"Egy vastagabb kék cső jön ki a tető hátuljából, és hajlik át az üst hátuljához, a vége közelében egy piros szelepkerékkel.",
+			"A tetőt mohás pala borítja, alul kifelé ível, mindkét szélén vastag ívelt gerendákkal.",
+			"A tető teteje fölött egy hatalmas kivájt farönk fekszik, az üst felőli végén alacsonyan, a másik végén felfelé ívelve, ahol egy fa oszlop tartja.",
+			"Elöl sima, ívelt oldalú kőlépcső vezet fel egy piros ajtóhoz, és a lépcső bal oldalán három hordó és egy zöld fazék áll.",
+			{
+				"working=no": "A hátsó és a jobb oldali falban csúcsíves ablakok vannak borostyánszínű üveggel.",
+				"working=yes": "Narancssárga fény ragyog ki a hátsó és a jobb oldali fal csúcsíves ablakaiból."
+			}
+		]
+	},
+	"Brick Oven": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy alacsony, téglalap alapú kőház lapos deszkatetővel, amelynek a hátához egy alacsony torony csatlakozik, tetején egy nagy, kupolás téglakemencével.",
+			"A kemence kékesszürke téglából épült, és egy magas kőkémény vastag narancssárga agyagsapkával emelkedik ki a kupola tetejéből.",
+			{
+				"working=yes": "Vékony szürke füst száll fel az agyagsapkából."
+			},
+			"A kemence alatti torony fehér kőből és fából van, sok lapos oldalú, és a hátulján egy piros szelepkerék van.",
+			"Egy vastag kék cső jön ki a kemence elejéből, átfut a házikó tetején, és lehajlik a deszkákon át, a tetején még egy piros szelepkerékkel.",
+			"A házikónak fehér kőfalai és vastag gerendaoszlopai vannak.",
+			"Elöl egy piros ajtó van, egy krémszínű, sárga és zöld szövet napellenző alatt.",
+			{
+				"working=no": "Elöl és hátul is van egy magas, csúcsíves ablak borostyánszínű üveggel és ívelt sötét rácsokkal.",
+				"working=yes": "Narancssárga fény ragyog ki egy magas, csúcsíves ablakból elöl és egy másikból hátul."
+			}
+		]
+	},
+	"Brickyard": {
+		"text": [
+			"Egy négyzet alakú kő udvar alacsony kőkorláttal körülvéve, elöl egy kapuval, és a hátsó jobb sarokban egy kis kunyhóval, meredek tetővel.",
+			"A kapu két oszlop, alul kékre festve, amelyek egy hosszú, élénkkék vízzel teli kővályút tartanak.",
+			"A kunyhónak sötét kőfalai vannak, és egy nyitott boltíves bejárata a kapu felé néz.",
+			"A boltív fölött egy halványzöld kőből faragott békafej néz ki a tető elejéből, nehéz szemhéjakkal és tátott széles szájjal.",
+			"A béka mögött a tetőt mélykék zsindely borítja, rajta sárgászöld moha nő, és egy keskeny csatorna kék víz fut a legtetején.",
+			"Egy narancssárga és égszínkék, kavargó mintás szövet napellenző nyúlik ki az udvar fölé a kunyhó bal oldaláról.",
+			"Az udvar zöldes kőburkolatán egy hatalmas szürke kőtömb van, tetején egy csákánnyal, és néhány sötét, sima rög fadeszkákon."
+		]
+	},
+	"Brineworks": {
+		"text": [
+			"Egy kis épület sötét kékesszürke kőből, meredek kék tetővel, és a nyitott elülső oldalán oszlopok sorával.",
+			"A tetőt nagy, mélykék, lekerekített végű zsindely borítja, és a tetején egy hegyes rudakból álló fekete vaskerítés fut.",
+			"Vastag rézszegély fut fel a tető mindkét végén egy csúcsig.",
+			"A tető elején, alul, egy kis kő háromszög van rézkeretben, két vékony réztüske között.",
+			"Alatta sötét kőlépcső vezet fel az oszlopokhoz, amelyeknek réz talpuk van.",
+			"Az oszlopok mögött egymásra rakott zsákok, egy fazék, egy parafa dugós lombik és egy magas hordó élénkkék víz áll.",
+			"Az épület két vége is nyitott, mindegyiknél egy piros függöny van felül felhúzva, és egy lapát dől az egyik elülső sarkának.",
+			"A hátsó fal tömör kő, és két vastag kék cső jön ki belőle és hajlik le a földig, mindkettőn egy piros szelepkerékkel."
+		]
+	},
+	"Butcher": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy L alakú gerendaház meredek piros tetőkkel, faragott kígyófejekkel és agyarakkal díszítve.",
+			"Az egyik szárny elölről hátrafelé fut a jobb oldalon, a másik pedig tőle balra indul.",
+			"Mindkét tetőt hegyes piros és hamuszürke pikkelyek borítják, köztük sárgászöld látszik.",
+			"A jobb szárny tetejének mindkét végén faragott deszkák keresztezik egymást a csúcson, és két nyitott állkapcsú kígyófejben végződnek.",
+			"A bal szárny tetejének mentén két fagerenda áll, amelyek a külső végüknél felfelé ívelnek.",
+			"Hosszú, halvány agyarak állnak ki a tető alól a jobb oldalon és hátul.",
+			"A sarokoszlopok tetőtől talpig faragottak és kis fehér tüskék sorakoznak rajtuk, a köztük lévő falak barna deszkák és fehér vakolatfoltok.",
+			"Széles deszkarámpa vezet fel a jobb szárny nyitott elülső végébe, egy fekete, ívelt boltív alatt.",
+			"A bal szárnynak alacsony piros ajtaja van, mellette egy fatábla lóg.",
+			{
+				"working=no": "Egy vastag kék fémkémény emelkedik hátul.",
+				"working=yes": "Egy vastag kék fémkémény emelkedik hátul, belőle vékony szürke füst jön."
+			}
+		]
+	},
+	"Cannery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy hosszú, alacsony kőépület kék tetővel, és a bal végén egy torony áll, amelyen egy óriási faragott békafej van, egy kis tetőtéri medence fölött.",
+			"A béka halvány kőből van, a torony tetején egy kerek boltív alatt áll, nehéz, félig lehunyt szemmel és tátott széles szájjal.",
+			"Két hatalmas, ívelt kő szarv emelkedik ki a boltívből, mindkét oldalon egy.",
+			"A fej alatt sötétzöld moha lóg le a medencéig, amely tiszta és élénkkék, alacsony kőkorláttal körülvéve.",
+			"A torony melletti hosszú tetőt lekerekített, élénkkék zsindely borítja, az alsó szélein sárgászöld mohával.",
+			"Négyzet alakú, mélykék csempékből álló sáv fut körbe az egész épületen a tető és a medence alatt.",
+			"A sáv alatt az elülső oldal nyitott, négyzet alakú kőoszlopok között, bent narancssárga függönyökkel.",
+			"Hordók, ládák, lombikok és nagy kőkorsók állnak a halvány kikövezett padlón.",
+			{
+				"working=no": "A jobb végén egy mélykék vizű kőmedence áll egy száraz kifolyócső alatt.",
+				"working=yes": "A jobb végén egy kék vízfüggöny hullik egy kifolyócsőből egy kőmedencébe."
+			},
+			{
+				"working=no": "Hátul egy piros szelepkerekes kék cső hajlik le egy boltíves fülkéből.",
+				"working=yes": "Hátul egy piros szelepkerekes kék cső hajlik le egy boltíves fülkéből, mellette egy halvány gőzfelhővel."
+			}
+		]
+	},
+	"Carpenter": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy farönkház magas, lekerekített tetővel, és egy második, alacsonyabb tető lejt ki a jobb oldalából egy deszkaterasz fölé.",
+			"A ház négy egész fatörzsön áll, minden sarkán eggyel, letört ágak rövid, hegyes csonkjaival és a földön szétterülő gyökerekkel.",
+			"Hatalmas narancsbarna farönkök fekszenek a törzsek tetején keresztben, halvány végeik csúcsra faragva.",
+			"A főtető ezeken a farönkökön ül, durva fazsindely rétegekkel borítva, felül rozsdás narancssárga, alul halvány, rajtuk ívelt sötét fémpántokkal.",
+			{
+				"working=no": "A legtetején egy négyzet alakú lyuk van, amelyből egy nagy kerék áll ki kék fém lapátokkal és éles fatüskékkel, mozdulatlanul.",
+				"working=yes": "A legtetején egy négyzet alakú lyuk van, amelyből egy nagy kerék áll ki kék fém lapátokkal és éles fatüskékkel, egyenletesen forogva, rajta halványkék víz folyik át."
+			},
+			"Elöl, két törzs között, egy kis, kerek zöld ajtó van vastag fakarikában.",
+			"Az oldalsó tető sima, homorú ív barnás zsindelyekből, és egy vastag kék cső piros szelepkerékkel jön fel belőle és megy vissza bele.",
+			{
+				"working=yes": "Fehér gőz csap ki a csőből a szelepkerék mellett."
+			},
+			{
+				"working=no": "Az oldalsó tető alatt kék fém kerekek fa lécekkel fekszenek vízszintesen a terasz fölött, mozdulatlanul.",
+				"working=yes": "Az oldalsó tető alatt kék fém kerekek fa lécekkel fekszenek vízszintesen a terasz fölött, forognak."
+			},
+			"Sötét, mohás sziklatömbök és páfrányok vannak felhalmozva a terasz túlsó végén."
+		]
+	},
+	"Cellar": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy kicsi, alacsony faház egyetlen lekerekített tető alatt, amely elöl és hátul egészen a földig ível.",
+			"A tető vastag, durva szélű falemezekből készült, a közepén narancsbarna, a vége felé halvány.",
+			"Két széles szürkészöld fémsáv fut át a közepén.",
+			"Az elülső oldal közepén egy kis tornác nyúlik ki a tetőn át, durva, krémszínű tömbökből álló boltív keretezi.",
+			"A tornácban egy kerek, zöld deszkákból álló ajtó van, alul mohával és körülötte vastag barna fakarikával.",
+			"A ház bal és jobb vége lapos fal sárga deszkákból, mindegyiken egy kis, kerek, rácsos ablakkal.",
+			"A tető jobb vége közelében egy vastag kék fémkémény áll sötét, hegyes sapkával.",
+			{
+				"working=yes": "Halvány szürke füst száll ki a kémény sapkája alól."
+			},
+			"Hátul egy vastag kék cső jön ki a tetőből és egyenesen vissza megy bele, a közepén egy piros szelepkerékkel.",
+			{
+				"working=yes": "Fehér gőzsugár tör elő a cső egyik végén."
+			}
+		]
+	},
+	"Clan Hall": {
+		"text": [
+			"Egy nagy, négyzet alakú faépület lapos tetővel, és a tetején, hátrafelé egy kisebb ház áll.",
+			"A lapos tető többi része deszkaterasz alacsony korláttal.",
+			"A kis háznak magas, meredek teteje van, egymásra fedő, hegyes zsindelyekből, piros és szürkés lila színben.",
+			"E tető teteje a közepén bemélyed, és a szélei menti gerendák a végükön kifelé kunkorodnak.",
+			"Az alatta lévő csarnok falai fehér vakolatból és piros deszkákból vannak, kékesfekete gerendák keretezik, sötét kőalapon, és a sarokoszlopain kis fehér tüskék vannak.",
+			"Minden oldalfalon egy sötét, könnycsepp alakú ablak van.",
+			"Elöl rövid falépcsők vezetnek fel mindkét oldalról egy megemelt tornácra és egy piros ajtóhoz.",
+			"A tornác külső szélén két vastag fekete oszlop áll, a tetejükön egy ívelt piros panel köti össze őket.",
+			"Mindkét oszlopról egy hosszú piros zászló lóg, hegyes fehér mintákkal festve."
+		]
+	},
+	"Clay Pit Workshop": {
+		"text": [
+			"Egy kis kőkunyhó magas, meredek kék tetővel, és a bal oldalán egy nyitott verem nedves, vörösesbarna agyaggal, alacsony kőkorláttal körülvéve.",
+			"A kunyhó és a korlát rövid oszlopokon áll, alattuk ugyanaz a piros agyag.",
+			"A tető magasabb, mint az alatta lévő szoba, és mindkét végén két vastag kőgerenda dől egymásnak és csúcsot alkot.",
+			"A zsindelyei felül élénkkékek, lefelé egyre több sárgászöld moha nő rajtuk, és egy keskeny sáv kék víz fut a csúcson.",
+			"A szobának szürke kőfalai vannak, elöl és hátul széles boltíves bejáratokkal.",
+			"Halványzöld kőpadlóján kék vízzel teli hordók, nagy zöld fazekak és egymásra rakott ládák állnak.",
+			"Négyzet alakú fejű oszlopokkal ellátott kő sétány fut a kunyhó és a verem eleje mentén.",
+			"A verem fölött egy krémszínű, sárga és zöld szövetsáv lóg a kunyhó oldalából kiálló hajlított fa rudak között."
+		]
+	},
+	"Clothier": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy kis ház lila, fehér és arany színben, meredek tetővel, lekerekített elülső oldallal, és a bal oldalán kint élénk színű szövet lóg.",
+			"A tető lila, a tetején egy vastag sárgaréz henger fekszik, amelyet egy rövidebb keresztez, a végeikbe kék drágakövek vannak foglalva.",
+			"Az elülső fal közepe félkörben kifelé ível, benne egy keskeny csúcsíves ajtónyílással, és a tetején kék, ibolya és lime-zöld színes üveg kupolával.",
+			"A falak fehérek, halvány kékeszöld sávval, és sötétkék vékony csövek futnak körbe rajtuk közvetlenül a tető alatt.",
+			{
+				"storm=no": "A bal oldalon egy lila napellenző van összehajtva a falhoz közel, ívelt sárgaréz karokon, egy zsákokból, ládákból és egy hordóból álló rakás fölött, a tetején egy tekercs ibolyaszínű szövettel.",
+				"storm=yes": "A bal oldalon egy lila napellenző messze kinyúlik tagolt sárgaréz karokon, egy zsákokból, ládákból és egy hordóból álló rakás fölött, a tetején egy tekercs ibolyaszínű szövettel."
+			},
+			"A rakás körül lila és kék szövetdarabok lógnak fa oszlopok között kifeszített köteleken.",
+			"Hátul két keskeny, sötét ablak van, és egy magas kék fémkémény hegyes sapkával emelkedik ki a tető hátuljából.",
+			{
+				"working=yes": "Halvány szürke füst száll fel a kéményből."
+			}
+		]
+	},
+	"Cobbler": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy faházikó lekerekített zöld tetővel és csavarodott ágakból álló kerettel, egy hosszú főszárnnyal és egy rövidebb szárnnyal, amely elöl kiáll.",
+			"Egy széles halványzöld kősáv, körökkel és rombuszokkal faragva, fut mindkét szárny tetőgerincén, és élénkzöld, levél alakú zsindelyek borítják az oldalakat.",
+			"A tetején, ahol a két szárny találkozik, egy nagy, hegyes, könnycsepp alakú kék kristály ül.",
+			"Csomós ágak futnak a tetők minden széle mentén és a sarkoknál felkunkorodnak, és a két legmagasabb, a főszárny két végén, csillogó kék gömböket tartanak.",
+			"Egy vékony kék fémkémény fekete, hegyes sapkával emelkedik ki a tető hátuljából.",
+			{
+				"working=yes": "Halványszürke füst száll ki a kémény sapkája alól."
+			},
+			"A falak halvány szürkészöld fából vannak, csavarodott törzsek között, kőalapon, amelybe kanyargó indákat faragtak.",
+			{
+				"working=no": "Az oldalakon és hátul mintás kék üvegű csúcsíves ablakok vannak.",
+				"working=yes": "Élénk türkiz fény ragyog ki az oldalak és a hátsó oldal csúcsíves ablakaiból."
+			},
+			"Az elülső ajtó egy kis csúcsíves boltív halvány rácsokkal, a rövidebb szárny végében, mindkét oldalán egy hosszú zöld zászlóval.",
+			"A szárnyak közötti sarokban egy kis deszkaterasz van, rajta kifeszített élénkzöld szövettel, ahol narancssárga szövet lóg a zsákok, ládák és tégelyek fölött."
+		]
+	},
+	"Cookhouse": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy hosszú, alacsony fehér kő- és gerendaház, a bal fele meredek kék tető alatt, a jobb fele pedig a tetején lapos.",
+			"A meredek tetőt mohás pala borítja, alul kifelé ível, mindkét szélén vastag ívelt gerendákkal.",
+			"A bal végén egy magas kék fémkémény áll sötét, hegyes sapkával.",
+			"A lapos felét deszkák borítják, megemelt faszegélye van, zsákokkal és ládákkal körbehalmozva egy második, széles tetejű kémény körül.",
+			{
+				"working=yes": "Szürke füst száll fel mindkét kéményből."
+			},
+			"Elöl, a meredek tető alatt, sima, ívelt oldalú kőlépcső vezet fel egy piros ajtóhoz.",
+			"A lépcső bal oldalán egy hordó élénkkék víz és egy kék fazék áll, tele száraz, szalmaszínű szárakkal, egy függő fatábla alatt.",
+			{
+				"working=no": "A falakban lévő csúcsíves ablakok borostyánszínű üvegűek, sötét, ágazó rácsokkal.",
+				"working=yes": "Narancssárga fény ragyog ki a falakban lévő csúcsíves ablakokból."
+			},
+			"A jobb oldali végfalnál egy élénkzöld deszkákból álló kis tető borít további hordókat, tégelyeket és zsákokat, egy egyszerű korlátos kerítés mögött.",
+			"Az egész ház sötét kőből készült alacsony boltíveken áll."
+		]
+	},
+	"Cooperage": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy fehér műhely, középen meredek lila tetővel, és mindkét oldalán egy alacsonyabb, ívelt színes üvegsávval.",
+			"A legtetején egy hosszú sárgaréz henger fekszik, mindkét végén egy kerek kék drágakővel.",
+			"A lila lejtők meredeken esnek le a hengertől, és alattuk a két üvegsáv kifelé dudorodik, kék, ibolya és lime-zöld színben.",
+			"Kék vékony csövek futnak körbe a tető alsó szélén.",
+			"A falak fehér vakolata helyenként elkopott, és kilátszik a tégla, a sarkokon pedig lila és arany oszlopok vannak.",
+			"Az elülső ajtó keskeny csúcsíves boltív, és keskeny, sötét, sárgaréz keretes ablakok vannak a hátsó és a bal oldali falban.",
+			"A bal oldalon egy magas kék fémkémény hegyes sapkával emelkedik ki a tető széléből.",
+			{
+				"working=yes": "Halvány szürke füst száll ki a kémény sapkája alól."
+			},
+			{
+				"working=no": "A jobb oldali falnál nagy kék fémkerekek csoportja áll fa fogakkal, néhány függőlegesen és egy vízszintesen fekve, mind mozdulatlanul, egy hajlított kék cső mellett.",
+				"working=yes": "A jobb oldali falnál nagy kék fémkerekek csoportja áll fa fogakkal, néhány függőlegesen és egy vízszintesen fekve, mind forog, egy hajlított kék cső mellett."
+			}
+		]
+	},
+	"Crude Workstation": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy alacsony, durván épített fészer lapos deszkatetővel és nyitott elülső oldallal.",
+			"Két vastag, sötét, enyhén ívelt gerenda fut a tető elülső és hátsó széle mentén.",
+			{
+				"working=no": "A tető jobb végén egy rés van, amelyből egy nagy fakerék felső fele áll ki széles lécekkel, mozdulatlanul.",
+				"working=yes": "A tető jobb végén egy rés van, amelyből egy nagy fakerék felső fele áll ki széles lécekkel, egyenletesen forogva, rajta halványkék víz csobog át."
+			},
+			"A falak sárga deszkák, a talaj közelében zöld panelekkel, és vastag sarokoszlopok állnak szürke kőtömbökön.",
+			"A nyitott elülső oldal fölött krémszínű és sárga szövet napellenző lóg, közepén élénkzöld csíkkal.",
+			"A napellenző előtt egy vastag tetejű faasztal áll, rajta egy fakalapáccsal és egy kis dézsával.",
+			"Kék sávos kerek zöld fazekak állnak a napellenző alatt és a jobb sarok körül, egymásra rakott ládák és két nagy hordó mellett."
+		]
+	},
+	"Distillery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy faépület lekerekített zöld tetőkkel és két szárnnyal: egy főszárny falakkal, elölről hátrafelé futva, és a jobb oldalon egy oldalszárny, amely nyitott, oszlopokon áll nagy fémtartályok fölött.",
+			"Egy halványzöld kősáv, körökkel és levelekkel faragva, fut minden tető tetején, zöld, levél alakú zsindelyek fölött.",
+			"Egy fényes sárgaréz kupola ül ott, ahol a két tető találkozik, és görbe ágak kunkorodnak fel a tetők sarkaitól.",
+			"Egy kék fémkémény fekete, hegyes sapkával emelkedik ki a főtető bal oldalából.",
+			{
+				"working=yes": "Szürke füst száll fel a kéményből."
+			},
+			"A főszárny falai halvány fából vannak, kavargó erezettel, görcsös fatörzsek között.",
+			{
+				"working=no": "A kis csúcsíves ablakokban mintás kék és ibolyaszínű üveg van.",
+				"working=yes": "Élénk türkiz fény ragyog ki a kis csúcsíves ablakokból."
+			},
+			"Görbe szárak élénkkék rügyekkel állnak a keskeny, csúcsíves bejárati ajtó két oldalán.",
+			"Magasan a hátsó falon egy nagy ibolyaszínű és kék üvegpanel van, sötét rácsokkal, amelyek felfelé ágaznak szét.",
+			"Az oldalszárny végén egy faragott rókafej néz ki a tető alól, éles orral és hosszú fülekkel.",
+			"E szárny alatt egy oldalára fektetett fémtartály van, kék szemű sárgaréz békaarcokkal díszítve, mellette egy vastag, álló kék kazán áll piros szelepkerékkel.",
+			{
+				"working=yes": "Fehér gőz tör elő a tartály hátsó végén lévő hajlított csőből."
+			}
+		]
+	},
+	"Druid": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy kis faház lekerekített zöld tetővel, és egy nagy ívelt gerenda emelkedik ki a tető mindkét végén.",
+			"A két gerenda kifelé és felfelé ível, majd a csúcsuknál egymás felé hajlik vissza.",
+			"Egy halvány faragott kősáv fut a tető tetején, élénkzöld, levél alakú zsindelyek fölött.",
+			"A ház mindkét végén a tető alatti fal egy sötét gyökérháló, benne fényes kék ovális alakokkal, az egyik nagy, a többi kicsi.",
+			"Vékony, égszínkék szirmok csoportjai lógnak e hálók alatt.",
+			"Az alsó falak halvány fából vannak csavarodott fatörzsek között, és egy görbe szár kunkorodó kék rügyvel dől minden elülső sarokhoz.",
+			{
+				"working=no": "Kék és ibolyaszínű üvegű csúcsíves ablakok vannak az elülső és a hátsó falban.",
+				"working=yes": "Élénk türkiz fény ragyog ki az elülső és a hátsó fal csúcsíves ablakaiból."
+			},
+			"Az elülső ablak fölött, bal oldalon, egy kis csúcsos oromfal áll ki a tetőből, tele még egy kék ovális alakokból álló hálóval.",
+			"Az ablaktól jobbra sima, ívelt oldalú kőlépcső vezet fel a tető alatt egy sötét, faragott ajtóhoz, mellette egy kosár halvány gombával."
+		]
+	},
+	"Farmfield": {
+		"states": {
+			"crop": [
+				"none",
+				"planted",
+				"ready"
+			],
+			"plant": [
+				"Swamp Wheat",
+				"Berries",
+				"Crystal Tree",
+				"Flax",
+				"Herbs",
+				"Maggots",
+				"Roots",
+				"Moss Broccoli",
+				"Mushrooms",
+				"Resin Tree",
+				"Salt Plant"
+			],
+			"plowed": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy kis négyzet alakú, vörösesbarna föld durva barázdákkal, málló szélekkel és néhány halvány kaviccsal.",
+			{
+				"crop=none": "A mezőn semmi sem nő.",
+				"crop=planted&plant=Swamp Wheat": "Négy alacsony palánta nő a mezőn, halvány szalmasárga, szaggatott levelekkel.",
+				"crop=ready&plant=Swamp Wheat": "Magas, szaggatott, barna levelekből álló vastag csomók töltik meg a mezőt, fölöttük vékony, arany kalászok emelkednek.",
+				"crop=planted&plant=Berries": "Négy alacsony palánta nő a mezőn, szaggatott levelekkel, amelyek a szélükön sárgászöldek, a közepükön kékeszöldek.",
+				"crop=ready&plant=Berries": "Egy kerek, bozontos zöld bokor nő a mező közepén, rajta mindenütt fényes piros bogyók csomói.",
+				"crop=planted&plant=Crystal Tree": "Négy alacsony növény nő a mezőn, mindegyiknek szürkészöld levelei vannak egy csomó élénk kék kristály körül.",
+				"crop=ready&plant=Crystal Tree": "Egy kicsi, csavarodott fa nő a mezőn, a törzse a gyökereinél barna, fölötte halványkék, az ágain végig éles kék kristályok vannak, és van rajta néhány rongyos, halványkék levél.",
+				"crop=planted&plant=Flax": "Négy alacsony palánta nő a mezőn, sima kékeszöld levelekkel, amelyeknek fehér a szélük.",
+				"crop=ready&plant=Flax": "Magas zöld szárak állnak szorosan egymás mellett a mezőn, a tetejükön sok puha kék virág van, mindegyiknek öt szirma.",
+				"crop=planted&plant=Herbs": "Négy alacsony palánta, széles, sima, egyszínű zöld levelekkel, majdnem betakarja a mezőt.",
+				"crop=ready&plant=Herbs": "Vastag zöld szárak emelkednek ki a mezőből, a tetejükön lehajlanak, és mindegyikről egy nagy, harang alakú ibolyaszínű virág lóg.",
+				"crop=planted&plant=Maggots": "Görbe, üres burkok hevernek szétszórva a mezőn, krémszínű és barna gyűrűkkel, mindegyik csúcsban végződik.",
+				"crop=ready&plant=Maggots": "Kövér, halvány álcák hevernek összegömbölyödve a mezőn, gyűrűzött, fényes testük az egyik végén krémszínű, a másikon szürke.",
+				"crop=planted&plant=Roots": "Négy alacsony palánta nő a mezőn, a földhöz közel rongyos zöld levelekkel, fölöttük hosszú, vékony levelek hajlanak ki ívben.",
+				"crop=ready&plant=Roots": "Vastag, halványsárga gyökerek állnak ki a mezőből, egymás köré csavarodnak, hosszú, vékony, kunkorodó csúcsokkal.",
+				"crop=planted&plant=Moss Broccoli": "Négy alacsony palánta nő a mezőn, a leveleik a közepükön sötét kékeszöldek, a szélükön sárgászöldek.",
+				"crop=ready&plant=Moss Broccoli": "Ráncos zöld golyókból álló nagy halom van a mezőn, alatta kerek, lapos levelek terülnek szét.",
+				"crop=planted&plant=Mushrooms": "Sok apró gomba borítja a mezőt, krémszínű szárral és sötétbarnán és narancssárgán pettyezett kalappal.",
+				"crop=ready&plant=Mushrooms": "Vastag gombák csoportja áll a mezőn, bordázott, krémszínű szárral és széles, sötétbarnán és narancssárgán pettyezett kalappal.",
+				"crop=planted&plant=Resin Tree": "Négy alacsony növény nő a mezőn, kékeszöld levelekkel, amelyeknek fehér a szélük, mögöttük pedig néhány csupasz, elágazó barna vessző áll ki.",
+				"crop=ready&plant=Resin Tree": "Egy kicsi, kúp alakú fenyőfa áll a mezőn, zöld ágai rongyos rétegekben helyezkednek el.",
+				"crop=planted&plant=Salt Plant": "Négy merev kis növény nő a mezőn, hegyes levelekkel, amelyek a közepükön sötétszürkék, a szélükön fehérek.",
+				"crop=ready&plant=Salt Plant": "Krétafehér, tompa végű tüskék sűrű csomói nőnek a mezőn."
+			},
+			{
+				"plowed=yes": "Apró, négyágú arany csillagok villognak a talaj fölött."
+			}
+		]
+	},
+	"Feast Hall": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy hosszú, alacsony fehér csarnok lekerekített sarkokkal, amely középen nyitott az ég felé, és részben egy nagy lila baldachin takarja.",
+			"A baldachin egy félkör alakú szövet, amely a hátsó részen álló kék oszloptól előre terül szét, hosszú, hegyes sárgaréz bordákon.",
+			"Alatta a tető nyílásán át deszkákból álló padló látszik.",
+			"E nyílás körül a tető a két végén lila lécekből áll, elöl és hátul pedig egy lekerekített sor ólomüveg fut végig kék, ibolyaszínű és élénkzöld színben.",
+			"A tető alján egy széles sárgaréz ereszcsatorna fut körbe, benne kék csövekkel, a sima fehér falak fölött, amelyeknek a tetején kékeszöld sáv van.",
+			{
+				"storm=no": "Az elülső falon öt nyitott ajtónyílás van egy sorban, fölöttük lila napellenző, amely behajtva a falhoz simul, hajlított sárgaréz karokon.",
+				"storm=yes": "Az elülső falon öt nyitott ajtónyílás van egy sorban, egy lila napellenző alatt, amely messzire kinyúlik a sárgaréz karokon."
+			},
+			"Az elülső rész mindkét végén egy hegyes zöld ciprus áll kőfazékban, és mindkét oldalfalon van egy nagy ólomüveg tábla."
+		]
+	},
+	"Field Kitchen": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy kicsi fakunyhó zöld tetővel és nyitott homlokzattal, jobbra egy nagy üsttel, hátul balra a sarokban egy magas kéménnyel.",
+			"A tető lapos, élénkzöld deszkákból áll, az elülső és a hátsó szélén fekete vaspántokkal.",
+			"Az elejét két vastag, görbe oszlop keretezi, amelyek alul kifelé dőlnek, köztük sötétzöld szövet lóg.",
+			"A bent lévő deszkapadlón egy kettéhasított farönkből készült durva pad és néhány fém főzőedény áll.",
+			"A többi fal sárga lécekből áll, a földhöz közel zöld táblákkal.",
+			"Az üst sötét fém, fedővel, alul tompa pirosan izzik, és egy kerek vaskohón áll, amelynek a rácsain át piros fény látszik.",
+			"A kémény egy kék fémoszlop, a kunyhónál sokkal magasabb, sötét, hegyes sapkával.",
+			{
+				"working=yes": "Halvány szürke füst száll ki a kémény sapkája alól."
+			},
+			"Egy kék cső piros szelepkerékkel a kunyhó mögött a földön fut a kémény aljáig."
+		]
+	},
+	"Finesmith": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy többszintes kőműhely, bal oldalon egy magas helyiséggel görbe tető alatt, elöl jobbra egy alacsony emelvénnyel, az emelvény mögött pedig egy magasabb teraszszal.",
+			"Kőlépcsők vezetnek az emelvényre, ahol néhány láda áll egy piros ajtó mellett.",
+			"Az ajtó a földszintre vezet, amelynek fehér kőfalait vastag gerendák keretezik, és a terasz a lapos teteje.",
+			"A teraszon egy kupolás téglakemence van, tele pirosan izzó parázzsal, és két dézsa kék víz.",
+			{
+				"working=no": "Egy nehéz, négyszögletes fémfejű kalapács mozdulatlanul lóg egy fekete üllő fölött a teraszon, egy nagy kerek lendkerékhez csatlakozó karon.",
+				"working=yes": "Egy nehéz, négyszögletes fémfejű kalapács fel-le csapkod egy fekete üllő fölött a teraszon, egy nagy kerek lendkerék hajtja."
+			},
+			"A lendkerék a magas helyiség oldalára van szerelve, amelynek a teteje középen piros, a szélein szürkésfehér, a tetején egy alacsony kéménnyel.",
+			{
+				"working=yes": "Vékony szürke füst száll fel a kemence kéményéből és a magas helyiség alacsony kéményéből."
+			},
+			{
+				"working=no": "Nagy kék kerekek rövid fa lapátokkal állnak mozdulatlanul a magas helyiség előtt, mögötte és a terasz széle alatt.",
+				"working=yes": "Nagy kék kerekek rövid fa lapátokkal forognak a magas helyiség előtt, mögötte és a terasz széle alatt."
+			},
+			{
+				"working=no": "A földhöz közel egy vastag kék cső piros szelepkerékkel kijön az elülső falból, és visszahajlik bele.",
+				"working=yes": "A földhöz közel egy vastag kék cső piros szelepkerékkel kijön az elülső falból, és visszahajlik bele, közben fehér gőzt fúj."
+			},
+			"Az oldalfalakon és a hátsó falon csúcsíves ablakok vannak borostyánszínű üveggel."
+		]
+	},
+	"Fishing Hut": {
+		"text": [
+			"Egy ponyvás szekér fényes halpikkelyekből álló, lekerekített tetővel, az egyik oldalán napellenzővel, körös-körül lógó halakkal.",
+			"A pikkelyek nagyok, kékek és türkizek, és ívelt faborda között fedik egymást.",
+			"A napellenző ugyanilyen pikkelyekből készült, két magas rúdhoz kifeszítve, rongyos szélekkel.",
+			"Sárga és kék halak lógnak egy sorban egy kötélről a napellenző alatt, alattuk pedig egy hordó áll tele újabb halakkal, néhány láda és egy kis fazék.",
+			"Az egyik rúdról egy hatalmas hal lóg a nyitott állkapcsánál fogva, majdnem olyan magas, mint a szekér, élénk narancssárga háttal és fehér hassal.",
+			"A farka alatt egy kisebb hal fekszik egy alacsony faasztalon.",
+			"A szekér ezen végén egy horgony, egy horgászbot és hosszú szigonyok lógnak.",
+			"A szemközti oldalon egy újabb sor hal lóg a küllős kerekek fölött."
+		]
+	},
+	"Flame Altar": {
+		"text": [
+			"Egy kerek, nyitott templom halvány, zöldes kőből, közepén nagy tűzzel.",
+			"Az alapja széles, kör alakú lépcsők sora, rajta vastag, sima oszlopok gyűrűje áll.",
+			"Az oszlopokon egy nehéz kőgyűrű nyugszik, amely ugyanígy lépcsőzetes.",
+			"Az oszlopok szürkészöldek, lila csíkokkal.",
+			"A közöttük lévő padló közepén egy sekély kerek gödör van arany oldalakkal és sötét aljjal, görbe rézvonalak mintájával.",
+			"A gödörben egy kerek kőmedence áll, és magas sárga és narancssárga lángok emelkednek ki belőle, szikrákkal és egy kis fekete füsttel.",
+			"A tűz fölött nincs tető, csak egy széles kerek nyílás a kőgyűrűben, tompa arannyal bélelve, és a szélén alacsony kőkorlát fut körbe.",
+			"A tűz narancssárga fénye kiragyog az oszlopok között."
+		]
+	},
+	"Flawless Brewery": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy kis fehér kőház meredek kék tetővel, és egy hatalmas üst áll a bal oldalán, a pereme majdnem egy magasságban van a falak tetejével.",
+			"Az üst sötét fém, alul tompa pirosan izzik, és tele van élénk kék, bugyborékoló folyadékkal.",
+			{
+				"working=yes": "Vékony gőz száll fel az üstben lévő folyadékból."
+			},
+			"Az üst alatt egy kerek vaskohó van, amelynek a rácsain át piros fény látszik, és egy kék cső fut a hátuljától a földbe.",
+			{
+				"working=yes": "Fehér gőz csap ki a kohó mögötti csőből."
+			},
+			"Egy vastagabb kék cső jön ki a tető hátuljából, és az üst hátuljához hajlik, a vége közelében piros szelepkerékkel.",
+			"A tetőt mohos palák fedik, alul kifelé ível, és mindkét szélén vastag, görbe gerendák futnak.",
+			"A tetőgerinc fölött egy hatalmas, kivájt farönk fekszik, az üst felőli végén alacsony, a másikon felfelé görbül, ahol egy faoszlop tartja.",
+			"Elöl sima, ívelt oldalú kőlépcsők vezetnek fel egy piros ajtóhoz, a bal oldalukon pedig három hordó és egy zöld fazék áll.",
+			{
+				"working=no": "A hátsó és a jobb oldali falban csúcsíves ablakok vannak borostyánszínű üveggel.",
+				"working=yes": "Narancssárga fény süt ki a hátsó és a jobb oldali fal csúcsíves ablakain."
+			},
+			"Vékony, halvány kék fénycsíkok emelkednek a levegőben a ház körül, és apró kék szikrák lebegnek közöttük."
+		]
+	},
+	"Flawless Cellar": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy kicsi, alacsony faház egyetlen lekerekített tető alatt, amely elöl és hátul egészen a földig lehajlik.",
+			"A tető vastag, durva szélű fatáblákból áll, a közepén narancsbarna, a végei felé halvány.",
+			"Két széles szürkészöld fémsáv fut át a közepén.",
+			"Az elülső rész közepén egy kis tornác nyúlik ki a tetőn át, amelyet durva, krémszínű blokkokból álló ív keretez.",
+			"A tornácon belül zöld deszkákból készült kerek ajtó van, alul mohával, körülötte vastag barna faperemmel.",
+			"A ház bal és jobb vége sárga lécekből álló lapos fal, mindegyiken egy kicsi, kerek, rácsos ablak.",
+			"A tető jobb végéhez közel egy vastag kék fémkémény áll sötét, hegyes sapkával.",
+			{
+				"working=yes": "Halvány szürke füst száll ki a kémény sapkája alól."
+			},
+			"Hátul egy vastag kék cső jön ki a tetőből, és egyenesen vissza is megy bele, a közepén piros szelepkerékkel.",
+			{
+				"working=yes": "Fehér gőzsugár csap ki a cső egyik végén."
+			},
+			"Magas, halvány kék fénycsíkok emelkednek a levegőben a ház körül, és élénk kék szikrák lebegnek közöttük."
+		]
+	},
+	"Flawless Cooperage": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy négyzet alakú műhely alacsony fehér falakkal és nagy, három sávból álló tetővel: középen egy meredek lila csúcs, két oldalán pedig egy-egy lekerekített ólomüveg sáv.",
+			"A csúcs mentén egy vastag sárgaréz cső fekszik, mindkét végén egy kerek kék üveggombbal.",
+			"Az oldalsó üveg sárgaréz bordák között lehajlik, kék, ibolyaszínű és lime-zöld mintával.",
+			"A tető alján egy kék cső sárgaréz gyűrűkkel fut körbe az egész épületen.",
+			"A tető hátsó bal sarkában egy magas kék kémény áll hegyes sapkával.",
+			{
+				"working=yes": "Halvány szürke füst száll ki a kémény sapkája alól."
+			},
+			"Alatta a falak kopott vakolatúak, a tetejükön kifakult kékeszöld szegéllyel.",
+			"Az elülső rész közepén egy keskeny, csúcsíves ajtónyílás van.",
+			{
+				"working=no": "A jobb oldali falnál nehéz fogaskerekek állnak mozdulatlanul egy ládakupac és egy hajlított kék cső között.",
+				"working=yes": "A jobb oldali falnál nehéz fogaskerekek forognak egy ládakupac és egy hajlított kék cső között."
+			},
+			"Halvány kék fényfoszlányok lebegnek az épület körül, és apró, élénk kék szikrák úsznak a föld közelében."
+		]
+	},
+	"Flawless Druid": {
+		"text": [
+			"Egy kis házikó halvány, faragott kőből, görbe fatörzsekből álló sarokoszlopokkal és magas, lekerekített zöld tetővel.",
+			"A tető tetején végigfutó fagerenda mindkét végén túlnyúlik, és mindkét vége felfelé hosszú horoggá görbül.",
+			"Közvetlenül a gerenda alatt a tető indákkal faragott halvány kő, alatta pedig nagy, élénkzöld, levél alakú zsindelyek fedik.",
+			"A bal oldali elülső részen egy kisebb, hegyes tető néz előre.",
+			"Sötét, bütykös fa tölti ki a helyet alatta, és a főtető mindkét vége alatt, benne sima, ovális kék kövekkel.",
+			"Nagy, átlátszó kék levelek finom erezettel lógnak a főtető mindkét vége alatt.",
+			"Az ablakok a tetejükön csúcsívesek, kék és ezüst üveggel.",
+			"Az elülső rész jobb felén fehér kőlépcsők vezetnek fel a tető alatt egy sötét ajtóhoz.",
+			"Az elülső sarokoszlopok mindegyikéhez egy spirállal faragott türkiz kő van erősítve.",
+			"Halvány kék fényfoszlányok lebegnek az épület körül, és apró, élénk kék szikrák úsznak a föld közelében."
+		]
+	},
+	"Flawless Leatherworks": {
+		"text": [
+			"Egy L betű alakú gerendaház meredek piros tetőkkel.",
+			"A hosszú rész a főcsarnok, amely hátul húzódik keresztben, a rövid rész pedig balra előre nyúlik, és ott van a bejárat.",
+			"A csarnok tetőgerince középen lehajlik, és mindkét végén a szélső deszkák keresztezik egymást, és faragott kígyófejben végződnek.",
+			"Vastag fagerendák futnak a bejárat fölötti kisebb tető tetején, és felfelé görbülnek.",
+			"Mindkét tetőt hegyes, egymást fedő zsindelyek borítják, a tetejük közelében élénkpirosak, lejjebb szürkésrózsaszínűek, köztük sárgászölddel.",
+			"A falak fölül fehér vakolatúak, alul piros lécekből vannak, a sarokoszlopokat pedig nehéz, sötét kő burkolja.",
+			"A bejárati rész elején egy széles, alacsony piros ajtó van egy nehéz fagerenda alatt, fölötte pajzs alakú tábla lóg.",
+			"A bejárattól jobbra a csarnoknak nincsenek falai, csak oszlopai.",
+			"Az ottani tető alatt piros bőrök lógnak kötelekről rudak között, ládák, zsákok, egy kék fazék és egy hordó élénk kék víz mellett.",
+			"Halvány kék fényfoszlányok lebegnek az épület körül, és apró, élénk kék szikrák úsznak a föld közelében."
+		]
+	},
+	"Flawless Rain Mill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy magas, keskeny torony, a jobb oldalán három fa vízikerékkel egymás fölött, a bal oldalán pedig egy alacsony, lapos tetejű szárnnyal.",
+			"A torony tetején egy hosszú, görbe fa vályú lejt balról jobbra, és a legfelső kerék fölött ér véget.",
+			"A felső kerék magasabb egy ajtónál, az alatta lévő kisebb, a legalsó pedig körülbelül egy hordó méretű.",
+			{
+				"working=no": "A kerekek közül egyik sem mozog.",
+				"working=yes": "Mindhárom kerék forog, és halványkék víz folyik át rajtuk."
+			},
+			"A torony felső emelete barna deszka, az alatta lévők fehér kőblokkok vastag gerendák között.",
+			{
+				"working=no": "Az ablakok kevesen vannak, kicsik és a tetejükön csúcsívesek, borostyánszínű üveggel.",
+				"working=yes": "Az ablakok kevesen vannak, kicsik és a tetejükön csúcsívesek, és élénk narancssárga fény süt ki rajtuk."
+			},
+			"A torony elején kőlépcsők vezetnek fel egy piros ajtóhoz, egy sárga és zöld napellenző alatt.",
+			"A szárny teteje korláttal ellátott terasz, ahol egy halom zsák áll egy második napellenző alatt.",
+			"Egy görbe létra dől a szárny elejéhez, alján ládákkal és egy nyitott hordó élénk kék vízzel.",
+			"Az egész épület alacsony kőíveken áll.",
+			"Halvány kék fényfoszlányok lebegnek az épület körül, és apró, élénk kék szikrák úsznak a föld közelében."
+		]
+	},
+	"Flawless Smelter": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy kicsi, kétszintes épület durva, sötétszürke kőből, meredek kék tetővel, és egy hatalmas rézkémény áll az elülső jobb sarkánál.",
+			"A kémény magasabb az épületnél, egymást fedő rézlemezekből készült, a tetején csillag alakú arany nyílással, az alján pedig egy gyűrű alakú résekkel, amelyek belül pirosan izzanak.",
+			"A kémény bal oldalán egy alacsony tornác van, keskeny sötétpiros ajtóval hullámos arany keretben.",
+			"A főcsarnok a tornác mögött emelkedik, sötétkék zsindelyből álló tető alatt.",
+			"Széles rézdísz keretezi a tetőt elöl és hátul, a tetején hegyes, az oldalain nagy horgok állnak ki, a sarkokon pedig vékony réztornyocskák állnak.",
+			"Egy kerek rézbojler áll ki a csarnok elejéből a tornác fölött, a végén hegyes szellőzővel.",
+			{
+				"working=yes": "Szürke füst száll fel a hatalmas kéményből, a bojler szellőzőjéből és a tető jobb oldalán lévő második szellőzőből."
+			},
+			"A csarnok ablakai kicsik és a tetejükön csúcsívesek, élénkpiros üveggel.",
+			"A csarnok jobb oldala mentén, a kémény mögött egy emelt terasz van görbe arany korlátokkal, ahol egy kis kupolás kályha résein át tűz látszik.",
+			{
+				"working=yes": "Fehér gőz csap ki a kályha tetejéből."
+			},
+			"Halvány kék fényfoszlányok lebegnek az épület körül, és apró, élénk kék szikrák úsznak a föld közelében."
+		]
+	},
+	"Forager's Camp": {
+		"text": [
+			"Egy fa szekér élénkzöld szövetből készült lekerekített tetővel, az egyik oldalán napellenzővel és munkaterülettel, a másikon növényes ládákkal.",
+			"A szövet fa íveken fekszik, és sárga rombuszok vannak rajta.",
+			"A napellenző ugyanabból a szövetből készült két hosszú sáv, amely egy pár magas rúd felé nyúlik, és mindkét sáv vége fel van tekerve és megkötve.",
+			"A földön alatta egy alacsony asztal áll rajta egy sarlóval, egy pad, egy ásó, egy kék fazék száraz fűvel és egy láda csavarodott gyökerekkel.",
+			"A másik oldalon két sor láda van a szekérre erősítve, tele leveles kékeszöld növényekkel és száraz barna szárakkal.",
+			"A szekér egyik végén egy deszkákból álló rámpa lejt a földre, egy kisebb zöld baldachin alatt, amelyről keskeny szövetcsíkok lógnak.",
+			"Egy alacsony kerítés fut a növényes ládák oldalán és a másik vég körül."
+		]
+	},
+	"Forum": {
+		"text": [
+			"Egy patkó alakú kőépület, elöl nyitott, az ív belsejében lévő udvarban egy magas, kerek szökőkúttal.",
+			"Az épület teteje élénk, mély kék, sárgászöld moha foltjaival, és egy csatorna élénk kék víz fut végig a szélén körös-körül.",
+			"Halvány kőívek görbe sora áll a tető tetején.",
+			"A szökőkút egy kerek kőmedence alacsony korláttal, amelyet pillérek gyűrűje tart a tető szélének magasságában, a pillérek részben kékre vannak festve.",
+			"Halványkék víz kavarog a medencében, és alatta, a pillérek között egy második medence van.",
+			"A nyitott elülső rész talaja halvány kővel van kikövezve, mindkét oldalán egy-egy karcsú, hegyes ciprus áll cserépben.",
+			"A patkó mindkét végén néhány lépcső vezet fel egy zöld mohával borított boltíves bejárathoz.",
+			"Hátul a görbe fal barna kő, befalazott ívek sorával."
+		]
+	},
+	"Fox House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Egy kicsi, négyzet alakú házikó lekerekített tetővel, amelyet nagy zöld levelek borítanak.",
+			"A tető két félből áll, amelyek derékszögben találkoznak: az egyik az elülső fal fölött, a másik az oldalfal fölött lejt.",
+			"A levelek sorokban fedik egymást, a tető teteje halvány, ezüstös kő, és rézbarna gerendák ívelnek át a széleken.",
+			{
+				"level=0": "A tető oldalsó lejtőjén rés van a levelek között, benne gyökerek összevisszasága és kék üvegovális.",
+				"level=1": "A tető oldalsó lejtőjén rés van a levelek között, benne gyökerek összevisszasága és kék üvegovális, az elülső lejtőn pedig egy csúcsíves tetőablak van halvány, elágazó rácsokkal.",
+				"level=2": "Két csúcsíves tetőablak áll ki a tetőből: az egyik az elülső lejtőn van halvány, elágazó rácsokkal, a magasabb pedig az oldalsó lejtőn kék és ibolyaszínű ólomüveggel."
+			},
+			"A házikó sarokoszlopai csavarodott fatörzsek, amelyek szürkészöld kőalapon állnak, fonott indákkal és kék ovális díszekkel faragva.",
+			"Az oszlopok között a falak lágy kékeszöldek, kavargó vonalakkal festve.",
+			"A keskeny bejárati ajtó ibolyaszürke, hegyes ereszes előtető alatt, egy kis rombusz alakú üveggel.",
+			"A másik két falon, a tető két végén kék és ibolyaszínű ólomüveg van: alul két csúcsíves ablakban, fönt pedig egy nagy ívelt mintában.",
+			{
+				"level=1": "Az elülső és az oldalfal közötti sarkon egy élénk kék virágbimbó nő egy száron, alatta halványkék szirmokkal.",
+				"level=2": "Hatalmas, halványkék szirmok terülnek szét mindkét tetőablak alatt, és élénk kék virágbimbók nőnek a kettő közötti sarkon."
+			}
+		]
+	},
+	"Frog House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2",
+				"3",
+				"4"
+			]
+		},
+		"text": [
+			"Egy négyzet alakú kőház, lapos tetején úszómedencével, és a medence egyik sarka fölött egy kis pavilonnal.",
+			"A medence szinte az egész tetőt elfoglalja, élénk, halványkék vízzel és rozsdavörös fakorláttal körülötte.",
+			{
+				"level=3,4": "Két karcsú, hegyes ciprus áll a medence szélén."
+			},
+			"A pavilon kőoszlopokon áll, és meredek tetejét mély kék zsindelyek fedik, rajtuk sárgászöld moha nő.",
+			{
+				"level=0,1,2,3": "A pavilon tetejének mindkét végén egy négyzet alakú kőoszlop áll.",
+				"level=4": "A pavilon tetejének mindkét végén egy kőoszlop áll, amely egy kerek medencét tart kék vízzel."
+			},
+			{
+				"level=0": "A pavilon tetejének eleje, a csúcsa alatt, egyszerű, halvány kő.",
+				"level=1": "Egy nagy kő békafej tölti ki a pavilon tetejének elejét, a csúcsa alatt, kidülledő szemekkel és széles szájjal.",
+				"level=2,3,4": "Egy nagy kő békafej tölti ki a pavilon tetejének elejét, a csúcsa alatt, kidülledő szemekkel, és egy kék vízfüggöny ömlik a széles szájából a medencébe."
+			},
+			"A medence alatt sötétkék mázas csempék sávja fut körbe a házon, alatta pedig vastag szürke pillérek és barna kőből készült ívek vannak.",
+			{
+				"level=0": "A bejárat elöl egy ív, amelyben zöld moha lóg, egy sima, görbe kő ereszes előtető alatt.",
+				"level=1,2,3,4": "A bejárat elöl egy ív, amelyben zöld moha lóg, egy háromszög alakú kő ereszes előtető alatt."
+			},
+			{
+				"level=0,1,2,3": "A bejárat mellett a földszint egyik sarka nyitott tornác, halvány kővel kikövezve.",
+				"level=4": "A bejárat mellett a földszint egyik sarka nyitott tornác, halvány kővel kikövezve, benne egy vizes medencével és nagy kőurnákkal."
+			},
+			{
+				"level=2,3,4": "A bejárat melletti saroknál egy kis vízesés folyik le a falon egy kőmedencébe."
+			}
+		]
+	},
+	"Furnace": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy kis ház magas piros tetővel, és egy kerek téglakemence áll a jobb oldalához támasztva.",
+			"A tetőgerinc középen lehajlik, és a szélső deszkák mindkét végén keresztezik egymást, majd faragott kígyófejben végződnek.",
+			"A zsindelyek hegyesek és egymást fedik, pirosak és poros rózsaszínűek, köztük sárgászölddel.",
+			"Egy rövid kék cső piros szelepkerékkel kijön a tető elejéből, és visszahajlik bele, a hátuljából pedig egy magas kék kémény emelkedik hegyes sapkával.",
+			{
+				"working=yes": "Fehér gőz csap ki a cső alsó végéből, és szürke füst száll ki a kémény sapkája alól."
+			},
+			"A tető alatt az elülső fal fehér vakolat barna gerendák között, alatta egy alacsony piros ajtóval nehéz fakeretben.",
+			"A sarokoszlopokat sötét, durva kő burkolja.",
+			"A kemence kék téglákból álló kupola, keskeny téglakéményével, amelynek sárgaréz teteje van.",
+			{
+				"working=yes": "Szürke füst száll fel a kemence kéményéből."
+			},
+			"Vörösen izzó szén látszik a kemence elülső rácsain át, és narancssárga fényt vet a körülötte lévő kőperemre.",
+			"A kemence mögött egy alacsony, ugyanolyan piros zsindelyes oldaltető rönköket és ládákat fed."
+		]
+	},
+	"Granary": {
+		"text": [
+			"Egy kicsi, szilárd csűr kőalapon, magas palatetővel és az elülső rész bal felén nyitott tornáccal.",
+			"A tető meredeken lejt elöl és hátul, és alul kifelé ível.",
+			"Három vastag fagerenda követi a tető ívét, egy-egy a két végén és egy a közepén, köztük kicsorbult kékesszürke palákkal és egy kis mohával.",
+			"A falaknak nincsenek ablakai, aranybarna lécekből vannak, a padló közelében zöld táblák sávjával.",
+			"Fehér, ívelt oldalú kőlépcsők vezetnek fel a tornácra két oszlop között.",
+			"A tornácon három nagy zöld agyagtégely, egy láda és néhány hordó áll.",
+			"A kőalapban alacsony ívek sora van."
+		]
+	},
+	"Greenhouse Workshop": {
+		"text": [
+			"Egy hosszú, ólomüvegből készült épület lekerekített tetővel, amely a tetején lapos.",
+			"A lapos tetején lila lécekből álló sáv fut két vastag kék cső között, amelyek kerek kék üveggombokban végződnek.",
+			"A sáv két oldalán a tető sárgaréz keretes üvegtáblákban hajlik le, türkiz, ibolyaszínű és lime-zöld mintával.",
+			"Az alatta lévő oldalfalak sötétkék ólomüvegek rózsaszín levelek mintájával, egy alacsony fehér alap fölött.",
+			"Az elülső és a hátsó rész egyformának néz ki: mindegyik fehér és kékeszöld fal három nyitott boltíves bejárattal, amelyek a tetejükön csúcsívesek, és megfakult sárgarézzel vannak keretezve.",
+			"A boltíves bejáratok fölött egy kék cső fut végig a falon, a cső fölött pedig egy alacsony, csúcsíves ablak van kék, zöld és ibolyaszínű üvegből készült levelekkel.",
+			"A boltíves bejáratokon át látható, hogy a padló csupasz, vöröses föld, barázdákba szántva."
+		]
+	},
+	"Grill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy kis, sötét kőépület két részből: balra egy zárt helyiség, jobbra pedig egy alacsonyabb, oldalt nyitott helyiség.",
+			"Mindkét résznek meredek, kék zsindelyes tetője van, rézzel szegélyezve, és a tetejükön egy fekete vaskerítés fut hegyes rácsokkal.",
+			"Három fém kályhacső áll ki a zárt helyiségből hegyes rézsapkával: az egyik a tető elejéből, egy a hátuljából és egy a bal falból.",
+			{
+				"working=yes": "Szürke füst száll fel mind a három kályhacsőből."
+			},
+			"A zárt helyiség elülső falán egy keskeny, sötétpiros ajtó és egy élénkpiros ablak van, mindkettő a tetején csúcsíves.",
+			"A nyitott helyiségnek a sarkain kőpillérei vannak, és bent két nagy rézkályha áll, amelyek oldalán lévő réseken át tűz látszik."
+		]
+	},
+	"Grove": {
+		"text": [
+			"Egy kicsi, négyzet alakú fakunyhó magas, kupolás tetővel, amelyet a sarkokon négy vastag fatörzs tart.",
+			"A kupola vastag, rongyos fazsindely-rétegekből áll, alul halvány, följebb rozsdás narancssárga, köztük mohával.",
+			"Lapos kékesszürke fémsávok hajlanak le rajta, és a legtetején egy leveles zöld növény nő.",
+			"A kupola nehéz, vöröses, hegyes végű rönkökből álló négyzeten nyugszik, és kis leveles növények nőnek ott, ahol a rönkök keresztezik egymást.",
+			"A sarkok alatti törzseken letört ágak tüskés csonkjai vannak, és a gyökereik szétterülnek a földön.",
+			"A törzsek közötti falak alacsonyak, felül halvány deszkákkal, alul cikcakkban font facsíkokkal.",
+			"Elöl egy széles, nyitott ajtónyílás van, mellette egy fejsze támaszkodik, bent pedig egy hordó, egy zöld fazék és egy halom zsák áll."
+		]
+	},
+	"Guild House": {
+		"text": [
+			"Egy nagy rönkökből és kéregből épült faház, jobbra magas főházzal, balra alacsonyabb szárnnyal, és a főtetőn három hatalmas fatuskóval.",
+			"A legnagyobb tuskó hátul áll függőlegesen, halvány, szaggatott peremmel, és belőle egy kis kerek fa tornyocska emelkedik hegyes tetővel.",
+			"A másik két tuskó elöl kifelé dől, látszanak az évgyűrűik, köztük mohás sziklákkal.",
+			"A tuskók alatt a tető durva rétegekben kifelé domborodik, felül narancssárga, alul sárgásbarna.",
+			"Az alacsonyabb szárny teteje lapos, deszkákból álló terasz korláttal és két paddal.",
+			"A terasz magasságában vastag, vöröses rönkök futnak körbe az egész házon, és halvány végeiket hódfejekké faragták nagy orral, nagy metszőfogakkal és mérges homlokráncolással.",
+			"A rönkök alatt minden sarkon egy tövises, szétterülő gyökerű fatörzs áll, és a falakon kis kerek ablakok vannak.",
+			"Az alacsonyabb szárny elején egy kerek kékeszöld ajtó van, egy sárgásbarna napellenző alatt, zöld és kék csíkkal, bal oldalán egy hordó élénk kék vízzel, jobb oldalán egy ládakupaccal."
+		]
+	},
+	"Hallowed Herb Garden": {
+		"text": [
+			"Egy alacsony, széles fa fészer enyhén lejtős tetővel és nyitott homlokzattal.",
+			"Egy nagyon vastag, durva narancssárga kérgű rönk fut a tetőgerincen elölről hátra, és hegyes végei kinyúlnak a falakon túl.",
+			"A rönk mindkét oldalán kopott sárgásbarna zsindelyek lejtője foltokban mohával fut le egy nehéz kékesszürke fémszegélyig.",
+			"Egy farkas faragott feje lóg a rönk elülső vége alatt, ferde halvány szemekkel, hosszú hegyes fülekkel és bozontos szakállal.",
+			"A fej alatt élénkzöld függönyök vannak felkötve a nyitott homlokzaton át.",
+			"A nyílás egyik oldalán két rúd tart egy zöld napellenzőt sárga rombusszal, egy kis fapad fölött, amelyen sarló van.",
+			"A fészerben hordók, egy kék fazék leveles gyógynövényekkel, egy barna zsák és egy halom fehér zsák van.",
+			"A másik három fal narancssárga deszkákból áll sötét oszlopok között, sötét fém félholdakkal díszítve.",
+			"Vékony csíkok és foszlányok halványkék fényből emelkednek a fészer körül, és élénk kék szikrák lebegnek a levegőben."
+		]
+	},
+	"Hallowed SmallFarm": {
+		"text": [
+			"Egy nagyon kicsi faház magas, lekerekített tetővel és egy kis bekerített udvarral az egyik oldalán.",
+			"A tető felső része élénkzöld zsindelyekkel van borítva, meredek alsó szélei pedig halvány szürke kőből vannak, vékony vaspántokkal rögzítve.",
+			"A falak sárgás narancssárga lécekből vannak, a földhöz közel zöld táblák sorával.",
+			"Az elülső végén vastag sötét faív veszi körül a nyitott ajtónyílást, bent egy hordó és két egymásra rakott láda áll.",
+			"Egy alul hegyes fatábla lóg egy nehéz gerendáról az ív fölött.",
+			"Az ajtónyílás egyik oldalán egy zöld tégely áll, a másikon egy kis dézsa halvány, kerek zöldségekkel.",
+			"Az udvart két vastag oszlop közötti korlát zárja be, és részben egy szövet napellenző borítja sárga és szürke cikcakkokkal, zöld és kék csíkkal.",
+			"A napellenző alatt és körülötte egy nagy hordó, egy másik zöld tégely, egy barna kancsó és fehér zsákok vannak.",
+			"A házat mindenütt körülvéve magas, vékony kék fénycsóvák ingadoznak a levegőben, és élénk kék szikrák lebegnek közöttük."
+		]
+	},
+	"Harpy House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"choice": [
+				"0",
+				"1"
+			]
+		},
+		"text": [
+			"Egy kis ház fehér falakkal, magas, meredek lila tetővel, és az egyik végén ólomüvegből álló félkupolával.",
+			"A kupola a ház lekerekített vége fölött ül, a szemközti vég pedig lapos.",
+			"Az üvege kék, ibolyaszínű és lime-zöld, ívelt sárgaréz bordák között.",
+			"A tető lila lécekből áll, a tetején egy vastag sárgaréz henger fekszik, a végein kék üveggel és hegyes sárgaréz kapcsokkal, amelyek lelógnak róla.",
+			{
+				"level=1,2": "Ívelt sárgaréz bordák osztják fel a tető lejtőit, és egy magas kék üvegcső áll a lapos véghez támasztva, a kupolával szemben."
+			},
+			"Egy széles sárgaréz ereszcsatorna fut körbe a ház körül a tető alatt, belül a kortól zöld, és részben kék csövekkel van tele.",
+			"Alatta a falak fehérek, a tetejükön megfakult kékeszöld sávval, és sötétkék és sárgaréz hosszú táblák díszítik a sarkokat.",
+			"Elöl sárgarézzel keretezett csúcsíves ajtónyílás van, a többi falon pedig karcsú, csúcsíves ablakok.",
+			{
+				"level=1": "Az ajtónyílás mellett egy alacsony fapad, egy zöld tégely, egy kiálló kék csődarab és egy láda áll, rajta egy kis fazékkal.",
+				"level=2&choice=0": "Egy ibolyakék napellenző lóg az ajtónyílás fölött, halvány virágbimbókkal mintázva.",
+				"level=2&choice=1": "Egy lila napellenző lóg az ajtónyílás fölött csuklós sárgaréz karokon, félig behajtva, az elülső széle lehajlik."
+			},
+			{
+				"level=2": "Az ajtónyílás mellett egy zöld tégely, egy kiálló kék csődarab, egy láda, egy hordó élénk kék víz és egy alacsony pad áll, rajta egy tekercs lila szövettel, és további lila szövet lóg a lapos végén és a hátsó falon."
+			}
+		]
+	},
+	"Harvester Camp": {
+		"text": [
+			"Egy nyitott szekér áll egy széles narancssárga szövet baldachin alatt, amelyet négy magas faoszlop tart.",
+			"A szövet sárga kavargó mintákkal és kék és piros rombuszokkal van mintázva, a szélein szaggatott égkék csíkokkal.",
+			"Egy hosszú sávja elölről hátra ível a szekér fölött, két másik pedig oldalról oldalra keresztezi, az oszlopok között megereszkedve.",
+			"A szekér egy platform alacsony deszkaoldalakkal és nagy, küllős kerekekkel.",
+			"Elöl egy vastag faív áll, benne két keskeny narancssárga szalag lóg, és egy széles deszkarámpa vezet fel rajta át.",
+			"A platformon egy zöld tégely, egy láda és néhány zsák van.",
+			"A szekér körül a földön egy doboz nád, egy hordó, egy ládakupac, további zsákok és egy kerékhez támasztott sarló van."
+		]
+	},
+	"Herb Garden": {
+		"text": [
+			"Egy alacsony, széles fa fészer enyhén lejtős tetővel és nyitott homlokzattal.",
+			"Egy nagyon vastag, durva narancssárga kérgű rönk fut a tetőgerincen elölről hátra, és hegyes végei kinyúlnak a falakon túl.",
+			"A rönk mindkét oldalán kopott sárgásbarna zsindelyek lejtője foltokban mohával fut le egy nehéz kékesszürke fémszegélyig.",
+			"Egy farkas faragott feje lóg a rönk elülső vége alatt, ferde halvány szemekkel, hosszú hegyes fülekkel és bozontos szakállal.",
+			"A fej alatt élénkzöld függönyök vannak felkötve a nyitott homlokzaton át.",
+			"A nyílás egyik oldalán két rúd tart egy zöld napellenzőt sárga rombusszal, egy kis fapad fölött, amelyen sarló van.",
+			"A fészerben hordók, egy kék fazék leveles gyógynövényekkel, egy barna zsák és egy halom fehér zsák van.",
+			"A másik három fal narancssárga deszkákból áll sötét oszlopok között, sötét fém félholdakkal díszítve."
+		]
+	},
+	"Herbalist's Camp": {
+		"text": [
+			"Egy fa szekér mély lila szövetből készült lekerekített tetővel, amely az egyik oldalon napellenzőként kinyúlik.",
+			"A szövet ívelt faborda fölött fekszik, és ibolyakék négyzetek vannak rávarrva, mindegyiken egy virágbimbó halvány körvonalával két levél között.",
+			"A napellenző két magas rúd között lóg, alatta néhány üres kötéllel.",
+			"A napellenző alatt a földön ládák, agyagtégelyek, egy ásó és egy faláda vastag narancssárga gombákkal áll.",
+			"Az egyik rúdon túl egy nagy kékesszürke fazék fehér virágokkal és egy sarló áll egy alacsony asztalon.",
+			"A szekér ezen végén egy deszkarámpa lejt le a földre.",
+			"A szemközti oldalon további narancssárga gombák töltenek meg egy sor ládát a küllős kerekek fölött."
+		]
+	},
+	"Holy Market": {
+		"text": [
+			"Egy kicsi, négyzet alakú piactér alacsony fakerítéssel körülötte és minden sarkában egy bódéval.",
+			"A bejárat elöl van, két szürke oszlop között, amelyek tetején egy hosszú, sötét, üres cégtábla húzódik.",
+			"A bódék közül kettő fabódé lekerekített piros tetővel, szürke gerendavázzal, és sárga lécekből álló falakkal, alul zöld táblákkal.",
+			"A kisebbik bódé az elülső bal sarokban áll, a jobb oldalán egy kis szövet napellenzővel egy faragott pad fölött.",
+			"A nagyobbik bódé a hátsó jobb sarokban áll, az udvar felé néző oldalán egy piros fa fedéllel, amely nyitva van megtámasztva, és egy pajzs alakú tábla lóg egy rúdról.",
+			"A másik két bódé asztal, mindegyiket sárgásbarna szövet árnyékolja négy rúdon, arany cikcakkokkal és zöld és kék csíkkal.",
+			"Az elülső jobb oldali asztalon egy fejsze, egy kalapács és egy fatál van, mellette ládák vannak egymásra rakva.",
+			"A hátsó bal oldali asztalon ívelt fehér agyarak, kis csontok és egy teli fatál van, mellette hordók és zöld tégelyek.",
+			"Ködös kék fény tölti meg az udvar közepét, és magas kék fényfoszlányok emelkednek belőle."
+		]
+	},
+	"Holy Temple": {
+		"text": [
+			"Egy kis templom fehér kőből és barna gerendákból, meredek tetővel és egy kerek toronnyal, amely a tetőből emelkedik ki az elülső rész közelében.",
+			"A toronynak keskeny borostyánszínű ablakai vannak, kékesszürke palából készült hegyes teteje, és az oldalain hosszú piros zászlók fehér mintákkal.",
+			"A főtető kékesszürke pala egy kis mohával, és mindkét oldala két lépcsőben jön le, amelyek alul kifelé ívelnek.",
+			"A tető elülső és hátsó végén vastag fagerendák követik ezeket az íveket, és a hegyüknél felfelé fordulnak.",
+			"A falak nagy fehér kőblokkok sötét gerendák között, szürke téglából készült széles alapon.",
+			"Magas, csúcsíves, borostyánszínű üvegű ablakok vannak a falakban arany keretben, három mindkét oldalon, egy hátul és egy elöl.",
+			"Az elülső ablak alatt kőlépcsők vezetnek fel egy széles, alacsony, ajtó nélküli boltíves bejárathoz, amelynek belül deszkapadlója van.",
+			"Egy sima, keskeny, fehér kőből álló rámpa fut le a lépcső közepén.",
+			"Néhány kis kék szikra lebeg a falak alja körül."
+		]
+	},
+	"Homestead": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy magas, keskeny, háromszintes gazdaház elöl tornáccal, az egyik oldalán egy tárolótornáccal, és a tárolótornác fölött a falra magasan egy nagy malomkerék van szerelve.",
+			"A falak fehér kő barna gerendák között.",
+			"A háznak és a két tornácnak mindegyiknek kékesszürke palatetője van, amely fölül meredek, alul kifelé ível, a szélein vastag fagerendákkal.",
+			"Egy hosszú, görbe gerenda fut a ház legtetején, és az egyik végén magasra emelkedik.",
+			{
+				"working=no": "A malomkerék fából készült, a peremén széles lécekkel, és nem forog.",
+				"working=yes": "A malomkerék fából készült, a peremén széles lécekkel, és forog, halványkék víz folyik át rajta."
+			},
+			{
+				"working=no": "Kicsi, csúcsíves ablakok vannak a fehér falakban borostyánszínű üveggel.",
+				"working=yes": "Kicsi, csúcsíves ablakok vannak a fehér falakban, és narancssárga fény süt ki rajtuk."
+			},
+			"Széles deszkalépcsők vezetnek fel az elülső tornácra, és a két tornác között egy alacsony piros ajtó van.",
+			"A tárolótornácon ládák, zsákok, egy hordó és egy nagy sarló van."
+		]
+	},
+	"Human House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy kis, négyzet alakú, egyszintes kőház meredek tetővel, amely alul kifelé ível.",
+			"A tetőt kékesszürke palák fedik, köztük egy kis mohával.",
+			"Vastag fagerendák követik a tető ívét az elülső és a hátsó szélén.",
+			{
+				"level=2": "A tető egyik oldalán egy kerek kék kémény áll hegyes fémsapkával."
+			},
+			"A falak nagy, halvány kőblokkok barna gerendák között, alacsony kőívekből álló alapon.",
+			"Az elülső falon bal oldalon egy ablak, jobb oldalon egy piros ajtó van, az ajtóhoz néhány kőlépcső vezet fel.",
+			{
+				"livedin=no": "Az ablakok mind a négy falban a tetejükön csúcsívesek, borostyánszínű üveggel és görbe fekete rácsokkal.",
+				"livedin=yes": "Az ablakok mind a négy falban a tetejükön csúcsívesek, görbe fekete rácsokkal, és narancssárga fény süt ki rajtuk."
+			},
+			{
+				"level=1": "Három kék fémmel fedett fakonzol áll ki az elülső falból, az ablak és az ajtó fölött.",
+				"level=2": "Egy sárgásbarna napellenző zöld és kék csíkkal lóg az elülső ablak fölött, és egy lámpás világít narancssárgán egy konzolon az ajtó mellett."
+			},
+			{
+				"level=1": "Az elülső ablak alatt a földön egy faláda, egy nagy zöld tégely és egy üres pad áll.",
+				"level=2": "A napellenző alatt a földön egy faláda, egy nagy zöld tégely és egy pad áll, rajta egy sarló és egy kis kék fazék."
+			}
+		]
+	},
+	"Hydrant": {
+		"text": [
+			"Egy kicsi, kerek kék fémtartály, amelyet négy vastag faoszlop emel el a földtől.",
+			"A tartálynak sima, kupolás fedele van, a tetején és az alján sárgaréz sávok, és a bal oldalából egy nagy piros szelepkerék áll ki.",
+			"Elöl egy rövid kifolyócső hajlik lefelé.",
+			"A jobb oldalról egy vastagabb cső ível le a földig, rajta egy kisebb piros kerékkel.",
+			"Egy kerek kék lombik áll a földön e cső előtt, a nyakában dugóval."
+		]
+	},
+	"Kiln": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy kis műhely egyetlen meredek piros tetővel két fél fölött: balra egy zárt helyiség, jobbra egy nyitott kohóhelyiség.",
+			"A tetőgerinc középen lehajlik, és a szélső deszkák mindkét végén keresztezik egymást, majd faragott kígyófejben végződnek.",
+			"A zsindelyek hegyesek és egymást fedik, pirosak és poros rózsaszínűek, köztük sárgászölddel.",
+			"Egy vastag kék cső jön ki a tető elejéből, végigfut rajta, és visszahajlik bele.",
+			"Két magas kék kémény emelkedik a tető fölé: az egyik hátul hegyes sapkával, a másik a jobb végén, amely felül nyitott.",
+			{
+				"working=yes": "Szürke füst száll fel mindkét kéményből."
+			},
+			"A zárt helyiség falai fehér vakolatból és piros lécekből vannak kőalapon, elöl egy alacsony piros ajtóval vastag fakeretben.",
+			"A nyitott helyiségnek nincsenek falai, csak durva, sötét kővel burkolt oszlopai.",
+			{
+				"working=no": "Két kerek vaskályha áll az oszlopok között egy kék fém padlón, egyik a másik mögött, az oldalukon piros résekkel, a tetejükön láng nélkül.",
+				"working=yes": "Két kerek vaskályha áll az oszlopok között egy kék fém padlón, egyik a másik mögött, a tetejükön magas narancssárga lángokkal."
+			}
+		]
+	},
+	"Leatherworks": {
+		"text": [
+			"Egy L betű alakú gerendaház meredek piros tetőkkel.",
+			"A hosszú rész a főcsarnok, amely hátul húzódik keresztben, a rövid rész pedig balra előre nyúlik, és ott van a bejárat.",
+			"A csarnok tetőgerince középen lehajlik, és mindkét végén a szélső deszkák keresztezik egymást, és faragott kígyófejben végződnek.",
+			"Vastag fagerendák futnak a bejárat fölötti kisebb tető gerincén, és felfelé görbülnek.",
+			"Mindkét tetőt hegyes, egymást fedő zsindelyek borítják, a tetejük közelében élénkpirosak, lejjebb szürkésrózsaszínűek, köztük sárgászölddel.",
+			"A falak fölül fehér vakolatúak, alul piros lécekből vannak, a sarokoszlopokat pedig nehéz, sötét kő burkolja.",
+			"A bejárati rész elején egy széles, alacsony piros ajtó van egy nehéz fagerenda alatt, fölötte pajzs alakú tábla lóg.",
+			"A bejárattól jobbra a csarnoknak nincsenek falai, csak oszlopai.",
+			"Az ottani tető alatt piros bőrök lógnak kötelekről rudak között, ládák, zsákok, egy kék fazék és egy hordó élénk kék víz mellett."
+		]
+	},
+	"Lizard House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Egy kicsi, négyzet alakú faház, magasabb, mint amilyen széles, meredek tetővel, és a tető mindkét végén faragott kígyófejekkel.",
+			"A tetőgerinc középen lehajlik, elöl és hátul pedig felfelé ível, ahol a szélein futó deszkák találkoznak, és egy pár kígyófejben végződnek, amelyek nyitott szájjal egymástól elfelé néznek.",
+			"A tetőt egymást fedő, hegyes zsindelyek borítják, pirosak és szürkéslila színűek, köztük sárgászöld látszik.",
+			{
+				"level=0": "Egy sima, egyenes gerenda fut le minden lejtő közepén.",
+				"level=1,2": "Egy faragott gerenda fut le minden lejtő közepén, és a tetején és az alján kifelé kunkorodik."
+			},
+			{
+				"level=1,2": "Közvetlenül a tető alatt hosszú, ívelt fehér agyarak sora áll ki minden falból."
+			},
+			"A falak felül fehér vakolatúak, középen piros lécekből, alul sötét kőből vannak, kékesfekete sarokoszlopok között, amelyeket apró fehér tüskék borítanak.",
+			{
+				"level=2": "Hosszú piros zászlók lógnak a sarkokon hegyes fehér mintákkal festve, és piros szövet van átvetve az oldalfalakon."
+			},
+			{
+				"level=0,1": "Az elülső fal közepén egy kis piros ajtó van fekete vaspántokkal, egy vastag deszka alatt.",
+				"level=2": "Az elülső fal közepén egy kis piros ajtó van fekete vaspántokkal, egy vastag deszka és egy piros napellenző alatt."
+			},
+			"Az ajtó fölött két sötét, könnycsepp alakú ablak van egymás mellett.",
+			{
+				"level=0,1": "Az ablakok fölött, a tető csúcsa alatt egy fehér vakolatból álló háromszög van egy függőleges gerendával.",
+				"level=2": "Az ablakok fölött, a tető csúcsa alatt egy vadállat nagy koponyája lóg, halványzöld, az orra lefelé mutat."
+			},
+			{
+				"level=0": "A hátsó falon még két könnycsepp alakú ablak van, ajtó nincs.",
+				"level=1,2": "A hátsó falon még két könnycsepp alakú ablak van, fölöttük egy nagyobb, ajtó nincs."
+			}
+		]
+	},
+	"Lumbermill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy kis fűrésztelep, elöl és hátul nyitott, a tetején át egy nagy vízikerék emelkedik ki.",
+			"A két hosszú oldal egymásra rakott rönkökből álló fal, és mindkét nyitott vég fölött egy vastag, kerek faív áll.",
+			"Az ívek között nincs tető, és a kerék felső fele ezen a résen át emelkedik ki.",
+			{
+				"working=no": "A keréknek kék fém lapátjai vannak, mindkét peremén fatüskék sorával, és nem forog.",
+				"working=yes": "A keréknek kék fém lapátjai vannak, mindkét peremén fatüskék sorával, és lassan forog, halványkék víz folyik át rajta."
+			},
+			"A tengelye egy faragott rönk, amely átér az egész épületen, és mindkét fal mellett kívül egy magas, villás fatörzsön nyugszik.",
+			{
+				"working=no": "Az elülső ív alatt egy nagy körfűrész hosszú, szaggatott acélfogakkal áll függőlegesen két sötét gerenda között a földön, és nem forog.",
+				"working=yes": "Az elülső ív alatt egy nagy körfűrész hosszú, szaggatott acélfogakkal forog függőlegesen két sötét gerenda között a földön, miközben egy rönk csúszik rajtuk a fűrész felé."
+			},
+			"Elöl a földön három vastag rönk fekszik balra, és néhány kivágott deszka jobbra.",
+			"Egy gerenda fut a falak mindegyikének tetején, és mindkét végén kinyúlik, és a négy vég mindegyike egy mérges hód fejévé van faragva hosszú metszőfogakkal.",
+			"A fejek alatti sarokoszlopok durva fatuskók, a gyökereik szétterülnek a földön."
+		]
+	},
+	"Main Storage (not-buildable)": {
+		"text": [
+			"Egy nagy, hosszú fa raktárépület lekerekített tetővel, rövid, vastag oszlopokon a föld fölé emelve.",
+			"A tető deszkákból áll, a tetején piros, lejjebb szürkésfehér, rajta keresztben vaspántokkal.",
+			"A tetején, középen egy kis helyiség áll saját lekerekített piros tetővel.",
+			"Elöl egy széles rámpa vezet fel egy nyitott emelvényre.",
+			"A rámpa mindkét oldalán egy tornác van kis lekerekített tetővel és alacsony korláttal.",
+			"Egy krémszínű, sárga és zöld csíkos szövet napellenző lóg az emelvény fölött a két tornác között.",
+			"Ládák, hordók, zsákok, zöld agyagfazekak és szürke kőtömbök vannak egymásra rakva az emelvényen és a tornácokon.",
+			"A végfalak sárga lécekből vannak, mindegyiken egy sötét, küllős kerékkel, a hátsó fal pedig sárga lécekből, alul zöld táblákkal."
+		]
+	},
+	"Makeshift Post": {
+		"text": [
+			"Egy kis fabódé, elöl nyitott, alacsony, lekerekített piros tetővel.",
+			"A tető közepe élénkpiros lécekből áll, az alsó szélei halvány, kopott deszkák, és rövid kék vaspántok tartják össze a kettőt.",
+			"A másik három oldal narancsbarna lécekből álló fal, alul zöld táblákkal.",
+			"Egy durva asztal áll a nyitott elülső részen, rajta egy kis fadézsa, mögötte ládák, egy hordó és egy zöld agyagtégely.",
+			"Egy rövid kerítésdarab áll ki a bal oldali oszlopnál.",
+			"A bódé jobb oldalán egy kisebb, lejtős piros tető további ládákat, egy második hordót és egy újabb zöld tégelyt fed kék sávval."
+		]
+	},
+	"Manufactory": {
+		"states": {
+			"storm": [
+				"no",
+				"yes"
+			],
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy kétszintes műhely fehér falakkal, lila tetőkkel, és sárgaréz és kék csövekkel minden élén.",
+			"A földszint széles, az emelet pedig egy kisebb tömb a hátulján, egy alacsony, kupolás lila tető alatt sárgaréz pántokkal.",
+			{
+				"working=no": "Egy nagy fogaskerék fele kiemelkedik a kupola tetején lévő résen át, és nem forog.",
+				"working=yes": "Egy nagy fogaskerék fele kiemelkedik a kupola tetején lévő résen át, lassan forog, és halványkék víz fröccsen le róla."
+			},
+			"Az emelet előtt egy meredek lila tető fedi a földszint elülső részét az ajtó fölött, és a tetején egy vastag sárgaréz cső fekszik kék üvegvéggel.",
+			"Az emelettől balra a földszintnek hosszú, ívelt, kék és zöld ólomüvegből készült teteje van.",
+			"A falakban lévő ablakok keskenyek és a tetejükön csúcsívesek, sárgarézzel keretezve.",
+			{
+				"storm=no": "Az elülső bal sarokban hordók vannak egymásra rakva egy kis faemelvényen, és fölöttük egy lila baldachin lóg félig behajtva sárgaréz rudakon.",
+				"storm=yes": "Az elülső bal sarokban hordók vannak egymásra rakva egy kis faemelvényen, és fölöttük egy széles lila baldachin van szétterítve sárgaréz rudakon."
+			}
+		]
+	},
+	"Market": {
+		"text": [
+			"Egy kicsi, négyzet alakú piactér alacsony fakerítéssel körülötte és minden sarkában egy bódéval.",
+			"A bejárat elöl van, két szürke oszlop között, amelyek tetején egy hosszú, sötét, üres cégtábla húzódik.",
+			"A bódék közül kettő fabódé lekerekített piros tetővel, szürke gerendavázzal, és sárga lécekből álló falakkal, alul zöld táblákkal.",
+			"A kisebbik bódé az elülső bal sarokban áll, a jobb oldalán egy kis szövet napellenzővel egy faragott pad fölött.",
+			"A nagyobbik bódé a hátsó jobb sarokban áll, az udvar felé néző oldalán egy piros fa fedéllel, amely nyitva van megtámasztva, és egy pajzs alakú tábla lóg egy rúdról.",
+			"A másik két bódé asztal, mindegyiket sárgásbarna szövet árnyékolja négy rúdon, arany cikcakkokkal és zöld és kék csíkkal.",
+			"Az elülső jobb oldali asztalon egy fejsze, egy kalapács és egy fatál van, mellette ládák vannak egymásra rakva.",
+			"A hátsó bal oldali asztalon ívelt fehér agyarak, kis csontok és egy teli fatál van, mellette hordók és zöld tégelyek."
+		]
+	},
+	"Mine": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy kis rönkház, benne egy hatalmas fúróval, és a bal oldalán három nagy fémkerék sora.",
+			"A háznak lekerekített piros teteje van halvány fa szélekkel és kék fémpántokkal.",
+			"Az elülső fal közepe nyitott, és a fúró ott lóg, lefelé mutatva egy összetört földből álló gödörre.",
+			"A fúró egy vastag, szürkéskék fémkúp csavarodott élekkel.",
+			"A nyílástól jobbra egy vastag kék cső sárgaréz gyűrűkkel jön ki a tetőből, és lehajlik a földre elöl, a vége közelében piros szelepkerékkel.",
+			"A három kerék egymás mögött áll, elölről hátrafelé.",
+			{
+				"working=no": "Az első kettő sárgarézből és kék fémből készült fogaskerék, egy kisebb és egy nagyobb, mindegyik mozdulatlanul áll két faragott faoszlop között.",
+				"working=yes": "Az első kettő sárgarézből és kék fémből készült fogaskerék, egy kisebb és egy nagyobb, mindegyik forog két faragott faoszlop között."
+			},
+			"A harmadik kerék hátul a legszélesebb, lapos fémlapátokkal két vastag sárgaréz perem között, és az alsó fele egy sötét fémalapba süllyed.",
+			{
+				"working=yes": "Fehér gőz csap fel a legszélesebb kerék és a ház között."
+			},
+			"A földön a kerekek és a ház nyílása között két láda, egy hordó élénk kék víz, egy ásó és egy csákány van."
+		]
+	},
+	"Monastery": {
+		"text": [
+			"Egy kétszintes ház barna gerendákból és fehér kőből, a jobb oldalán, a hátulja közelében egy vastag, kerek toronnyal.",
+			"A torony kicsit magasabb a háznál, és kékesszürke palából készült hegyes teteje van fa peremmel.",
+			"A falai felül deszkák, alul fehér kő, két durva kőblokkból álló sávval körülvéve.",
+			"A főtető ugyanaz a kékesszürke pala, meredek és kicsit mohás, az oldalai alul kifelé ívelnek.",
+			"A tető elülső és hátsó végén fa korlátok követik az ívet, és kinyúlnak a teteje fölé.",
+			"Egy hosszú piros zászló hegyes fehér mintákkal lóg a tető csúcsa alatt mindkét végén.",
+			"Az emeleten keskeny, csúcsíves, borostyánszínű üvegű ablakok vannak.",
+			"Az elülső falban a földszinten egy széles, alacsony piros ajtó van.",
+			"Egy faragott pad áll a torony előtt, rajta egy kis kék fazékkal, mögötte pedig egy hordó és egy láda."
+		]
+	},
+	"Pantry": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy kétszintes ház halvány szürkészöld kőből, meredek kék tetővel.",
+			"A jobb oldali elülső sarka mindkét emeleten nyitott: fönt erkély, lent tornác van.",
+			"A tető zsindelyei élénkkékek, az alsókon vastag sárgászöld moha nő.",
+			"Elöl és hátul nehéz kőgerendák keretezik a tető hegyes végét.",
+			"Egy kék fémkémény áll a tető hátulján hegyes sapkával.",
+			{
+				"working=yes": "Halvány szürke füst száll ki a kémény sapkája alól."
+			},
+			"Az erkélynek vörösesbarna fakorlátja van, és hordókat és agyagtégelyeket tárolnak ott egy kavargó mintás narancssárga szövet alatt.",
+			"Az emeletek között egy kőből készült ereszcsatorna fut körbe az egész házon tele élénk kék vízzel.",
+			"Az alsó tornác padlója kikövezett, rajta zsákok, egy kék fazék és ládák vannak, a bal oldalán pedig egy sötét boltíves bejárat, amelyben rongyos zöld moha lóg.",
+			"Az ablakok egyszerű nyílások, a tetejükön lekerekítettek, belül feketék."
+		]
+	},
+	"Path": {
+		"text": [
+			"Egy kis, lapos négyzet csupasz barna földből, a közepén száraz sár halványabb foltjaival.",
+			"Apró fehér és szürke kavicsok fekszenek a szélei mentén.",
+			"Ahol több négyzet találkozik, egyetlen földúttá olvadnak össze, mindkét oldalán kavicsokkal."
+		]
+	},
+	"Paved Road": {
+		"text": [
+			"Egy négyzet alakú halvány kékesszürke burkolat lekerekített sarkokkal, laposan a földbe illesztve.",
+			"Sima, kissé lilás blokkok széles szegélyt alkotnak körülötte.",
+			"A szegélyen belül kopott, négyzet alakú macskakövek vannak szorosan egymáshoz illesztve, a szélek felé sötétebbek."
+		]
+	},
+	"Plantation": {
+		"text": [
+			"Egy kis mezőgazdasági fészer lekerekített, élénkpiros tetővel és az egyik oldalából kifeszített szövet napellenzővel.",
+			"A tető piros lécekből áll, fekete sávok ívelnek át rajta oldalról oldalra.",
+			"Mindkét végén, a tető íve alatt egy sötét fém, kunkorodó levelekből álló dísz van a fához erősítve.",
+			"Alatta a falak sárgásbarna deszkák, a földhöz közel zöld táblák sávjával.",
+			"Az elülső vég két sötét oszlop között nyitott, az egyik oldalán ládákkal, a másikon zöld fazekakkal.",
+			"A napellenző az oldalfaltól két rúdig nyúlik, a szövete krémszínű sárga és szürke cikcakkokkal és zöld és kék szegéllyel.",
+			"A rudakon túl a szövet sima barna vége lóg le a földig.",
+			"A napellenző alatt hordók, fehér zsákok és egy másik zöld fazék áll."
+		]
+	},
+	"Port": {
+		"text": [
+			"Egy fa móló hátul két piros tetejű kunyhóval egymás mellett, és az elülső rész bal oldalából kinyúló keskeny stéggel.",
+			"A jobb oldali kunyhó magas és keskeny, meredek, zsindelyes tetővel, sárga lécekből álló falakkal és halvány gerendavázzal.",
+			"Az eleje nyitott, piros függönyökkel, a nyílás mellett két szigony támaszkodik, és fölötte narancssárgán világító vaslámpás lóg.",
+			"Két faragott pad áll a bal oldali fala mentén, a másik kunyhó felé fordulva.",
+			"A bal oldali kunyhó alacsonyabb, lekerekített teteje két sötét fémsávval van tartva, és az elején egy foltozott piros napellenző áll rudakon.",
+			"A napellenző előtt egy dézsa kék és sárga hallal és egy fémpántos láda van.",
+			"A móló jobb szélén, a magas kunyhó előtt egy cápa alakú nagy narancssárga hal lóg az állkapcsánál fogva egy oszlopról, mellette egy kékesszürke horgonnyal.",
+			"A móló és a stég kerek kőpilléreken áll sötét, kupolás sapkákkal, és nehéz láncok lógnak a stég végén lévő két pillérről."
+		]
+	},
+	"Press": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy alacsony, széles kőépület a bal részén meredek kék tetővel, és a jobb részének lapos tetején két rézgép áll.",
+			"A meredek tető élénkkék zsindelyei félig sárgászöld mohával vannak borítva, és mindkét végén két kőgerenda találkozik egy négyzet alakú blokk alatt.",
+			"A lapos tetőn álló gépek lekerekítettek és kupolásak, és egy alacsony fehér fal belsejében állnak.",
+			"Egy kőcsatorna élénk kék vízzel fut körbe az egész épületen, a falak tetején.",
+			"A falak barna és arany kőből vannak szürkészöld pillérek között, kicsi, a tetejükön lekerekített fekete ablakokkal.",
+			"A bal elülső sarok nyitott tornác halvány kikövezett padlóval és hátrakötött narancssárga függönyökkel, és agyagtégelyek állnak benne.",
+			"Az elülső fal jobb végén és a hátsó fal közepén három vastag kék henger van egymásra rakva réz végekkel és egy kerek kék üveggombbal.",
+			{
+				"working=yes": "Fehér gőz csap ki az üveggombok mellett."
+			}
+		]
+	},
+	"Primitive Fishing Hut": {
+		"text": [
+			"Egy kis szekér küllős kerekeken, nyitott oldalakkal és fényes halpikkelyekből álló lekerekített tetővel.",
+			"A pikkelyek nagyok, kékek és türkizek, és ívelt fabordák között fedik egymást, a rongyos alsó szélük mentén résekkel.",
+			"A nyitott oldalakon át zöld fazekak, foltozott zsákok és ládák látszanak a szekér deszkapadlóján.",
+			"Az egyik oldalon öt kövér, sárga hasú hal lóg egy megereszkedett kötélről a kerekek fölött.",
+			"Alattuk a földön egy hordó élénk kék víz áll, amelyből további halak lógnak ki, és két láda, rajtuk egy horgas penge és egy kis fazék.",
+			"A ládák mellett egy nagy hal fekszik egy alacsony faasztalon.",
+			"A szekérnek az asztalhoz legközelebbi végén egy nehéz vashorgony lóg egy horogról, egy hosszú, visszahorgos szigony mellett."
+		]
+	},
+	"Primitive Forager's Camp": {
+		"text": [
+			"Egy kis fa szekér rövid, lekerekített zöld szövet tetővel és nyitott oldalakkal.",
+			"A tető egyetlen sáv élénkzöld szövetből, négy faív fölé kifeszítve, sárga rombuszokkal festve.",
+			"Egy vastag, négyszögletes gerenda fut a tetején, és mindkét végén kinyúlik.",
+			"A szekérnek alacsony deszkafalai vannak, és azokon át egy hordó, néhány láda és egy kék fazék száraz szárakkal látszik bent.",
+			"Az egyik végén egy deszkarámpa lejt a földre.",
+			"Az egyik oldal mentén a földön két egymásra rakott zsák áll rajta egy sarlóval, egy alacsony pad rajta egy ásóval, és egy második fazék száraz szárakkal egy apró üres mellett.",
+			"Egy alacsony rácsos kerítés fut a szemközti oldal mentén és a rámpától távolabbi vég mentén."
+		]
+	},
+	"Primitive Herbalist's Camp": {
+		"text": [
+			"Egy kis faszekér nyitott oldalakkal és élénk lila szövetból készült, lekerekített tetővel.",
+			"A vásznat négy ívelt bordára feszítették, alsó szélének egyes részeit feltekerték, és mindkét végükön megkötötték.",
+			"A tetején nehéz gerenda fut végig, amely elöl és hátul kiáll.",
+			"A szekérnek alacsony, sötét deszkafalai vannak, és ezek fölött zöld fazekak, egy világos zsák, ládák és egy doboz vastag narancssárga gomba látszik bent.",
+			"A szekér egyik végén deszkákból és fémcsíkokból készült rámpa lejt a földre.",
+			"A földön, a küllős kerekek mellett egy kerek, kékesszürke cserépben kis fehér virágok vannak.",
+			"A cserép mellett egy sarló fekszik két ládán keresztben, egy ásó pedig egy alacsony fapadnak támaszkodik."
+		]
+	},
+	"Primitive Trapper's Camp": {
+		"text": [
+			"Egy nehéz faszekér, állatketrecnek építve, elöl nyitott, hátul vasrudakkal zárt.",
+			"Kerete vastag, világos narancssárga fagerendákból áll, az illesztéseknél kékesszürke fémmel, négy kereke pedig tömör fém.",
+			"Vasrudak ívelnek át a tető közepén, és mindkét oldalon lefelé.",
+			"E rudak előtt és mögött piros bőrcsíkok fekszenek a tetőn, halvány repedések hálójával, és szakadt csúcsokban lógnak le.",
+			"Közvetlenül a nyitott eleje mögött két nagy fehér csont fekszik keresztben a padlódeszkákon, hátul pedig ládák vannak egymásra rakva.",
+			"A szekér mellett a földön kis, üres vasketrecek, egy nagy fejsze, egy hegyes fogú acélcsapda és egy kis dézsa van, benne néhány halványzöld tojással."
+		]
+	},
+	"Provisioner": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Faanyagból épült műhely széles, lekerekített tetővel, bal oldalon zárt, jobb oldalon nyitott.",
+			"A tető élénkpiros és kopott fehér deszkákból áll, kék vaspántok tartják, és a középső sávja kicsit magasabban van, mint az oldalai.",
+			"Ebből a sávból kék fém kémény emelkedik hegyes sapkával.",
+			{
+				"working=yes": "Halvány szürke füst száll ki a kémény sapkája alól."
+			},
+			"A tető alatt vastag, világosszürke gerendákból álló keret van, amely az elejét három részre osztja.",
+			"A bal oldali rész aranybarna deszkákkal van burkolva, magasan egy kerek, léces ablakkal, alatta pedig egy széles piros ajtóval, sárga-zöld ponyva napellenző alatt.",
+			"A középső résznek lent deszkákból és zöld táblákból álló fala van, fent nyitott padlás, ahol hordók vannak egymásra rakva a kémény alja mellett.",
+			{
+				"working=no": "A jobb oldali rész padlótól tetőig nyitott, és ládák, zöld agyagtégelyek, egy hatalmas vasüllő és egy pár nagy fogaskerék van benne, amelyek nem forognak.",
+				"working=yes": "A jobb oldali rész padlótól tetőig nyitott, és ládák, zöld agyagtégelyek, egy hatalmas vasüllő és egy pár nagy fogaskerék van benne, amelyek forognak."
+			}
+		]
+	},
+	"Purged Bat House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Egy keskeny torony sötét kékesszürke kőből, hozzá két alacsonyabb rész csatlakozik: az egyik elöl, ahol az ajtó van, a másik a bal oldalon.",
+			"A torony teteje magas és hegyes, oldalai befelé ívelnek, és nagy, lekerekített kék zsindely borítja.",
+			"A tető sarkain rézgerincek futnak le, és felfelé görbülő horgokban végződnek.",
+			"Rézpántok futnak körbe a falakon, és vékony réztüskék állnak mindkét alacsonyabb rész sarkain.",
+			"Az összes ablak kicsi, hegyes ívű és élénkpiros.",
+			"Az elülső részben keskeny, sötétpiros kétszárnyú ajtó van hegyes, hullámos szélű rézkeretben.",
+			{
+				"level=2": "Hosszú piros zászló hegyes véggel lóg az ajtó mindkét oldalán."
+			},
+			"Az ajtó fölött az elülső résznek kicsi, meredek kék teteje van.",
+			{
+				"level=2": "Fekete vastüskék futnak a kis kék tető tetején."
+			},
+			{
+				"level=0": "A két alacsonyabb rész közötti sarokban kerek rézkohó áll sötét fedéllel, oldalán a réseken át tűz látszik.",
+				"level=1,2": "A két alacsonyabb rész közötti sarokban kerek rézkohó áll, oldalán a réseken át tűz látszik, és vastag rézkémény emelkedik ki belőle a torony tetejének feléig."
+			},
+			{
+				"level=0": "Kerek réztartály fekszik az oldalán a bal oldali rész lapos tetején.",
+				"level=1,2": "Kerek réztartály fekszik az oldalán a bal oldali rész lapos tetején, és egy kis, hegyes sapkás cső emelkedik ki belőle."
+			},
+			"Halvány kék fénycsíkok emelkednek a torony körül, és apró, élénkkék szikrák lebegnek a föld közelében."
+		]
+	},
+	"Purged Beaver House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Egy alacsony, négyzet alapú kunyhó rönkökből és kéregből, vastag, lekerekített tetővel, amelynek tetején hatalmas fatönk áll.",
+			"A tönk világos, szakadozott peremű, belül látszanak az évgyűrűi, alja körül pedig levelek, fű és mohos kékesszürke sziklák vannak.",
+			{
+				"level=1,2": "Vágott rönkkötegek támaszkodnak a tönk bal és jobb oldalának."
+			},
+			"A tönk alatt a tető rétegekben kifelé dudorodik durva zsindelyekből, felül narancssárgák, alul sárgásbarnák.",
+			{
+				"level=1,2": "A tető elején kis, sötét, kerek tetejű nyílás van egy széles fa ív alatt."
+			},
+			{
+				"level=0": "Négy vastag, vöröses rönk keretezi a tető alját, az elülső és a hátsó túlnyúlik a sarkokon, a végük hegyesre van vágva.",
+				"level=1,2": "Négy vastag, vöröses rönk kék fémpántokkal keretezi a tető alját, az elülső és a hátsó túlnyúlik a sarkokon, a végük hegyesre van vágva."
+			},
+			"A rönkök minden sarkon egy-egy fatörzsön nyugszanak, rövid, hegyes ágcsonkokkal, és a talajon szétterülő gyökerekkel.",
+			"A törzsek között a falak felül szürke deszkákból, alul szőtt faszalagokból állnak, mindkét oldalfalon egy kis kerek ablakkal.",
+			"Az elülső fal alsó részében kerek, kékeszöld ajtó van vastag fakerettel.",
+			{
+				"level=2": "Az ajtó fölött narancssárga napellenző lóg arany kanyarokkal és kék rombuszokkal mintázva, a földön pedig az ajtótól balra egy fejsze és egy agyagtégely, jobbra egy hordó élénkkék víz áll."
+			},
+			"Halvány kék fénycsíkok emelkednek a kunyhó körül, és apró, élénkkék szikrák lebegnek a föld közelében."
+		]
+	},
+	"Purged Fox House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Egy kis, négyzet alapú ház két lekerekített tetővel, amelyek derékszögben találkoznak.",
+			"Mindkét tető tetején széles sáv van világos, faragott kőből, az oldalakon pedig egymást átfedő zöld levelek.",
+			"A tetők szélein ívelt, vöröses barna fagerendák futnak.",
+			"A falak pávakékek, kanyargó vonalakkal faragva, vastag, csavart barna fa sarokoszlopok között.",
+			"Szürkészöld kőből készült sáv, egymásba fonódó görbékkel faragva, fut körbe a ház alján.",
+			"Az elülső fal közepén keskeny, szürkésibolya ajtó van rombusz alakú üvegtáblával, sötét, hegyes, ívelt oldalú keretben.",
+			{
+				"level=1": "Az ajtó fölött csúcsíves ablak van a tetőben, világos, elágazó rácsokkal.",
+				"level=2": "Az ajtó fölött csúcsíves ablak van a tetőben, világos, elágazó rácsokkal, és nagy, világoskék szirmok lógnak alatta."
+			},
+			{
+				"level=0,1": "A tető jobb oldalán rés van a levelek között, sötét gyökerekkel és kék üvegdarabokkal kitöltve.",
+				"level=2": "A tető jobb oldalán magas, hegyes, kék és ibolyaszínű üvegből készült ablak van, alatta nagy, világoskék szirmokkal."
+			},
+			{
+				"level=1": "Az elülső jobb sarokban egy kék virágbimbó nő ki az oszlopból.",
+				"level=2": "Az elülső jobb sarokban két kék virágbimbó nő ki az oszlopból."
+			},
+			"A bal oldali falon és a hátsó falon két-két hegyes, kék és ibolyaszínű üvegű ablak van, fölöttük egy nagy, virág alakú ablak.",
+			"Halvány kék fénycsíkok emelkednek a ház körül, és apró, élénkkék szikrák lebegnek a föld közelében."
+		]
+	},
+	"Purged Frog House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2",
+				"3",
+				"4"
+			]
+		},
+		"text": [
+			"Egy kis, négyzet alapú épület szürke kőből, lapos tetején nyitott medencével, benne élénkkék víz.",
+			"Vörösesbarna fakorlát veszi körül a medencét, a korláton kívül pedig keskeny vízcsatorna fut körbe.",
+			{
+				"level=3,4": "Két karcsú, hegyes ciprus nő a korláton belül, jobbra."
+			},
+			"A medence hátsó bal sarka fölött meredek kék tető áll oszlopokon, alsó felén sárgászöld moha van.",
+			{
+				"level=0,1,2,3": "A kék tető tetejének mindkét végén négyzet alakú kőoszlop emelkedik ki.",
+				"level=4": "A kék tető tetejének mindkét végén egy kőoszlop kerek tál vizet tart."
+			},
+			{
+				"level=0": "A kék tető eleje sima kő háromszög.",
+				"level=1": "A kék tető elején nagy békafej van kőbe faragva, nehéz szemhéjakkal és széles mosollyal.",
+				"level=2,3,4": "A kék tető elején nagy békafej van kőbe faragva, nehéz szemhéjakkal és széles szájjal, és kék vízsugár hull a szájából a medencébe."
+			},
+			"A medence alatt sötétkék mázas négyzetekből álló széles sáv fut körbe az épületen, vastag szürke pillérek fölött, amelyek között barna kőívek vannak.",
+			{
+				"level=0": "Az elülső fal bal oldalán ajtónyílás van, szakadozott zöld moha lóg rajta, sima kő félkör alatt.",
+				"level=1,2,3,4": "Az elülső fal bal oldalán ajtónyílás van, szakadozott zöld moha lóg rajta, hegyes kő előtető alatt."
+			},
+			{
+				"level=0,1,2,3": "Az elülső jobb sarok nyitott, üres veranda, világos kőlapokból álló padlóval.",
+				"level=4": "Az elülső jobb sarok nyitott veranda világos kőlapokból álló padlóval, ahol egy kőcseber és széles urnák állnak tele vízzel."
+			},
+			{
+				"level=2,3,4": "Az épület bal oldalán víz hull a falból egy kőcseberbe."
+			},
+			"Halvány kék fénycsíkok emelkednek az épület körül, és apró, élénkkék szikrák lebegnek a föld közelében."
+		]
+	},
+	"Purged Harpy House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"choice": [
+				"0",
+				"1"
+			]
+		},
+		"text": [
+			"Egy kis fehér ház, bal végén lapos, jobb végén lekerekített, magas, meredek, élénk lila deszkákból készült tetővel.",
+			"Vastag sárgaréz cső kék üvegvégekkel fekszik a tető gerincén, és három hegyes sárgaréz lemez lóg alatta mindkét lejtőn.",
+			{
+				"level=1,2": "Vékony sárgaréz bordák futnak le a lila deszkákon, és függőleges kék üveghenger áll a tető lapos végének támaszkodva."
+			},
+			"A lila tető nem éri el a lekerekített véget, amelyet kék, ibolyaszínű és élénkzöld ólomüveg fél kupola borít.",
+			"Széles sárgaréz ereszcsatorna fut körbe az egész épületen a tetők alján, benne fényes kék csövek fekszenek.",
+			"Az ereszcsatorna alatt a fehér falak tetején pávakék sáv van, a sarkokon pedig magas sárgaréz és sötétkék táblák állnak négyzetes barna tömbökön.",
+			"Az elülső falban keskeny, hegyes ajtónyílás van.",
+			{
+				"level=2&choice=0": "Ibolyakék napellenző lóg az ajtónyílás fölött, halvány virágbimbó-körvonalakkal.",
+				"level=2&choice=1": "Lila napellenző lóg az ajtónyílás fölött, részben összehajtva csuklós sárgaréz karokon."
+			},
+			{
+				"level=1": "Az elülső fal mentén egy pad, egy zöld tégely, egy darab kék cső és egy láda áll, a ládán egy kis fazékkal.",
+				"level=2": "Az elülső fal mentén egy pad áll, rajta egy tekercs lila szövet, egy zöld tégely, egy darab kék cső, egy láda rajta egy kis fazékkal, és egy hordó élénkkék víz."
+			},
+			{
+				"level=2": "Lila szövet van átvetve a lapos végű falon, és két hosszú, hegyes lila zászló lóg a hátsó falon."
+			},
+			"Halvány kék fénycsíkok emelkednek a ház körül, és apró, élénkkék szikrák lebegnek a föld közelében."
+		]
+	},
+	"Purged Human House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			],
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy kis, négyzet alapú, egyszintes kőház meredek tetővel, amely alul kifelé ível.",
+			"A tetőt kékesszürke pala borítja, a palák között egy kevés moha van.",
+			"Vastag fagerendák követik a tető ívét az elülső és a hátsó szélén.",
+			{
+				"level=2": "Kerek kék kémény áll a tető egyik oldalán hegyes fém sapkával."
+			},
+			"A falak nagy, világos kőtömbökből állnak barna gerendák között, alacsony kőívekből álló alapzaton.",
+			"Az elülső falon balra ablak, jobbra piros ajtó van, és néhány kőlépcső vezet fel az ajtóhoz.",
+			{
+				"livedin=no": "Mind a négy fal ablakai felül hegyesek, borostyánsárga üveggel és ívelt fekete rácsokkal.",
+				"livedin=yes": "Mind a négy fal ablakai felül hegyesek, ívelt fekete rácsokkal, és narancssárga fény süt ki rajtuk."
+			},
+			{
+				"level=1": "Három, kék fémmel lezárt fakonzol áll ki az elülső falból, az ablak és az ajtó fölött.",
+				"level=2": "Barnássárga napellenző zöld-kék csíkkal lóg az elülső ablak fölött, és narancssárgán világító lámpás van az ajtó melletti konzolon."
+			},
+			{
+				"level=1": "A földön az elülső ablak alatt egy fa láda, egy nagy zöld tégely és egy üres pad áll.",
+				"level=2": "A földön a napellenző alatt egy fa láda, egy nagy zöld tégely és egy pad áll, a padon egy sarló és egy kis kék fazék."
+			},
+			"Halvány kék fénycsíkok emelkednek a ház körül, és apró, élénkkék szikrák lebegnek a föld közelében."
+		]
+	},
+	"Purged Lizard House": {
+		"states": {
+			"level": [
+				"0",
+				"1",
+				"2"
+			]
+		},
+		"text": [
+			"Egy kis, négyzet alapú faház, magasabb, mint amilyen széles, meredek tetővel, és a tető mindkét végén faragott kígyófejekkel.",
+			"A tető teteje középen lesüpped, elöl és hátul felível, ahol a szélein futó deszkák összeérnek, és egy pár kígyófejben végződnek, amelyek nyitott szájjal egymással ellentétes irányba néznek.",
+			"A tetőt egymást átfedő, hegyes zsindelyek borítják, pirosak és szürkés lilák, köztük sárgászöld látszik.",
+			{
+				"level=0": "Mindkét lejtő közepén sima, egyenes gerenda fut le.",
+				"level=1,2": "Mindkét lejtő közepén faragott gerenda fut le, amely a tetején és az alján kifelé kunkorodik."
+			},
+			{
+				"level=1,2": "Közvetlenül a tető alatt hosszú, ívelt fehér agyarak sora áll ki minden falból."
+			},
+			"A falak felül fehér vakolatból, középen piros deszkákból, alul sötét kőből vannak, kékesfekete sarokoszlopok között, amelyeket apró fehér tüskék borítanak.",
+			{
+				"level=2": "Hosszú piros zászlók, hegyes fehér mintákkal festve, lógnak a sarkokon, és piros szövet van átvetve az oldalfalakon."
+			},
+			{
+				"level=0,1": "Az elülső fal közepén kis piros ajtó van fekete vaspántokkal, vastag deszka alatt.",
+				"level=2": "Az elülső fal közepén kis piros ajtó van fekete vaspántokkal, vastag deszka és piros napellenző alatt."
+			},
+			"Az ajtó fölött két sötét, könnycsepp alakú ablak van egymás mellett.",
+			{
+				"level=0,1": "Az ablakok fölött, a tető csúcsa alatt fehér vakolat háromszög van egy függőleges gerendával.",
+				"level=2": "Az ablakok fölött, a tető csúcsa alatt egy vadállat nagy koponyája lóg, halványzöld, az orra lefelé mutat."
+			},
+			{
+				"level=0": "A hátsó falon két további könnycsepp alakú ablak van, ajtó nincs.",
+				"level=1,2": "A hátsó falon két további könnycsepp alakú ablak van, fölöttük egy nagyobb, ajtó nincs."
+			},
+			"Halvány kék fénycsíkok emelkednek a ház körül, és apró, élénkkék szikrák lebegnek a föld közelében."
+		]
+	},
+	"Rain Catcher": {
+		"text": [
+			"Egy kis vízgép két részből: elöl nyitott fakunyhó, mögötte vastag fémdob, tetején hatalmas kék tölcsérrel.",
+			"A tölcsér az ég felé nyitott, a pereme kicsorbult, belül élénkkék víz világít.",
+			"A dob az oldalán fekszik, és mindkét végéből vastag kék cső hajlik le a földre sárgaréz gyűrűkkel.",
+			"A kunyhótól balra magasabb cső emelkedik ki a földből, és a kunyhó tetejére hajlik át.",
+			"A kunyhónak lapos deszkatetője, ferde oszlopai, és sárga és zöld deszkákból álló oldalfalai vannak.",
+			"Benne két hordó és több kerek zöld tégely van, két további hordó pedig, tele kék vízzel, jobbra mellette áll.",
+			"A dob hátoldalán sárgaréz arc van, göndör szemöldökkel, kerek kék szemekkel és nagyon széles kék vigyorral."
+		]
+	},
+	"Rain Mill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy magas, keskeny torony, jobb oldalán három fa vízikerékkel egymás fölött, bal oldalán alacsony, lapos tetejű szárnnyal.",
+			"A torony tetején hosszú, ívelt fa vályú lejt balról jobbra, és közvetlenül a legfelső kerék fölött végződik.",
+			"A felső kerék magasabb egy ajtónál, az alatta lévő kisebb, a legalsó körülbelül egy hordó méretű.",
+			{
+				"working=no": "Egyik kerék sem mozog.",
+				"working=yes": "Mindhárom kerék forog, és halványkék víz folyik rajtuk."
+			},
+			"A torony legfelső szintje barna deszkákból van, az alatta lévők fehér kőtömbökből vastag gerendák között.",
+			{
+				"working=no": "A kevés ablak kicsi és felül hegyes, borostyánsárga üveggel.",
+				"working=yes": "A kevés ablak kicsi és felül hegyes, és élénk narancssárga fény süt ki rajtuk."
+			},
+			"A torony elején kőlépcső vezet fel egy piros ajtóhoz, sárga-zöld napellenző alatt.",
+			"A szárny teteje korláttal ellátott terasz, ahol egy halom zsák áll egy második napellenző alatt.",
+			"Girbegurba létra támaszkodik a szárny elejének, az alján ládákkal és egy nyitott hordó élénkkék vízzel.",
+			"Az egész épület alacsony kőíveken áll."
+		]
+	},
+	"Rainpunk Foundry": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Fa fészer hatalmas fogaskerekekkel, amelyek a nyitott tetején állnak ki, bal oldalán a földön nagy kék kazán áll, vastag csővel hozzá kapcsolva.",
+			{
+				"working=no": "A kerekek kék fémből vannak fa fogakkal, szorosan egymás mögött állnak, és nem forognak.",
+				"working=yes": "A kerekek kék fémből vannak fa fogakkal, szorosan egymás mögött állnak, és lassan forognak."
+			},
+			"A fészer falai aranybarna deszkákból vannak, alul zöld sávval, sötét vaskerettel, és a fészer rövid, vastag oszlopokon áll.",
+			"Elöl néhány fa lépcső vezet fel egy emelvényhez és egy piros ajtóhoz, fölötte ívelt kék csővel.",
+			"A jobb oldali falon kék kémény van, felül nyitott.",
+			{
+				"working=yes": "Szürke füst száll fel a kéményből."
+			},
+			"A kazán hordó alakú, az oldalán fekszik, lekerekített kék elején izzó piros résekkel.",
+			{
+				"working=yes": "Fehér gőz csap fel a kazán piros rései fölött."
+			},
+			"A kazán közepén széles aranysáv fut körbe, mindkét oldalán egy varangyos arccal, a szemek és a széles, vigyorgó száj élénkkékek.",
+			"A kazán mögött magas kék tartály áll, tetején tölcsérrel, amelyben egy kevés élénkkék víz van.",
+			{
+				"working=yes": "Gőzfelhők emelkednek a tölcsérből."
+			}
+		]
+	},
+	"Ranch": {
+		"text": [
+			"Egy négyzet alakú karám egyszerű rudas kerítéssel, a hátsó jobb sarokban kis fedett menedékkel, és három nagy, furcsa állattal, amelyek a földön fekszenek.",
+			"Az állatok teste sima és nehéz, mint egy manátuszé, két széles elülső úszóval és lapos, villás farokkal.",
+			"A bőrük fényes türkiz, a nyak felé gyűrű alakú ráncokkal.",
+			"Nincs arcuk, csak tompa, rozsdavörös orruk, amely kerek szájban végződik apró fogakkal.",
+			"Az egyik állat kinyújtja a nyakát egy üres fa vályúhoz a hátsó kerítésnél, egy a kapu közelében fekszik, egy pedig a menedék alatt.",
+			"A menedék meredek kis tető négy oszlopon, amelyeket sötét kő burkol.",
+			"A zsindelyei pirosak és rózsaszínek, a szélső deszkák mindkét végén keresztezik egymást, és faragott kígyófejekben végződnek.",
+			"A kapu az elülső oldal közepén van, a rúdjai világosabbak, mint a kerítés többi része."
+		]
+	},
+	"Reinforced Road": {
+		"text": [
+			"Egy kis, kerek burkolt folt, laposan a földbe süllyesztve.",
+			"Középen egy kerek, kékeszöld kő fekszik, körülötte két gyűrűben ívelt, szorosan illeszkedő lapok, kívül pedig néhány durvább, szürkébb darab.",
+			"Élénk narancssárga rézcsíkok futnak át a lapokon és a szélük mentén."
+		]
+	},
+	"Scribe": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy kicsi, alacsony kunyhó hatalmas rönkökből, a tető mindkét elülső sarkán egy hódfej áll ki.",
+			"A fejek két vastag narancsbarna rönk világos, faragott végei, amelyek az oldalak mentén futnak, és ráncolt szemöldökük, nagy kerek orruk és hosszú metszőfogaik vannak.",
+			"Közöttük a tető eleje egy meredek lejtő halvány, mohos zsindelyekből, vékonyabb rönkök keretében.",
+			"A tető hátsó része lekerekített, barna deszkákból áll, és kék fém kémény emelkedik ki belőle hegyes sapkával.",
+			{
+				"working=yes": "Halvány szürke füst száll fel a kémény sapkája alól."
+			},
+			"Tüskés fatönkök szétterülő gyökerekkel tartják a négy sarkot.",
+			"Az elülső rész közepén alacsony, kerek, kékeszöld deszkaajtó van, rövid, lefűrészelt rönkökből egymás mellé rakott előtető alatt.",
+			"A kunyhó jobb oldalán narancssárga és kék szövet van rudak között kifeszítve, egy faláda, ládák és néhány zsák fölött."
+		]
+	},
+	"Seal High Diff": {
+		"text": [
+			"Egy hatalmas kerek gödör, benne óriási piros szem, amely felfelé néz.",
+			"Kőpillérekből és ívelt szürke karmokból álló fal veszi körül a gödröt, és négy magas, csuklyás szobor áll a falon kívül.",
+			"A szem oldalról oldalra kitölti a gödröt, sötétpiros és nedves, izzó narancssárga szivárványhártyával és fekete pupillával, amely mindkét végén kerek, középen keskeny.",
+			"Két bronzkarika szegélyezi a gödör peremét, rövid, hullámos tüskékkel, amelyek befelé mutatnak a szem fölé.",
+			"A peremen egy kerek fedő törött darabjai fekszenek, feketék arany cikcakkokkal és piros drágakövekkel, a törött éleken élénk türkizzel.",
+			"A körülöttük lévő pillérek hatszögletűek, kékesszürkék és egyenetlen magasak, és a karmok emelkednek közöttük, magasabban a pilléreknél.",
+			"A szobrok mind a gödör felé néznek, hosszú köntösben, amely alul sötét, a vállaknál halvány arany.",
+			"A csuklyájuk fekete és belül üres.",
+			"Mindegyik fej mögött nagy arany karika van, felül nyitott, külső szélén hosszú arany tollakkal."
+		]
+	},
+	"Sealed Biome Shrine": {
+		"text": [
+			"Egy vastag, kerek torony, a tetejéhez közel széles kék tető fut körülötte, a tető fölött pedig nagy tűz ég fagerendák gyűrűjében.",
+			"A gerendák felfelé és kifelé ívelnek, keresztezik egymást, és rések vannak köztük.",
+			"Narancssárga és sárga lángok csapnak fel magasan a végeik fölé, halványzöld kőpadlóról.",
+			"A tető minden oldalon lefelé és kifelé lejt, mohos kék pala borítja, ívelt deszkák futnak le rajta, amelyek a végeiken felfelé görbülnek.",
+			"A tető alatt barna deszkákból és konzolokból álló sáv van, alatta széles fa párkány.",
+			"A párkánytól lefelé a falak fehér kőből vannak, sötét fa oszlopok, abroncsok és ferde merevítők keretezik őket, vastag szürke kő alapon.",
+			"Elöl sima, ívelt oldalú kőlépcső vezet fel egy alacsony piros ajtóhoz, amely fölött vastag, ívelt gerenda van.",
+			"A többi oldalon, közvetlenül az alap fölött, kis csúcsíves ablakok vannak, amelyekből élénk narancssárga fény süt ki."
+		]
+	},
+	"Shelter": {
+		"states": {
+			"livedin": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Kissé ferde, L alakú faház, a sarkán négyzet alapú, kétszintes toronnyal és két alacsony szárnnyal, az egyik elöl, a másik jobbra.",
+			"A falak megviselt szürkésbarna deszkákból vannak.",
+			"A torony lapos teteje deszkákból van, négy vastag gerenda keretezi.",
+			"Közvetlenül e gerendák alatt tető ível le mindkét szárny fölött, fent meredek, lent laposabb.",
+			"A zsindelyek vastagok és egyenetlenek, pávakékek, szalmasárgára kopva, rojtos alsó szélekkel.",
+			{
+				"livedin=no": "Mindkét szárny tetejéből kis, ívelt faburkolatú ablak áll ki, és több kis ablak van a falakban, mind sárga üvegtáblával.",
+				"livedin=yes": "Mindkét szárny tetejéből kis, ívelt faburkolatú ablak áll ki, és több kis ablak van a falakban, mind sárga fénnyel világít."
+			},
+			"Az elülső szárny végén széles, alacsony piros ajtó van két sötét fémpánttal keresztben.",
+			"A szárnyak sarokoszlopai sima szürke kőtömbökön állnak."
+		]
+	},
+	"Small Hearth": {
+		"states": {
+			"hub": [
+				"0",
+				"1",
+				"2",
+				"3"
+			],
+			"fire": [
+				"lit",
+				"out",
+				"corrupted"
+			],
+			"sacrifice": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy hatalmas kőszobor egy vadállatról, félig teknős, félig sárkány, amely egy kerek tűzhelykő fölé hajol.",
+			"Kékeszöld kőből van, és többszörösen magasabb egy lakosnál.",
+			"A vadállatnak magas, boltozatos páncélja van, csomókkal és spirálokkal faragva, mindkét oldalán egy-egy szemmel.",
+			"Szarvas sárkányfej nyúlik ki vastag nyakon a páncél eleje alól a tűzhelykő fölé, ívelt agyarakkal és kis narancssárga szemekkel.",
+			"Durva, álló kövekből álló félkör tartja a vadállatot, a tűzhelykő körül ível, és az elejét nyitva hagyja.",
+			"A fej mindkét oldalán széles, lapos mellső láb nyugszik ezeken a köveken, halvány narancssárga kanyarokkal.",
+			{
+				"hub=0": "A vadállat feje alatt a tűzhelykő csupasz földön fekszik.",
+				"hub=1,2,3": "A vadállat feje alatt a tűzhelykő kék és narancssárga, kerek kőpadlóba van ágyazva, körülötte széles arany gyűrűvel."
+			},
+			{
+				"fire=lit": "A tűzhelykő fehéres aranyszínben izzik, narancssárga lángok csapnak fel belőle a sárkány álla felé, és vékony füst kavarog a sárkány szarvai körül.",
+				"fire=out": "A tűzhelykövön nem ég tűz, hideg és kékesszürke, faragott gyűrűkkel.",
+				"fire=corrupted": "Élénkkék tűz ég a tűzhelykövön, és fekete csápok kunkorodnak fel a körülötte lévő sötét füstből."
+			},
+			{
+				"hub=1,2,3": "Négy karcsú kék pillér áll a nyitott elején át, a két külső magas, a két belső alacsony, mindegyik tetején arany félholddal."
+			},
+			{
+				"hub=2,3": "Leveles zöld bokrok nagy piros virágokkal borítják az álló köveket mindkét oldalon, és páfrányok nőnek a páncél hátulja körül."
+			},
+			{
+				"hub=3": "A páncél mögött két zömök, spirálokkal faragott talapzat áll, mindegyiken széles arany tál három kis arany tálkával, és kis faragott kövek vannak a padló körül."
+			},
+			{
+				"sacrifice=yes": "Nagy, vékony narancssárga tűzgyűrű lebeg a levegőben a vadállat körül."
+			}
+		]
+	},
+	"SmallFarm": {
+		"text": [
+			"Nagyon kicsi fakunyhó magas, lekerekített tetővel, és egy kis kerített udvarral az egyik oldalán.",
+			"A tető tetejét élénkzöld zsindely borítja, meredek alsó szélei világosszürke kőből vannak, vékony vaspántokkal rögzítve.",
+			"A falak sárgás narancssárga deszkákból vannak, a talaj közelében zöld táblák sorával.",
+			"Az elülső végén sötét fából készült vastag ív keretezi a nyitott ajtónyílást, benne egy hordó és két egymásra rakott láda van.",
+			"Hegyes aljú fa cégér lóg az ív fölötti nehéz gerendáról.",
+			"Az ajtónyílás egyik oldalán zöld tégely áll, a másikon kis dézsa halvány, kerek zöldségekkel.",
+			"Az udvart két vastag oszlop közötti rúd zárja el, és részben ponyva napellenző fedi sárga és szürke cikcakkokkal és zöld-kék csíkkal.",
+			"A napellenző alatt és körülötte egy nagy hordó, egy másik zöld tégely, egy barna korsó és fehér zsákok vannak."
+		]
+	},
+	"Smelter": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy kis, kétszintes épület durva, sötétszürke kőből, meredek kék tetővel, az elülső jobb sarkánál hatalmas rézkéménnyel.",
+			"A kémény magasabb az épületnél, egymást átfedő rézlemezekből áll, tetején csillag alakú arany szájjal, az alján pedig rések gyűrűjével, amelyek belül pirosan izzanak.",
+			"A kéménytől balra alacsony veranda van, keskeny sötétpiros ajtóval hullámos arany keretben.",
+			"A főcsarnok a veranda mögött emelkedik, sötétkék zsindelyekből álló tető alatt.",
+			"Széles rézszegély keretezi a tetőt elöl és hátul, felül hegyes, oldalt nagy kampók állnak ki, és vékony réztornyocskák állnak a sarkokon.",
+			"Kerek rézkazán áll ki a csarnok elejéből a veranda fölött, a végén hegyes szellőzővel.",
+			{
+				"working=yes": "Szürke füst száll fel a hatalmas kéményből, a kazán szellőzőjéből és a tető jobb oldalán lévő második szellőzőből."
+			},
+			"A csarnok ablakai kicsik és felül hegyesek, élénkpiros üveggel.",
+			"A csarnok jobb oldala mentén, a kémény mögött, emelt terasz van ívelt arany korlátokkal, ahol egy kis kupolás kályha résein át tűz látszik.",
+			{
+				"working=yes": "Fehér gőz csap fel a kályha tetejéről."
+			}
+		]
+	},
+	"Smithy": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy sötét kő kovácsműhely meredek kék tetővel és szélesen nyitott bejárattal elöl, a jobb oldalán óriási kalapáccsal.",
+			"A főtető sötétkék zsindelyekből áll, és két lépcsőben jön: alacsonyabb rész a bejárat fölött, magasabb mögötte, mindkettő tetején hegyes rudakból álló fekete vaskerítés fut.",
+			"Széles rézszegély keretezi mindkét rész elejét, tetején magas csúccsal, a magasabb rész oldalán nagy kampók állnak ki.",
+			"Két vékony réztornyocska áll az elülső sarkokon, és kék fém kémény emelkedik hegyes sapkával a tető bal oldalából.",
+			{
+				"working=yes": "Halvány szürke füst száll ki a kémény sapkája alól."
+			},
+			"A bejáratnál, egy piros rombusz alakú ablak alatt, széles sötét lépcsők vezetnek fel kőpillérek között egy nyitott csarnokba.",
+			{
+				"working=no": "A csarnok jobb oldalán, oszlopokon álló alacsonyabb kék tető alatt, az óriási kalapács egy nagy üllő fölé van emelve, mozdulatlanul, a fején izzó piros résekkel.",
+				"working=yes": "A csarnok jobb oldalán, oszlopokon álló alacsonyabb kék tető alatt, az óriási kalapács lecsap egy nagy üllőre, a fején izzó piros résekkel."
+			},
+			{
+				"working=no": "Két fogaskerék tölti ki a hátsó fal nyílásait, egy vastag, piros szelepes kék cső alatt.",
+				"working=yes": "Két fogaskerék, halványkék vízzel nedvesen, forog a hátsó fal nyílásaiban, egy vastag, piros szelepes kék cső alatt, és fehér gőz csap ki mellettük."
+			}
+		]
+	},
+	"Smokehouse": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy kis ház meredek piros tetővel sötét kőalapon, két vastag kék kéménnyel fölötte, és egy kék csővel, amely a tetőből lehajlik az elülső vaskályhához.",
+			"A tető teteje középen lesüpped, és a szélső deszkák mindkét végén keresztezik egymást, és faragott kígyófejekben végződnek.",
+			"A zsindelyek hegyesek és egymást átfedik, pirosak és porrózsaszínek, köztük sárgászölddel.",
+			"Az egyik kémény a tető hátuljából emelkedik, hegyes fém sapkája van, a másik a jobb végből jön ki, és felül nyitott.",
+			{
+				"working=yes": "Szürke füst száll fel mindkét kéményből."
+			},
+			"Az elülső cső egy piros szelepkerék mellett fut le a kályhába, amely alacsony és kerek, és tűz izzik pirosan kis rácsok mögött.",
+			"A kályhától balra világos kőlépcső vezet fel egy piros ajtóhoz, a lépcső oldalai ívelnek.",
+			"A falak keskeny piros és barna deszkákból vannak, fehér vakolatcsík alatt.",
+			"A ház bal oldalán kis kerített udvar van rönkökkel, hordókkal és zöld tégelyekkel, részben sárga-zöld napellenzővel fedve."
+		]
+	},
+	"Stamping Mill": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy keskeny, mohos, világos kőtorony, a tetején óriási békafejjel, bal oldalán egy vízikerékkel és két hatalmas kalapáccsal.",
+			"A békafej szürkészöld kőből van faragva, előre néz, nehéz szemhéjú szemekkel és széles, félig nyitott szájjal.",
+			"Kerek ívben áll egy élénkkék zsindelyes, lekerekített tető elülső végén.",
+			"Közvetlenül a tető alatt élénkkék vízzel teli ereszcsatorna fut körbe a tornyon.",
+			{
+				"working=no": "A vízikerék fából van, és mozdulatlanul áll a torony felénél, a tetőben lévő száraz kőkifolyó alatt.",
+				"working=yes": "A vízikerék fából van, és forog a torony felénél, miközben víz zúdul rá a tetőben lévő kőkifolyóból."
+			},
+			{
+				"working=no": "A kerék alatt a két kalapács, kék vasfejjel, egymás mellett pihen egy sötét emelvényen, vastag, arannyal pántolt dobokhoz rögzítve.",
+				"working=yes": "A kerék alatt a két kalapács, kék vasfejjel, fel-le üt egy sötét emelvényen, vastag, arannyal pántolt dobok hajtják őket."
+			},
+			"A kalapácsoktól jobbra ferde korlátú kőlépcső vezet a torony egy boltívéhez, amelyben szakadozott zöld moha lóg.",
+			"Kék cső piros szeleppel fut le a torony hátoldalán.",
+			{
+				"working=yes": "Fehér gőz csap ki a csőből."
+			}
+		]
+	},
+	"Stonecutter's Camp": {
+		"text": [
+			"Egy hosszú, nehéz szekér élénkkék szövetból készült, lekerekített tetővel, amely az egyik oldalon napellenzőként kinyúlik.",
+			"A szövet öt fa ívre fekszik, tetején vastag gerendával.",
+			"A napellenző két magas rúdig nyúlik, és köztük szakadozott szélben lóg le.",
+			"A szekér alacsony deszkafalait sötét fém szegi, a padlóján ládák és nagy, durva sziklatömbök állnak.",
+			"A kerekek tömör fakorongok vastag fém peremmel.",
+			"A napellenző alatt egy vörösesbarna és szürkészöld sziklatömb ül néhány deszkán, csákánnyal, amely hozzá van támasztva.",
+			"Egy ásó az egyik kerékhez van támasztva, a másik mellett pedig kis fadoboz áll, benne egy sötét kődarabbal."
+		]
+	},
+	"Storage (buildable)": {
+		"text": [
+			"Egy kis, nyitott oldalú faszín nagy, lekerekített tetővel, négy rövid, vastag oszlopon a föld fölé emelve.",
+			"A tető a szín magasságának nagyjából a felét teszi ki.",
+			"Deszkákból készült, felül élénkpiros, utána szürkésfehér, alul sötétbarna, fekete vaspántokkal keresztben.",
+			"Vastag, világos gerendák követik a tető ívét mindkét végén, és az ív alatti teret sárga deszkák töltik ki.",
+			"A tető alatt nincsenek falak, csak egy oszlop minden sarkon és néhány korlátrúd a deszkapadló körül.",
+			"Hordók, ládák, magas zöld fazekak, zsákok, egy kupac szürke szikla, négyzet alakú kékesszürke kövek és egy nyitott doboz szikla áll a padlón.",
+			"Elöl rövid deszkarámpa vezet le a földre."
+		]
+	},
+	"Supplier": {
+		"text": [
+			"Egy kétszintes raktár, lent kő, fent fa, az emelet elülső és jobb oldala körül deszka terasszal.",
+			"Az emeletnek meredek, élénkpiros teteje van, és falai aranybarna deszkákból és zöld táblákból állnak.",
+			"Az elején piros ajtó van saját kis piros teteje alatt, amely a teraszra nyílik, a teraszon fakorlát van.",
+			"A terasz jobb oldalán sárga-zöld szövet van rudakra kifeszítve zsákok, egy hordó és zöld agyagtégelyek fölött.",
+			"A földszint fehér kőből van világos gerendák között, borostyánsárga és narancssárga üvegű, felül csúcsíves ablakokkal.",
+			"Az elülső rész közepén néhány kőlépcső vezet fel egy sötétpiros ajtóhoz, ívelt fagerenda alatt.",
+			"Az ajtótól jobbra, a terasz alatt, nyitott raktárhelyiség van ládákkal, tégelyekkel és nagy hordókkal, és deszkarámpa vezet fel hozzá.",
+			"Narancssárgán világító lámpás lóg a rámpa mellett egy ívelt fakonzolról, és az egész épület alacsony kőíveken áll."
+		]
+	},
+	"Tavern": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy magas, keskeny kőház, két emelet magas, jobb oldalán fedett verandával.",
+			"A ház teteje meredek, kékesszürke és kissé mohos, elülső és hátsó lejtői alul kifelé ívelnek.",
+			"Vastag fagerendák futnak a tető bal és jobb szélén, és kiállnak a teteje fölé.",
+			"Kerek kék kémény sárgaréz gyűrűvel és hegyes fém sapkával áll a hátsó lejtőn.",
+			{
+				"working=yes": "Halvány szürke füst száll ki a kémény sapkája alól."
+			},
+			"A falak fehér kőből vannak barna fakeretben, alacsony kőívekből álló alapzaton.",
+			{
+				"working=no": "Mindkét szint ablakai felül hegyesek, borostyánsárga üveggel és ívelt fekete rácsokkal.",
+				"working=yes": "Mindkét szint ablakai felül hegyesek, és narancssárga fény süt ki rajtuk."
+			},
+			"Néhány kőlépcső vezet fel a piros bejárati ajtóhoz, és tőlük balra egy kis fazék áll egy ládán.",
+			"A veranda teteje a ház oldalától két oszlopig ível le, és üres fa cégér lóg az elülső sarkáról.",
+			"A verandatető alatt egy második piros ajtó és egy deszkaasztal van padokkal.",
+			"Egy zöld tégely és két nagy hordó élénkkék víz áll közvetlenül a veranda előtt."
+		]
+	},
+	"Tea Doctor": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy egyszintes, L alakú ház nagy üsttel a tetején.",
+			"A ház hosszú része hátul fekszik keresztben, és rövid szárny jön előre a bal végéből.",
+			"Mindkét résznek lekerekített teteje van, a tetején világos, faragott kővel, az oldalakon egymást átfedő zöld levelekkel, és a széleken ívelt, vöröses barna fagerendákkal.",
+			"Az üst a hosszú tető közepén áll, kékesszürke és izzó lila folyadékkal teli.",
+			"Vékony kémény emelkedik mögötte, és vastag cső fut az üst oldalától a tetőn és a hátsó fal mentén lefelé.",
+			{
+				"working=yes": "Pávakék gőz száll fel az üstből, szürke füst száll a kéményből, és fehér gőzsugár lövell ki a hátsó csőből."
+			},
+			{
+				"working=no": "A falak pávakékek, kis, hegyes, kék és ibolyaszínű üvegű ablakokkal.",
+				"working=yes": "A falak pávakékek, kis, csúcsíves ablakokkal, amelyek élénkkék fénnyel világítanak."
+			},
+			"A rövid szárny elülső falán egy két hosszú szarvú róka faragott feje van, és a két oldalán lévő sarokoszlopok tetején kék virágbimbók vannak.",
+			"A bejárat a hosszú részben van, a szárnytól jobbra, nagy, világoskék szirmokból álló napellenző alatt.",
+			"A bejárat és a szárny között egy második, lila folyadékkal teli üst, oldalán kifolyócsővel, áll egy kis vaskályhán.",
+			{
+				"working=yes": "Pávakék gőz száll fel a második üstből."
+			}
+		]
+	},
+	"Tea House": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy kis ház kupolás tetővel nagy zöld levelekből, és a jobb oldalán kint egy üst áll.",
+			"A levelek élénkzöldek és hegyesek, sorokban fedik egymást, és a legalsók kiállnak a falak fölött.",
+			"Rézbarna gerendák ívelnek át a kupolán a négy sarkából, és keresztezik egymást a tetején, világos, faragott kő sapka fölött.",
+			"Kék fém kémény hegyes sapkával áll ki a kupola bal oldalából.",
+			{
+				"working=yes": "Szürke füst száll fel a kéményből."
+			},
+			"Csavart fatörzsek tartják a tetőt, és köztük kanyarokkal festett pávakék falak vannak, egymásba fonódó indákkal faragott kőalapon.",
+			{
+				"working=no": "Az alacsony ablakok felül hegyesek, kék és ibolyaszínű színes üveggel.",
+				"working=yes": "Az alacsony ablakok felül hegyesek, és élénk, halványkék fény süt ki rajtuk."
+			},
+			"Az elülső rész jobb oldalán keskeny, hegyes ajtó van sötét résekkel, saját kis levéltető alatt.",
+			"Az ajtótól a sarkon túl nagy kék fém tartály áll piros szelepkerékkel.",
+			"A tartály mögött kőemelvényen áll az üst, amely kerek, vasból van, és élénk lila folyadékkal teli.",
+			{
+				"working=yes": "Vékony gőz száll fel az üstből."
+			}
+		]
+	},
+	"Temple": {
+		"text": [
+			"Egy kis templom fehér kőből és barna fából, meredek tetővel és kerek toronnyal, amely a tetőből emelkedik ki az elülső részhez közel.",
+			"A toronynak keskeny borostyánsárga ablakai, kékesszürke pala hegyes teteje, és az oldalán hosszú piros zászlók vannak fehér mintákkal.",
+			"A főtető kékesszürke pala egy kis mohával, és mindkét oldala két lépcsőben jön le, amelyek alul kifelé ívelnek.",
+			"A tető elülső és hátsó végén vastag fagerendák követik ezeket az íveket, és a végükön felfelé fordulnak.",
+			"A falak nagy fehér kőtömbökből vannak sötét gerendák között, széles szürke téglaalapon.",
+			"Magas, hegyes, borostyánsárga üvegű ablakok vannak arany keretben a falakban, három mindkét oldalon, egy hátul és egy elöl.",
+			"Az elülső ablak alatt kőlépcső vezet fel egy széles, alacsony boltívhez, ajtó nélkül, belül deszkapadlóval.",
+			"Sima, keskeny fehér kőrámpa fut le a lépcsők közepén."
+		]
+	},
+	"Temporary Engineering Station": {
+		"text": [
+			"Egy kis kovácsműhely fapadlón, a bal felén kis kunyhóval, a jobb felén szabad ég alatt kupolás téglakohóval.",
+			"A padló rövid, vastag, kékesszürke fém oszlopokon van a föld fölé emelve.",
+			"A kunyhónak alacsony, lekerekített deszkatetője van, közepén élénkpiros, oldalt halványszürkére kopott.",
+			"A bal és a hátsó fala sárga deszkákból van egy zöld sáv fölött, és a kohó felé eső oldala nyitott.",
+			"A kunyhó elején három fa lépcső vezet fel egy nyitott ajtónyíláshoz, és borostyánsárgán világító lámpás lóg a bal sarkán.",
+			"Belül ládák, kerek tégelyek és egy hordó élénkkék víz van.",
+			"A kohó kékesszürke téglákból álló kupola, a rostélya mögött pirosan izzó parázzsal, és réz tetejű téglakéménnyel.",
+			"Fekete üllő áll a kohó előtt.",
+			"A padló alatt hosszú kék tartály van, hátul kerek piros szeleppel."
+		]
+	},
+	"Temporary Hearth (buildable)": {
+		"states": {
+			"hub": [
+				"0",
+				"1",
+				"2",
+				"3"
+			],
+			"fire": [
+				"lit",
+				"out"
+			]
+		},
+		"text": [
+			"Egy kis kő menedék kupolás tetővel, elöl nyitott, egy tűz köré építve.",
+			"A tető vastag, durva, kékeszöld kő oszlopokon áll, amelyek félkörben állnak a tűz hátoldala és oldalai körül, és rések vannak köztük.",
+			"Hosszú, nehéz kövek fekszenek az oszlopok tetején, és a kupola ezeken nyugszik.",
+			"Két sárkányfej van a kupola hátuljába faragva, egymással ellentétes irányba néznek, nyitott állkapoccsal és kivillantott fogakkal.",
+			{
+				"hub=0": "A menedék közepén alacsony, kerek tűzhelykő, ívelt vonalakkal faragva, a csupasz földön fekszik.",
+				"hub=1,2,3": "A menedék közepén alacsony, kerek tűzhelykő, ívelt vonalakkal faragva, kék és narancssárga széles kőpadlóba van ágyazva, körülötte széles arany gyűrűvel."
+			},
+			{
+				"fire=lit": "Narancssárga lángok csapnak fel a tűzhelykőből.",
+				"fire=out": "A tűzhelykövön nem ég tűz, hideg és kékesszürke."
+			},
+			{
+				"hub=1,2,3": "Négy karcsú kék pillér áll a nyitott elején át, a két külső magas, a két belső alacsony, mindegyik tetején arany félholddal."
+			},
+			{
+				"hub=2,3": "Leveles zöld bokrok nagy piros virágokkal borítják az oszlopokat mindkét oldalon, és páfrányok sora nő hátul."
+			},
+			{
+				"hub=3": "A menedék mögött két zömök, spirálokkal faragott talapzat áll, mindegyiken széles arany tál három kis arany tálkával, és kis faragott kövek vannak a padló körül."
+			}
+		]
+	},
+	"Tinctury": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy kis kunyhó lekerekített tetővel, amely mindkét oldalon a padlóig ér, rövid fém oszlopokon áll, és négy vastag kék cső áll ki belőle.",
+			"A tető felül élénkpiros deszkákból, lejjebb kopott fehér deszkákból áll.",
+			"Az eleje lapos fal aranybarna deszkákból, vastag fa boltív alatt.",
+			"A közepén piros ajtó van, kis tornáccal és három falépcsővel.",
+			"Az ajtótól balra az első cső a tető tetején jön ki, áthajlik a szélén, és lefut a földig, egy piros szelepkerék mellett.",
+			{
+				"working=yes": "Fehér gőz csap ki a szelepes cső mellett."
+			},
+			"Az ajtótól jobbra egy rövidebb cső jön ki a falból, és lehajlik.",
+			"A tető bal oldalán egy harmadik cső egyenesen felfelé áll.",
+			{
+				"working=yes": "Szürke füst száll fel a függőleges csőből."
+			},
+			"A tető jobb oldalán a negyedik cső kiáll és áthajlik, széles szája a föld felé mutat.",
+			"Zöld tégelyek, ládák és hordók állnak a földön a kunyhó körül, és két hordó tele van élénkkék vízzel."
+		]
+	},
+	"Tinkerer": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy kis, sötét kőház meredek kék tetővel, az elülső falán fogaskerekekkel, és a jobb oldalának támaszkodó óriási gépi kalapáccsal.",
+			"A tető sötétkék zsindelyekből áll három ívelt rézborda között, tetején hegyes rudakból álló fekete vaskerítéssel.",
+			"Rövid réztüskék állnak az alsó szélén minden oldalon, és kék fém kémény emelkedik hegyes sapkával hátul.",
+			{
+				"working=yes": "Halvány szürke füst száll ki a kémény sapkája alól."
+			},
+			"A nehéz, szürkéskék tömbökből álló elülső falban keskeny sötétpiros ajtó van hullámos, hegyes rézkeretben.",
+			{
+				"working=no": "Az ajtótól jobbra két fogaskerék van kék fémből és sárgarézből, egy nagy és egy kicsi, egymásba kapaszkodnak, és mozdulatlanok.",
+				"working=yes": "Az ajtótól jobbra két fogaskerék, kék fémből és sárgarézből, egy nagy és egy kicsi, együtt forog a falon."
+			},
+			{
+				"working=no": "A kalapács téglaalapra van szerelve két vastag sárgaréz korong között, hatalmas feje mozdulatlanul fel van emelve egy hatalmas üllő fölött.",
+				"working=yes": "A kalapács téglaalapra van szerelve két vastag sárgaréz korong között, és hatalmas fejével lecsap egy hatalmas üllőre."
+			},
+			"Izzó piros rések világítanak a kalapács fejének oldalain.",
+			"A ház bal falán két csúcsíves ablak van, belül pirosak, és vastag kék cső fut át a hátsó falon.",
+			{
+				"working=yes": "Fehér gőz csap ki a csőből."
+			}
+		]
+	},
+	"Toolshop": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy sötét kő műhely meredek kék tetővel, jobb oldalán lapos kőterasszal, amelyen át hatalmas rézkémény emelkedik.",
+			"A tetőt sötétkék zsindely borítja, alsó szélei széles ívekben vannak kivágva, köztük éles csúcsokkal.",
+			"Ívelt rézszegélyek keretezik a tetőt mindkét végén, hegyes rudakból álló fekete vaskerítés fut a tetején, és vékony rézkályhacső emelkedik hegyes sapkával hátul.",
+			"A tető elülső széle alatt alacsony lépcsők vezetnek fel egy sötétpiros ajtóhoz hullámos rézkeretben, tőle balra pedig élénkpiros, csúcsíves ablak van.",
+			"A teraszon vaskorlát van, és élénkkék vizet tartalmazó hordók állnak rajta a kémény körül.",
+			"A kémény felfelé keskenyedik, és csillag alakú arany szája van.",
+			{
+				"working=yes": "Szürke füst száll fel a kéményből és a kályhacsőből."
+			},
+			"A terasz alatt az épület nyitott a vastag kőpillérek között, és ott látható a kohó a kémény alján, amelynek résein át narancssárgán izzik a tűz, és előtte egy üllő."
+		]
+	},
+	"Trading Post": {
+		"text": [
+			"Egy kis útmenti piac, festett szekérrel és fa bódéval egymás mellett.",
+			"A szekér kerek tetejű kabin négy nagy, küllős keréken, három lépcsővel, amelyek az elülső végén egy ívelt faajtóhoz vezetnek.",
+			"A teteje piros, a sötétkék oldalaira hurkolt fehér szalagokat festettek.",
+			"Türkiz közepű zöld szövet fekszik a szekér tetején, és mindkét oldalon lelóg.",
+			"A bódé sárga deszkákból készült kis kunyhó lekerekített tetővel, felül zöld, lejjebb szürkésfehér.",
+			"A szekér felé eső oldal nyitott egy pult fölött, amelyen zsákok és egy láda vannak.",
+			"Vastag oszlop áll ki a bódé tetején át, fa karral, amely pajzs alakú cégért tart ki a pult fölé.",
+			"Alacsony rudas kerítés fut ki a bódé mindkét végéből, hordókkal, ládákkal és zöld fazekakkal mellette.",
+			"A kerítés elülső végén girbegurba útjelző oszlop áll, tetején hegyes fém nyíllal, alatta narancssárgán világító lámpással."
+		]
+	},
+	"Trapper's Camp": {
+		"text": [
+			"Egy nehéz, állatketrecnek épített szekér, fából és vasból, elején nagy állatkoponyával és a kerekein tüskékkel.",
+			"A koponya az elülső rudak fölé van szerelve, halványzöldesfehér, kampós csőrrel, mély szemüregekkel és hosszú, ívelt fogakkal, amelyek lelógnak.",
+			"Mögötte piros bőrcsíkok fekszenek a tetőn halvány repedések hálójával, ívelt vasrudak között, és kis kerek ketrec áll a hátsó végén.",
+			"Függőleges vasrudak zárják el a szekér mindkét végét, és rajtuk át ládák, nagy fehér csontok és egy dézsa látszik, benne egy halvány tojással.",
+			"A kerekek kékesszürke fémből vannak, hátul nagyobbak, a peremük körül éles tüskékkel.",
+			"Vastag, tüskés lánc lóg alacsonyan az elején át.",
+			"Az egyik oldalon hosszú piros bőrcsík feszül a tetőtől egy hajlított rúdon át a földig.",
+			"Az alatta lévő térben egy halom vasketrec, egy fejsze és hegyes fogú acélcsapdák vannak."
+		]
+	},
+	"Water Extractor": {
+		"states": {
+			"water": [
+				"Drizzle Water",
+				"Clearance Water",
+				"Storm Water"
+			]
+		},
+		"text": [
+			"Egy magas, kerek gép kék fémből, sárgarézből és üvegből, alul széles, közepéből keskeny oszlop emelkedik.",
+			"Vastag, horpadt sárgaréz gyűrűn áll.",
+			"A legalsó rész szegecselt kék lemezekből álló sáv, fölötte sárgaréz bordás széles üvegkupola.",
+			"Az oszlop a kupola tetejéből emelkedik, félúton kerek üvegburával, sárgaréz rudak között, a tetején pedig kék kéménnyel, amely a pereme felé kiszélesedik.",
+			"Három kisebb üveggömb sárgaréz sapkával van a kupola körül, ívelt kék csövekkel az oszlophoz kapcsolva.",
+			{
+				"water=Drizzle Water": "Élénk lime-zöld folyadék sárga kanyarokkal tölti ki a burát, a kupolát és a gömböket.",
+				"water=Clearance Water": "Borostyánnarancs folyadék aranysárga kanyarokkal tölti ki a burát, a kupolát és a gömböket.",
+				"water=Storm Water": "Élénkkék folyadék halványabb kanyarokkal tölti ki a burát, a kupolát és a gömböket."
+			},
+			"Elöl széles sárgaréz csuklya áll ki a kék lemezekből, tetején két rövid csővel, amelyek felfelé és kifelé mutatnak.",
+			"Vastag barna kifolyó jön ki a csuklya alól, és lefelé lejt a földig."
+		]
+	},
+	"Weaver": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Két részből álló faház, jobb oldalon magas, bal oldalon alacsony, mindkettő fölött élénkpiros tetővel.",
+			"Kékesszürke vasgerenda fut a magasabb tető mindkét oldalán, az alsó széléhez közel.",
+			"A magas résznek két szintje van és nincs elülső fala, így mindkét szint látszik.",
+			"Fent padlás van deszkapadlóval és korláttal, ahol pajzs alakú fa cégér lóg a tető csúcsa alatti gerendáról.",
+			"Lent fehér zsákok, zöld agyagtégelyek és ládák vannak.",
+			"Az alacsony résznek széles piros ajtaja van, előtte egyetlen rúd áll, amelyből vékony, laza kötelek vannak a házhoz feszítve.",
+			"A falak aranybarna deszkákból vannak zöld táblák fölött, mind sötét fakeretben.",
+			{
+				"working=no": "Az oldalakon és hátul kis, sárga üvegtáblás ablakok vannak, mindegyik saját kis fatető alatt.",
+				"working=yes": "Az oldalakon és hátul kis ablakok vannak, mindegyik saját kis fatető alatt, és narancssárga fény süt ki rajtuk."
+			}
+		]
+	},
+	"Woodcutters Camp": {
+		"text": [
+			"Faszekér magas, ívelt, piros deszkákból álló tetővel, elöl nyitott, kívül-belül rönkökkel megrakva.",
+			"Négy tömör, vas peremű fakeréken áll, és vastag kékesszürke vasabroncsok ívelnek át a tetőn.",
+			"Egész nyírfatörzseket, durván hegyes végekkel, kötöztek a szekér külsejére, egyet a tetején, többet az oldalain.",
+			"Az eleje magas vasív, mindkét oldalához egy köteg hasított fa van kötve.",
+			"Két nagyon nagy fejsze áll keresztben az ív tetején, és narancssárgán világító lámpás lóg alattuk.",
+			"Rövid deszkarámpa vezet fel az íven át egy halom vastag rönkhöz, amely majdnem megtölti a szekeret.",
+			"A szekér mellett a földön két láda, egy halom sötét rönk és egy fatönk áll, amelynek a tetejébe fejsze van vágva."
+		]
+	},
+	"Workshop": {
+		"states": {
+			"working": [
+				"no",
+				"yes"
+			]
+		},
+		"text": [
+			"Egy alacsony, nehéz rönképület L betű alakban, a tetejéből két vízikerék és vastag cső áll ki.",
+			"Az L hosszú része balra jön előre, a rövid rész pedig hátul jobbra nyúlik ki.",
+			{
+				"working=no": "A nagyobb kerék félig a hosszú rész tetejébe süllyed, kék fém lapátokkal és hegyes fa fogakkal, és nem forog.",
+				"working=yes": "A nagyobb kerék félig a hosszú rész tetejébe süllyed, kék fém lapátokkal és hegyes fa fogakkal, és forog, halványkék víz folyik rajta."
+			},
+			"A kerék mindkét oldalán, a közepén a világos fába szigorú arc van faragva hosszú orral.",
+			"E kerék mögött a kék cső kiemelkedik a tetőből, és visszahajlik bele, a kisebb kerék pedig a rövid rész tetejében van.",
+			{
+				"working=yes": "Halványkék víz fröccsen a kisebb kerékre."
+			},
+			"A kerekek körül a tető lekerekített, szakadozott kéregrétegekkel borított, felül mohos és rozsdaszínű, lejjebb világos.",
+			"Hatalmas, vöröses rönkök fekszenek az alsó szélén, végük tompa hegyesre vágva.",
+			"A falak egymásra rakott rönkökből vannak tüskés fatönkök között, a hosszú rész elején alacsony, kerek, kékeszöld deszkaajtóval.",
+			{
+				"working=no": "A rövid rész alul nyitott, és hatalmas, fogazott fűrészlap lóg ott mozdulatlanul két hosszú, sötét gerenda fölött a földön.",
+				"working=yes": "A rövid rész alul nyitott, és hatalmas, fogazott fűrészlap forog ott két hosszú, sötét gerenda fölött a földön."
+			}
+		]
+	}
+}

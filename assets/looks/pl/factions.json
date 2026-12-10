@@ -1,0 +1,20 @@
+{
+	"BlueFaction": {
+		"text": [
+			"Płomień wyrzeźbiony z jasnego, żyłkowanego kamienia, na jaskrawoniebieskim tle.",
+			"Jego dolna krawędź jest ucięta wzdłuż postrzępionej linii, a pod nią i wzdłuż boku biegną zygzakowate błyskawice."
+		]
+	},
+	"GreenFaction": {
+		"text": [
+			"Płomień wyrzeźbiony z jasnego, żyłkowanego kamienia, na jaskrawozielonym tle.",
+			"Jego środek jest wycięty w kształcie kolczastej rośliny, a wokół niej zwijają się zakrzywione ciernie i łodygi."
+		]
+	},
+	"OrangeFaction": {
+		"text": [
+			"Płomień wyrzeźbiony z jasnego, żyłkowanego kamienia, na ciemnopomarańczowym tle.",
+			"Trzy ostre, wąskie szczeliny wchodzą w niego od dołu, a środkowa jest znacznie najwyższa. Pod płomieniem stoi czubek kamiennej piramidy."
+		]
+	}
+}

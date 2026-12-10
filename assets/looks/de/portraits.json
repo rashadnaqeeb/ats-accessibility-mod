@@ -1,0 +1,252 @@
+{
+	"Altar_Portrait": {
+		"text": [
+			"Das Gesicht einer Frau mit Kapuze, von vorn gesehen, eine Hälfte schön und die andere entstellt.",
+			"Die linke Hälfte hat glatte, helle Haut, eine rosa Wange und ein violettblaues Auge mit rotem Rand, daneben Wellen aus kupferfarbenem Haar.",
+			"Rechts ist das Fleisch blaugrau und verdreht.",
+			"Ein geschwollenes Auge ohne Lider quillt dort auf einem dicken, faltigen Stiel hervor, gelblich weiß mit einer kleinen roten Pupille.",
+			"Unter diesem Auge spaltet eine Reihe dünner, nadelspitzer Zähne ihre Wange.",
+			"Ihre Oberlippe ist rot und ihre Unterlippe glänzend blau, und der Mund ist schief zur verdrehten Seite hin verzogen.",
+			"Sie trägt eine stumpf violette Kapuze, und neben ihrer Schulter ringelt sich ein hellblauer Tentakel nach oben."
+		]
+	},
+	"Bat": {
+		"text": [
+			"Ein Gesicht in einer blauen Kapuze, ganz aus der Nähe gesehen, mit einer Metallmaske über Nase und Mund, das seitlich zum Betrachter blickt.",
+			"Die Kapuze hat einen goldenen Rand, der in tiefen Bögen ausgeschnitten ist, die neben dem Auge in einer scharfen Spitze zusammenlaufen.",
+			"Das Gesicht hat menschliche Form, mit glatter graupurpurner Haut und einer kräftigen dunklen Braue.",
+			"Nur ein Auge ist zu sehen, hellrot mit schwarzem Rand, und sein Blick ist kühl und wachsam.",
+			"Die Maske besteht aus dunklem Metall und ist keilförmig, mit einem scharfen Grat vorn, und zwei lange stählerne Hauer hängen an ihrem unteren Rand.",
+			"Glänzendes blaues Haar fällt über die Stirn und hängt in Locken neben der Maske herab."
+		]
+	},
+	"Bat widePortrait": {
+		"text": [
+			"Eine Fledermaus mit fast menschlichem Gesicht, in einer blauen Kapuze und mit einer Metallmaske, die langen Arme weit ausgebreitet vor einem stürmischen roten Himmel.",
+			"Die Fledermaus steht links und blickt seitlich zum Betrachter.",
+			"Die Haut ist graupurpurn, und das eine Auge, das zu sehen ist, ist hellrot.",
+			"Die spitze Maske bedeckt Nase und Mund und hat zwei lange Hauer.",
+			"Die Kapuze ist golden eingefasst, mit einem gebogenen goldenen Schnabel über der Stirn.",
+			"Ein großes Ohr, außen grau und innen rot, steht neben der Kapuze auf, und Strähnen blauen Haars wehen im Wind daraus hervor.",
+			"Eine goldene Rüstung bedeckt die Brust, mit einer leuchtenden orangeroten Kugel darin.",
+			"Die Arme sind nackt und hellgrau, und dunkelrote Flughaut hängt an dem Arm, der nach rechts oben reicht."
+		]
+	},
+	"Beaver": {
+		"text": [
+			"Das Gesicht eines alten Bibers unter einer dunkelgrünen Kapuze, ganz aus der Nähe gesehen.",
+			"Seine Haut ist rotbraun und tief gefurcht, mit Tränensäcken unter den kleinen, dunklen, halb geschlossenen Augen.",
+			"Seine dicken Brauen sind ungleichmäßig zusammengezogen, was ihm einen zweifelnden Ausdruck gibt.",
+			"Mitten im Gesicht sitzt eine große, runde, glänzende blauschwarze Nase.",
+			"Ein dicker weißer Schnurrbart breitet sich zu beiden Seiten aus, mit einem nach oben gedrehten Ende.",
+			"Darunter sind eine dunkle Unterlippe und ein voller weißer Bart.",
+			"Im Mundwinkel hält er den dünnen gelben Stiel einer Pfeife."
+		]
+	},
+	"Beaver widePortrait": {
+		"text": [
+			"Ein alter Biber in einer großen dunkelgrünen Kapuze, der in dämmrigem blauem Licht eine Pfeife raucht.",
+			"Er steht links, den Kopf zur Seite geneigt, und blickt den Betrachter misstrauisch an.",
+			"Sein Gesicht ist rotbraun und faltig, mit kleinen, zusammengekniffenen Augen unter dicken Brauen und einer runden, glänzenden blauschwarzen Nase.",
+			"Er hat einen breiten weißen Schnurrbart, an einem Ende nach oben gedreht, und einen vollen weißen Bart.",
+			"Rechts von seinem Gesicht hält seine dicke braune Hand die Pfeife.",
+			"Sie hat einen dicken Kopf aus gelbem Holz und einen langen Stiel, der bis zum Mundwinkel reicht.",
+			"Warmes Licht fällt auf seine Wangen und Fingerknöchel, und die rechte Seite des Bildes verblasst zu Schwarz."
+		]
+	},
+	"Fain_Portrait": {
+		"text": [
+			"Das Gesicht eines riesigen Insekts, von vorn gesehen, bedeckt von einem harten, polierten hellbraunen Panzer, mit hellroten Augen.",
+			"Der Panzer ist oben breit und verjüngt sich unten zu einer stumpfen Schnauze.",
+			"Jede Seite steigt oben zu einer hohen Spitze auf, und zwischen den Spitzen ist eine tiefe Kerbe, gefüllt mit dunkelrotem, gesprenkeltem Fleisch.",
+			"Die Augen haben Schlitze als Pupillen und neigen sich zur Schnauze hin nach unten, sodass das Gesicht wütend aussieht.",
+			"Zwei große, gebogene schwarze Zangen hängen unter den Wangen, und ihre Spitzen kreuzen sich unter dem Kinn.",
+			"Ein dicker, gerippter brauner Körper zeigt sich im Schatten dahinter."
+		]
+	},
+	"Foxes": {
+		"text": [
+			"Das Gesicht eines Fuchses, ganz aus der Nähe und von vorn gesehen, mit leuchtenden blauen Augen ohne Pupillen.",
+			"Sein Fell ist in der Mitte gelbgolden und an den Wangen tief orange, und auf der Stirn wächst es in blattförmigen Büscheln.",
+			"Ein Teil des Gesichts besteht aus Holz.",
+			"Unter dem rechten Auge ist die Haut schwarze, faltige Rinde, und eine graue Wurzel verläuft darüber quer über die Stirn.",
+			"Die Nase ist dunkel blaugrün, mit blauem Licht in den Nasenlöchern.",
+			"Darunter ist der Mund grimmig nach unten gezogen, mit kleinen Zähnen an den Rändern.",
+			"Graue, dornige Haken ringeln sich aus dem Kiefer und den Ohren."
+		]
+	},
+	"Foxes widePortrait": {
+		"text": [
+			"Kopf und Schultern eines Fuchses, der geradeaus blickt, mit leuchtenden blauen Augen, in einem dunkelblauen Wald.",
+			"Orangefarbenes und goldenes Fell steht in Spitzen rund um sein Gesicht ab, mit blattförmigen Büscheln über den Brauen.",
+			"Unter dem rechten Auge ist die Haut schwarze, faltige Rinde, und eine verdrehte Wurzel verläuft darüber die Stirn hinauf.",
+			"Blaues Licht scheint in den Nasenlöchern, und der Mund darunter ist grimmig nach unten gezogen.",
+			"Dunkle Haken und Ranken ringeln sich aus den Wangen.",
+			"Unter dem Kinn ist ein Fleck helles Fell, und von jeder Schulter krümmt sich ein großes, gerilltes graues Horn nach außen zu einer Spitze.",
+			"Hinter dem Fuchs verblassen auf beiden Seiten krumme Baumstämme im blauen Nebel."
+		]
+	},
+	"Frog": {
+		"text": [
+			"Kopf und Schulter eines großen grünen Frosches, aus der Nähe und von der Seite gesehen, nach rechts gewandt.",
+			"Er wirkt ruhig und sehr zufrieden mit sich.",
+			"Sein Auge ist orangerot mit einer dunklen Pupille und liegt tief in blauschwarzen Hautfalten.",
+			"Über dem Auge zeigt ein dickes Horn gerade nach hinten, am Ansatz grün, dann gelb, dann orange, und die rote Spitze eines zweiten Horns ist dahinter zu sehen.",
+			"Das lange Maul ist in einem leichten Lächeln gebogen, gerade so weit geöffnet, dass innen Rot zu sehen ist.",
+			"Unter dem Maul hängt eine riesige helle Kehle in vielen schweren Falten.",
+			"Die Schulter darunter ist hellgrün mit dunkleren Flecken.",
+			"Der Hintergrund ist schlicht cremefarben."
+		]
+	},
+	"Frog widePortrait": {
+		"text": [
+			"Ein riesiger gehörnter Frosch im Starkregen, von der Seite gesehen, mit grauen Bergen hinter sich.",
+			"Der Frosch steht links, nach rechts gewandt, mit erhobenem Kinn und einem ruhigen, stolzen Ausdruck.",
+			"Seine Hörner zeigen von über den Augen nach hinten, am Ansatz grün, dann gelb, orange und rot.",
+			"Das Auge ist hellrot, mit dunklen, faltigen Lidern, und das lange, helle Maul ist zu einem schwachen, selbstgefälligen Lächeln gebogen.",
+			"Unter dem Maul hängt die weiße Kehle in dicken Falten, bis hinab zu einer gefleckten grünen Schulter mit großen Muskeln.",
+			"Der breite Rücken ist schieferblau.",
+			"Regenstreifen ziehen über einen tiefblauen Himmel, und die zackigen Berge rechts verblassen im Schatten."
+		]
+	},
+	"Harpy": {
+		"text": [
+			"Das Gesicht einer jungen Frau mit himmelblauer Haut, ganz aus der Nähe gesehen, die mit bernsteinfarbenen Augen nach unten blickt.",
+			"Sie wirkt abwesend und ein wenig traurig.",
+			"Die Haut um ihre Augen ist schwarz, und ein Band aus zerzausten weißen Federn verläuft darunter und über ihren Nasenrücken.",
+			"Kleinere Federn liegen flach auf ihrer Stirn und ihren Wangen.",
+			"Die Nasenspitze ist braun, und ihre Lippen sind oben dunkel und unten rosa.",
+			"Loses silbergraues Haar fällt um ihr Gesicht und über eine Augenbraue, unter dem hellen Rand einer Kapuze."
+		]
+	},
+	"Harpy widePortrait": {
+		"text": [
+			"Eine Frau mit blauer Haut, in einer großen cremefarbenen Kapuze, die mit kühlem, traurigem Ausdruck auf den Betrachter herabblickt.",
+			"Ihre Augen sind bernsteinfarben und die Haut um sie herum ist schwarz, und weiße Federn breiten sich darunter über Nase und Wangen aus.",
+			"Die Nasenspitze ist braun, ihre Lippen sind rosa, und welliges silbernes Haar hängt auf beiden Seiten ihres Gesichts herab.",
+			"Die Kapuze ist mit goldenem Braun gefüttert.",
+			"Ihre Vorderseite reicht weit über den Kopf nach vorn in einer langen Spitze, die an der Spitze nach unten knickt.",
+			"Helle Federn bedecken ihre Schultern, und lange schwarze Federn ragen hinter ihr auf.",
+			"Der Himmel ist stürmisch violett und blau und verblasst rechts zu Schwarz."
+		]
+	},
+	"Human": {
+		"text": [
+			"Das Gesicht einer blassen jungen Frau in einer gelben Regenkapuze, aus der Nähe gesehen, die seitlich zum Betrachter blickt.",
+			"Sie sieht müde aus, aber nicht ängstlich.",
+			"Sie hat schwere Lider, dunkelbraune Augen mit Schatten darunter und eine lange Nase, die ein wenig rosa ist.",
+			"Eine ihrer dicken schwarzen Brauen ist leicht gehoben, und ihr kleiner rosa Mund ist geschlossen.",
+			"Feuchtes schwarzes Haar hängt in welligen Strähnen auf beiden Seiten ihres Gesichts herab.",
+			"Die Kapuze ist abgetragen und zerknittert, mit groben Stichen entlang einer Naht.",
+			"Dahinter wölbt sich das dunkle rotbraune Innere einer großen hölzernen Schale, die sie auf dem Rücken trägt."
+		]
+	},
+	"Human widePortrait": {
+		"text": [
+			"Eine junge Frau in einem gelben Regenmantel, mit einer großen hölzernen Schale auf dem Rücken, in einem dämmrigen, nebligen Wald.",
+			"Sie steht links und blickt müde und ruhig unter ihrer Kapuze hervor zum Betrachter.",
+			"Ihre Haut ist blass, ihre Nase ist lang und ein wenig rosa, und unter ihren braunen Augen liegen Schatten.",
+			"Nasse Strähnen schwarzen Haars hängen über einen breiten, hochgeschlagenen Kragen.",
+			"Der Mantel ist zerknittert und glänzend, mit einer Naht aus groben Stichen an der Kapuze.",
+			"Ein dicker, dunkler Lederriemen über ihrer Schulter hält die Schale, und deren rotbraunes Inneres wölbt sich hinter ihr nach oben, höher als ihr Kopf.",
+			"Rechts scheint blaugrünes Licht zwischen verschwommenen Baumstämmen."
+		]
+	},
+	"Lizard": {
+		"text": [
+			"Der Kopf einer Echse in einem breiten, dunkelbraunen Hut, von der Seite gesehen, mit offenem Maul.",
+			"Ihr kleines, blasses Auge funkelt unter einer schweren, zornigen Braue.",
+			"Der lange obere Teil der Schnauze ist faltige braune Haut, mit einer glatten gelben Platte über der Spitze.",
+			"Reihen kleiner, scharfer Zähne säumen das Maul.",
+			"Der Unterkiefer ist blass und fleischig, mit einem dicken Muskel an der Wange, und ein dünner schwarzer Bart hängt in einer feuchten Spitze vom Kinn.",
+			"Der Hals ist lang, mit tiefen Falten.",
+			"Schräger Regen fällt vor einem schiefergrauen Himmel."
+		]
+	},
+	"Lizard widePortrait": {
+		"text": [
+			"Der Kopf einer alten, bärtigen Echse in einem riesigen, runden, dunkelbraunen Hut, im Starkregen bei Nacht.",
+			"Sie steht links, von der Seite gesehen, mit der langen Schnauze nach rechts.",
+			"Ihre Haut ist braun und ledrig, mit Falten um ein kleines, funkelndes Auge, und eine glatte gelbe Platte bedeckt die Spitze der Schnauze.",
+			"Das Maul ist offen, mit Reihen kleiner spitzer Zähne, von denen einige braun verfärbt sind.",
+			"Der Unterkiefer ist weiß, mit einem zerzausten schwarzen Bart darunter, und die Kehle ist rosagrau und tief faltig.",
+			"Schwarzes Haar hängt hinter dem Hals herab.",
+			"Die rechte Seite des Bildes ist leerer, dunkelgrauer Himmel."
+		]
+	},
+	"Newcomers_Portrait": {
+		"text": [
+			"Der Kopf eines sehr alten, langhaarigen Wesens mit einem faltigen, fast menschlichen Gesicht und einem breiten, flachen Schnabel wie bei einem Schnabeltier.",
+			"Es blickt nach rechts und schaut finster.",
+			"Der Schnabel ist blaugrau und am Ende eckig und ist überall mit gewundenen Spiralen beschnitzt.",
+			"Darüber hängt lose, rosafarbene Haut in tiefen Falten über die Stirn und um das eine Auge, das zu sehen ist.",
+			"Dieses Auge leuchtet hell türkis unter einer zerzausten schwarzen Braue.",
+			"Langes dunkles Haar mit graubraunen Strähnen hängt um das Gesicht, und ein dichter, zotteliger grauer Bart wächst unter dem Schnabel.",
+			"Der Hintergrund ist ein schlichtes, nebliges Grau."
+		]
+	},
+	"Portrait Kontai 256x256": {
+		"text": [
+			"Ein großer, runder, kahler Kopf ohne Augen und mit einem sehr breiten Grinsen, umgeben von dichtem rotem Fell.",
+			"Seine Haut ist hellbraun und ledrig, voller Risse und kleiner Beulen, mit bläulichen Schatten.",
+			"Dort, wo ein Auge sein sollte, ist die Haut zu einer großen Spirale erhoben.",
+			"Darunter ist ein riesiger Mund, ein schiefer Schlitz, der quer über den Kopf verläuft und an einem Ende nach oben geht.",
+			"Darin stehen viele ungleichmäßige gelbe Zähne, dicht gedrängt, über einer dicken blaugrauen Unterlippe.",
+			"Der Kopf ist nach vorn geneigt, und das Grinsen ist verschlagen."
+		]
+	},
+	"Portrait Malzor Stonespine 256x256": {
+		"text": [
+			"Der Kopf eines halb drachenartigen Mannes in rauchigem rotem Licht.",
+			"Sein Kopf ist gesenkt, und er lächelt schwach, selbstsicher und unfreundlich.",
+			"Dicke, spitze, überlappende Schuppen bedecken seinen Kopf statt Haaren, stahlblau mit rostfarbenen Rändern.",
+			"Über den Brauen stehen sie in zackigen Spitzen auf, und eine Reihe von ihnen verläuft zwischen seinen Augen hinunter bis zur Nasenspitze.",
+			"Seine Augen leuchten orange.",
+			"Unterhalb der Schuppen ist sein Gesicht menschlich, blass und schmal, mit hohen Wangenknochen, schmalen Lippen und einem kräftigen Kiefer.",
+			"Ein paar kleine blaue Schuppen wachsen entlang des Kiefers."
+		]
+	},
+	"Portrait Seal Keeper": {
+		"text": [
+			"Der Kopf eines massigen alten Walrosses, hoch erhoben vor einem kalten blauen Himmel.",
+			"Er blickt an seiner Nase vorbei nach unten, streng und stolz.",
+			"Seine kleinen Augen leuchten hellblau unter einer schweren weißen Braue, und kurzes, steifes weißes Haar bedeckt seinen Scheitel.",
+			"Zwei dicke Stoßzähne hängen von seiner Oberlippe über den unteren Bildrand hinaus, hellgolden dort, wo das Licht auf sie fällt.",
+			"Seine riesigen Wangen haben Barthaare und alte Narben, und ein goldener Ring ist durch seine Nase gezogen.",
+			"Die Haut seines Halses ist dunkel blaugrau und hängt in schweren Falten, über den gewölbten Rändern einer matten Bronzerüstung."
+		]
+	},
+	"Portrait Zhera Mossback": {
+		"text": [
+			"Der Kopf eines hellgrünen Frosches mit einer kleinen, runden Brille, der mit leichter Missbilligung nach rechts blickt.",
+			"Die Brille sitzt tief auf seiner Schnauze, und ein Lederriemen verläuft von ihr zwischen den Augen nach oben.",
+			"Ihre Gläser sind trüb, und eines ist gesprungen.",
+			"Hinter dem gesprungenen Glas, aber nicht davon verdeckt, ist ein großes rotes Auge mit einer senkrechten schwarzen Pupille und einem dicken dunklen Lid.",
+			"Zwei hohe, spitze Hörner ragen über den Augen auf, mit zerfransten roten Rändern, und die Innenseite des einen ist tiefblau.",
+			"Das breite Maul ist fest geschlossen, und die Unterlippe und die Kehle sind ziegelrot.",
+			"Um den Hals liegt ein weißer Kragen.",
+			"Der Hintergrund ist tiefgrün."
+		]
+	},
+	"Potato Portrait": {
+		"text": [
+			"Das Gesicht eines bärtigen Mannes in einem sehr großen Hut, mit einem mechanischen Augenglas über einem Auge.",
+			"Er wirkt ruhig und ein wenig zweifelnd.",
+			"Der Hut ist dick, klumpig und gelblich braun, und seine Krempe füllt den ganzen oberen Bildrand.",
+			"Darunter trägt er eine orangerote Kapuze.",
+			"Sein Gesicht ist leicht gefurcht, mit einem gestutzten Schnurrbart und einem kurzen dunklen Bart, der am Kinn grau wird.",
+			"Ein braunes Auge blickt durch die Hälfte einer rechteckigen schwarzen Brille.",
+			"Anstelle des anderen Glases sitzt ein kurzes Stahlrohr mit einem leuchtend rotorangen Glas am Ende, das ein Lederriemen hält, der über seine Stirn nach oben läuft."
+		]
+	},
+	"Raven_Portrait": {
+		"text": [
+			"Der Kopf eines Raben, von der Seite gesehen und nach rechts gewandt, blauschwarz, mit einem leuchtend orangen Auge.",
+			"Der Schnabel ist lang und schwer und krümmt sich nach unten zu einer scharfen Spitze.",
+			"Über dem Auge biegen sich silbern gesäumte Federn nach hinten.",
+			"Um und unter dem Auge ist das Gesicht von glatten, blauschwarzen Platten bedeckt, und weitere Platten verlaufen in langen Rippen die Kehle hinab.",
+			"Hinter dem Auge ist ein langes, spitzes, graviolettes Ohr, das aus dichten schwarzen Federn nach hinten absteht.",
+			"Der Körper verliert sich in der Dunkelheit, und hinter dem Raben fällt blassgraublaues Licht in Streifen."
+		]
+	}
+}

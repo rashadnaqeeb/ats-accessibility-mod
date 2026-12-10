@@ -1,0 +1,50 @@
+{
+	"0 Normal Seal": {
+		"text": [
+			"Una runa irregular de verde lima vivo, con un suave resplandor verde.",
+			"Su parte principal es un anillo grueso y anguloso, abierto en la parte inferior derecha, con un pequeño rombo separado en la abertura y un gancho curvo y puntiagudo que sube desde la parte superior derecha."
+		]
+	},
+	"1 Hard Seal": {
+		"text": [
+			"Una runa irregular y con púas, de azul cielo, con un resplandor azul.",
+			"Hay puntas en forma de gancho que sobresalen por todos lados, y hay una muesca profunda y redonda en su lado inferior derecho."
+		]
+	},
+	"13 Ascension X Seal": {
+		"text": [
+			"Un anillo de azul cobalto intenso con esquinas afiladas, con un resplandor violeta.",
+			"El anillo no llega a cerrarse: a la derecha, sus dos extremos largos y puntiagudos se extienden uno hacia el otro."
+		]
+	},
+	"18 Ascension XV Seal": {
+		"text": [
+			"Una runa pesada de rojo vivo con forma de U, con brazos gruesos, dentados y puntiagudos.",
+			"Dos puntos rojos pequeños flotan uno encima del otro entre los brazos, y una astilla curva separada se encuentra en la parte inferior derecha."
+		]
+	},
+	"2 Very Hard Seal": {
+		"text": [
+			"Una runa alta de morado vivo, con dos espinas largas que apuntan hacia arriba en la parte superior.",
+			"En la parte inferior se divide en dos puntas, una larga a la izquierda y una corta a la derecha, con un rizo separado en forma de coma entre ellas."
+		]
+	},
+	"23 Ascension XX Seal": {
+		"text": [
+			"Un anillo anguloso de plateado pálido, abierto en la parte superior, con un resplandor rosa intenso.",
+			"Termina en punta en la parte inferior, y sus dos extremos afilados se inclinan uno hacia el otro en la parte superior."
+		]
+	},
+	"3 Impossible Seal": {
+		"text": [
+			"Una runa gruesa dorada con forma de arco, con un resplandor anaranjado.",
+			"El lado izquierdo del arco es delgado y puntiagudo, el lado derecho es ancho y curvo, y una pequeña pieza separada se encuentra en la parte superior izquierda."
+		]
+	},
+	"8 Ascension V Seal": {
+		"text": [
+			"Una runa blanco hielo con puntas afiladas, con un resplandor azul frío.",
+			"Dos barras verticales largas se angostan hasta terminar en punta en la parte inferior, y la barra que las une en la parte superior se hunde en el centro y sube hasta una punta en cada extremo."
+		]
+	}
+}
