@@ -68,6 +68,9 @@ namespace ATSAccessibility.Screens.Settlement {
 			node.With(new NodeAnnouncement(() => GameMB.GameContentService.NewBuildings.Contains(model) ? Loc.T("settlement.build.new") : null));
 			// Why the game will not build it (its limit is reached), after "disabled".
 			node.With(new NodeAnnouncement(() => model.CanConstruct() ? null : model.GetConstructionBlockDesc()));
+			// The first sentence of what the build tooltip says it does; Space reads the rest.
+			node.With(GraphNodes.TooltipPart(() => TextUtil.FirstSentence(TextUtil.StripRichText(
+				model.hasTooltipDesription ? model.tooltipDescription.Text : model.Description))));
 			node.Look = () => model;
 			var details = Details.Of(model);
 			node.OnDetails = () => {
