@@ -25,8 +25,8 @@ namespace ATSAccessibility.Screens.Settlement {
 	/// The HUD's third stop: how the settlement stands. Reputation and the queen's impatience (the
 	/// two halves of the game's bar, in the words of their own tooltips), hostility, the season
 	/// and the time left in it, and the smaller gauges the HUD shows when they apply: difficulty,
-	/// corruption, the water tanks, the woodcutters. Then the game's alerts, and four lists that
-	/// start collapsed: forest mysteries, what the land offers (under the biome's name), the
+	/// corruption, the water tanks, the woodcutters. Then five lists that start collapsed: the
+	/// game's alerts, forest mysteries, what the land offers (under the biome's name), the
 	/// settlement's effects, and cornerstones and perks.
 	///
 	/// A line that is a button in the game is one here, and Enter clicks it. Space reads the
@@ -35,6 +35,7 @@ namespace ATSAccessibility.Screens.Settlement {
 	internal static class StatusStop {
 		public const string Key = "status";
 
+		private static readonly ControlId AlertsId = ControlId.Structural("settlement:status:alerts");
 		private static readonly ControlId MysteriesId = ControlId.Structural("settlement:status:mysteries");
 		private static readonly ControlId LandId = ControlId.Structural("settlement:status:land");
 		private static readonly ControlId EffectsId = ControlId.Structural("settlement:status:effects");
@@ -268,23 +269,32 @@ namespace ATSAccessibility.Screens.Settlement {
 
 		// ---- alerts ----
 
-		// The game's list of alerts and news. Enter is the click (the game goes to what the alert
-		// is about), Backspace the right click that dismisses one.
+		// The game's list of alerts and news, a group whose line says how many there are. Enter is
+		// the click (the game goes to what the alert is about), Backspace the right click that
+		// dismisses one.
 		private static void Alerts(GraphBuilder b) {
 			var hud = HudViews.Get<MonitorsHUD>();
-			if (hud == null || !GraphBuilderControls.Shown(hud)) return;
-			bool open = false;
-			foreach (MonitorsHUDSlot slot in hud.slots) Alert(b, slot, slot.alert, ref open);
-			foreach (MonitorsHUDNewsSlot slot in hud.newsSlots) Alert(b, slot, slot.news, ref open);
-			if (open) b.PopContext();
+			if (hud == null || !GraphBuilderControls.Shown(hud) || Count(hud) == 0) return;
+			b.BeginGroup(AlertsId, GraphNodes.Group(() => Loc.T("settlement.status.alerts"), searchInside: true)
+				.WithValue(() => Count(hud).ToString()));
+			if (b.IsExpanded(AlertsId)) {
+				foreach (MonitorsHUDSlot slot in hud.slots) Alert(b, slot, slot.alert);
+				foreach (MonitorsHUDNewsSlot slot in hud.newsSlots) Alert(b, slot, slot.news);
+			}
+			b.EndGroup();
 		}
 
-		private static void Alert(GraphBuilder b, BaseAlertHUDSlot slot, object shown, ref bool open) {
+		private static int Count(MonitorsHUD hud) {
+			int count = 0;
+			foreach (MonitorsHUDSlot slot in hud.slots)
+				if (GraphBuilderControls.Shown(slot) && slot.alert != null) count++;
+			foreach (MonitorsHUDNewsSlot slot in hud.newsSlots)
+				if (GraphBuilderControls.Shown(slot) && slot.news != null) count++;
+			return count;
+		}
+
+		private static void Alert(GraphBuilder b, BaseAlertHUDSlot slot, object shown) {
 			if (!GraphBuilderControls.Shown(slot) || shown == null) return;
-			if (!open) {
-				b.PushContext(Loc.T("settlement.status.alerts"), Loc.T("common.role.list"));
-				open = true;
-			}
 			var node = ControlNodes.Button(slot.button, () => slot.contentText.text).WithText(null,
 				() => shown is Eremite.Services.Monitors.MonitorAlert alert ? Guidance.OperatingTexts.Alert(alert) : slot.GetDescription());
 			// The game ignores the right click on an alert that has to stay: say so.
