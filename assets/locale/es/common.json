@@ -8,6 +8,8 @@
   "common.bind.ui.headings": "Encabezado anterior o siguiente",
   "common.bind.ui.ends": "Primer o último elemento",
   "common.bind.ui.top": "Principio o final del menú",
+  "common.bind.ui.move": "Mover arriba o abajo en la lista",
+  "common.hint.move": "Mayús+flecha arriba o abajo para cambiar",
   "common.bind.ui.activate": "Pulsar",
   "common.bind.ui.secondary": "Clic derecho",
   "common.bind.ui.details": "Leer detalles",

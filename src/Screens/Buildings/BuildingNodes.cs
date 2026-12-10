@@ -1,7 +1,9 @@
 using System;
 using System.Collections.Generic;
 using ATSAccessibility.UI;
+using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
+using ATSAccessibility.UI.Tooltips;
 using UnityEngine;
 
 namespace ATSAccessibility.Screens.Buildings {
@@ -35,6 +37,26 @@ namespace ATSAccessibility.Screens.Buildings {
 		/// named by), for <see cref="SectionList.Add"/>'s last argument.</summary>
 		public static Component PanelOf<T>(IList<T> slots) where T : Component
 			=> slots == null || slots.Count == 0 ? null : Parent(Parent(slots[0]));
+
+		/// <summary>A good in a list the game lets the player put in order of delivery (Shift and
+		/// click moves it one place earlier, Ctrl and click one later): Shift+Up and Shift+Down send
+		/// those clicks. The line says its place under the game's name for it, "Delivery Priority:
+		/// 2 of 3", and, as its description, the keys that change it. <paramref name="button"/> is
+		/// asked at the press: the game deals the goods out to its slots again after every move.</summary>
+		public static NodeVtable WithDeliveryPriority(this NodeVtable node, Func<Component> button, Func<string> place) {
+			Func<string> priority = () => Fact(GameData.Text("GameUI_RelicPanel_Rewards_PrioTooltip_Header"), place());
+			node.WithValue(priority, live: false);
+			node.OnMove = sign => {
+				var now = button();
+				if (now == null || !Press.Left(now, sign < 0 ? ClickModifier.More : ClickModifier.Control)) {
+					ControlNodes.Refuse();
+					return;
+				}
+				// At either end the game leaves the order as it was: the place, said again, tells so.
+				Tts.Speak(priority(), interrupt: true);
+			};
+			return node.With(GraphNodes.TooltipPart(() => Loc.T("common.hint.move")));
+		}
 
 		/// <summary>"label: value". Null when the value is empty.</summary>
 		public static string Fact(string label, string value)

@@ -124,6 +124,8 @@ namespace ATSAccessibility.Screens.Mod {
 				case "ui.prev": return tab;
 				case "ui.activate": return node != null && (node.Vtable.OnActivate != null || node.Expandable);
 				case "ui.secondary": return node?.Vtable.OnSecondary != null;
+				case "ui.moveUp":
+				case "ui.moveDown": return node?.Vtable.OnMove != null;
 				case "ui.details": return node?.Vtable.OnDetails != null;
 				case "ui.regionPrev":
 				case "ui.regionNext": return node?.RegionKey != null;

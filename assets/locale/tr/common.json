@@ -8,6 +8,8 @@
   "common.bind.ui.headings": "Önceki veya sonraki başlık",
   "common.bind.ui.ends": "İlk veya son öge",
   "common.bind.ui.top": "Menünün başı veya sonu",
+  "common.bind.ui.move": "Listede yukarı veya aşağı taşı",
+  "common.hint.move": "Değiştirmek için Shift+Yukarı veya Aşağı",
   "common.bind.ui.activate": "Bas",
   "common.bind.ui.secondary": "Sağ tık",
   "common.bind.ui.details": "Ayrıntıları oku",

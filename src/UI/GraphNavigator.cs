@@ -454,6 +454,8 @@ namespace ATSAccessibility.UI {
 				case "ui.end": return JumpEdge(first: false);
 				case "ui.top": return JumpTop(first: true);
 				case "ui.bottom": return JumpTop(first: false);
+				case "ui.moveUp": return Move(-1);
+				case "ui.moveDown": return Move(1);
 				// Region jumps consume only when the focused node is IN a region (a table); elsewhere
 				// Ctrl+arrows fall through to the screen's other categories.
 				// Inside a submenu they go from submenu to submenu.
@@ -665,6 +667,14 @@ namespace ATSAccessibility.UI {
 		}
 
 		// Ctrl+Home/End: the top or bottom of the whole menu, out of any group or submenu.
+		private bool Move(int sign) {
+			var move = _graph?.CurrentNode?.Vtable.OnMove;
+			if (move == null) return false;
+			_live.Activated(_graph.CurrentNode.Id, UnityEngine.Time.unscaledTime);
+			move(sign);
+			return true;
+		}
+
 		private bool JumpTop(bool first) {
 			if (_graph?.CurrentNode == null) return false;
 			var move = _graph.MoveToStopEdge(first, topLevel: Submenus);

@@ -8,6 +8,8 @@
   "common.bind.ui.headings": "Предыдущий или следующий заголовок",
   "common.bind.ui.ends": "Первый или последний элемент",
   "common.bind.ui.top": "Начало или конец меню",
+  "common.bind.ui.move": "Переместить вверх или вниз по списку",
+  "common.hint.move": "Shift+стрелка вверх или вниз, чтобы изменить",
   "common.bind.ui.activate": "Нажать",
   "common.bind.ui.secondary": "Правый щелчок",
   "common.bind.ui.details": "Прочитать подробности",

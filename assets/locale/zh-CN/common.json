@@ -8,6 +8,8 @@
   "common.bind.ui.headings": "上一个或下一个标题",
   "common.bind.ui.ends": "第一项或最后一项",
   "common.bind.ui.top": "菜单顶部或底部",
+  "common.bind.ui.move": "在列表中上移或下移",
+  "common.hint.move": "Shift+上或下箭头更改",
   "common.bind.ui.activate": "按下",
   "common.bind.ui.secondary": "右键单击",
   "common.bind.ui.details": "朗读详情",

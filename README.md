@@ -66,6 +66,7 @@ A screen is split into parts. Tab and Shift+Tab move between the parts, and the 
 - Home/End: First and last item
 - Ctrl+Home/End: Top and bottom of the menu, out of any group
 - Ctrl+Up/Down: Jump between the headings of a list
+- Shift+Up/Down: Move a good up or down a delivery priority list, such as a glade event's rewards or a fishing pond's nets
 - Escape: Back, or close
 
 On a number or a slider, Left and Right change the value instead. Shift makes a large step, and Ctrl steps by five where the game allows it. On a building or gathering priority, Shift changes every one of that kind instead.

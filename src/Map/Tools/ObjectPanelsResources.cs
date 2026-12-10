@@ -123,24 +123,22 @@ namespace ATSAccessibility.Map.Tools {
 			});
 		}
 
-		// One good in the nets: its amount, and its place in the order the game keeps them in.
-		// The game moves a good one place earlier on Shift and click and one place later on Ctrl
-		// and click; Left and Right send those clicks. The panel hands the goods out to its slots
-		// again after every move, so the line follows the good, not the slot.
+		// One good in the nets: its amount, and its delivery priority, which Shift+Up and Shift+Down
+		// change. The panel hands the goods out to its slots again after every move, so the line
+		// follows the good, not the slot.
 		private static void Net(GraphBuilder b, LakePanel panel, ReorderableStorageSlot slot) {
 			if (!GraphBuilderControls.Shown(slot) || slot.good.IsNone()) return;
 			string good = slot.good.name;
 			Func<ReorderableStorageSlot> live = () => SlotOf(panel, good);
-			var node = GraphNodes.Slider(
-				() => {
-					var now = live();
-					return now != null ? Spoken.Good(now.good) : null;
-				},
-				() => Place(panel, good),
-				(sign, large) => {
-					var now = live();
-					if (now == null || !Press.Left(now.button, sign < 0 ? ClickModifier.More : ClickModifier.Control)) ControlNodes.Refuse();
-				});
+			var node = GraphNodes.Text(() => {
+				var now = live();
+				return now != null ? Spoken.Good(now.good) : null;
+			});
+			node.SearchText = () => {
+				var now = live();
+				return now != null ? Spoken.GoodName(now.good) : null;
+			};
+			node.WithDeliveryPriority(() => live()?.button, () => Place(panel, good));
 			node.WithDetails(Details.Of(() => {
 				var now = live();
 				return now != null ? (object)now.good : null;

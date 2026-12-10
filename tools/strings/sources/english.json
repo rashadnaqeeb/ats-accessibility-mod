@@ -1535,6 +1535,7 @@
     "other": "{text} ({count} times)"
   },
   "99af6606ff9d6cd5": "Menu",
+  "99fddfb64bf27c70": "Move up or down the list",
   "9a2e1f2d2519b988": "Marked",
   "9a2f8b6b5a238780": {
     "one": "{count} Rainpunk Drill",
@@ -2590,6 +2591,7 @@
   "fceff56f17fae96e": "{first} to {last}",
   "fcf4f3f4d5f73ef8": "New profile",
   "fd3400d0aa05cc04": "Tracked deeds",
+  "fd34ff6cb8118eec": "Shift+Up or Down to change",
   "fd3e1e68f152b84c": "low interest",
   "fd9d6f1776fe21d8": "Expedition departed",
   "fe02680f247961a1": "Announcements",

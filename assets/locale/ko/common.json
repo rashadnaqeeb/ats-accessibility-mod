@@ -8,6 +8,8 @@
   "common.bind.ui.headings": "이전 또는 다음 헤딩",
   "common.bind.ui.ends": "첫 항목 또는 마지막 항목",
   "common.bind.ui.top": "메뉴의 처음 또는 끝",
+  "common.bind.ui.move": "목록에서 위나 아래로 이동",
+  "common.hint.move": "Shift+위 또는 아래 화살표로 변경",
   "common.bind.ui.activate": "누르기",
   "common.bind.ui.secondary": "오른쪽 클릭",
   "common.bind.ui.details": "자세한 정보 읽기",

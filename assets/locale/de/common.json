@@ -8,6 +8,8 @@
   "common.bind.ui.headings": "Vorherige oder nächste Überschrift",
   "common.bind.ui.ends": "Erster oder letzter Eintrag",
   "common.bind.ui.top": "Anfang oder Ende des Menüs",
+  "common.bind.ui.move": "In der Liste nach oben oder unten verschieben",
+  "common.hint.move": "Umschalt+Pfeil hoch oder runter zum Ändern",
   "common.bind.ui.activate": "Aktivieren",
   "common.bind.ui.secondary": "Rechtsklick",
   "common.bind.ui.details": "Details vorlesen",

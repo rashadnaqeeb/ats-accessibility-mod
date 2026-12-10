@@ -8,6 +8,8 @@
   "common.bind.ui.headings": "Előző vagy következő címsor",
   "common.bind.ui.ends": "Első vagy utolsó elem",
   "common.bind.ui.top": "A menü eleje vagy vége",
+  "common.bind.ui.move": "Mozgatás fel vagy le a listában",
+  "common.hint.move": "Shift+fel vagy le nyíl a módosításhoz",
   "common.bind.ui.activate": "Megnyomás",
   "common.bind.ui.secondary": "Jobb kattintás",
   "common.bind.ui.details": "Részletek felolvasása",

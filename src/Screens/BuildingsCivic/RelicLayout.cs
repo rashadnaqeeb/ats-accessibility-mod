@@ -35,8 +35,8 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 	///   Cancel, which must be held, then "Completed".
 	/// - After solving: the reward goods waiting to be carried to the warehouse.
 	///
-	/// A goods reward and a waiting good can be moved up and down their list with Left and Right,
-	/// which is the game's Shift and click and Ctrl and click on them.
+	/// A goods reward and a waiting good can be moved up and down their list with Shift+Up and
+	/// Shift+Down, which is the game's Shift and click and Ctrl and click on them.
 	/// </summary>
 	internal static class RelicLayout {
 		private const int First = BuildingSections.Order.Construction + 10;
@@ -242,8 +242,8 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 		}
 
 		// One reward. The game lets goods rewards be put in order (Shift and click moves one
-		// earlier, Ctrl and click later): here Left and Right. The line goes by its effect, so
-		// focus moves with it.
+		// earlier, Ctrl and click later): here Shift+Up and Shift+Down. The line goes by its
+		// effect, so focus moves with it.
 		private static void Reward(GraphBuilder b, RelicRewardSlot slot, List<RelicRewardSlot> all, string part) {
 			if (!GraphBuilderControls.Shown(slot) || slot.model == null) return;
 			var model = slot.model;
@@ -252,7 +252,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			node.SearchText = name;
 			node.WithThing(() => model);
 			if (slot.button.enabled)
-				Reorder(node, slot.button, () => {
+				node.WithDeliveryPriority(() => slot.button, () => {
 					int index = 0, count = 0;
 					foreach (var other in all) {
 						if (!GraphBuilderControls.Shown(other)) continue;
@@ -262,20 +262,6 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 					return Loc.T("common.nav.position", new { index, count });
 				});
 			b.AddItem(BuildingNodes.Id(model, part), node);
-		}
-
-		// Left and Right as the game's two modified clicks on a slot that can be moved in its
-		// list, which is the order the goods are brought in; the place it has afterwards is spoken
-		// under the game's name for it: "Delivery Priority: 2 of 3".
-		private static void Reorder(NodeVtable node, Button button, Func<string> place) {
-			node.OnAdjust = (sign, large) => {
-				string before = place();
-				if (!Press.Left(button, sign < 0 ? ClickModifier.More : ClickModifier.Control) || place() == before) {
-					ControlNodes.Refuse();
-					return;
-				}
-				Tts.Speak(BuildingNodes.Fact(GameData.Text("GameUI_RelicPanel_Rewards_PrioTooltip_Header"), place()), interrupt: true);
-			};
 		}
 
 		// ---- start and cancel ----
@@ -367,7 +353,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 				var node = GraphNodes.Text(name);
 				node.SearchText = () => Spoken.GoodName(held.good);
 				node.OnDetails = Details.Of(() => held.good);
-				Reorder(node, held.button, () => {
+				node.WithDeliveryPriority(() => held.button, () => {
 					int index = 0, count = 0;
 					foreach (var other in storage.slots) {
 						if (!GraphBuilderControls.Shown(other)) continue;

@@ -56,6 +56,9 @@ namespace ATSAccessibility.Input {
 			// Ctrl+Home and Ctrl+End: the top and bottom of the whole menu, whatever level focus is on.
 			InputManager.Register("ui.top", "common.bind.ui.top", InputCategory.UI).Fixed().AddBinding(Key.Home, ctrl: true);
 			InputManager.Register("ui.bottom", "common.bind.ui.top", InputCategory.UI).Fixed().AddBinding(Key.End, ctrl: true);
+			// Shift+Up and Shift+Down move the focused item up and down a list the player puts in order.
+			InputManager.Register("ui.moveUp", "common.bind.ui.move", InputCategory.UI).Fixed().AddBinding(Key.UpArrow, shift: true).Repeating();
+			InputManager.Register("ui.moveDown", "common.bind.ui.move", InputCategory.UI).Fixed().AddBinding(Key.DownArrow, shift: true).Repeating();
 			InputManager.Register("ui.back", "common.bind.ui.back", InputCategory.UI).Fixed().AddBinding(Key.Escape);
 			// Ctrl+Up and Ctrl+Down jump between the headings of a list and the regions of a table.
 			InputManager.Register("ui.regionPrev", "common.bind.ui.headings", InputCategory.UI).Fixed()

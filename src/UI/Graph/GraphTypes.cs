@@ -138,6 +138,10 @@ namespace ATSAccessibility.UI.Graph
         /// navigation, so a node that adjusts never sits in a table row.</summary>
         public Action<int, bool> OnAdjust;
 
+        /// <summary>Optional. Move the item one place up (-1) or down (+1) in a list the player puts
+        /// in order (Shift+Up and Shift+Down). The action speaks its own answer.</summary>
+        public Action<int> OnMove;
+
         /// <summary>Optional. The control's state line, spoken IMMEDIATELY (interrupting) after an
         /// activation/adjust that changes state — the synchronous feedback path for rapid key repeats.
         /// Asynchronous/game-driven changes ride the Live announcement watch instead.</summary>
