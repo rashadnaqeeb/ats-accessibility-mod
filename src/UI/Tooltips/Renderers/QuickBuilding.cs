@@ -42,6 +42,25 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					percent = Mathf.RoundToInt(hearth.state.burningTimeLeft / hearth.model.maxBurningTime * 100f),
 					time = GameData.MinSec(hearth.state.burningTimeLeft / GameMB.EffectsService.GetFuelRate()),
 				}));
+			// The sacrifices burning now, each with its level.
+			foreach (var state in hearth.state.sacrificeRecipes) {
+				if (hearth.GetEffectLevel(state) <= 0) continue;
+				var recipe = hearth.GetModel(state);
+				string level = SacrificeLevel(hearth, state, recipe);
+				if (!hearth.HaveGoodsFor(state)) level = Spoken.Join(level, Loc.T("buildings.cost.lacking"));
+				doc.Fact(recipe.goodPerMin.good.displayName.Text, level);
+			}
+		}
+
+		/// <summary>"2 of 3, 30 per minute": a sacrifice's level and what all its stacks burn together.</summary>
+		internal static string SacrificeLevel(Hearth hearth, HearthSacrificeState state, HearthSacrificeRecipeModel recipe) {
+			int level = hearth.GetEffectLevel(state);
+			int max = hearth.GetMaxLevelFor(state);
+			if (level == 0) return Loc.T("common.amount.of", new { amount = level, max });
+			return Loc.T("buildingscivic.hearth.sacrifice.level", new {
+				level, max,
+				amount = Mathf.RoundToInt(level * recipe.goodPerMin.amount / GameMB.EffectsService.GetHearthSacraficeRate()),
+			});
 		}
 
 		private static void Water(WaterModel water, DetailsDoc doc) {

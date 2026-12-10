@@ -5,6 +5,7 @@ using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
 using ATSAccessibility.UI.Graph;
 using ATSAccessibility.UI.Tooltips;
+using ATSAccessibility.UI.Tooltips.Renderers;
 using Eremite;
 using Eremite.Buildings;
 using Eremite.Buildings.UI;
@@ -117,7 +118,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 				var hearth = slot.hearth;
 				var state = slot.recipeState;
 				var recipe = slot.recipeModel;
-				var node = ControlNodes.Stepper(() => recipe.goodPerMin.good.displayName.Text, () => SacrificeLevel(hearth, state, recipe),
+				var node = ControlNodes.Stepper(() => recipe.goodPerMin.good.displayName.Text, () => QuickBuilding.SacrificeLevel(hearth, state, recipe),
 						slot.picker.negativeButton, slot.picker.positiveButton)
 					.WithValue(() => hearth.HaveGoodsFor(state) ? null : Loc.T("buildings.cost.lacking"))
 					.With(GraphNodes.TooltipPart(slot.GetRecipeDesc))
@@ -136,17 +137,6 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			}
 			b.Text(panel.noEffectsTexts).WithDetails(Help(part));
 			b.Toggle(panel.stopAfterStormToggle).WithDetails(Help(part));
-		}
-
-		// "2 of 3, 30 per minute": the level and what all its stacks burn together.
-		private static string SacrificeLevel(Hearth hearth, HearthSacrificeState state, HearthSacrificeRecipeModel recipe) {
-			int level = hearth.GetEffectLevel(state);
-			int max = hearth.GetMaxLevelFor(state);
-			if (level == 0) return Loc.T("common.amount.of", new { amount = level, max });
-			return Loc.T("buildingscivic.hearth.sacrifice.level", new {
-				level, max,
-				amount = Mathf.RoundToInt(level * recipe.goodPerMin.amount / GameMB.EffectsService.GetHearthSacraficeRate()),
-			});
 		}
 
 		// ---- the hearth's level ----
