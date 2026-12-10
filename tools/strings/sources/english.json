@@ -794,6 +794,7 @@
     "other": "{count} Copperfin Trout Ponds (Small)"
   },
   "4e5b6556eda12ada": "Return {goods}",
+  "4e8c6b2e32bb4f1a": "Welcome to Against the Storm! You are now in tutorial mode. You can press Continue to dismiss these tutorial boxes, though you will have to wait for the animations to finish. There is also a tutorial for the mod itself: press {menu}, then choose {help}, then {tutorial}. Now, explore your new settlement with the arrow keys.",
   "4e8d1a7260782cb2": "Markers",
   "4ea402a4d7838116": "Cycle calendar changed",
   "4ea40f0b95a9fa91": {
@@ -2322,7 +2323,6 @@
   "e67463370e8fcb5d": "no match for {query}",
   "e67ab71482f104c5": "fertile soil marker",
   "e68291ce03c839c9": "{building} housing under construction",
-  "e68403e1e0e173a2": "Welcome to Against the Storm! You are now in tutorial mode. You can press Continue to dismiss these tutorial boxes, though you will have to wait for the animations to finish. Now, explore your new settlement with the arrow keys.",
   "e6f7a57919de9fb2": "Cycle info",
   "e6fa3678b748a8fe": "Stage {number}",
   "e6ff0be2097089a5": "{population} {species}, {free} free, resolve {resolve} of {threshold}",

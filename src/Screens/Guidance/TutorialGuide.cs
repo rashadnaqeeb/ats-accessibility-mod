@@ -200,7 +200,10 @@ namespace ATSAccessibility.Screens.Guidance {
 		private static string Replacement(TutorialPhase phase) {
 			string next = OperatingTexts.Next, press = OperatingTexts.Press;
 			switch (phase) {
-				case TutorialPhase.CameraControl: return Loc.T("guidance.tutorial.text.camera");
+				case TutorialPhase.CameraControl:
+					return Loc.T("guidance.tutorial.text.camera", new {
+						menu = InputManager.KeyOf("mod.menu"), help = Loc.T("mod.help.menu"), tutorial = Loc.T("mod.docs.tutorial"),
+					});
 				case TutorialPhase.Impatience: return Loc.T("guidance.tutorial.text.impatience");
 				case TutorialPhase.Reputation:
 					return Loc.T("guidance.tutorial.text.reputation", new {

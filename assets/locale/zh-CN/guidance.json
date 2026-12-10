@@ -3,7 +3,7 @@
   "guidance.tutorial.not_yet": "请稍候",
   "guidance.tutorial.wait": "请稍候，教程尚未就绪",
   "guidance.tutorial.none": "当前没有教程指示",
-  "guidance.tutorial.text.camera": "欢迎来到《风暴之城》！你现在处于教程模式。按“继续”可以关闭教程提示框，但需要等动画播放完毕。现在，用方向键探索你的新定居点。",
+  "guidance.tutorial.text.camera": "欢迎来到《风暴之城》！你现在处于教程模式。按“继续”可以关闭教程提示框，但需要等动画播放完毕。模组本身也有教程：按 {menu}，然后选择“{help}”，再选择“{tutorial}”。现在，用方向键探索你的新定居点。",
   "guidance.tutorial.text.impatience": "忽视你的村庄将使女王的急躁值上升，让她迁怒于你。急躁值一旦达到上限，你就会输掉游戏。",
   "guidance.tutorial.text.reputation": "履行你的职责将提升城镇的声望，解锁新建筑，并最终给你带来胜利。声望和急躁值随时可以查看：在提示框外按 {map}，在提示框内按 {anywhere}。要了解详情，请在地图上反复按 {next}，直到听到“{stop}”。",
   "guidance.tutorial.text.blueprint": "作为赢得声望点数的奖励，你会解锁蓝图，也就是可以帮助你赢得游戏的新建筑。现在有一张蓝图可以领取。反复按 {next}，直到听到“{stop}”，这是奖励菜单。然后选择“蓝图”。",

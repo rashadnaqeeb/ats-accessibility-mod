@@ -3,7 +3,7 @@
   "guidance.tutorial.not_yet": "Espera",
   "guidance.tutorial.wait": "Espera, el tutorial aún no está listo",
   "guidance.tutorial.none": "Sin instrucción del tutorial",
-  "guidance.tutorial.text.camera": "¡Te damos la bienvenida a Against the Storm! Estás en el modo tutorial. Puedes presionar Continuar para cerrar estos cuadros del tutorial, aunque tendrás que esperar a que terminen las animaciones. Ahora, explora tu nuevo asentamiento con las flechas.",
+  "guidance.tutorial.text.camera": "¡Te damos la bienvenida a Against the Storm! Estás en el modo tutorial. Puedes presionar Continuar para cerrar estos cuadros del tutorial, aunque tendrás que esperar a que terminen las animaciones. El mod también tiene su propio tutorial: presiona {menu}, elige {help} y luego {tutorial}. Ahora, explora tu nuevo asentamiento con las flechas.",
   "guidance.tutorial.text.impatience": "Descuidar tu asentamiento aumentará la impaciencia de la reina y su ira recaerá sobre ti. Si la barra de impaciencia se llena, perderás la partida.",
   "guidance.tutorial.text.reputation": "Cumple con tus deberes para aumentar la reputación del pueblo, desbloquear nuevas edificaciones y, con el tiempo, lograr la victoria. Puedes consultar la reputación y la impaciencia en cualquier momento: presiona {map} fuera de estos cuadros, o {anywhere} dentro de ellos. Para más detalles, presiona {next} en el mapa hasta escuchar {stop}.",
   "guidance.tutorial.text.blueprint": "Como recompensa por obtener puntos de reputación, desbloqueas planos: nuevas edificaciones que puedes usar para ganar la partida. Ya hay uno disponible. Presiona {next} hasta escuchar {stop}, el menú de recompensas, y elige Planos por elegir.",

@@ -3,7 +3,7 @@
   "guidance.tutorial.not_yet": "Aspetta",
   "guidance.tutorial.wait": "Aspetta, il tutorial non è pronto",
   "guidance.tutorial.none": "Nessuna istruzione del tutorial",
-  "guidance.tutorial.text.camera": "Ti diamo il benvenuto in Against the Storm! Ora sei in modalità tutorial. Puoi premere Continua per chiudere questi messaggi del tutorial, ma dovrai aspettare la fine delle animazioni. Adesso esplora il tuo nuovo insediamento con i tasti freccia.",
+  "guidance.tutorial.text.camera": "Ti diamo il benvenuto in Against the Storm! Ora sei in modalità tutorial. Puoi premere Continua per chiudere questi messaggi del tutorial, ma dovrai aspettare la fine delle animazioni. Anche la mod ha un suo tutorial: premi {menu}, scegli {help} e poi {tutorial}. Adesso esplora il tuo nuovo insediamento con i tasti freccia.",
   "guidance.tutorial.text.impatience": "Trascurare il tuo villaggio aumenterà l'impazienza della Regina e scatenerà la sua furia su di te. Se la barra dell'impazienza si riempie, perdi la partita.",
   "guidance.tutorial.text.reputation": "Adempiere ai tuoi doveri aumenterà la reputazione della città, sbloccherà nuovi edifici e ti condurrà infine alla vittoria. Puoi controllare reputazione e impazienza in qualsiasi momento: premi {map} fuori da questi messaggi, o {anywhere} al loro interno. Per maggiori dettagli, premi {next} sulla mappa fino alla sezione {stop}.",
   "guidance.tutorial.text.blueprint": "Come ricompensa per i punti reputazione guadagnati sblocchi dei progetti: nuovi edifici da usare per vincere la partita. Uno è già pronto da ritirare. Premi {next} fino alla sezione {stop}, il menu delle ricompense. Seleziona Progetti da scegliere.",

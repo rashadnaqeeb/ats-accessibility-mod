@@ -3,7 +3,7 @@
   "guidance.tutorial.not_yet": "Aguarde",
   "guidance.tutorial.wait": "Aguarde, o tutorial ainda não está pronto",
   "guidance.tutorial.none": "Nenhuma instrução do tutorial",
-  "guidance.tutorial.text.camera": "Boas-vindas a Against the Storm! Você está no modo tutorial. Você pode pressionar Continuar para fechar estas mensagens do tutorial, mas será preciso esperar o fim das animações. Agora, explore sua nova colônia com as setas do teclado.",
+  "guidance.tutorial.text.camera": "Boas-vindas a Against the Storm! Você está no modo tutorial. Você pode pressionar Continuar para fechar estas mensagens do tutorial, mas será preciso esperar o fim das animações. O mod também tem um tutorial próprio: pressione {menu}, escolha {help} e depois {tutorial}. Agora, explore sua nova colônia com as setas do teclado.",
   "guidance.tutorial.text.impatience": "Negligenciar sua vila aumentará a Impaciência da Rainha e trará a ira dela sobre você. Se a barra de Impaciência encher, você perderá a partida.",
   "guidance.tutorial.text.reputation": "Cumprir seus deveres aumentará a Reputação da vila, desbloqueará novas construções e, por fim, levará você à vitória. Você pode conferir a Reputação e a Impaciência a qualquer momento: pressione {map} fora destas mensagens, ou {anywhere} dentro delas. Para mais detalhes, pressione {next} no mapa até ouvir {stop}.",
   "guidance.tutorial.text.blueprint": "Como recompensa por ganhar Pontos de Reputação, você desbloqueia projetos: novas construções para usar e vencer a partida. Um deles já está disponível. Pressione {next} até ouvir {stop}, o menu de recompensas. Selecione Projetos a escolher.",
