@@ -325,13 +325,8 @@ namespace ATSAccessibility.Screens.Economy {
 				// The game shows the build button only for a building the player has the blueprint of.
 				.WithValue(() => Loc.T(slot.buildButton.gameObject.activeSelf ? "economy.recipes.not_built" : "economy.recipes.no_blueprint"));
 			Describe(head, owner, recipe);
-			// What one run costs: each ingredient's first good.
-			head.WithValue(() => {
-				var parts = new List<string>();
-				foreach (var set in recipe.requiredGoods)
-					if (set.goods.Length > 0) parts.Add(GameData.Amount(set.goods[0].amount, set.goods[0].DisplayName));
-				return parts.Count == 0 ? null : string.Join(", ", parts);
-			}, live: false);
+			// What one run costs, every alternative named, as on the recipe's page.
+			head.WithValue(() => ATSAccessibility.UI.Tooltips.Renderers.Recipes.Ingredients(recipe), live: false);
 			b.BeginGroup(ControlId.Structural(key), head);
 			Output(b, key, () => view.finalGood.good, view.timeText);
 			// Clicking one of these in the game only changes which alternative it pictures: the line

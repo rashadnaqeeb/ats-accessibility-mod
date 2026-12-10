@@ -172,26 +172,29 @@ namespace ATSAccessibility.Screens.Buildings {
 			}
 		}
 
-		/// <summary>What one run costs, for the recipe's own line: each ingredient's good the workers
-		/// take first, with "not enough" after one the game marks as short ("2 Grain, not enough,
-		/// 1 Drizzle Water"). An ingredient with every good switched off says so.</summary>
+		/// <summary>What one run costs, for the recipe's own line: each ingredient's allowed goods, the
+		/// one the workers take first leading, with "not enough" after one the game marks as short
+		/// ("2 Grain or 2 Wheat, not enough, 1 Drizzle Water"). An ingredient with every good
+		/// switched off says so.</summary>
 		internal static string Cost(IEnumerable<IngredientSlot> slots) {
 			var parts = new List<string>();
 			foreach (var slot in slots) {
 				if (!GraphBuilderControls.Shown(slot) || slot.state == null) continue;
-				string first = First(slot.state);
-				if (first == null) parts.Add(Loc.T("buildings.recipe.ingredient", new { goods = Loc.T("buildings.recipe.ingredient.none") }));
-				else parts.Add(Spoken.Join(first, Lacking(slot.highlight) ? Loc.T("buildings.cost.lacking") : null));
+				string goods = AnyOf(slot.state);
+				if (goods == null) parts.Add(Loc.T("buildings.recipe.ingredient", new { goods = Loc.T("buildings.recipe.ingredient.none") }));
+				else parts.Add(Spoken.Join(goods, Lacking(slot.highlight) ? Loc.T("buildings.cost.lacking") : null));
 			}
 			return parts.Count == 0 ? null : string.Join(", ", parts);
 		}
 
-		// The allowed good of highest priority, with its amount, as the slot pictures it. Null when none is allowed.
-		private static string First(IngredientState[] options) {
+		// The allowed goods with their amounts, highest priority first, as "2 Grain or 2 Wheat". Null when none is allowed.
+		private static string AnyOf(IngredientState[] options) {
+			string goods = null;
 			for (int priority = 3; priority >= 0; priority--)
 				foreach (var option in options)
-					if (option.allowed && option.priority == priority) return Spoken.Good(option.good);
-			return null;
+					if (option.allowed && option.priority == priority)
+						goods = goods == null ? Spoken.Good(option.good) : Loc.T("tooltips.recipe.or", new { goods, good = Spoken.Good(option.good) });
+			return goods;
 		}
 
 		/// <summary>"1 alternative": the goods of an ingredient that are switched off. Those allowed
