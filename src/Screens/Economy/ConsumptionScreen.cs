@@ -58,7 +58,8 @@ namespace ATSAccessibility.Screens.Economy {
 						if (!GraphBuilderControls.Shown(slot)) continue;
 						var need = slot.model;
 						var node = b.Toggle(slot.toggle, () => need.DisplayName)
-							.WithValue(() => Stored(need.presentation.GetAmount()), live: false)
+							// A service is never stored: the game's counter shows 0 for it.
+							.WithValue(() => need.requiresInstitution || !need.presentation.IsGoodBased ? null : Stored(need.presentation.GetAmount()), live: false)
 							.WithDetails(Details.Of(need));
 						Recipes(Explain(popup, node), slot.needSlot.button);
 					}
