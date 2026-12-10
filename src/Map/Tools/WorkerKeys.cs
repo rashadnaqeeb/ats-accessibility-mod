@@ -17,7 +17,7 @@ namespace ATSAccessibility.Map.Tools {
 	/// - W: the workers of the building under the cursor.
 	/// - Right and Left bracket: choose the species the next "add worker" uses.
 	/// - Shift+Right bracket and Shift+Left bracket: add a worker of that species, remove one.
-	/// The brackets act only on a building that takes workers. Priorities are
+	/// The brackets act only on a building that takes workers, and work in its panel too. Priorities are
 	/// <see cref="MapPriority"/>'s keys.
 	/// - Period and Comma: jump to the next and previous building that takes workers now.
 	/// - Shift+Period and Shift+Comma: which kind of building Period and Comma visit.
@@ -89,7 +89,11 @@ namespace ATSAccessibility.Map.Tools {
 		private static void Bracket(int direction, bool shift) {
 			var tile = SettlementMap.Cursor.Tile;
 			if (tile == null) return;
-			var building = tile.Hidden ? null : tile.Building;
+			Bracket(tile.Hidden ? null : tile.Building, direction, shift);
+		}
+
+		/// <summary>The same keys in a building's panel, on the building it shows.</summary>
+		internal static void Bracket(Building building, int direction, bool shift) {
 			string refusal = Refusal(building);
 			if (refusal != null) {
 				MapToolsRegistration.Say(refusal);

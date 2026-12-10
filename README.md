@@ -219,6 +219,8 @@ Assigning and unassigning workers is the main thing you do in this game, so you 
 - Shift+Right bracket: Add a worker of that species
 - Shift+Left bracket: Remove a worker
 
+The brackets work the same in a building's panel.
+
 And to get around the buildings that take workers:
 
 - Period/Comma: Go to the next and previous building that takes workers. Glade events are included once you have started them.
