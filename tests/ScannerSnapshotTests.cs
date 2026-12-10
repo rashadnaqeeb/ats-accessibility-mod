@@ -69,6 +69,17 @@ namespace ATSAccessibility.Tests
             Assert.Same(ScannerTestKit.FindSub(category, "my").Items[0], category.Subcategories[0].Items[0]);
         }
 
+        // A building with two problems: one line in "all" naming both, a line under each problem.
+        [Fact]
+        public void SubcategoryOnlyEntryStaysOutOfAll()
+        {
+            var one = Entry("cities", "my", "Rome, Idle", 0, 0);
+            one.SubcategoryOnly = true;
+            var category = ScannerTestKit.FindCategory(Build(one, Entry("cities", ScanTaxonomy.All, "Rome, Idle, Paused", 0, 0)), "cities");
+            Assert.Equal("Rome, Idle", Assert.Single(ScannerTestKit.FindSub(category, "my").Items).Name);
+            Assert.Equal("Rome, Idle, Paused", Assert.Single(category.Subcategories[0].Items).Name);
+        }
+
         [Fact]
         public void PruneInstanceRemovesItemFromBothSubsWhenEmpty()
         {

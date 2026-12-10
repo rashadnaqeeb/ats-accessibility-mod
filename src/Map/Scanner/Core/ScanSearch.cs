@@ -54,7 +54,7 @@ namespace ATSAccessibility.Map.Scanner {
 
 			int matches = 0;
 			foreach (var entry in entries) {
-				if (entry == null) continue;
+				if (entry == null || entry.SubcategoryOnly) continue;
 				int tier = matcher.Tier(entry.ItemName);
 				if (tier < 0) continue;
 				if (entry.Category == null || !buckets.TryGetValue(entry.Category, out var bucket)) {

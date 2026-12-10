@@ -111,5 +111,14 @@ namespace ATSAccessibility.Tests
             Assert.Single(subs[0].Items);
             Assert.Equal(3, subs[0].Items[0].Instances.Count);
         }
+
+        [Fact]
+        public void SubcategoryOnlyEntriesAreNotSearched()
+        {
+            var one = ScannerTestKit.Entry("cities", "my", "Rome, Idle", 0, 0);
+            one.SubcategoryOnly = true;
+            var snapshot = Search("rome", one, ScannerTestKit.Entry("cities", ScanTaxonomy.All, "Rome, Idle, Paused", 0, 0));
+            Assert.Equal("Rome, Idle, Paused", Assert.Single(snapshot.Categories[0].Subcategories[0].Items).Name);
+        }
     }
 }

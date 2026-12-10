@@ -110,7 +110,7 @@ namespace ATSAccessibility.Map.Scanner {
 		// One entry into (category, subcategory), sharing a new item into the category's "all".
 		private static void PlaceEntry(SnapCategory category, SnapSubcategory sub, SnapInstance instance) {
 			var made = Place(sub, instance);
-			if (made != null && sub.Key != ScanTaxonomy.All) category.Subcategories[0].Items.Add(made);
+			if (made != null && sub.Key != ScanTaxonomy.All && !instance.Entry.SubcategoryOnly) category.Subcategories[0].Items.Add(made);
 		}
 
 		// One of the player's own categories: "all", then a subcategory per selector, then one per
@@ -129,14 +129,14 @@ namespace ATSAccessibility.Map.Scanner {
 				category.Matchers.Add(new CustomMatcher {
 					Sub = sub,
 					Matches = entry => entry.Category == matchCategory
-						&& (matchSub == ScanTaxonomy.All || entry.Subcategory == matchSub),
+						&& (matchSub == ScanTaxonomy.All ? !entry.SubcategoryOnly : entry.Subcategory == matchSub),
 				});
 			}
 			foreach (string keyword in def.Keywords) {
 				var sub = NewSub("kw:" + keyword, ScanLabel.Text(keyword));
 				category.Subcategories.Add(sub);
 				var matcher = new NameMatcher(keyword);
-				category.Matchers.Add(new CustomMatcher { Sub = sub, Matches = entry => matcher.Tier(entry.ItemName) >= 0 });
+				category.Matchers.Add(new CustomMatcher { Sub = sub, Matches = entry => !entry.SubcategoryOnly && matcher.Tier(entry.ItemName) >= 0 });
 			}
 			return category;
 		}

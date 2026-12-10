@@ -69,7 +69,8 @@ namespace ATSAccessibility.Map.Scanner {
 	/// what a sighted player sees at a glance across the settlement. Read from the building views'
 	/// own icon objects, so a listed problem is one the game is showing (blight has no such icon: its
 	/// active cysts are counted). A glade event nobody has started is listed only while a threat of it
-	/// is counting down: a ruin or a cache can wait for ever. A building with two problems is listed under each.
+	/// is counting down: a ruin or a cache can wait for ever. A building with two problems is one line
+	/// in "all", naming both, and a line under each problem.
 	/// Missing workers are left out: a building waiting for workers is most of a settlement at
 	/// times, and W tells. Idle workers are in.
 	/// </summary>
@@ -113,7 +114,7 @@ namespace ATSAccessibility.Map.Scanner {
 		}
 
 		// Whether the game shows this problem over the building right now.
-		private static bool Has(Building building, string problem) {
+		private static bool HasOne(Building building, string problem) {
 			if (problem == Blight) return building.HasBlight() && building.GetBuildingBlight().GetActiveCysts() > 0;
 			if (problem == NotStarted && !(building is Relic relic && relic.model.hasDynamicEffects && !relic.IsLastDynamicEffectReached())) return false;
 			return Shown(IconOf(building, problem));
@@ -144,28 +145,34 @@ namespace ATSAccessibility.Map.Scanner {
 		/// the cysts, which the tile readout counts, nor missing workers, which W tells.</summary>
 		public static IEnumerable<string> ProblemsOf(Building building) {
 			foreach (string problem in Problems)
-				if (problem != Blight && Has(building, problem)) yield return ProblemText(building, problem);
+				if (problem != Blight && HasOne(building, problem)) yield return ProblemText(building, problem);
 		}
 
 		public IEnumerable<ScanEntry> Scan() {
 			foreach (var building in GameMB.BuildingsService.Buildings.Values) {
 				if (!BuildingsBackend.Present(building)) continue;
+				bool any = false;
 				foreach (string problem in Problems) {
-					if (!Has(building, problem)) continue;
-					yield return new ScanEntry {
-						Backend = this,
-						Data = building,
-						Position = SettlementScan.Pos(building.Field),
-						Category = SettlementScanner.Attention,
-						Subcategory = problem,
-						// "Woodcutters' Camp, No workers": the problem is part of the name, since
-						// "all" mixes the problems.
-						ItemName = NameOf(building, problem),
-						Key = "attention:" + problem + ":" + building.Id,
-					};
+					if (!HasOne(building, problem)) continue;
+					any = true;
+					yield return Entry(building, problem);
 				}
+				if (any) yield return Entry(building, ScanTaxonomy.All);
 			}
 		}
+
+		// "Woodcutters' Camp, No workers": the problem is part of the name. Under a problem, that
+		// one; in "all", the building once with every problem it has.
+		private ScanEntry Entry(Building building, string problem) => new ScanEntry {
+			Backend = this,
+			Data = building,
+			Position = SettlementScan.Pos(building.Field),
+			Category = SettlementScanner.Attention,
+			Subcategory = problem,
+			SubcategoryOnly = problem != ScanTaxonomy.All,
+			ItemName = NameOf(building, problem),
+			Key = "attention:" + problem + ":" + building.Id,
+		};
 
 		public bool Validate(ScanEntry entry, ScanPos? cursor) {
 			var building = (Building)entry.Data;
@@ -174,8 +181,25 @@ namespace ATSAccessibility.Map.Scanner {
 			return true;
 		}
 
-		private static string NameOf(Building building, string problem)
-			=> Loc.T("scanner.settlement.attention.entry", new { name = building.DisplayName, problem = ProblemText(building, problem) });
+		// Any problem, for the line in "all".
+		private static bool Has(Building building, string problem) {
+			if (problem != ScanTaxonomy.All) return HasOne(building, problem);
+			foreach (string one in Problems)
+				if (HasOne(building, one)) return true;
+			return false;
+		}
+
+		private static string NameOf(Building building, string problem) {
+			string text;
+			if (problem != ScanTaxonomy.All) text = ProblemText(building, problem);
+			else {
+				var all = new List<string>();
+				foreach (string one in Problems)
+					if (HasOne(building, one)) all.Add(ProblemText(building, one));
+				text = string.Join(", ", all);
+			}
+			return Loc.T("scanner.settlement.attention.entry", new { name = building.DisplayName, problem = text });
+		}
 
 		public string FormatName(ScanEntry entry) => NameOf((Building)entry.Data, entry.Subcategory);
 	}

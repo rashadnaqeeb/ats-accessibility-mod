@@ -52,6 +52,12 @@ namespace ATSAccessibility.Map.Scanner {
 		/// for a thing that belongs to none.</summary>
 		public string Subcategory;
 
+		/// <summary>Listed only in its named subcategory: not in the category's "all", the search
+		/// or the player's own categories, where an entry of its backend in "all" stands for the
+		/// same thing (a building with several problems is one line there, each problem its own
+		/// line under the problem).</summary>
+		public bool SubcategoryOnly;
+
 		/// <summary>The spoken name, already in the player's language. Entries with the same name
 		/// are one item with several instances.</summary>
 		public string ItemName;
