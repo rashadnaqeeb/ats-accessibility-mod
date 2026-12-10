@@ -133,7 +133,9 @@ namespace ATSAccessibility.Map.Tools {
 			if (!building.IsFinished()) return Loc.T("maptools.workers.under_construction");
 			if (!(building is ProductionBuilding production) || production.Workplaces.Length == 0)
 				return Loc.T("maptools.workers.no_slots");
-			if (!WorkersWanted(production)) return Loc.T("maptools.workers.not_needed");
+			// A port takes workers whenever its panel does, as the panel's own slots do: Period and
+			// Comma only visit it while it waits for them.
+			if (!production.AreWorkplacesActive || (!(production is Port) && !WorkersWanted(production))) return Loc.T("maptools.workers.not_needed");
 			return null;
 		}
 
