@@ -13,7 +13,7 @@ using UnityEngine;
 
 namespace ATSAccessibility.Screens.Economy {
 	/// <summary>
-	/// The black market. Two Tab stops: the offers, then the amber spent here, Reroll and moving the
+	/// The black market. One Tab stop: the offers, then the amber spent here, Reroll and moving the
 	/// building.
 	///
 	/// An offer is one line with everything on its card: the good, both prices with their rating,
@@ -42,7 +42,6 @@ namespace ATSAccessibility.Screens.Economy {
 				else Offer(b, popup, slot, id, key);
 			}
 
-			b.BeginStop("market");
 			if (GraphBuilderControls.Shown(popup.amberSpentSlot))
 				b.Line("economy:blackmarket:spent", () => GameData.Text("GameUI_BlackMarketPopup_AmberSpent"))
 					.WithValue(() => popup.amberSpentSlot.good.amount.ToString())
