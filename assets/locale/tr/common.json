@@ -7,6 +7,7 @@
   "common.bind.ui.parts": "Ekranın sonraki veya önceki bölümü",
   "common.bind.ui.headings": "Önceki veya sonraki başlık",
   "common.bind.ui.ends": "İlk veya son öge",
+  "common.bind.ui.top": "Menünün başı veya sonu",
   "common.bind.ui.activate": "Bas",
   "common.bind.ui.secondary": "Sağ tık",
   "common.bind.ui.details": "Ayrıntıları oku",

@@ -64,6 +64,7 @@ A screen is split into parts. Tab and Shift+Tab move between the parts, and the 
 - Space or Shift+I: Read the details of what you are on
 - F2: Hear what it looks like
 - Home/End: First and last item
+- Ctrl+Home/End: Top and bottom of the menu, out of any group
 - Ctrl+Up/Down: Jump between the headings of a list
 - Escape: Back, or close
 
@@ -455,6 +456,7 @@ For players who prefer nested menus to groups that open and close. It is off unt
 - Up/Down: Move on your level, from one submenu straight into the next. You wrap round after the last line of them all.
 - Ctrl+Up/Down: The first line of the previous and next submenu
 - Home/End: The first and last line of the submenu you are in
+- Ctrl+Home/End: The first and last line of the top level
 - Typing finds a line at any level.
 
 ---

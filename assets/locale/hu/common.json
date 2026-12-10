@@ -7,6 +7,7 @@
   "common.bind.ui.parts": "Képernyő következő vagy előző része",
   "common.bind.ui.headings": "Előző vagy következő címsor",
   "common.bind.ui.ends": "Első vagy utolsó elem",
+  "common.bind.ui.top": "A menü eleje vagy vége",
   "common.bind.ui.activate": "Megnyomás",
   "common.bind.ui.secondary": "Jobb kattintás",
   "common.bind.ui.details": "Részletek felolvasása",

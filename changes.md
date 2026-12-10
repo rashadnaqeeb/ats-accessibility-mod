@@ -5,6 +5,7 @@
 The mod is rewritten, and most keys changed. The README has the new ones, and the question mark lists those that work at any moment. Old mod settings are not carried over.
 
 - All menus share the same keys. Tab moves between sections, arrows move within one, Enter presses or toggles, and Left and Right change values.
+- Ctrl+Home and Ctrl+End go to the top and bottom of a menu, out of any group or submenu.
 - A tab, such as a building panel's or the options', opens its page as soon as you arrow onto it or find it by typing.
 - Space reads the details of anything in a menu. Press it again on a good, building or effect named there to read about that.
 - F2 describes what things look like: buildings, villagers, goods, cornerstones, forest mysteries, traders, world events and more, in menus and on the maps. Alt+F2 does it for the scanner.

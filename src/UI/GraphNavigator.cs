@@ -452,6 +452,8 @@ namespace ATSAccessibility.UI {
 				case "ui.prev": return Tab(-1);
 				case "ui.home": return JumpEdge(first: true);
 				case "ui.end": return JumpEdge(first: false);
+				case "ui.top": return JumpTop(first: true);
+				case "ui.bottom": return JumpTop(first: false);
 				// Region jumps consume only when the focused node is IN a region (a table); elsewhere
 				// Ctrl+arrows fall through to the screen's other categories.
 				// Inside a submenu they go from submenu to submenu.
@@ -659,6 +661,14 @@ namespace ATSAccessibility.UI {
 			Speak(ComposeMove(_lastSpokenNode, node, entry: false), interrupt: true);
 			_lastSpokenKey = node.Id;
 			_lastSpokenNode = node;
+			return true;
+		}
+
+		// Ctrl+Home/End: the top or bottom of the whole menu, out of any group or submenu.
+		private bool JumpTop(bool first) {
+			if (_graph?.CurrentNode == null) return false;
+			var move = _graph.MoveToStopEdge(first, topLevel: Submenus);
+			if (move.Moved) AnnounceMove(move);
 			return true;
 		}
 

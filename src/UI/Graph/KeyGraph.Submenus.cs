@@ -276,6 +276,32 @@ namespace ATSAccessibility.UI.Graph
             return result;
         }
 
+        /// <summary>The first or last line of the focused Tab stop, whatever level focus is on: with
+        /// <paramref name="topLevel"/> (submenus) the top level's, closing the submenu focus was in;
+        /// in a tree the last line showing.</summary>
+        public MoveResult MoveToStopEdge(bool first, bool topLevel)
+        {
+            var result = default(MoveResult);
+            if (!Rerender()) return result;
+            var node = CurrentNode;
+            result.From = result.To = node;
+            if (node == null) return result;
+            GraphNode edge = null;
+            foreach (var n in _current.Order)
+            {
+                if (!Equals(n.StopKey, node.StopKey) || !IsRowHead(_current, n)) continue;
+                if (topLevel && SubmenuOf(n) != null) continue;
+                edge = n;
+                if (first) break;
+            }
+            if (edge == null || edge == node) return result;
+            if (topLevel) Land(edge);
+            else SetCurrent(edge);
+            result.To = CurrentNode;
+            result.Moved = true;
+            return result;
+        }
+
         /// <summary>Focus a node of the all-open render (a search result), opening the submenus it is
         /// in and closing the others. False when it is not there.</summary>
         public bool FocusInSubmenu(GraphNode wanted, int column)

@@ -7,6 +7,7 @@
   "common.bind.ui.parts": "ส่วนถัดไปหรือก่อนหน้าของหน้าจอ",
   "common.bind.ui.headings": "หัวเรื่องก่อนหน้าหรือถัดไป",
   "common.bind.ui.ends": "รายการแรกหรือสุดท้าย",
+  "common.bind.ui.top": "ด้านบนหรือด้านล่างของเมนู",
   "common.bind.ui.activate": "กด",
   "common.bind.ui.secondary": "คลิกขวา",
   "common.bind.ui.details": "อ่านรายละเอียด",

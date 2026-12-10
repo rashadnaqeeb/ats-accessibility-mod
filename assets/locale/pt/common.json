@@ -7,6 +7,7 @@
   "common.bind.ui.parts": "Parte da tela seguinte ou anterior",
   "common.bind.ui.headings": "Título anterior ou seguinte",
   "common.bind.ui.ends": "Primeiro ou último item",
+  "common.bind.ui.top": "Início ou fim do menu",
   "common.bind.ui.activate": "Pressionar",
   "common.bind.ui.secondary": "Clique direito",
   "common.bind.ui.details": "Ler detalhes",

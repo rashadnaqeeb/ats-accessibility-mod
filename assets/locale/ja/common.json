@@ -7,6 +7,7 @@
   "common.bind.ui.parts": "画面の次または前の領域",
   "common.bind.ui.headings": "前または次の見出し",
   "common.bind.ui.ends": "最初または最後の項目",
+  "common.bind.ui.top": "メニューの先頭または末尾",
   "common.bind.ui.activate": "決定",
   "common.bind.ui.secondary": "右クリック",
   "common.bind.ui.details": "詳細を読む",

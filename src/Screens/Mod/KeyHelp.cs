@@ -132,7 +132,9 @@ namespace ATSAccessibility.Screens.Mod {
 				case "ui.left":
 				case "ui.right":
 				case "ui.home":
-				case "ui.end": return node != null;
+				case "ui.end":
+				case "ui.top":
+				case "ui.bottom": return node != null;
 				default: return true; // a screen's own key
 			}
 		}
