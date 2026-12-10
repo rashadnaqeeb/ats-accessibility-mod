@@ -517,7 +517,6 @@
   "34ca0e76608842ff": "Group",
   "34e2bcaaee4c0e64": "{residents}/{capacity} residents",
   "34e47349c14007e7": "{minutes} {seconds}",
-  "350f8cbf7387ce3d": "Fulfilling your duties will increase the town's Reputation, unlock new buildings and eventually bring you to victory. You can check both of these stats on the fly by pressing {map} at any time outside these popups, or {anywhere} inside them. For more details, press {next} on the map until you hear {stop}.",
   "3565fcc6c17d4558": "Speech",
   "3567f2fdabcf5ef3": {
     "one": "{count} Sea Marrow Node (Large)",
@@ -1358,6 +1357,7 @@
     "one": "{count} Blight Post",
     "other": "{count} Blight Posts"
   },
+  "89b054445c389289": "Fulfilling your duties will increase the town's Reputation, unlock new buildings and eventually bring you to victory. You can check both of these stats on the fly by pressing {map} at any time on the map, or {anywhere} if in a menu. For more details, press {next} on the map until you hear {stop}.",
   "89b6aaf5c5bafb81": "{good} for {price}, {cost_label} {cost}, {time_label} {time}",
   "89cf64c452e45be3": {
     "one": "{count} Haunted Cooperage",
@@ -1371,7 +1371,6 @@
     "one": "{count} Fox House",
     "other": "{count} Fox Houses"
   },
-  "8a46dc73d6ca22ae": "Welcome to Against the Storm! You are now in tutorial mode. You can press Continue to dismiss these tutorial boxes, though you will have to wait for the animations to finish. I highly recommend that you read the mod-specific tutorial, which goes much more in depth than these small boxes would allow for. It can be found by pressing {menu}, then {help}, then {tutorial}. Now, explore your new settlement with the arrow keys.",
   "8a5e6355730ac925": "Blueprint available",
   "8a7843789f8d740a": "Plus",
   "8a91c3ae834fb990": "Random seed",
@@ -1384,6 +1383,7 @@
   "8ae8862ffc193dab": "@GameUI_Stats_DangGladesDiscovered Dangerous Glades",
   "8b0405c22241573f": "Speed 1.5x",
   "8b29f35506ce4577": "0, default",
+  "8b426e2b082872a3": "Now, you will have to build a Woodcutters' Camp. Press {next} until {stop}, type the building's name and press {press}. Then choose a place near some trees with the arrow keys and press {place}. The read me has more building instructions. The rest of this tutorial involves completing orders, which you can open with {orders}. This is the last tooltip.",
   "8b4654b8e308b279": "Active effects",
   "8b47045eb7b8ca42": "cancelled",
   "8b525a0501b4ed77": "{seconds} seconds ago",
@@ -1571,6 +1571,7 @@
   },
   "9e8b9f38e9341a3c": "{species}, {count} free",
   "9ed1273e9b5a5579": "Press",
+  "9eeef6c9c0158fd8": "Welcome to Against the Storm! You are now in tutorial mode. I highly recommend that you read the mod-specific tutorial, which goes much more in depth than these small boxes would allow for. It can be found by pressing {menu}, then {help}, then {tutorial}. Also helpful is the mod's context-sensitive list of available keystrokes, always accessible by pressing {keylist}. Now, explore your new settlement with the arrow keys.",
   "9efd79d341a9489c": "Unmarked",
   "9f1be205830b17e7": "{text} deleted",
   "9f377c66c7f2ca12": "Ruins",
@@ -1908,7 +1909,6 @@
   },
   "becfc2410ef235bb": "Already settled",
   "bf98116896a845a3": "Open orders",
-  "c001caa85382fbec": "Now, you will have to build a Woodcutters' Camp. Press {next} until {stop}, type the building's name and press {press}. Then choose a place with the arrow keys and press {place}. The read me has more building instructions. The rest of this tutorial involves completing orders, which you can open with {orders}. This is the last tooltip.",
   "c014ee37d0d80ca2": "ready in {time}",
   "c05c69fe7e2b84c8": "{ore}, {charges} of {max} charges",
   "c08431714df238ca": "Remove worker",

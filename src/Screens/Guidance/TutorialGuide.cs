@@ -202,7 +202,7 @@ namespace ATSAccessibility.Screens.Guidance {
 			switch (phase) {
 				case TutorialPhase.CameraControl:
 					return Loc.T("guidance.tutorial.text.camera", new {
-						menu = InputManager.KeyOf("mod.menu"), help = Loc.T("mod.help.menu"), tutorial = Loc.T("mod.docs.tutorial"),
+						menu = InputManager.KeyOf("mod.menu"), help = Loc.T("mod.help.menu"), tutorial = Loc.T("mod.docs.tutorial"), keylist = InputManager.KeyOf("help.keys"),
 					});
 				case TutorialPhase.Impatience: return Loc.T("guidance.tutorial.text.impatience");
 				case TutorialPhase.Reputation:
