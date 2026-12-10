@@ -56,8 +56,8 @@ namespace ATSAccessibility.Map.Tools {
 	}
 
 	/// <summary>
-	/// Choosing trees to mark or to unmark. Rectangle first: Space on one tree, Space on another,
-	/// and every tree between them that the mode applies to is selected. Then, or after Tab, tree
+	/// Choosing trees to mark or to unmark. Rectangle first: Space on one corner, Space on the
+	/// other, any tiles, and every tree between them that the mode applies to is selected. Then, or after Tab, tree
 	/// by tree with Space. Enter applies the selection; with one corner set, the cursor is the other.
 	/// Nothing in the game changes before Enter.
 	/// </summary>
@@ -108,13 +108,18 @@ namespace ATSAccessibility.Map.Tools {
 
 		private void Select() {
 			var cursor = SettlementMap.Cursor.Position;
-			// The second corner may be any tile, a selected tree too.
+			// Either corner may be any tile, a selected tree too.
 			if (_rectangle && _corner != null) {
 				SelectRectangle(_corner.Value, cursor);
 				return;
 			}
 			if (_selected.Remove(cursor)) {
 				MapToolsRegistration.Say(Loc.T("maptools.trees.deselected"));
+				return;
+			}
+			if (_rectangle) {
+				_corner = cursor;
+				MapToolsRegistration.Say(Loc.T("maptools.trees.corner"));
 				return;
 			}
 			var tree = TreeMarking.TreeAt(cursor);
@@ -126,13 +131,8 @@ namespace ATSAccessibility.Map.Tools {
 				MapToolsRegistration.Say(Loc.T(_unmark ? "maptools.trees.notMarked" : "maptools.trees.alreadyMarked"));
 				return;
 			}
-			if (_rectangle) {
-				_corner = cursor;
-				MapToolsRegistration.Say(Loc.T("maptools.trees.corner"));
-			} else {
-				_selected.Add(cursor);
-				MapToolsRegistration.Say(Loc.T("maptools.trees.selected"));
-			}
+			_selected.Add(cursor);
+			MapToolsRegistration.Say(Loc.T("maptools.trees.selected"));
 		}
 
 		private void SelectRectangle(Vector2Int a, Vector2Int b) {

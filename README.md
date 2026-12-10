@@ -246,7 +246,7 @@ Woodcutters cut marked trees first, so marking is how you choose which trees go.
 
 While choosing:
 
-- Space: The first time, sets the corner of a rectangle. The second time, the opposite corner, which selects every tree in between. After that, Space adds or removes single trees.
+- Space: The first time, sets the corner of a rectangle. The second time, the opposite corner, which selects every tree in between. Corners can be any tile, not just trees. After that, Space adds or removes single trees.
 - Tab: Switch between rectangle and single trees
 - C: When unmarking, select every marked tree
 - Enter: Apply. With only the first corner set, the cursor is used as the opposite corner. If cutting those trees would open a glade, the mod warns you, and Enter again confirms.
