@@ -15,7 +15,7 @@ Each landing says the name, the distance and direction from the cursor, and whic
 
 The scanner does not move the cursor unless asked. It looks at the game again on every key, and checks that a thing is still there each time it lands on one.
 
-When the thing the scanner was on is gone (a tree was cut, a site was finished), Home and End say "no longer there", and the next step goes on from the place it had in the list.
+When the thing the scanner was on is gone (a tree was cut), Home and End say "no longer there", and the next step goes on from the place it had in the list. A thing that only left the list (a site that was finished, a building whose problem cleared) is still reached by Home and End, when its backend implements `IScanStillThere`; the next step goes on from its place all the same.
 
 Two things to know about the order:
 

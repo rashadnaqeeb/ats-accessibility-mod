@@ -12,7 +12,7 @@ namespace ATSAccessibility.Map.Scanner {
 	/// and the like ("relics", by the game's kind). A building is at its origin tile, where the
 	/// hearth key puts the cursor too.
 	/// </summary>
-	internal sealed class BuildingsBackend: IScanBackend {
+	internal sealed class BuildingsBackend: IScanBackend, IScanStillThere {
 		private readonly SettlementScanner _scanner;
 
 		public BuildingsBackend(SettlementScanner scanner) {
@@ -62,6 +62,15 @@ namespace ATSAccessibility.Map.Scanner {
 		}
 
 		public string FormatName(ScanEntry entry) => ((Building)entry.Data).DisplayName;
+
+		public ScanPos? StillAt(ScanEntry entry) => At((Building)entry.Data);
+
+		/// <summary>Where a building is now, or null when it is gone from the map.</summary>
+		internal static ScanPos? At(Building building) {
+			if (!Present(building)) return null;
+			if (!GameMB.BuildingsService.Buildings.TryGetValue(building.Id, out var live) || !ReferenceEquals(live, building)) return null;
+			return SettlementScan.Pos(building.Field);
+		}
 	}
 
 	/// <summary>
@@ -74,7 +83,7 @@ namespace ATSAccessibility.Map.Scanner {
 	/// Missing workers are left out: a building waiting for workers is most of a settlement at
 	/// times, and W tells. Idle workers are in.
 	/// </summary>
-	internal sealed class AttentionBackend: IScanBackend {
+	internal sealed class AttentionBackend: IScanBackend, IScanStillThere {
 		public const string Idle = "idle";
 		public const string Paused = "paused";
 		public const string NoFuel = "no_fuel";
@@ -202,5 +211,7 @@ namespace ATSAccessibility.Map.Scanner {
 		}
 
 		public string FormatName(ScanEntry entry) => NameOf((Building)entry.Data, entry.Subcategory);
+
+		public ScanPos? StillAt(ScanEntry entry) => BuildingsBackend.At((Building)entry.Data);
 	}
 }

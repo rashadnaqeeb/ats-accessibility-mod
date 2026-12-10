@@ -547,6 +547,16 @@ namespace ATSAccessibility.Tests
             Assert.Equal("Camp. 3 e. 2 of 3", rig.Nav.CycleInstance(1));
         }
 
+        // A site that was finished: gone from its list, still on the map.
+        [Fact]
+        public void HomeAndEndStillReachAThingThatLeftTheListButNotTheMap()
+        {
+            var rig = OnACampThatGoes();
+            rig.Backend.StillAtOverride = entry => entry.Position;
+            Assert.Equal("jumped to 2,0", rig.Nav.JumpToEntry());
+            Assert.Equal("Camp. 3 e. 2 of 3", rig.Nav.CycleInstance(1));
+        }
+
         [Theory]
         [InlineData(1, "C. 3 e. 1 of 1")]
         [InlineData(-1, "A. 1 e. 1 of 1")]

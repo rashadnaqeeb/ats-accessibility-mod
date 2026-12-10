@@ -44,6 +44,7 @@ namespace ATSAccessibility.Map.Scanner {
 		/// <summary>The place in the list of a thing that is gone: its item, and its indexes.</summary>
 		private sealed class Gap {
 			public string ItemName;
+			public ScanEntry Entry;
 			public int Item;
 			public int Instance;
 
@@ -193,7 +194,7 @@ namespace ATSAccessibility.Map.Scanner {
 					_instance = n;
 					return;
 				}
-				_gap = new Gap { ItemName = itemName, Item = _item, Instance = _instance };
+				_gap = new Gap { ItemName = itemName, Entry = instance.Entry, Item = _item, Instance = _instance };
 			}
 			ReanchorCategory(category);
 			_item = -1;
@@ -452,8 +453,21 @@ namespace ATSAccessibility.Map.Scanner {
 			RebuildAndLocate();
 			EnsureCurrentInstanceValid();
 			var instance = CurrentInstance();
-			if (instance == null) return NoEntry();
-			return JumpCursorTo(instance.Position);
+			if (instance != null) return JumpCursorTo(instance.Position);
+			var still = StillThere();
+			return still != null ? JumpCursorTo(still.Value) : NoEntry();
+		}
+
+		// Where the thing the scanner was on is, when it has left the list but not the map.
+		private ScanPos? StillThere() {
+			var entry = _gap?.Entry;
+			if (!(entry?.Backend is IScanStillThere backend)) return null;
+			try {
+				return backend.StillAt(entry);
+			} catch (Exception e) {
+				_host.Error("backend '" + entry.Backend.Name + "' StillAt failed: " + e);
+				return null;
+			}
 		}
 
 		/// <summary>End: distance and direction from the cursor to the current entry. Always as
@@ -462,12 +476,13 @@ namespace ATSAccessibility.Map.Scanner {
 			RebuildAndLocate();
 			EnsureCurrentInstanceValid();
 			var instance = CurrentInstance();
-			if (instance == null) return NoEntry();
+			var target = instance != null ? instance.Position : StillThere();
+			if (target == null) return NoEntry();
 			var cursor = _host.Cursor;
 			if (cursor == null) return "";
-			if (cursor.Value == instance.Position) return _text.Text("scanner.here");
-			_host.Beep(cursor.Value, instance.Position);
-			return _geometry.DirectionString(cursor.Value, instance.Position);
+			if (cursor.Value == target.Value) return _text.Text("scanner.here");
+			_host.Beep(cursor.Value, target.Value);
+			return _geometry.DirectionString(cursor.Value, target.Value);
 		}
 
 		/// <summary>Jump the cursor somewhere it can come back from with Backspace. "Here" when it

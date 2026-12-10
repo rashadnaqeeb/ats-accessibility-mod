@@ -71,6 +71,14 @@ namespace ATSAccessibility.Map.Scanner {
 		public Func<ScanPos, ScanPos> NearestTo;
 	}
 
+	/// <summary>A backend whose things can leave its list while they are still on the map (a
+	/// construction site that was finished, a building whose problem cleared). Home and End still
+	/// go to such a thing after it has gone from the list.</summary>
+	public interface IScanStillThere {
+		/// <summary>Where the thing is now, or null when it is not on the map any more.</summary>
+		ScanPos? StillAt(ScanEntry entry);
+	}
+
 	/// <summary>A source of findable things for one map.</summary>
 	public interface IScanBackend {
 		/// <summary>For the log.</summary>

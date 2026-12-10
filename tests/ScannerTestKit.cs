@@ -94,7 +94,7 @@ namespace ATSAccessibility.Tests
 
     /// <summary>The Lua installStubBackend: answers whatever <see cref="Entries"/> holds, validates
     /// and names through settable functions.</summary>
-    public sealed class StubBackend : IScanBackend
+    public sealed class StubBackend : IScanBackend, IScanStillThere
     {
         public List<ScanEntry> Entries = new List<ScanEntry>();
         public Func<IEnumerable<ScanEntry>> ScanOverride;
@@ -113,6 +113,11 @@ namespace ATSAccessibility.Tests
         public bool Validate(ScanEntry entry, ScanPos? cursor) => Validator(entry, cursor);
 
         public string FormatName(ScanEntry entry) => Formatter(entry);
+
+        /// <summary>Where a thing gone from the list still is; null (the default) when nowhere.</summary>
+        public Func<ScanEntry, ScanPos?> StillAtOverride = entry => null;
+
+        public ScanPos? StillAt(ScanEntry entry) => StillAtOverride(entry);
     }
 
     /// <summary>The Lua tests' prefsStore: one dictionary behind every getter and setter.</summary>
