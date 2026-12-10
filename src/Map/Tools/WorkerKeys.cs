@@ -410,6 +410,11 @@ namespace ATSAccessibility.Map.Tools {
 				return;
 			}
 			var next = list[NextIndex(list, direction)];
+			// Gone round from one end of the order to the other: the menus' wrap sound.
+			if (_visitedName != null) {
+				int order = Compare(next.DisplayName, next.Field, _visitedName, _visitedField);
+				if (direction > 0 ? order <= 0 : order >= 0) UI.Controls.FocusShow.Wrapped();
+			}
 			_visited = next;
 			_visitedName = next.DisplayName;
 			_visitedField = next.Field;
