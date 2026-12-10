@@ -178,6 +178,8 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			head.WithThing(() => slot.model).WithRefusal(() => MB.MetaPerksService.IsConsumptionControlEnabled()
 				? GameData.Text("GameUI_ConsumptionPopupButton_Blocked", GameMB.EffectsService.GetEffectsDisplayList(GameMB.StateService.Effects.consumptionControlLocks))
 				: GameData.Text("GameUI_ConsumptionPopupButton_LockedInMeta_Desc"));
+			// The switch's tooltip only names the window it opens.
+			head.NoDescription();
 			b.BeginGroup(BuildingNodes.Id(recipe, "service"), head);
 
 			if (slot.model.isGoodConsumed) Good(b, BuildingNodes.Id(recipe, "good"), slot.setSlot,
