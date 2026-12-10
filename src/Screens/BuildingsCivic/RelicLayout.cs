@@ -104,14 +104,14 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 					.WithRefusal(() => relic.IsInvestigationStarted() ? Loc.T("buildingscivic.already_started") : null);
 				b.BeginGroup(BuildingNodes.Id(option, "option"), head);
 				if (AnyShown(option.goodsSlots) || AnyShown(option.workingEffects)) {
-					b.PushContext(GameData.Text(RequirementsHeader), null, positions: false);
+					b.PushList(GameData.Text(RequirementsHeader));
 					foreach (var good in option.goodsSlots) Good(b, good, option.HasEnoughGoods);
 					foreach (var effect in option.workingEffects) WorkingEffect(b, effect);
 					b.PopContext();
 				}
 				var set = SetFor(panel.rewards, option.decisionIndex);
 				if (set != null && AnyShown(set.slots)) {
-					b.PushContext(GameData.Text(RewardsHeader), null, positions: false);
+					b.PushList(GameData.Text(RewardsHeader));
 					RewardLines(b, set);
 					b.PopContext();
 				}

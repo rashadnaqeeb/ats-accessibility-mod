@@ -125,7 +125,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			foreach (var slot in panel.slots) {
 				if (!GraphBuilderControls.Shown(slot)) continue;
 				var tier = slot;
-				b.PushContext(tier.model.label.Text, null, positions: false);
+				b.PushList(tier.model.label.Text);
 				foreach (var effect in tier.slots)
 					// The game draws a blend over a used-up tier, which takes the clicks.
 					HoldEffect(b, effect.button, effect.slot, () => tier.CanBeUsed(),

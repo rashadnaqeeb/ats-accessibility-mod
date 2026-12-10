@@ -204,6 +204,9 @@ namespace ATSAccessibility.UI.Graph
     public sealed class GraphNode
     {
         public ControlId Id;
+
+        /// <summary>On a context made by <see cref="GraphBuilder.PushList"/>: the lines straight under it.</summary>
+        internal int ListLines;
         public NodeVtable Vtable;
         public readonly Dictionary<GraphDir, Transition> Transitions = new Dictionary<GraphDir, Transition>();
 

@@ -200,7 +200,7 @@ namespace ATSAccessibility.Screens.Buildings {
 				var hint = SectionHints.Of(section.HintPart);
 				// A section with a hint and no name is a level of its own all the same.
 				if (hint != null) named = true;
-				if (named) b.PushContext(name ?? "", null, positions: false, hint: hint);
+				if (named) b.PushList(name ?? "", hint);
 				try {
 					section.Build(b);
 				} catch (Exception e) {

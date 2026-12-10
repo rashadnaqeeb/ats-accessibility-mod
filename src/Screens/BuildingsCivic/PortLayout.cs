@@ -84,7 +84,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 		private static void Goods(GraphBuilder b, PortBaseGoodsPanel side, string gameKey) {
 			if (!GraphBuilderControls.Shown(side)) return;
 			string header = GameData.Text(gameKey);
-			b.PushContext(GameData.IsMissing(header) ? null : header, null, positions: false);
+			b.PushList(GameData.IsMissing(header) ? null : header);
 			for (int i = 0; i < side.goodsSlots.Count; i++) {
 				var slot = side.goodsSlots[i];
 				if (!GraphBuilderControls.Shown(slot) || i >= side.Set.Length) continue;
@@ -161,7 +161,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			}
 
 			string chests = GameData.Text("GameUI_PortPanel_ExtraRewards_Tooltip_Header");
-			b.PushContext(GameData.IsMissing(chests) ? null : chests, null, positions: false, hint: SectionHints.Of(box.slotsParent));
+			b.PushList(GameData.IsMissing(chests) ? null : chests, SectionHints.Of(box.slotsParent));
 			foreach (var slot in box.slots) {
 				// A chance of zero is a bar of no width.
 				if (!GraphBuilderControls.Shown(slot) || slot.chance == null || slot.chance.chance <= 0) continue;

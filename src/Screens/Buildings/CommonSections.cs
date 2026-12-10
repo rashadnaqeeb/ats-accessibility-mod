@@ -207,7 +207,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			foreach (var level in upgrades.levels) {
 				if (!GraphBuilderControls.Shown(level)) continue;
 				var slot = level;
-				b.PushContext(Loc.T("buildings.upgrade.level", new { level = slot.header.text }), null, positions: false);
+				b.PushList(Loc.T("buildings.upgrade.level", new { level = slot.header.text }));
 				foreach (var perk in slot.slots) UpgradePerk(b, slot, perk);
 				b.PopContext();
 			}

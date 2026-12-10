@@ -144,6 +144,35 @@ namespace ATSAccessibility.UI.Graph
             return this;
         }
 
+        /// <summary>A <see cref="PushContext"/> whose role word is the list's
+        /// (<see cref="ListRole"/>) when two or more lines stand straight under it: a section that is
+        /// sometimes one line and sometimes a list says "list" only when it is one.</summary>
+        public GraphBuilder PushList(string label, Func<string> hint = null)
+        {
+            PushContext(label, null, positions: true, hint: hint);
+            var context = CurrentParent;
+            var role = ListRole;
+            if (role != null)
+            {
+                _lists.Add(context);
+                var parts = new List<NodeAnnouncement>(context.Vtable.Announcements);
+                parts.Insert(1, new NodeAnnouncement(() => context.ListLines >= 2 ? role() : null, kind: AnnouncementKinds.Role));
+                context.Vtable.Announcements = parts;
+            }
+            return this;
+        }
+
+        private readonly List<GraphNode> _lists = new List<GraphNode>();
+
+        // How many lines stand straight under each list context.
+        private void CountListLines()
+        {
+            if (_lists.Count == 0) return;
+            foreach (var list in _lists) list.ListLines = 0;
+            foreach (var n in _declared)
+                if (n.Focusable && n.Parent != null && _lists.Contains(n.Parent)) n.Parent.ListLines++;
+        }
+
         public GraphBuilder PopContext()
         {
             if (_parents.Count == 0) throw new InvalidOperationException("No context/group to pop");
@@ -344,6 +373,7 @@ namespace ATSAccessibility.UI.Graph
 
             var render = new GraphRender();
             if (ListRole != null) ListUnnamedStops();
+            CountListLines();
             foreach (var node in _declared) AddNodeTo(render, node);
 
             WireMenuEdges(render);

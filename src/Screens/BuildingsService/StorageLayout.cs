@@ -49,7 +49,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 				.GroupBy(slot => MB.Settings.GetGood(GoodOf(slot)).category)
 				.OrderBy(group => group.Key.order);
 			foreach (var category in shown) {
-				b.PushContext(category.Key.displayName.Text, null, positions: false);
+				b.PushList(category.Key.displayName.Text);
 				foreach (var slot in category)
 					if (slot is StorageGoodSlot listed) ListGood(b, panel, listed);
 				b.PopContext();
@@ -107,7 +107,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 					var category = child.GetComponent<LabelCategory>();
 					if (category != null) {
 						if (open) b.PopContext();
-						b.PushContext(category.text.text, null, positions: false);
+						b.PushList(category.text.text);
 						open = true;
 						continue;
 					}

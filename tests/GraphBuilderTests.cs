@@ -46,6 +46,26 @@ namespace ATSAccessibility.Tests
         }
 
         [Fact]
+        public void NamedListSaysListOnlyWithSeveralLinesAndNumbersThem()
+        {
+            var b = new GraphBuilder { ListRole = () => "list" };
+            var render = b
+                .BeginStop("one").PushList("Lone").AddItem(Id("a"), Vt("A")).PopContext()
+                .BeginStop("two").PushList("Many").AddItem(Id("b"), Vt("B")).AddItem(Id("c"), Vt("C")).PopContext()
+                .Build();
+
+            string Role(GraphNode context) {
+                foreach (var part in context.Vtable.Announcements)
+                    if (part.Kind == AnnouncementKinds.Role) return part.Text();
+                return null;
+            }
+            Assert.Null(Role(render.Nodes[Id("a")].Parent));
+            Assert.Equal("list", Role(render.Nodes[Id("b")].Parent));
+            Assert.Equal(2, render.Nodes[Id("c")].PositionIndex);
+            Assert.Equal(2, render.Nodes[Id("c")].PositionCount);
+        }
+
+        [Fact]
         public void RowsWireHorizontally()
         {
             var render = new GraphBuilder()
