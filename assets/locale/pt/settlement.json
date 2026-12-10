@@ -85,6 +85,7 @@
   "settlement.goods.rising": "subindo",
   "settlement.goods.falling": "caindo",
   "settlement.goods.limit": "reserva definida",
+  "settlement.go.unavailable": "{name} indisponível",
   "settlement.windows.name": "Telas do jogo",
   "settlement.coming.blueprints": "Projetos, próximos com {reputation} de Reputação",
   "settlement.coming.cornerstones": "Pilares, próximos em {time}, {season}, Ano {year}",

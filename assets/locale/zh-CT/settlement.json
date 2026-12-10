@@ -83,6 +83,7 @@
   "settlement.goods.rising": "上升",
   "settlement.goods.falling": "下降",
   "settlement.goods.limit": "已設儲備",
+  "settlement.go.unavailable": "{name}不可用",
   "settlement.windows.name": "遊戲介面",
   "settlement.coming.blueprints": "藍圖，下次所需聲望：{reputation}",
   "settlement.coming.cornerstones": "基石，下次在{time}後，第{year}年{season}",

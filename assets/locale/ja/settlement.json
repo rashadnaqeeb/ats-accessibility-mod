@@ -84,6 +84,7 @@
   "settlement.goods.rising": "増加中",
   "settlement.goods.falling": "減少中",
   "settlement.goods.limit": "最低備蓄あり",
+  "settlement.go.unavailable": "{name}：使用不能",
   "settlement.windows.name": "画面一覧",
   "settlement.coming.blueprints": "設計図、次は名声 {reputation}",
   "settlement.coming.cornerstones": "要石、次まで {time}、{year}年目の{season}",

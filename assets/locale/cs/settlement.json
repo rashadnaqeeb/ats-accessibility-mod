@@ -85,6 +85,7 @@
   "settlement.goods.rising": "přibývá",
   "settlement.goods.falling": "ubývá",
   "settlement.goods.limit": "nastavena rezerva",
+  "settlement.go.unavailable": "{name}: nedostupné",
   "settlement.windows.name": "Herní obrazovky",
   "settlement.coming.blueprints": "Nákresy, další při reputaci {reputation}",
   "settlement.coming.cornerstones": "Milníky, do dalších {time}, {season}, rok {year}",

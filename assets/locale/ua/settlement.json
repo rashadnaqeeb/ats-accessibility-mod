@@ -87,6 +87,7 @@
   "settlement.goods.rising": "зростає",
   "settlement.goods.falling": "спадає",
   "settlement.goods.limit": "є мінімальний запас",
+  "settlement.go.unavailable": "{name}: недоступно",
   "settlement.windows.name": "Екрани гри",
   "settlement.coming.blueprints": "Креслення, наступні за репутації {reputation}",
   "settlement.coming.cornerstones": "Наріжні камені, до наступних {time}, {season}, рік {year}",

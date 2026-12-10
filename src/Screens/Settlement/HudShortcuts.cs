@@ -24,7 +24,7 @@ namespace ATSAccessibility.Screens.Settlement {
 			Register("species", "settlement.bind.go.species", Key.V, Species);
 			Register("goods", "settlement.bind.go.goods", Key.G, () => {
 				var hud = HudViews.Get<GoodsHUD>();
-				if (hud == null || !GraphBuilderControls.Shown(hud)) ControlNodes.Refuse();
+				if (hud == null || !GraphBuilderControls.Shown(hud)) Unavailable("settlement.goods.name");
 				else Navigation.FocusStop(GoodsStop.Key);
 			});
 			Register("orders", "settlement.bind.go.orders", Key.O, () => {
@@ -32,27 +32,27 @@ namespace ATSAccessibility.Screens.Settlement {
 				// The game shows the button only once an order has started (or orders are locked).
 				var orders = GameMB.OrdersService;
 				if (!orders.WasAnyOrderStarted() && !orders.AreOrdersLocked()) ControlNodes.Refuse(() => Loc.T("settlement.windows.no_orders"));
-				else Open(window != null ? window.button : null, () => WindowsStop.Refusal(window));
+				else Open(window != null ? window.button : null, "settlement.windows.orders", () => WindowsStop.Refusal(window));
 			});
 			Register("recipes", "settlement.bind.go.recipes", Key.R, () => {
 				var window = HudViews.Control<RecipesPopupButton>();
-				Open(window != null ? window.button : null);
+				Open(window != null ? window.button : null, "settlement.windows.recipes");
 			});
 			Register("consumption", "settlement.bind.go.consumption", Key.C, () => {
 				var window = HudViews.Control<ConsumptionPopupButton>();
-				Open(window != null ? window.button : null, () => WindowsStop.Refusal(window));
+				Open(window != null ? window.button : null, "settlement.windows.consumption", () => WindowsStop.Refusal(window));
 			});
 			Register("trends", "settlement.bind.go.trends", Key.T, () => {
 				var window = HudViews.Control<TrendsPopupButton>();
-				Open(window != null ? window.button : null);
+				Open(window != null ? window.button : null, "settlement.windows.trends");
 			});
 			Register("routes", "settlement.bind.go.routes", Key.Y, () => {
 				var window = HudViews.Control<TradeRoutesPopupButton>();
-				Open(window != null ? window.button : null, () => WindowsStop.Refusal(window));
+				Open(window != null ? window.button : null, "settlement.windows.routes", () => WindowsStop.Refusal(window));
 			});
 			Register("payments", "settlement.bind.go.payments", Key.P, () => {
 				var window = HudViews.Control<PaymentsPopupButton>();
-				Open(window != null ? window.button : null);
+				Open(window != null ? window.button : null, "settlement.windows.payments");
 			});
 		}
 
@@ -67,19 +67,26 @@ namespace ATSAccessibility.Screens.Settlement {
 
 		private static void Species() {
 			var hud = HudViews.Get<RacesHUD>();
-			if (hud == null || !GraphBuilderControls.Shown(hud)) ControlNodes.Refuse();
+			if (hud == null || !GraphBuilderControls.Shown(hud)) Unavailable("settlement.species.name");
 			else Navigation.FocusStop(SpeciesStop.Key);
 		}
 
 		// The player's Shift is part of the key, not of the click. A button the game shows greyed
-		// says why, as it does in the HUD's row (WindowsStop).
-		private static void Open(Component button, Func<string> reason = null) {
+		// says why, as it does in the HUD's row (WindowsStop); with no reason, or no button, the key
+		// names what it opens: "Consumption unavailable".
+		private static void Open(Component button, string nameKey, Func<string> reason = null) {
 			bool pressed = false;
 			bool shown = GraphBuilderControls.Shown(button);
 			if (shown) HeldModifiers.WithoutMore(() => pressed = Press.Left(button));
 			if (pressed) return;
-			if (shown && reason != null) ControlNodes.Refuse(reason);
-			else ControlNodes.Refuse();
+			string why = shown ? reason?.Invoke() : null;
+			ControlNodes.Refuse(() => string.IsNullOrEmpty(why) ? Named(nameKey) : why);
 		}
+
+		private static void Unavailable(string nameKey) => ControlNodes.Refuse(() => Named(nameKey));
+
+		// loc-used: settlement.goods.name, settlement.species.name, settlement.windows.orders, settlement.windows.recipes,
+		// settlement.windows.consumption, settlement.windows.trends, settlement.windows.routes, settlement.windows.payments
+		private static string Named(string nameKey) => Loc.T("settlement.go.unavailable", new { name = Loc.T(nameKey) });
 	}
 }

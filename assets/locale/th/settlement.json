@@ -83,6 +83,7 @@
   "settlement.goods.rising": "เพิ่มขึ้น",
   "settlement.goods.falling": "ลดลง",
   "settlement.goods.limit": "ตั้งเกณฑ์สำรองไว้",
+  "settlement.go.unavailable": "{name} ไม่พร้อมใช้งาน",
   "settlement.windows.name": "หน้าจอของเกม",
   "settlement.coming.blueprints": "พิมพ์เขียว, ครั้งถัดไปที่ชื่อเสียง {reputation}",
   "settlement.coming.cornerstones": "ฐานราก, ครั้งถัดไปในอีก {time}, ฤดู {season} ปีที่ {year}",

@@ -86,6 +86,7 @@
   "settlement.goods.rising": "рост",
   "settlement.goods.falling": "убыль",
   "settlement.goods.limit": "задан запас",
+  "settlement.go.unavailable": "{name}: недоступно",
   "settlement.windows.name": "Экраны игры",
   "settlement.coming.blueprints": "Чертежи, следующие при репутации {reputation}",
   "settlement.coming.cornerstones": "Краевые камни, до следующих {time}, {season}, год {year}",

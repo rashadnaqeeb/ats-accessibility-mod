@@ -85,6 +85,7 @@
   "settlement.goods.rising": "subiendo",
   "settlement.goods.falling": "bajando",
   "settlement.goods.limit": "con reserva mínima",
+  "settlement.go.unavailable": "{name} no disponible",
   "settlement.windows.name": "Pantallas del juego",
   "settlement.coming.blueprints": "Planos, siguientes con {reputation} de Reputación",
   "settlement.coming.cornerstones": "Elementos claves, siguientes en {time}, {season}, Año {year}",

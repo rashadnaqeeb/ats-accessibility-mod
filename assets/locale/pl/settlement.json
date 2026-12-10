@@ -88,6 +88,7 @@
   "settlement.goods.rising": "rośnie",
   "settlement.goods.falling": "spada",
   "settlement.goods.limit": "rezerwa ustawiona",
+  "settlement.go.unavailable": "{name}: niedostępne",
   "settlement.windows.name": "Ekrany gry",
   "settlement.coming.blueprints": "Plany budynków, następne przy Reputacji: {reputation}",
   "settlement.coming.cornerstones": "Kamienie Węgielne, następne za {time}, {season}, rok {year}",

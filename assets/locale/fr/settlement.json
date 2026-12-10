@@ -85,6 +85,7 @@
   "settlement.goods.rising": "en hausse",
   "settlement.goods.falling": "en baisse",
   "settlement.goods.limit": "réserve définie",
+  "settlement.go.unavailable": "{name} indisponible",
   "settlement.windows.name": "Écrans du jeu",
   "settlement.coming.blueprints": "Plans, prochains à {reputation} de Réputation",
   "settlement.coming.cornerstones": "Piliers, prochains dans {time}, {season}, année {year}",

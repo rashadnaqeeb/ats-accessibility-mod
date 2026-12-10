@@ -117,6 +117,8 @@
 	"settlement.goods.rising": "rising",
 	"settlement.goods.falling": "falling",
 	"settlement.goods.limit": "reserve set",
+	"_settlement.go.unavailable": "A HUD shortcut key (Shift+C and the like) whose window or part of the HUD is not there now, with no reason from the game: its name, such as: Consumption unavailable.",
+	"settlement.go.unavailable": "{name} unavailable",
 	"settlement.windows.name": "Game screens",
 	"settlement.windows.orders": "@GameUI_Orders Orders",
 	"_settlement.windows.no_orders": "The key for the orders window, pressed before the first order has started: the game does not show the window's button yet.",

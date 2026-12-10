@@ -85,6 +85,7 @@
   "settlement.goods.rising": "steigend",
   "settlement.goods.falling": "fallend",
   "settlement.goods.limit": "Reserve gesetzt",
+  "settlement.go.unavailable": "{name} nicht verfügbar",
   "settlement.windows.name": "Fenster des Spiels",
   "settlement.coming.blueprints": "Entwürfe, nächste bei {reputation} Reputation",
   "settlement.coming.cornerstones": "Grundsteine, nächste in {time}, {season}, Jahr {year}",

@@ -83,6 +83,7 @@
   "settlement.goods.rising": "증가 중",
   "settlement.goods.falling": "감소 중",
   "settlement.goods.limit": "최소 보유량 설정됨",
+  "settlement.go.unavailable": "{name}: 이용 불가",
   "settlement.windows.name": "화면 목록",
   "settlement.coming.blueprints": "설계도, 다음은 평판 {reputation}",
   "settlement.coming.cornerstones": "주춧돌, 다음까지 {time}, {year}년 차 {season}",

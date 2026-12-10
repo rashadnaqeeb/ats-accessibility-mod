@@ -84,6 +84,7 @@
   "settlement.goods.rising": "artıyor",
   "settlement.goods.falling": "azalıyor",
   "settlement.goods.limit": "asgari sınır var",
+  "settlement.go.unavailable": "{name}: kullanılamıyor",
   "settlement.windows.name": "Oyun ekranları",
   "settlement.coming.blueprints": "Planlar, sonraki için İtibar: {reputation}",
   "settlement.coming.cornerstones": "Mihenk Taşları, sonraki {time} sonra, {season}, Yıl {year}",

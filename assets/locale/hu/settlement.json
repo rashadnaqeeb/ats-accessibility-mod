@@ -87,6 +87,7 @@
   "settlement.goods.rising": "növekszik",
   "settlement.goods.falling": "csökken",
   "settlement.goods.limit": "tartalék beállítva",
+  "settlement.go.unavailable": "{name}: nem elérhető",
   "settlement.windows.name": "Játékképernyők",
   "settlement.coming.blueprints": "Tervrajzok, a következő ennyi Hírnévnél: {reputation}",
   "settlement.coming.cornerstones": "Sarokkövek, a következő {time} múlva, {season}, {year}. év",

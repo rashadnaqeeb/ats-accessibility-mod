@@ -84,6 +84,7 @@
   "settlement.goods.rising": "in aumento",
   "settlement.goods.falling": "in calo",
   "settlement.goods.limit": "riserva minima",
+  "settlement.go.unavailable": "{name} non disponibile",
   "settlement.windows.name": "Schermate del gioco",
   "settlement.coming.blueprints": "Progetti, prossimi a reputazione {reputation}",
   "settlement.coming.cornerstones": "Pietre angolari, prossime tra {time}, {season}, anno {year}",
