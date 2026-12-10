@@ -3,7 +3,7 @@
   "guidance.tutorial.not_yet": "請稍候",
   "guidance.tutorial.wait": "請稍候，教學尚未就緒",
   "guidance.tutorial.none": "沒有教學指示",
-  "guidance.tutorial.text.camera": "歡迎來到《風暴之城》！你現在處於教學模式。按「繼續」可以關閉教學提示框，但必須等動畫播放完畢。模組本身也有教學：按 {menu}，然後選擇「{help}」，再選擇「{tutorial}」。現在，用方向鍵探索你的新聚落。",
+  "guidance.tutorial.text.camera": "歡迎來到《風暴之城》！你現在處於教學模式。按「繼續」可以關閉教學提示框，但必須等動畫播放完畢。強烈建議你閱讀模組專屬的教學，它比這些小提示框能容納的內容深入得多。按 {menu}，然後選擇「{help}」，再選擇「{tutorial}」即可開啟。現在，用方向鍵探索你的新聚落。",
   "guidance.tutorial.text.impatience": "忽視你的村莊將使女王的厭煩值上升，並且會導致她遷怒於你。厭煩值一旦達到上限，你就會輸掉遊戲。",
   "guidance.tutorial.text.reputation": "履行你的職責能提高城鎮的聲望、解鎖新建築，並最終帶你走向勝利。聲望和厭煩值隨時可以查看：在提示框外按 {map}，在提示框內按 {anywhere}。如需詳細資訊，請在地圖上重複按 {next}，直到聽到「{stop}」。",
   "guidance.tutorial.text.blueprint": "取得聲望點數的獎勵是解鎖藍圖，也就是能幫助你贏得遊戲的新建築。現在有一張藍圖可以領取。重複按 {next}，直到聽到「{stop}」，這是獎勵選單。然後選擇「藍圖」。",

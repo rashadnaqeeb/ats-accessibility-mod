@@ -3,7 +3,7 @@
   "guidance.tutorial.not_yet": "Počkej",
   "guidance.tutorial.wait": "Počkej, výuka ještě není připravená",
   "guidance.tutorial.none": "Žádný pokyn výuky",
-  "guidance.tutorial.text.camera": "Vítej ve hře Against the Storm! Právě probíhá výuka. Její okna zavřeš tlačítkem Pokračovat, vždy ale musíš počkat, až skončí animace. Mod má i vlastní výuku: stiskni {menu}, vyber {help} a pak {tutorial}. Teď si pomocí šipek prozkoumej svou novou osadu.",
+  "guidance.tutorial.text.camera": "Vítej ve hře Against the Storm! Právě probíhá výuka. Její okna zavřeš tlačítkem Pokračovat, vždy ale musíš počkat, až skončí animace. Vřele doporučuji přečíst si výuku přímo k modu, která jde mnohem víc do hloubky, než tato malá okna dovolují. Najdeš ji, když stiskneš {menu}, pak {help} a pak {tutorial}. Teď si pomocí šipek prozkoumej svou novou osadu.",
   "guidance.tutorial.text.impatience": "Když budeš vesnici zanedbávat, zvýší se tím královnina netrpělivost, až se na tebe rozzuří. Pokud se ukazatel netrpělivosti naplní, prohraješ.",
   "guidance.tutorial.text.reputation": "Když budeš plnit své povinnosti, zvýšíš reputaci města, odemkneš si nové budovy a nakonec zvítězíš. Obě hodnoty zjistíš kdykoli stiskem {map} mimo tato okna nebo stiskem {anywhere} uvnitř nich. Pokud chceš znát podrobnosti, na mapě tiskni {next}, dokud neuslyšíš {stop}.",
   "guidance.tutorial.text.blueprint": "Jako odměnu za získané body reputace si odemykáš nákresy: nové budovy, které ti pomůžou zvítězit. Jeden si můžeš vybrat už teď. Tiskni {next}, dokud neuslyšíš {stop}, což je nabídka odměn. Potom vyber položku Nákresy.",
