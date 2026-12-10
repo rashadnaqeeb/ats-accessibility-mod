@@ -448,23 +448,25 @@ namespace ATSAccessibility.UI.Graph
             }
         }
 
-        // Auto-stamp "n of m" positions: a multi-item row's members are
-        // positioned within their ROW (a bar); single-item-row nodes among the siblings sharing their
-        // (parent, stop) — the vertical list/tree level arrows actually traverse. Raw/grid nodes get
-        // none. Announced only when m > 1 (a lone button reads no position).
+        // Auto-stamp "n of m" positions among the siblings sharing a (parent, stop): the vertical
+        // list/tree level arrows actually traverse. A row of several items in such a list (a
+        // blueprint and its encyclopedia button) counts as one line, its first item numbered and the
+        // rest not; a row that stands alone (a bar of buttons) numbers its items within the row.
+        // Raw/grid nodes get none. Announced only when m > 1 (a lone button reads no position).
         private void StampPositions()
         {
             var groups = new Dictionary<object, List<GraphNode>>();
             var keys = new List<object>();
+            var bars = new List<Row>();
+            var rowGroup = new Dictionary<Row, object>();
             foreach (var row in _rows)
             {
-                if (row.Items.Count > 1)
+                var node = row.Items[0];
+                if (node.Parent != null && node.Parent.SuppressChildPositions)
                 {
-                    Stamp(row.Items);
+                    if (row.Items.Count > 1) Stamp(row.Items);
                     continue;
                 }
-                var node = row.Items[0];
-                if (node.Parent != null && node.Parent.SuppressChildPositions) continue;
                 var key = new KeyValuePair<GraphNode, object>(node.Parent, node.StopKey);
                 if (!groups.TryGetValue(key, out var list))
                 {
@@ -473,8 +475,15 @@ namespace ATSAccessibility.UI.Graph
                     keys.Add(key);
                 }
                 list.Add(node);
+                if (row.Items.Count > 1)
+                {
+                    bars.Add(row);
+                    rowGroup[row] = key;
+                }
             }
             foreach (var key in keys) Stamp(groups[key]);
+            foreach (var row in bars)
+                if (groups[rowGroup[row]].Count < 2) Stamp(row.Items);
         }
 
         private static void Stamp(List<GraphNode> siblings)

@@ -65,6 +65,32 @@ namespace ATSAccessibility.Tests
             Assert.Equal(2, render.Nodes[Id("c")].PositionCount);
         }
 
+        // A blueprint with its encyclopedia button beside it is one line of the list.
+        [Fact]
+        public void RowInAListIsNumberedAsOneLine()
+        {
+            var render = new GraphBuilder()
+                .StartRow().AddItem(Id("a"), Vt("A")).AddItem(Id("a+"), Vt("A more")).EndRow()
+                .AddItem(Id("b"), Vt("B"))
+                .Build();
+
+            Assert.Equal(1, render.Nodes[Id("a")].PositionIndex);
+            Assert.Equal(2, render.Nodes[Id("a")].PositionCount);
+            Assert.Equal(2, render.Nodes[Id("b")].PositionIndex);
+            Assert.Equal(0, render.Nodes[Id("a+")].PositionCount);
+        }
+
+        [Fact]
+        public void LoneRowNumbersItsItems()
+        {
+            var render = new GraphBuilder()
+                .StartRow().AddItem(Id("a"), Vt("A")).AddItem(Id("b"), Vt("B")).EndRow()
+                .Build();
+
+            Assert.Equal(2, render.Nodes[Id("b")].PositionIndex);
+            Assert.Equal(2, render.Nodes[Id("b")].PositionCount);
+        }
+
         [Fact]
         public void RowsWireHorizontally()
         {
