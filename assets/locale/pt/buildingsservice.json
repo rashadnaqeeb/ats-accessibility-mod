@@ -16,7 +16,6 @@
   "buildingsservice.bait.mode": "Modo de isca",
   "buildingsservice.goods.minimum_value": "reserva {amount}",
   "buildingsservice.goods.keep": "Ativar reserva",
-  "buildingsservice.goods.tracked": "rastreado",
   "buildingsservice.effect.inactive": "inativo",
   "buildingsservice.shrine.used": "total de usos: {count}",
   "buildingsservice.charges.none": "Nenhum uso restante"

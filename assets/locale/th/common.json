@@ -111,6 +111,7 @@
   "common.role.submenu": "เมนูย่อย",
   "common.search.no_match": "{text}, ไม่พบ",
   "common.search.cleared": "ล้างการค้นหาแล้ว",
+  "common.state.untracked": "ไม่ได้ติดตาม",
   "common.state.disabled": "ใช้ไม่ได้",
   "common.state.selected": "เลือกอยู่",
   "common.value.on": "เปิด",

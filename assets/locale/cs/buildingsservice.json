@@ -15,7 +15,6 @@
   "buildingsservice.bait.mode": "Režim návnad",
   "buildingsservice.goods.minimum_value": "rezerva {amount}",
   "buildingsservice.goods.keep": "Zapnout rezervu",
-  "buildingsservice.goods.tracked": "sledováno",
   "buildingsservice.effect.inactive": "neaktivní",
   "buildingsservice.shrine.used": "celkem použito: {count}",
   "buildingsservice.charges.none": "Nezbývá žádné použití"

@@ -26,7 +26,6 @@
   "meta.cutscene.title": "Filmato",
   "meta.rewards.count": "ricompense: {count}",
   "meta.deeds.claimed": "Ricompensa riscattata: {name}",
-  "meta.deeds.untracked": "Non tracciato",
   "meta.history.none": "Ancora nessun insediamento",
   "meta.history.won": "vittoria",
   "meta.history.lost": "sconfitta",

@@ -111,6 +111,7 @@
   "common.role.submenu": "하위 메뉴",
   "common.search.no_match": "{text}, 일치 항목 없음",
   "common.search.cleared": "검색 지움",
+  "common.state.untracked": "추적 안 함",
   "common.state.disabled": "사용 불가",
   "common.state.selected": "선택됨",
   "common.value.on": "켜짐",

@@ -26,8 +26,6 @@
   "meta.cutscene.title": "过场动画",
   "meta.rewards.count": "奖励：{count}",
   "meta.deeds.claimed": "已领取 {name}",
-  "meta.deeds.untracked": "未追踪",
-  "meta.deeds.track": "追踪",
   "meta.history.none": "尚无定居点",
   "meta.history.won": "胜利",
   "meta.history.lost": "失败",

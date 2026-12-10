@@ -26,7 +26,6 @@
   "meta.cutscene.title": "Zwischensequenz",
   "meta.rewards.count": "Belohnungen: {count}",
   "meta.deeds.claimed": "Eingefordert: {name}",
-  "meta.deeds.untracked": "Nicht verfolgt",
   "meta.history.none": "Noch keine Siedlungen",
   "meta.history.won": "gewonnen",
   "meta.history.lost": "verloren",

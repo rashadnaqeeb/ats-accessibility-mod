@@ -111,6 +111,7 @@
   "common.role.submenu": "sous-menu",
   "common.search.no_match": "{text}, aucun résultat",
   "common.search.cleared": "Recherche effacée",
+  "common.state.untracked": "Non suivi",
   "common.state.disabled": "indisponible",
   "common.state.selected": "sélectionné",
   "common.value.on": "oui",

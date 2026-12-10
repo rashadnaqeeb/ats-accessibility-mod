@@ -111,6 +111,7 @@
   "common.role.submenu": "підменю",
   "common.search.no_match": "{text}, збігів немає",
   "common.search.cleared": "Пошук очищено",
+  "common.state.untracked": "Не відстежується",
   "common.state.disabled": "недоступно",
   "common.state.selected": "вибрано",
   "common.value.on": "увімкнено",

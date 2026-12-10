@@ -16,7 +16,6 @@
   "buildingsservice.bait.mode": "Csali mód",
   "buildingsservice.goods.minimum_value": "tartalék {amount}",
   "buildingsservice.goods.keep": "Tartalék használata",
-  "buildingsservice.goods.tracked": "követett",
   "buildingsservice.effect.inactive": "nem aktív",
   "buildingsservice.shrine.used": "eddigi használat: {count}",
   "buildingsservice.charges.none": "Nincs több használat"

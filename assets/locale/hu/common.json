@@ -111,6 +111,7 @@
   "common.role.submenu": "almenü",
   "common.search.no_match": "{text}, nincs találat",
   "common.search.cleared": "Keresés törölve",
+  "common.state.untracked": "Nem követett",
   "common.state.disabled": "nem elérhető",
   "common.state.selected": "kiválasztva",
   "common.value.on": "bekapcsolva",

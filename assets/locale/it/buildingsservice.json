@@ -15,7 +15,6 @@
   "buildingsservice.bait.mode": "Modalità esca",
   "buildingsservice.goods.minimum_value": "riserva {amount}",
   "buildingsservice.goods.keep": "Attiva riserva",
-  "buildingsservice.goods.tracked": "tracciato",
   "buildingsservice.effect.inactive": "non attivo",
   "buildingsservice.shrine.used": "utilizzi totali: {count}",
   "buildingsservice.charges.none": "Nessun utilizzo rimasto"

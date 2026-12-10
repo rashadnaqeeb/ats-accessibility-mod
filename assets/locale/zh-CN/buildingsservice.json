@@ -15,7 +15,6 @@
   "buildingsservice.bait.mode": "鱼饵模式",
   "buildingsservice.goods.minimum_value": "储备下限 {amount}",
   "buildingsservice.goods.keep": "启用储备下限",
-  "buildingsservice.goods.tracked": "追踪中",
   "buildingsservice.effect.inactive": "未生效",
   "buildingsservice.shrine.used": "累计使用：{count}",
   "buildingsservice.charges.none": "无剩余使用次数"

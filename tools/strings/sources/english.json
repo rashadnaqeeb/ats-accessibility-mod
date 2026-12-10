@@ -672,7 +672,6 @@
   },
   "42f605c65f6945d9": "Unexplored, {seal}",
   "432c973943c11393": "Already upgraded",
-  "4367a6002fa787de": "Not tracked",
   "444893f42fe6c3af": "Difficulty {name}",
   "4453f5fbd8d2ea20": "{population} villagers, {free} free",
   "4486fa3af0ba5380": {
@@ -1848,7 +1847,6 @@
   "b59629af313134d1": "toggle",
   "b5c5f2f69bd399a9": "Need {need} seal fragments, have {have}",
   "b5ffbb187a956917": "-5, lowest",
-  "b605596c21a63623": "tracked",
   "b62d69060f6a090c": {
     "one": "{count} Herb Garden",
     "other": "{count} Herb Gardens"
@@ -2021,6 +2019,7 @@
   "c7613d46468b29d8": "Build {building}",
   "c77817a3d27e2d53": "Game news",
   "c7956387d361f122": "Numpad Period",
+  "c7ba5477e19cf0bb": "Untracked",
   "c7ccce33de365e93": {
     "one": "{count} Artisan",
     "other": "{count} Artisans"
@@ -2434,7 +2433,6 @@
     "one": "{count} Butcher",
     "other": "{count} Butchers"
   },
-  "ef736aaa21bca140": "@Label_DeedsTracked Tracked",
   "ef80d270b687ea64": {
     "one": "{count} Small Abandoned Cache",
     "other": "{count} Small Abandoned Caches"

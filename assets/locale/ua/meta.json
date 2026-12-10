@@ -26,7 +26,6 @@
   "meta.cutscene.title": "Катсцена",
   "meta.rewards.count": "нагород: {count}",
   "meta.deeds.claimed": "Отримано: {name}",
-  "meta.deeds.untracked": "Не відстежується",
   "meta.history.none": "Ще немає поселень",
   "meta.history.won": "перемога",
   "meta.history.lost": "поразка",

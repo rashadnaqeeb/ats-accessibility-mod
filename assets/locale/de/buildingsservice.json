@@ -16,7 +16,6 @@
   "buildingsservice.bait.mode": "Ködermodus",
   "buildingsservice.goods.minimum_value": "Reserve {amount}",
   "buildingsservice.goods.keep": "Reserve aktivieren",
-  "buildingsservice.goods.tracked": "verfolgt",
   "buildingsservice.effect.inactive": "inaktiv",
   "buildingsservice.shrine.used": "insgesamt genutzt: {count}",
   "buildingsservice.charges.none": "Keine Nutzungen übrig"

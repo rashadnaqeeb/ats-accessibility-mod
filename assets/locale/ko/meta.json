@@ -26,8 +26,6 @@
   "meta.cutscene.title": "컷신",
   "meta.rewards.count": "보상: {count}개",
   "meta.deeds.claimed": "보상 받음: {name}",
-  "meta.deeds.untracked": "추적 안 함",
-  "meta.deeds.track": "추적",
   "meta.history.none": "아직 정착지 없음",
   "meta.history.won": "승리",
   "meta.history.lost": "패배",

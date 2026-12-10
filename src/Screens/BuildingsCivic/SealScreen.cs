@@ -111,7 +111,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 
 			b.BeginGroup(PartId(slot), node);
 			foreach (var objective in slot.objectivesSlots) CommonSections.Objective(b, objective);
-			b.Toggle(slot.trackToggle, () => Loc.T("choices.orders.track"));
+			b.Toggle(slot.trackToggle, () => Loc.T("choices.orders.track")).SaysTracked(() => slot.trackToggle.isOn);
 			b.EndGroup();
 		}
 

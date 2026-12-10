@@ -111,6 +111,7 @@
   "common.role.submenu": "podnabídka",
   "common.search.no_match": "{text}, nenalezeno",
   "common.search.cleared": "Hledání zrušeno",
+  "common.state.untracked": "Nesledováno",
   "common.state.disabled": "nedostupné",
   "common.state.selected": "vybráno",
   "common.value.on": "zapnuto",

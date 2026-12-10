@@ -72,7 +72,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 					int limit = GameMB.StoragePrefsService.GetActiveLimit(good().name);
 					return limit > 0 ? Loc.T("buildingsservice.goods.minimum_value", new { amount = limit }) : null;
 				}, live: false),
-				GraphNodes.ValuePart(() => GameMB.StoragePrefsService.IsTracked(good()) ? Loc.T("buildingsservice.goods.tracked") : null, live: false),
+				GraphNodes.ValuePart(() => GameMB.StoragePrefsService.IsTracked(good()) ? Loc.T("common.state.tracked") : null, live: false),
 			};
 			node.OnDetails = Details.Of(() => good());
 			return node;
@@ -81,7 +81,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 		private static void ListGood(GraphBuilder b, StoragePanel panel, StorageGoodSlot slot) {
 			string key = slot.good.name;
 			Func<string> name = () => Spoken.GoodName(slot.good);
-			var head = ControlNodes.Toggle(slot.trackedToggle, name);
+			var head = ControlNodes.Toggle(slot.trackedToggle, name).SaysTracked(() => GameMB.StoragePrefsService.IsTracked(slot.good));
 			b.BeginGroup(BuildingNodes.Id(panel, "good:" + key), Describe(head, () => slot.good));
 
 			Func<string> minimum = () => Loc.T("buildingsservice.goods.minimum");
@@ -95,7 +95,8 @@ namespace ATSAccessibility.Screens.BuildingsService {
 
 		private static void GridGood(GraphBuilder b, StoragePanel panel, SimpleStorageGoodSlot slot) {
 			// The editor that Backspace opens speaks for itself.
-			var node = Describe(ControlNodes.Toggle(slot.toggle, () => Spoken.GoodName(slot.good)), () => slot.good);
+			var node = Describe(ControlNodes.Toggle(slot.toggle, () => Spoken.GoodName(slot.good))
+				.SaysTracked(() => GameMB.StoragePrefsService.IsTracked(slot.good)), () => slot.good);
 			b.AddItem(BuildingNodes.Id(panel, "good:" + slot.good.name), node.WithRightClick(slot.button, () => null));
 		}
 

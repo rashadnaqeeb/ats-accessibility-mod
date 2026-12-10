@@ -111,6 +111,7 @@
   "common.role.submenu": "子選單",
   "common.search.no_match": "{text}，找不到",
   "common.search.cleared": "已清除搜尋",
+  "common.state.untracked": "未追蹤",
   "common.state.disabled": "不可用",
   "common.state.selected": "已選擇",
   "common.value.on": "開啟",

@@ -16,7 +16,6 @@
   "buildingsservice.bait.mode": "Режим приманки",
   "buildingsservice.goods.minimum_value": "запас {amount}",
   "buildingsservice.goods.keep": "Зберігати запас",
-  "buildingsservice.goods.tracked": "відстежується",
   "buildingsservice.effect.inactive": "неактивно",
   "buildingsservice.shrine.used": "усього використань: {count}",
   "buildingsservice.charges.none": "Використань не залишилося"

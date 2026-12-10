@@ -15,7 +15,6 @@
   "buildingsservice.bait.mode": "미끼 모드",
   "buildingsservice.goods.minimum_value": "최소 보유량 {amount}",
   "buildingsservice.goods.keep": "최소 보유량 사용",
-  "buildingsservice.goods.tracked": "추적 중",
   "buildingsservice.effect.inactive": "적용 안 됨",
   "buildingsservice.shrine.used": "사용 횟수: {count}",
   "buildingsservice.charges.none": "남은 사용 없음"

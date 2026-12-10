@@ -111,6 +111,7 @@
   "common.role.submenu": "подменю",
   "common.search.no_match": "{text}, не найдено",
   "common.search.cleared": "Поиск очищен",
+  "common.state.untracked": "Не отслеживается",
   "common.state.disabled": "недоступно",
   "common.state.selected": "выбрано",
   "common.value.on": "включено",

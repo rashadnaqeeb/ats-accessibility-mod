@@ -111,6 +111,7 @@
   "common.role.submenu": "サブメニュー",
   "common.search.no_match": "{text}、該当なし",
   "common.search.cleared": "検索をクリアしました",
+  "common.state.untracked": "追跡しない",
   "common.state.disabled": "利用不可",
   "common.state.selected": "選択中",
   "common.value.on": "オン",

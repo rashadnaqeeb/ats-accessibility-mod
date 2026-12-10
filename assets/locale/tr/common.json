@@ -111,6 +111,7 @@
   "common.role.submenu": "alt menü",
   "common.search.no_match": "{text}, eşleşme yok",
   "common.search.cleared": "Arama temizlendi",
+  "common.state.untracked": "Takip edilmiyor",
   "common.state.disabled": "kullanılamıyor",
   "common.state.selected": "seçili",
   "common.value.on": "açık",

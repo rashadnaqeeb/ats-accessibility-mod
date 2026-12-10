@@ -26,8 +26,6 @@
   "meta.cutscene.title": "カットシーン",
   "meta.rewards.count": "報酬：{count}件",
   "meta.deeds.claimed": "{name}の報酬を獲得",
-  "meta.deeds.untracked": "追跡しない",
-  "meta.deeds.track": "追跡",
   "meta.history.none": "入植地の記録なし",
   "meta.history.won": "勝利",
   "meta.history.lost": "敗北",

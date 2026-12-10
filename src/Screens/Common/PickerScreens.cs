@@ -207,7 +207,7 @@ namespace ATSAccessibility.Screens.Common {
 			// its state is asked of the service the switch writes to.
 			b.Toggle(view.limitToggle.button, () => GameMB.StoragePrefsService.IsLimitActive(view.good.name), () => ControlLabels.RowLabel(view.limitToggle));
 			b.TextField(view.inputField, () => ControlLabels.RowLabel(view.inputField));
-			b.Toggle(view.trackedToggle);
+			b.Toggle(view.trackedToggle).SaysTracked(() => GameMB.StoragePrefsService.IsTracked(view.good));
 			b.Close(view.cancelButton);
 		}
 	}

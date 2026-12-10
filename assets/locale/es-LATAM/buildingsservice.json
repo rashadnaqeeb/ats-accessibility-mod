@@ -15,7 +15,6 @@
   "buildingsservice.bait.mode": "Modo de carnada",
   "buildingsservice.goods.minimum_value": "reserva {amount}",
   "buildingsservice.goods.keep": "Activar reserva",
-  "buildingsservice.goods.tracked": "en seguimiento",
   "buildingsservice.effect.inactive": "inactivo",
   "buildingsservice.shrine.used": "usos totales: {count}",
   "buildingsservice.charges.none": "No quedan usos"

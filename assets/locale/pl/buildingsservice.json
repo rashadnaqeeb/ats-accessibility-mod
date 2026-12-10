@@ -16,7 +16,6 @@
   "buildingsservice.bait.mode": "Tryb zanęty",
   "buildingsservice.goods.minimum_value": "rezerwa {amount}",
   "buildingsservice.goods.keep": "Włącz rezerwę",
-  "buildingsservice.goods.tracked": "śledzone",
   "buildingsservice.effect.inactive": "nieaktywne",
   "buildingsservice.shrine.used": "łącznie użyć: {count}",
   "buildingsservice.charges.none": "Brak pozostałych użyć"

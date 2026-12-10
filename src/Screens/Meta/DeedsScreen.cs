@@ -48,12 +48,12 @@ namespace ATSAccessibility.Screens.Meta {
 					.WithResult(() => slot.nameText.text, name => Loc.T("meta.deeds.claimed", new { name }));
 			else if (GraphBuilderControls.Shown(slot.trackToggle)) {
 				var toggle = slot.trackToggle;
-				node = ControlNodes.Toggle(toggle, () => slot.nameText.text);
+				// Its tooltip only names the switch ("Track"): no description.
+				node = ControlNodes.Toggle(toggle, () => slot.nameText.text).NoDescription().SaysTracked(() => toggle.isOn);
 				// Off is every deed's usual state: only "tracked" is said.
 				var parts = new System.Collections.Generic.List<NodeAnnouncement>(node.Announcements);
-				parts[1] = GraphNodes.ValuePart(() => toggle.isOn ? Loc.T("meta.deeds.track") : null);
+				parts[1] = GraphNodes.ValuePart(() => toggle.isOn ? Loc.T("common.state.tracked") : null);
 				node.Announcements = parts;
-				node.StateText = () => Loc.T(toggle.isOn ? "meta.deeds.track" : "meta.deeds.untracked");
 			} else
 				node = GraphNodes.Text(() => slot.nameText.text);
 			b.AddItem(ControlNodes.Id(slot), node

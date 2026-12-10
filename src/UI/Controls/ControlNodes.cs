@@ -202,6 +202,13 @@ namespace ATSAccessibility.UI.Controls {
 			return Finish(node, owner);
 		}
 
+		/// <summary>A tracking switch (an order, a deed, a good) says "Tracked" or "Not tracked" when
+		/// pressed, not on or off.</summary>
+		public static NodeVtable SaysTracked(this NodeVtable node, Func<bool> tracked) {
+			node.StateText = Unrefused(() => Loc.T(tracked() ? "common.state.tracked" : "common.state.untracked"));
+			return node;
+		}
+
 		/// <summary>A Unity Toggle (the options popup's checkboxes, the order and deed trackers).
 		/// Enter clicks it.</summary>
 		public static NodeVtable Toggle(Toggle toggle, Func<string> label = null)

@@ -16,7 +16,6 @@
   "buildingsservice.bait.mode": "Mode d'amorce",
   "buildingsservice.goods.minimum_value": "réserve {amount}",
   "buildingsservice.goods.keep": "Activer la réserve",
-  "buildingsservice.goods.tracked": "suivie",
   "buildingsservice.effect.inactive": "inactif",
   "buildingsservice.shrine.used": "utilisations au total : {count}",
   "buildingsservice.charges.none": "Aucune utilisation restante"

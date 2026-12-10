@@ -26,7 +26,6 @@
   "meta.cutscene.title": "Przerywnik filmowy",
   "meta.rewards.count": "nagrody: {count}",
   "meta.deeds.claimed": "Odebrano: {name}",
-  "meta.deeds.untracked": "Nieśledzone",
   "meta.history.none": "Nie ma jeszcze żadnych osad",
   "meta.history.won": "wygrana",
   "meta.history.lost": "przegrana",

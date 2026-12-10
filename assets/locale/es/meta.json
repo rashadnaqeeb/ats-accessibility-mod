@@ -26,8 +26,6 @@
   "meta.cutscene.title": "Escena",
   "meta.rewards.count": "recompensas: {count}",
   "meta.deeds.claimed": "Reclamada: {name}",
-  "meta.deeds.untracked": "Sin seguimiento",
-  "meta.deeds.track": "Rastreada",
   "meta.history.none": "Aún no hay asentamientos",
   "meta.history.won": "victoria",
   "meta.history.lost": "derrota",
