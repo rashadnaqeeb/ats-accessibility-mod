@@ -217,9 +217,10 @@ namespace ATSAccessibility.UI.Graph
             return sb.Length > 0 ? sb.ToString() : null;
         }
 
-        // Compared as spoken: one of the two may still have the game's markup.
+        // Compared as spoken: one of the two may still have the game's markup, and the line may
+        // say the description's sentence without its full stop.
         private static bool Says(string line, string text)
-            => TextUtil.StripRichText(line).IndexOf(TextUtil.StripRichText(text), StringComparison.OrdinalIgnoreCase) >= 0;
+            => TextUtil.StripRichText(line).IndexOf(TextUtil.StripRichText(text).Trim().TrimEnd('.'), StringComparison.OrdinalIgnoreCase) >= 0;
 
         /// <summary>Pluggable "n of m" wording (localized by the host); null = no auto positions.</summary>
         public static Func<int, int, string> PositionText;
