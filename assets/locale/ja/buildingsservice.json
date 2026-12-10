@@ -1,6 +1,5 @@
 {
   "buildingsservice.section.services": "サービス",
-  "buildingsservice.section.view": "表示",
   "buildingsservice.house.empty": "空き",
   "buildingsservice.house.locked": "ロック中",
   "buildingsservice.service.free": "物資は不要",

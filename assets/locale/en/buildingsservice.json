@@ -4,7 +4,6 @@
 	"buildingsservice.section.needs": "@GameUI_PoroPanel_Needs_Header Needs",
 	"buildingsservice.section.bait": "@GameUI_FishingHutPanel_BaitHeader Ground Bait",
 	"buildingsservice.section.goods": "@GameUI_MainStoragePanel_Header_Good Goods",
-	"buildingsservice.section.view": "View",
 	"buildingsservice.section.haulers": "@GameUI_StoragePanel_HaulersHeader Haulers",
 	"_buildingsservice.house.empty": "A free place in a house.",
 	"buildingsservice.house.empty": "Empty",

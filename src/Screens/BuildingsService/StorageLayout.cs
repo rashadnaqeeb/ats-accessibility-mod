@@ -16,19 +16,17 @@ using UnityEngine;
 
 namespace ATSAccessibility.Screens.BuildingsService {
 	/// <summary>
-	/// The warehouse panel, one tab at a time: the goods and how their list is shown, the town's
-	/// statistics, its global effects, the haulers' priorities and the abilities brought from the
-	/// world map (the last two only in the main warehouse).
+	/// The warehouse panel, one tab at a time: the goods, the town's statistics, its global effects,
+	/// the haulers' priorities and the abilities brought from the world map (the last two only in
+	/// the main warehouse).
 	///
-	/// The goods come in the two views the panel has. In both, Enter on a good switches its
-	/// tracking on the HUD. In the list view Right opens the good's minimum; in the grid view
-	/// Backspace is the game's right click, which opens its small editor (a screen of its own).
+	/// The goods are always read in the panel's list view, which the mod switches to: the grid view
+	/// holds less. Enter on a good switches its tracking on the HUD; Right opens its minimum.
 	/// </summary>
 	internal static class StorageLayout {
 		public static void Register() => BuildingSections.For<StoragePanel>((sections, panel) => {
 			sections.Add(BuildingSections.Tabs, BuildingSections.Order.Tabs, "buildings.section.tabs", b => CommonSections.Tabs(b, panel.tabsPanel));
 			sections.Add("goods", BuildingSections.Order.Recipes, "buildingsservice.section.goods", b => Goods(b, panel), hintPart: panel.transform.Find("Content/Storage"));
-			sections.Add("view", BuildingSections.Order.Recipes + 20, "buildingsservice.section.view", b => View(b, panel));
 			if (GameData.Has("Eremite.Buildings.UI.HaulersPriorityPanel")) AddHaulers(sections, panel);
 			// The panel holds no field for the parts of the tabs below.
 			var town = Shown<TownStatsPanel>(panel);
@@ -43,6 +41,8 @@ namespace ATSAccessibility.Screens.BuildingsService {
 		// The game lists the goods in no order a listener could use, so they are read by category,
 		// in the game's own order of categories.
 		private static void Goods(GraphBuilder b, StoragePanel panel) {
+			// The list view is the one the mod reads: the panel's own button switches to it.
+			if (GameMB.StoragePrefsService.IsUsingGrid()) Press.Left(panel.listButton);
 			var shown = panel.GetCurrentSlots()
 				// A slot just switched on by a change of view has no good until the panel's next update.
 				.Where(slot => GraphBuilderControls.Shown(slot) && !GoodOf(slot).IsNone())
@@ -50,10 +50,8 @@ namespace ATSAccessibility.Screens.BuildingsService {
 				.OrderBy(group => group.Key.order);
 			foreach (var category in shown) {
 				b.PushContext(category.Key.displayName.Text, null, positions: false);
-				foreach (var slot in category) {
+				foreach (var slot in category)
 					if (slot is StorageGoodSlot listed) ListGood(b, panel, listed);
-					else if (slot is SimpleStorageGoodSlot simple) GridGood(b, panel, simple);
-				}
 				b.PopContext();
 			}
 		}
@@ -93,26 +91,8 @@ namespace ATSAccessibility.Screens.BuildingsService {
 			b.EndGroup();
 		}
 
-		private static void GridGood(GraphBuilder b, StoragePanel panel, SimpleStorageGoodSlot slot) {
-			// The editor that Backspace opens speaks for itself.
-			var node = Describe(ControlNodes.Toggle(slot.toggle, () => Spoken.GoodName(slot.good))
-				.SaysTracked(() => GameMB.StoragePrefsService.IsTracked(slot.good)), () => slot.good);
-			b.AddItem(BuildingNodes.Id(panel, "good:" + slot.good.name), node.WithRightClick(slot.button, () => null));
-		}
 
-		private static void View(GraphBuilder b, StoragePanel panel) {
-			ViewButton(b, panel.listButton, () => !GameMB.StoragePrefsService.IsUsingGrid());
-			ViewButton(b, panel.gridButton, () => GameMB.StoragePrefsService.IsUsingGrid());
-		}
 
-		// The game greys out the button of the view in use. That is "selected", not "disabled", and
-		// Enter on it has nothing to do.
-		private static void ViewButton(GraphBuilder b, Component button, Func<bool> picked) {
-			var node = b.Choice(button, picked);
-			node.Announcements = node.Announcements.Where(part => part.Kind != AnnouncementKinds.Enabled).ToList();
-			var press = node.OnActivate;
-			node.OnActivate = () => { if (!picked()) press(); };
-		}
 
 		// ---- town statistics and global effects ----
 

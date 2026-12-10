@@ -1,6 +1,5 @@
 {
   "buildingsservice.section.goods": "Товары",
-  "buildingsservice.section.view": "Вид",
   "buildingsservice.house.empty": "Свободно",
   "buildingsservice.house.locked": "Заблокировано",
   "buildingsservice.service.free": "Не требует товаров",

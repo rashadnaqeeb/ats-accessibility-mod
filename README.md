@@ -326,7 +326,7 @@ Set the level with Left and Right, choose the goods, and press the start button.
 
 ### Warehouse
 
-Goods, the town's statistics and effects, and in the main warehouse the haulers' priorities and the abilities you brought from the world map. Enter on a good tracks it. Right opens the amount to keep in reserve. In the grid view, that is Backspace.
+Goods, the town's statistics and effects, and in the main warehouse the haulers' priorities and the abilities you brought from the world map. Enter on a good tracks it. Right opens the amount to keep in reserve.
 
 ---
 
