@@ -115,7 +115,7 @@ namespace ATSAccessibility.Looks {
 				case CurrencyMetaRewardModel reward: return reward.currency?.currency != null ? Said("goods/_Meta " + reward.currency.currency.Name) : null;
 				case MetaCurrencyModel currency: return Said("goods/_Meta " + currency.Name);
 				case MenuMapGenerator menu: return Of(menu.skin);
-				case LookKey key: return Said(key.Key);
+				case LookKey key: return key.Key == WholeCityKey ? WholeCity() : Said(key.Key);
 				case NPCPanel speaker: return OfSpeaker(speaker);
 				case Image picture: return OfSeal(picture.sprite);
 				// A window: the figure drawn beside its text.
@@ -284,6 +284,27 @@ namespace ATSAccessibility.Looks {
 			{ "0_Square", "Market" }, { "1_Forge", "BrassForge" }, { "2_Pionieer", "PioneersGate" }, { "3_Archives", "Obsidian Archives" },
 			{ "4_Temple", "Cathedral" }, { "5_FirstDawn", "First Dawn Headquaters" }, { "6_ResearchTower", "Vanguard Spire" },
 		};
+
+		private const string WholeCityKey = "city/whole view";
+
+		// The painted valley shows nothing built: then the first sentence of each part that is, which
+		// says where it stands (built structures in the game's order, then the home once unlocked).
+		private static string WholeCity() {
+			var parts = new List<string> { Said(WholeCityKey) };
+			var built = new List<string>();
+			foreach (var structure in MB.Settings.capitalStructures)
+				if (structure != null && WorldMB.CapitalService.GetStructureLevel(structure) > 0 && City.TryGetValue(structure.Name, out string part))
+					built.Add(structure.Name);
+			built.Sort(string.CompareOrdinal);
+			foreach (string name in built) parts.Add(FirstSentence("city/" + City[name]));
+			if (MB.MetaPerksService.IsHomeEnbabled()) parts.Add(FirstSentence("city/Home"));
+			return Join(parts);
+		}
+
+		private static string FirstSentence(string key) {
+			var look = LookBook.Get(key);
+			return look == null || look.Slots.Count == 0 || look.Slots[0].Count == 0 ? null : look.Slots[0][0].Value;
+		}
 
 		// One that is not built yet is only its icon.
 		private static string OfStructure(CapitalStructureModel structure) =>
