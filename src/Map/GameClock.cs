@@ -39,6 +39,15 @@ namespace ATSAccessibility.Map {
 			else Speak(Loc.T("map.time.cannot_change"));
 		}
 
+		/// <summary>"Paused", or the speed time runs at, as 1 to 4 name it; null at any other speed.</summary>
+		public static string Current() {
+			var time = GameMB.TimeScaleService;
+			if (time.IsPaused()) return Loc.T("map.time.paused");
+			for (int step = 1; step < TimeScaleService.Speeds.Length; step++)
+				if (Mathf.Approximately(time.Scale.Value, TimeScaleService.Speeds[step])) return SpeedName(step);
+			return null;
+		}
+
 		private static string SpeedName(int step) {
 			switch (step) {
 				case 1: return Loc.T("map.time.speed1");

@@ -18,7 +18,7 @@ namespace ATSAccessibility.Screens.Settlement {
 	/// <summary>
 	/// The one-key readouts of the settlement, for the numbers a sighted player sees at a glance
 	/// on the HUD: S the settlement (reputation, impatience, hostility), V the species and their
-	/// resolve, one species a press, T the season and the time left in it, O the orders tracked
+	/// resolve, one species a press, T the season and the time left in it, then the speed or "Paused", O the orders tracked
 	/// on the HUD. On the bare map they are the plain letters. With Alt they work everywhere in a
 	/// settlement, under panels and windows, where letters belong to the type-ahead.
 	///
@@ -131,6 +131,7 @@ namespace ATSAccessibility.Screens.Settlement {
 			yield return StatusStop.SeasonLine();
 			var calendar = HudViews.Get<CalendarDisplay>();
 			if (calendar != null && GameMB.EffectsService.IsSeasonChangeBlocked()) yield return calendar.GetLockTooltipDesc();
+			yield return ATSAccessibility.Map.GameClock.Current();
 		}
 
 		// ---- O ----

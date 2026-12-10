@@ -144,7 +144,7 @@ Every move of the cursor also plays a short sound for what is on the tile. Glade
 
 - S: Reputation, impatience and hostility
 - V: A species' population, free workers and resolve. Press again for the next species.
-- T: Season, time left in it, and the year
+- T: Season, time left in it, the year, and the game speed or Paused
 - O: The orders you track, with their progress
 
 Alt+S, Alt+V, Alt+T and Alt+O do the same from inside menus and building panels, without getting in the way of the menu's search.
