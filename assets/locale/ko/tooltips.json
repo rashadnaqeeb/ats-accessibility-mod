@@ -57,7 +57,6 @@
   "tooltips.recipe.extra": "추가: {good}, 확률 {chance}",
   "tooltips.recipe.produced_in": "생산 장소: {buildings}",
   "tooltips.recipe.obtained_in": "획득 장소: {buildings}",
-  "tooltips.recipe.used_at": "{need}: {buildings}",
   "tooltips.effect.stacks": {
     "other": "{name}, 중첩 {stacks}"
   },

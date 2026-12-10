@@ -59,7 +59,6 @@
   "tooltips.recipe.extra": "Extra: {good}, probabilità {chance}",
   "tooltips.recipe.produced_in": "Si produce tramite: {buildings}",
   "tooltips.recipe.obtained_in": "Si ottiene tramite: {buildings}",
-  "tooltips.recipe.used_at": "{need}: {buildings}",
   "tooltips.effect.stacks": {
     "one": "{name}, {stacks} volta",
     "other": "{name}, {stacks} volte"

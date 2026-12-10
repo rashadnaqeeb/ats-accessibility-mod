@@ -59,7 +59,6 @@
   "tooltips.recipe.extra": "Adicional: {good}, {chance} de probabilidad",
   "tooltips.recipe.produced_in": "Se obtiene en: {buildings}",
   "tooltips.recipe.obtained_in": "Se obtiene en: {buildings}",
-  "tooltips.recipe.used_at": "{need}: {buildings}",
   "tooltips.effect.stacks": {
     "one": "{name}, {stacks} vez",
     "other": "{name}, {stacks} veces"

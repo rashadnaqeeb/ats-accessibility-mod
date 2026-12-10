@@ -60,7 +60,6 @@
   "tooltips.recipe.extra": "Dodatkowo: {good}, szansa {chance}",
   "tooltips.recipe.produced_in": "Produkowane w: {buildings}",
   "tooltips.recipe.obtained_in": "Pozyskiwane w: {buildings}",
-  "tooltips.recipe.used_at": "{need}: {buildings}",
   "tooltips.effect.stacks": {
     "one": "{name}, {stacks} raz",
     "few": "{name}, {stacks} razy",

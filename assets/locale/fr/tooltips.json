@@ -58,7 +58,6 @@
   "tooltips.recipe.extra": "Bonus : {good}, {chance} de chances",
   "tooltips.recipe.produced_in": "Production : {buildings}",
   "tooltips.recipe.obtained_in": "Obtention : {buildings}",
-  "tooltips.recipe.used_at": "{need} : {buildings}",
   "tooltips.effect.stacks": {
     "one": "{name}, {stacks} fois",
     "other": "{name}, {stacks} fois"

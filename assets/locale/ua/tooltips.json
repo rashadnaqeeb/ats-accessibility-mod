@@ -59,7 +59,6 @@
   "tooltips.recipe.extra": "Додатково: {good}, шанс {chance}",
   "tooltips.recipe.produced_in": "Виробляють: {buildings}",
   "tooltips.recipe.obtained_in": "Виробляють: {buildings}",
-  "tooltips.recipe.used_at": "{need}: {buildings}",
   "tooltips.effect.stacks": {
     "one": "{name}, {stacks} раз",
     "few": "{name}, {stacks} рази",

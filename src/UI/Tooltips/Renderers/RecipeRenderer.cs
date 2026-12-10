@@ -87,10 +87,13 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (makers.Count == 0) return;
 			// The game's words, from the descriptions of its goods.
 			string where = string.Join(", ", names);
-			if (need != null) makers.Insert(0, need);
-			doc.Line(need != null ? Loc.T("tooltips.recipe.used_at", new {
-					need = Localization.LocalizationManager.Language == "en" ? need.DisplayName.ToLowerInvariant() : need.DisplayName, buildings = where })
-				: thing is WorkshopRecipeModel ? Loc.T("tooltips.recipe.produced_in", new { buildings = where })
+			if (need != null) {
+				// The game's own tooltip for the need: where it is fulfilled, what it requires, what it gives.
+				makers.Insert(0, need);
+				doc.Line(need.Description, makers.ToArray());
+				return;
+			}
+			doc.Line(thing is WorkshopRecipeModel ? Loc.T("tooltips.recipe.produced_in", new { buildings = where })
 				: Loc.T("tooltips.recipe.obtained_in", new { buildings = where }), makers.ToArray());
 		}
 

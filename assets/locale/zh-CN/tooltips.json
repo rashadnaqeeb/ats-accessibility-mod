@@ -57,7 +57,6 @@
   "tooltips.recipe.extra": "额外：{good}，几率 {chance}",
   "tooltips.recipe.produced_in": "生产于：{buildings}",
   "tooltips.recipe.obtained_in": "获取自：{buildings}",
-  "tooltips.recipe.used_at": "{need}：{buildings}",
   "tooltips.effect.stacks": {
     "other": "{name}，{stacks} 层"
   },

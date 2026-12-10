@@ -59,7 +59,6 @@
   "tooltips.recipe.extra": "Navíc: {good}, šance {chance}",
   "tooltips.recipe.produced_in": "Vyrábí: {buildings}",
   "tooltips.recipe.obtained_in": "Zdrojové budovy: {buildings}",
-  "tooltips.recipe.used_at": "{need}: {buildings}",
   "tooltips.effect.stacks": {
     "one": "{name}, {stacks} krát",
     "few": "{name}, {stacks} krát",

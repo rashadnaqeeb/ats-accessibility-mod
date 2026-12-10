@@ -58,7 +58,6 @@
   "tooltips.recipe.extra": "追加：{good}、確率 {chance}",
   "tooltips.recipe.produced_in": "生産施設：{buildings}",
   "tooltips.recipe.obtained_in": "採集施設：{buildings}",
-  "tooltips.recipe.used_at": "{need}：{buildings}",
   "tooltips.effect.stacks": {
     "other": "{name}、スタック {stacks}"
   },
