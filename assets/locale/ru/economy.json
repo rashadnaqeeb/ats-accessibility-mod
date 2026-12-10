@@ -104,7 +104,6 @@
   "economy.recipes.ingredient_none": "нет",
   "economy.recipes.lacking": "не хватает",
   "economy.recipes.recipes_for": "Рецептуры: {name}",
-  "economy.recipes.show_related": "Показать связанные товары",
   "economy.recipes.go": "Перейти к зданию",
   "economy.recipes.not_built": "не построено",
   "economy.recipes.no_blueprint": "нет чертежа",

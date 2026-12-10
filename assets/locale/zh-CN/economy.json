@@ -94,7 +94,6 @@
   "economy.recipes.ingredient": "原料：{goods}",
   "economy.recipes.lacking": "不足",
   "economy.recipes.recipes_for": "{name} 的配方",
-  "economy.recipes.show_related": "显示相关物品",
   "economy.recipes.go": "前往建筑",
   "economy.recipes.not_built": "未建造",
   "economy.recipes.no_blueprint": "无蓝图",

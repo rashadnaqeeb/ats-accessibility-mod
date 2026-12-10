@@ -104,7 +104,6 @@
   "economy.recipes.ingredient_none": "Немає",
   "economy.recipes.lacking": "недостатньо",
   "economy.recipes.recipes_for": "Рецептури: {name}",
-  "economy.recipes.show_related": "Показати пов'язані товари",
   "economy.recipes.go": "Перейти до будівлі",
   "economy.recipes.not_built": "не побудовано",
   "economy.recipes.no_blueprint": "немає креслення",

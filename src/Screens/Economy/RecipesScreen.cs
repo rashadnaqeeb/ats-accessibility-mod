@@ -30,8 +30,8 @@ namespace ATSAccessibility.Screens.Economy {
 	///
 	/// A good is a tree group, and its expansion is the game's own: Right, Left or Enter press the
 	/// slot's expand button, and the group is open while the slot is. Expanding picks the first
-	/// recipe in the game, which fills the related goods. Inside are the limits, then one group
-	/// per recipe: a built workshop's is the recipe's switch (Enter turns it on or off) and holds
+	/// recipe in the game, which fills the related goods; after that they show the recipe whose
+	/// group focus is inside. Inside are the limits, then one group per recipe: a built workshop's is the recipe's switch (Enter turns it on or off) and holds
 	/// the workshop's own limit and ingredients; one not built yet only shows the recipe and, with
 	/// its blueprint, a Build button.
 	///
@@ -51,6 +51,36 @@ namespace ATSAccessibility.Screens.Economy {
 
 		// What the game was asked to show and does not list, said after the window's name.
 		private string _missing;
+
+		// The recipes' groups of the last build, by their ids: the related goods follow the one
+		// focus is inside.
+		private static readonly Dictionary<ControlId, IRecipeSlot> _recipes = new Dictionary<ControlId, IRecipeSlot>();
+
+		public override void OnUpdate() {
+			base.OnUpdate();
+			var popup = View;
+			var navigator = Navigation.Active as GraphNavigator;
+			if (popup == null || navigator == null) return;
+			foreach (var id in navigator.FocusedGroups) {
+				if (!_recipes.TryGetValue(id, out var slot) || slot == null) continue;
+				// The game's own pick, as a click on the recipe's row makes it. A pooled slot that was
+				// the picked one before it was reused is still the game's current one but no longer
+				// lit: the game ignores it until the pick is cleared.
+				if (!Picked(slot)) {
+					popup.ClearPick();
+					popup.OnSlotInteraction(slot);
+				}
+				return;
+			}
+		}
+
+		private static bool Picked(IRecipeSlot slot) {
+			switch (slot) {
+				case RecipesPopupWorkshopSlot workshop: return workshop.highlight.isOn;
+				case RecipesPopupWorkshopPreviewSlot preview: return preview.highlight.isOn;
+				default: return true;
+			}
+		}
 
 		public override void OnPush() {
 			_opened = _missing = null;
@@ -86,6 +116,7 @@ namespace ATSAccessibility.Screens.Economy {
 		}
 
 		protected override void Build(GraphBuilder b, RecipesPopup popup) {
+			_recipes.Clear();
 			Goods(b, popup);
 			if (_opened != null) b.SetStart(GoodId(_opened));
 			Related(b, popup);
@@ -285,6 +316,7 @@ namespace ATSAccessibility.Screens.Economy {
 			var head = ControlNodes.Toggle(view.toggleButton, () => state.active, () => slot.buildingNameText.text);
 			Describe(head, owner, recipe, slot.workshop.Base);
 			head.WithValue(() => RecipeSections.Cost(view.ingredientsSlots), live: false);
+			_recipes[ControlId.Structural(key)] = slot;
 			b.BeginGroup(ControlId.Structural(key), head);
 			Output(b, key, () => view.goodSlot.good, view.timeText);
 			if (GraphBuilderControls.Shown(view.limitPanel)) {
@@ -310,7 +342,6 @@ namespace ATSAccessibility.Screens.Economy {
 				Follow(node, popup, product, SearchType.Result);
 				b.AddItem(ControlId.Structural(key + ":product"), node.WithDetails(Details.Of(recipe.producedGood)));
 			}
-			ShowRelated(b, key, slot.button, slot.highlight);
 			// The game closes the window and opens the building.
 			b.AddItem(ControlId.Structural(key + ":go"),
 				ControlNodes.Button(slot.previewButton, () => Loc.T("economy.recipes.go")).WithDetails(Details.Of(slot.workshop.Base)));
@@ -327,6 +358,7 @@ namespace ATSAccessibility.Screens.Economy {
 			Describe(head, owner, recipe);
 			// What one run costs, every alternative named, as on the recipe's page.
 			head.WithValue(() => ATSAccessibility.UI.Tooltips.Renderers.Recipes.Ingredients(recipe), live: false);
+			_recipes[ControlId.Structural(key)] = slot;
 			b.BeginGroup(ControlId.Structural(key), head);
 			Output(b, key, () => view.finalGood.good, view.timeText);
 			// Clicking one of these in the game only changes which alternative it pictures: the line
@@ -336,7 +368,6 @@ namespace ATSAccessibility.Screens.Economy {
 				b.Line(key + ":ingredient:" + i, () => Loc.T("economy.recipes.ingredient", new { goods = Details.NameOf(set) }))
 					.WithDetails(Details.Of(set));
 			}
-			ShowRelated(b, key, slot.button, slot.highlight);
 			if (GraphBuilderControls.Shown(slot.buildButton))
 				b.AddItem(ControlId.Structural(key + ":build"),
 					ControlNodes.Button(slot.buildButton, () => Loc.T("economy.recipes.build")).WithDetails(Details.Of(slot.workshop)));
@@ -378,18 +409,6 @@ namespace ATSAccessibility.Screens.Economy {
 				foreach (var option in options)
 					if (option.allowed && option.priority == priority) names.Add(Details.NameOf(option.good));
 			return names.Count == 0 ? Loc.T("economy.recipes.ingredient_none") : string.Join(", ", names);
-		}
-
-		// The click on the recipe's row: it fills the related goods. The game ignores it when the row
-		// is a pooled slot that was the picked one before it was reused; that must be heard.
-		private static void ShowRelated(GraphBuilder b, string key, Component button, UIHighlight highlight) {
-			var node = ControlNodes.Choice(button, () => highlight.isOn, () => Loc.T("economy.recipes.show_related"));
-			var press = node.OnActivate;
-			node.OnActivate = () => {
-				press();
-				if (!highlight.isOn) ControlNodes.Refuse();
-			};
-			b.AddItem(ControlId.Structural(key + ":related"), node);
 		}
 
 		// ---- the goods related to the picked recipe ----

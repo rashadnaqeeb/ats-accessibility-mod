@@ -94,7 +94,6 @@
   "economy.recipes.ingredient": "재료: {goods}",
   "economy.recipes.lacking": "부족",
   "economy.recipes.recipes_for": "{name} 제조법",
-  "economy.recipes.show_related": "관련 물품 보기",
   "economy.recipes.go": "건물로 이동",
   "economy.recipes.not_built": "건설 안 됨",
   "economy.recipes.no_blueprint": "설계도 없음",

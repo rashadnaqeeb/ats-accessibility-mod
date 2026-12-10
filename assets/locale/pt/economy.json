@@ -99,7 +99,6 @@
   "economy.recipes.ingredient": "Ingrediente: {goods}",
   "economy.recipes.lacking": "insuficiente",
   "economy.recipes.recipes_for": "Receitas para {name}",
-  "economy.recipes.show_related": "Mostrar materiais relacionados",
   "economy.recipes.go": "Ir para a construção",
   "economy.recipes.not_built": "não construída",
   "economy.recipes.no_blueprint": "sem Projeto",

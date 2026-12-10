@@ -96,7 +96,6 @@
   "economy.recipes.ingredient_none": "Nincs",
   "economy.recipes.lacking": "nincs elég",
   "economy.recipes.recipes_for": "Receptek: {name}",
-  "economy.recipes.show_related": "Kapcsolódó áruk megjelenítése",
   "economy.recipes.go": "Ugrás az épülethez",
   "economy.recipes.not_built": "nincs megépítve",
   "economy.recipes.no_blueprint": "nincs tervrajz",

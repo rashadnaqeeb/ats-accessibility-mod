@@ -222,6 +222,13 @@ namespace ATSAccessibility.UI {
 		internal GraphRender CurrentRender => _graph?.Current;
 		internal ControlId FocusedNodeId => _graph?.CurrentNode?.Id;
 
+		/// <summary>The groups focus is inside, the nearest first.</summary>
+		internal IEnumerable<ControlId> FocusedGroups {
+			get {
+				for (var group = _graph?.CurrentNode?.Parent; group != null; group = group.Parent) yield return group.Id;
+			}
+		}
+
 		/// <summary>The Tab stop focus is in, or null.</summary>
 		internal object FocusedStop => _graph?.CurrentNode?.StopKey;
 

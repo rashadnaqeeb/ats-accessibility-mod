@@ -102,7 +102,6 @@
   "economy.recipes.ingredient": "Přísada: {goods}",
   "economy.recipes.lacking": "nedostatek",
   "economy.recipes.recipes_for": "Recepty na výrobu: {name}",
-  "economy.recipes.show_related": "Zobrazit související zboží",
   "economy.recipes.go": "Přejít k budově",
   "economy.recipes.not_built": "nepostaveno",
   "economy.recipes.no_blueprint": "chybí nákres",

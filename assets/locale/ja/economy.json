@@ -94,7 +94,6 @@
   "economy.recipes.ingredient": "素材：{goods}",
   "economy.recipes.lacking": "不足",
   "economy.recipes.recipes_for": "{name}のレシピ",
-  "economy.recipes.show_related": "関連する物資を表示",
   "economy.recipes.go": "建物へ移動",
   "economy.recipes.not_built": "未建設",
   "economy.recipes.no_blueprint": "設計図なし",

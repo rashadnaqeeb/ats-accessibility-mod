@@ -98,7 +98,6 @@
   "economy.recipes.ingredient": "Ingrediente: {goods}",
   "economy.recipes.lacking": "no alcanza",
   "economy.recipes.recipes_for": "Recetas para {name}",
-  "economy.recipes.show_related": "Mostrar bienes relacionados",
   "economy.recipes.go": "Ir a la edificación",
   "economy.recipes.not_built": "sin construir",
   "economy.recipes.no_blueprint": "sin plano",

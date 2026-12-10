@@ -114,7 +114,6 @@
 	"economy.recipes.ingredient_none": "@Common_None_NoDash None",
 	"economy.recipes.lacking": "not enough",
 	"economy.recipes.recipes_for": "Recipes for {name}",
-	"economy.recipes.show_related": "Show related goods",
 	"economy.recipes.go": "Go to building",
 	"economy.recipes.build": "@GameUI_RecipesPopup_BuildButton Build",
 	"economy.recipes.not_built": "not built",

@@ -103,7 +103,6 @@
   "economy.recipes.ingredient": "Składnik: {goods}",
   "economy.recipes.lacking": "za mało",
   "economy.recipes.recipes_for": "Przepisy: {name}",
-  "economy.recipes.show_related": "Pokaż powiązane towary",
   "economy.recipes.go": "Przejdź do budynku",
   "economy.recipes.not_built": "nie zbudowano",
   "economy.recipes.no_blueprint": "brak planu budynku",

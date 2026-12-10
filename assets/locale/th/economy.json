@@ -94,7 +94,6 @@
   "economy.recipes.ingredient": "วัตถุดิบ: {goods}",
   "economy.recipes.lacking": "ไม่พอ",
   "economy.recipes.recipes_for": "สูตรของ {name}",
-  "economy.recipes.show_related": "แสดงสินค้าที่เกี่ยวข้อง",
   "economy.recipes.go": "ไปที่สิ่งปลูกสร้าง",
   "economy.recipes.not_built": "ยังไม่ได้สร้าง",
   "economy.recipes.no_blueprint": "ไม่มีพิมพ์เขียว",
