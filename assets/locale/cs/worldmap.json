@@ -1,6 +1,7 @@
 {
   "worldmap.fact": "{label}: {value}",
   "worldmap.bind.readout.embark": "Možnost výpravy a směr k poslední osadě",
+  "worldmap.bind.cursor.lastTown": "Přesunout kurzor na poslední osadu",
   "worldmap.bind.readout.cycle": "Informace o cyklu",
   "worldmap.bind.readout.cycleAnywhere": "Informace o cyklu z jakékoli nabídky mapy světa",
   "worldmap.bind.readout.seals": "Informace o pečetích",

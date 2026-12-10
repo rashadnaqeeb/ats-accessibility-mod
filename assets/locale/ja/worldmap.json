@@ -1,6 +1,7 @@
 {
   "worldmap.fact": "{label}：{value}",
   "worldmap.bind.readout.embark": "入植の可否と最後の街への方角",
+  "worldmap.bind.cursor.lastTown": "カーソルを最後の街へ移動",
   "worldmap.bind.readout.cycle": "周期の情報",
   "worldmap.bind.readout.cycleAnywhere": "周期の情報、ワールドマップのどのメニューからでも",
   "worldmap.bind.readout.seals": "封印の情報",

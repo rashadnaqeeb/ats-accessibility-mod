@@ -390,6 +390,7 @@ The world map is made of hexes, and the arrow keys do not move on it. Instead yo
 - Shift+I: The same, as a page of details
 - F2: What the hex looks like
 - D: Whether you can embark here, how far a caravan can go, and the way to the town it would leave from
+- Shift+D: Move the cursor to that town
 - K: Your coordinates. The Smoldering City is 0, 0. One hex north is 0, 1, and one hex north-east is 1, 0.5.
 - H: Go to the Smoldering City
 - Alt+H: Hear the way to it

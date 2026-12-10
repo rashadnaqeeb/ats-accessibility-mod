@@ -1,6 +1,7 @@
 {
   "worldmap.fact": "{label}: {value}",
   "worldmap.bind.readout.embark": "Reisestatus und Weg zur letzten Stadt",
+  "worldmap.bind.cursor.lastTown": "Cursor zur letzten Stadt bewegen",
   "worldmap.bind.readout.cycle": "Zyklusinfo",
   "worldmap.bind.readout.cycleAnywhere": "Zyklusinfo, aus jedem Weltkartenmenü",
   "worldmap.bind.readout.seals": "Siegelinfo",

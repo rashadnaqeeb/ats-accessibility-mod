@@ -1,6 +1,7 @@
 {
   "worldmap.fact": "{label}: {value}",
   "worldmap.bind.readout.embark": "Indulási állapot és az utolsó város iránya",
+  "worldmap.bind.cursor.lastTown": "Kurzor az utolsó városra",
   "worldmap.bind.readout.cycle": "Ciklus adatai",
   "worldmap.bind.readout.cycleAnywhere": "Ciklus adatai a világtérkép bármely menüjéből",
   "worldmap.bind.readout.seals": "Pecsétek adatai",

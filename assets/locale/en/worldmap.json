@@ -4,6 +4,8 @@
 	"worldmap.fact": "{label}: {value}",
 
 	"worldmap.bind.readout.embark": "Embark status and direction to the last town",
+	"_worldmap.bind.cursor.lastTown": "A key: moves the world map cursor to the town a caravan leaves from (the last town founded, or the Smoldering City).",
+	"worldmap.bind.cursor.lastTown": "Move cursor to the last town",
 	"worldmap.bind.readout.cycle": "Cycle info",
 	"worldmap.bind.readout.cycleAnywhere": "Cycle info from any world map menu",
 	"worldmap.bind.readout.seals": "Seal info",

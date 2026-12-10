@@ -1,6 +1,7 @@
 {
   "worldmap.fact": "{label}: {value}",
   "worldmap.bind.readout.embark": "สถานะการออกเดินทางและทางไปเมืองล่าสุด",
+  "worldmap.bind.cursor.lastTown": "ย้ายเคอร์เซอร์ไปที่เมืองล่าสุด",
   "worldmap.bind.readout.cycle": "ข้อมูลวัฏจักร",
   "worldmap.bind.readout.cycleAnywhere": "ข้อมูลวัฏจักรจากเมนูใดก็ได้ในแผนที่โลก",
   "worldmap.bind.readout.seals": "ข้อมูลผนึก",

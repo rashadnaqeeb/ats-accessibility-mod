@@ -12,7 +12,7 @@ namespace ATSAccessibility.Screens.WorldMap {
 	/// <summary>
 	/// The world map's one-key tools, live while the hex cursor has the keyboard:
 	/// D whether the cursor's hex can be embarked on and the way to the town a caravan leaves
-	/// from, T the cycle, S the seals, R the citadel resources, L the citadel level, Shift+E the
+	/// from, Shift+D the cursor to that town, T the cycle, S the seals, R the citadel resources, L the citadel level, Shift+E the
 	/// game's own end-of-cycle button.
 	///
 	/// T, S, R and L also work with Alt everywhere on the world map, under the embark screen and
@@ -24,6 +24,9 @@ namespace ATSAccessibility.Screens.WorldMap {
 		public static void RegisterInput() {
 			HexMap.Keys.Register("worldmap.readout.embark", "worldmap.bind.readout.embark",
 				() => Say(One(WorldReadouts.Embark(HexMap.Cursor.Hex)))).AddBinding(Key.D);
+			// Shift+D: to the town a caravan leaves from, the one D gives the way to.
+			HexMap.Keys.Register("worldmap.cursor.lastTown", "worldmap.bind.cursor.lastTown",
+				() => Map.Scanner.Scanners.World.JumpCursor(Map.Scanner.WorldScanner.Pos(WorldMB.WorldMapService.FindLastTown().field))).AddBinding(Key.D, shift: true);
 			Readout("cycle", "worldmap.bind.readout.cycle", "worldmap.bind.readout.cycleAnywhere", Key.T, () => One(WorldReadouts.Cycle()));
 			Readout("seals", "worldmap.bind.readout.seals", "worldmap.bind.readout.sealsAnywhere", Key.S, WorldReadouts.Seals);
 			Readout("currencies", "worldmap.bind.readout.currencies", "worldmap.bind.readout.currenciesAnywhere", Key.R, WorldReadouts.Currencies);

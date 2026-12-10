@@ -1,6 +1,7 @@
 {
   "worldmap.fact": "{label}：{value}",
   "worldmap.bind.readout.embark": "啟程狀態與到上一座城鎮的方向",
+  "worldmap.bind.cursor.lastTown": "將游標移到上一座城鎮",
   "worldmap.bind.readout.cycle": "循環資訊",
   "worldmap.bind.readout.cycleAnywhere": "循環資訊，在任何世界地圖選單",
   "worldmap.bind.readout.seals": "封印資訊",

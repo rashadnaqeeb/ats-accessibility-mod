@@ -1,6 +1,7 @@
 {
   "worldmap.fact": "{label}: {value}",
   "worldmap.bind.readout.embark": "Чи можна вирушити та шлях до останнього поселення",
+  "worldmap.bind.cursor.lastTown": "Перемістити курсор до останнього поселення",
   "worldmap.bind.readout.cycle": "Відомості про цикл",
   "worldmap.bind.readout.cycleAnywhere": "Відомості про цикл з будь-якого меню мапи світу",
   "worldmap.bind.readout.seals": "Відомості про печатки",

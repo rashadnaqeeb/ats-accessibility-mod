@@ -1,6 +1,7 @@
 {
   "worldmap.fact": "{label}: {value}",
   "worldmap.bind.readout.embark": "Possibilità di partire e direzione dell'ultima città",
+  "worldmap.bind.cursor.lastTown": "Sposta il cursore sull'ultima città",
   "worldmap.bind.readout.cycle": "Informazioni sul ciclo",
   "worldmap.bind.readout.cycleAnywhere": "Informazioni sul ciclo da ogni menu della mappa del mondo",
   "worldmap.bind.readout.seals": "Informazioni sui sigilli",

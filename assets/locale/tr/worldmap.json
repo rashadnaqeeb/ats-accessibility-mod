@@ -1,6 +1,7 @@
 {
   "worldmap.fact": "{label}: {value}",
   "worldmap.bind.readout.embark": "Yola çıkma durumu ve son kasabanın yönü",
+  "worldmap.bind.cursor.lastTown": "İmleci son kasabaya taşı",
   "worldmap.bind.readout.cycle": "Döngü bilgisi",
   "worldmap.bind.readout.cycleAnywhere": "Herhangi bir dünya haritası menüsünden döngü bilgisi",
   "worldmap.bind.readout.seals": "Mühür bilgisi",

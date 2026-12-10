@@ -1,6 +1,7 @@
 {
   "worldmap.fact": "{label}: {value}",
   "worldmap.bind.readout.embark": "Możliwość wyruszenia i kierunek do ostatniego miasta",
+  "worldmap.bind.cursor.lastTown": "Przenieś kursor do ostatniego miasta",
   "worldmap.bind.readout.cycle": "Informacje o Cyklu",
   "worldmap.bind.readout.cycleAnywhere": "Informacje o Cyklu z dowolnego menu mapy świata",
   "worldmap.bind.readout.seals": "Informacje o Pieczęciach",

@@ -1,6 +1,7 @@
 {
   "worldmap.fact": "{label}: {value}",
   "worldmap.bind.readout.embark": "Возможность отправиться и направление к последнему поселению",
+  "worldmap.bind.cursor.lastTown": "Переместить курсор к последнему поселению",
   "worldmap.bind.readout.cycle": "Сведения о цикле",
   "worldmap.bind.readout.cycleAnywhere": "Сведения о цикле из любого меню карты мира",
   "worldmap.bind.readout.seals": "Сведения о печатях",

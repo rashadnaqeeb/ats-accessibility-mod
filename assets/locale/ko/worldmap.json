@@ -1,6 +1,7 @@
 {
   "worldmap.fact": "{label}: {value}",
   "worldmap.bind.readout.embark": "착수 가능 여부와 마지막 마을 방향",
+  "worldmap.bind.cursor.lastTown": "커서를 마지막 마을로 이동",
   "worldmap.bind.readout.cycle": "주기 정보",
   "worldmap.bind.readout.cycleAnywhere": "주기 정보, 세계 지도의 모든 메뉴에서",
   "worldmap.bind.readout.seals": "봉인 정보",

@@ -1,6 +1,7 @@
 {
   "worldmap.fact": "{label}: {value}",
   "worldmap.bind.readout.embark": "Condição de embarque e direção da última colônia",
+  "worldmap.bind.cursor.lastTown": "Mover o cursor para a última colônia",
   "worldmap.bind.readout.cycle": "Informações do Ciclo",
   "worldmap.bind.readout.cycleAnywhere": "Informações do Ciclo, de qualquer menu do Mapa do Mundo",
   "worldmap.bind.readout.seals": "Informações dos Selos",

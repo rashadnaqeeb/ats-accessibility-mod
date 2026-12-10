@@ -1,6 +1,7 @@
 {
   "worldmap.fact": "{label}：{value}",
   "worldmap.bind.readout.embark": "能否出发，以及最近建立的城镇的方向",
+  "worldmap.bind.cursor.lastTown": "将光标移到最近建立的城镇",
   "worldmap.bind.readout.cycle": "循环信息",
   "worldmap.bind.readout.cycleAnywhere": "循环信息，世界地图任何菜单",
   "worldmap.bind.readout.seals": "封印信息",
