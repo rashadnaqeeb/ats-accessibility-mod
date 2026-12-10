@@ -80,7 +80,14 @@ namespace ATSAccessibility.Screens.Buildings {
 
 		// Escape: the panel has no close button; the base sends it the game's own Back(). The game
 		// plays the panel's closing sound only for a right click, so Escape plays it here.
+		// The map's cursor comes to the building the panel shows last, where Period and Comma
+		// went on to another one.
 		protected override void Close(BuildingPanel panel) {
+			var building = BuildingPanel.currentBuilding;
+			var map = ATSAccessibility.Map.SettlementMap.Cursor;
+			var tile = map?.Tile;
+			if (map != null && building != null && (tile == null || tile.Hidden || !ReferenceEquals(tile.Building, building)))
+				map.JumpTo(building.Field, announce: false);
 			base.Close(panel);
 			if (!IsShown(panel)) panel.PlayHideSound();
 		}
