@@ -31,7 +31,8 @@ namespace ATSAccessibility.Map.Tools {
 			keys.Register(Move, "maptools.bind.move", MoveHere).AddBinding(Key.M);
 			keys.Register(Rotate, "maptools.bind.rotate", () => RotateHere(clockwise: true)).AddBinding(Key.R);
 			keys.Register(Mirror, "maptools.bind.mirror", MirrorHere).AddBinding(Key.F);
-			keys.Register(Destroy, "maptools.bind.destroy", DestroyHere).AddBinding(Key.Space, shift: true);
+			// With Shift held the game removes a building without asking, as its popup says.
+			keys.Register(Destroy, "maptools.bind.destroy", DestroyHere).AddBinding(Key.Delete).AddBinding(Key.Delete, shift: true);
 			keys.Register("settlement.tools.copy", "maptools.bind.copy", CopyHere).AddBinding(Key.C);
 			keys.Register("settlement.tools.sleep", "maptools.bind.sleep", SleepHere).AddBinding(Key.D, ctrl: true);
 			keys.Register(Entrance, "maptools.bind.entrance", EntranceHere).AddBinding(Key.E);
@@ -98,7 +99,7 @@ namespace ATSAccessibility.Map.Tools {
 
 		// ---- a removal the game is asking about ----
 
-		// The thing Shift+Space asked the game to remove, until the game has removed it or the
+		// The thing Delete asked the game to remove, until the game has removed it or the
 		// player has said no in the game's popup. Only to say "removed" when it goes.
 		private static UnityEngine.Object _removing;
 		private static Vector2Int _removingAt;
@@ -121,7 +122,7 @@ namespace ATSAccessibility.Map.Tools {
 			bool gone = _removing == null || there == null || !ReferenceEquals(there.Object, _removing);
 			if (gone) {
 				_removing = null;
-				// The answer to the player's Shift+Space interrupts. After their Yes in the game's
+				// The answer to the player's Delete interrupts. After their Yes in the game's
 				// popup it follows the "Map" the closing popup leaves behind, and does not cut it.
 				Tts.Speak(Loc.T("maptools.destroy.removed", new { name = _removingName }), interrupt: !_removingAsked);
 			} else if (Eremite.MB.PopupsService.AnyPopupActive()) {
@@ -319,7 +320,7 @@ namespace ATSAccessibility.Map.Tools {
 				: Loc.T("maptools.building.none"));
 		}
 
-		// Shift+Space: what a click with the game's removal tool does to the thing under it. Each
+		// Delete: what a click with the game's removal tool does to the thing under it. Each
 		// kind has its own handler, which asks with the game's own confirmation popup (unless the
 		// building needs none), plays the game's sound and refunds as the game does.
 		private static void DestroyHere() {
@@ -342,10 +343,10 @@ namespace ATSAccessibility.Map.Tools {
 						return;
 					}
 					if (!building.CanBeDestroyed()) MapToolsRegistration.Say(Loc.T("maptools.destroy.cannot", new { name }));
-					// The key is Shift+Space, and the game skips its "Are you sure?" popup while its
-					// "more" modifier (Shift) is held: the question is asked whatever the key.
-					// DestroyBuilding plays the failed sound itself when it refuses.
-					if (!HeldModifiers.WithoutMore(building.DestroyBuilding)) { UI.Controls.ControlNodes.Refuse(); return; }
+					// The game skips its "Are you sure?" popup while its "more" modifier (Shift) is
+					// held, so Shift+Delete removes at once. DestroyBuilding plays the failed sound
+					// itself when it refuses.
+					building.DestroyBuilding();
 					Removing(building, tile.Position, name);
 					break;
 				}

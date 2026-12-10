@@ -9,8 +9,8 @@ namespace ATSAccessibility.Map.Tools {
 	/// reading that Shift as its own "more" modifier.
 	///
 	/// The game's handlers ask its input service, at the moment they run, whether the modifier is
-	/// held: removing a building with it held skips the "Are you sure?" popup. The mod's remove key
-	/// is Shift+Space, so without this every removal would skip the question. For the length of
+	/// held, and a key of the mod's such as Shift and a letter would otherwise be read as a
+	/// modified click. For the length of
 	/// one call the service answers that the modifier is not held. One patch, on
 	/// <c>InputService.IsTriggering</c>, removed in <see cref="Dispose"/>.
 	/// </summary>

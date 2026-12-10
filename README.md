@@ -189,7 +189,7 @@ Choose a building in Build, or press C on one you already have. You are now in b
 - D: What the building would reach from here. For a gathering camp, this is the resources in range.
 - Space: Place it, and keep placing more
 - Enter: Place it and finish
-- Shift+Space: Remove what is under the cursor, such as a road you laid in the wrong place
+- Delete: Remove what is under the cursor, such as a road you laid in the wrong place
 - Escape: Stop placing
 
 Roads and farm fields are laid one tile at a time: Space on each tile, then Enter or Escape when you are done. If you cannot afford another, or you have reached the building's limit, the mod tells you.
@@ -203,7 +203,7 @@ With the cursor on a building:
 - R and F: Rotate and mirror it where it stands
 - C: Place another one, turned the same way
 - Ctrl+D: Deactivate or activate it
-- Shift+Space: Destroy it. The game asks first. This also removes gathering nodes, fishing ponds and geysers.
+- Delete: Destroy it. The game asks first; Shift+Delete destroys it without asking. This also removes gathering nodes, fishing ponds and geysers.
 - E: Where its entrance is. This is where workers come and go.
 - D: What it reaches. Gathering camps name the resources in range, production buildings their suppliers and the nearest warehouse, and houses their hearth. You can also press D on a tree, node, pond or fertile soil for the reverse: which of your buildings reach it.
 - B: Blightrot Cysts here, or the way to the nearest ones, with the total and the predicted corruption

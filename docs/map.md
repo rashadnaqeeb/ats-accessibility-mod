@@ -106,7 +106,7 @@ The world map has one geometry, `HexGeometry` in `src/Map` (arithmetic and tests
 ## What the map tools registered
 
 - Mode keys, shared by all modes: Space `settlement.mode.place`, Enter `settlement.mode.finish`, Tab `settlement.mode.toggle`, C `settlement.mode.all`. Reuse them in a new mode; do not register a second key on those chords.
-- Map keys: M, R, Shift+R, F, C (copy the building), Ctrl+D (pause it), P and Ctrl+P (rain engines), B (blight), X, E, D, W, Ctrl / Shift / Alt with 0 to 9 (numbered bookmarks), Comma and Period (plain, Shift), Shift+Space.
+- Map keys: M, R, Shift+R, F, C (copy the building), Ctrl+D (pause it), P and Ctrl+P (rain engines), B (blight), X, E, D, W, Ctrl / Shift / Alt with 0 to 9 (numbered bookmarks), Comma and Period (plain, Shift), Delete and Shift+Delete.
 - Worker keys and priority keys never share a key. Left and Right bracket (plain, Shift) are the worker keys only: the species, and with Shift add or remove a worker; anywhere without worker slots they say why and do nothing. Minus and Equals, and the numpad's minus and plus, are the priority keys only, on a construction site, deposit or lake: one step; Shift for every one of that kind; Ctrl to the lowest or highest; Ctrl+Shift that for every one of that kind. Elsewhere they say "No priority here".
 - Into the HUD, in `src/Screens/Settlement/HudShortcuts.cs`: Shift with S (status), M (mysteries and effects), V and W (species), G (goods), O (orders window), T (trends window).
 - Readout pieces at `Order.Prefix`: `maptools.placement` (what stops the building fitting, under fog too) and `maptools.treemark` ("selected", "first corner"). At `Order.Glade + 50`, under fog: `maptools.highlightedRelic`.

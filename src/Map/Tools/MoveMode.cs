@@ -65,7 +65,7 @@ namespace ATSAccessibility.Map.Tools {
 			return ghost == null ? null : Footprint.Reason(Footprint.CheckAt(ghost, tile.Position));
 		}
 
-		// Nothing is removed while a building is in the air. (While placing, Shift+Space still
+		// Nothing is removed while a building is in the air. (While placing, Delete still
 		// removes what is under the cursor, such as a road laid wrong.)
 		public override bool OnKey(string actionKey) => actionKey == BuildTools.Destroy || base.OnKey(actionKey);
 

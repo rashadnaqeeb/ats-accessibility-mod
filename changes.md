@@ -6,6 +6,7 @@ The mod is rewritten, and most keys changed. The README has the new ones, and th
 
 - All menus share the same keys. Tab moves between sections, arrows move within one, Enter presses or toggles, and Left and Right change values.
 - Ctrl+Home and Ctrl+End go to the top and bottom of a menu, out of any group or submenu.
+- Delete removes a building or resource, and Shift+Delete removes a building without the game asking first.
 - Shift+Up and Shift+Down change a good's delivery priority, in a glade event's rewards and a fishing pond's nets.
 - A tab, such as a building panel's or the options', opens its page as soon as you arrow onto it or find it by typing.
 - Space reads the details of anything in a menu. Press it again on a good, building or effect named there to read about that.
