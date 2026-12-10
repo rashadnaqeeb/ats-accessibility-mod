@@ -60,24 +60,7 @@ What the code calls things, and what the game calls them:
 
 What F2 says is not in the string tables. It is in `assets/looks/en`, one file per kind of thing, and `loc.py` does not check it. `assets/looks/keys.json` says which things share a description. `tools/looks/import.py` writes both from the writers' folder, `art-descriptions` (run `python3 tools/looks/import.py art-descriptions`), so a change to the English is made there, or it is lost at the next import.
 
-### Translating the descriptions
-
-They need no game and no build: only the JSON files, about 110,000 words of English.
-
-1. Copy a file from `assets/looks/en` to the same name in `assets/looks/<language>`, such as `assets/looks/de/goods.json`. The folder names are the game's language codes, listed under "For translators".
-2. Translate the sentences in `text`. Change nothing else: names, `states` and conditions such as `"storm=yes&level=1"` stay as they are, and so do the number and order of the sentences.
-3. Run `python3 tools/looks/check.py de`. It must report no errors.
-4. Open a pull request. A file or a language may be unfinished: the mod speaks the English description where one is missing.
-
-How to write them:
-
-- Read a whole description first and translate it as one paragraph, not sentence by sentence. The listener hears it in one go.
-- Plain language. No metaphors or poetic words: they make a blind listener picture the wrong thing. `art-descriptions/GUIDE.md` has the rules under "Say it plainly".
-- Add nothing and leave nothing out. Colors, materials, numbers and places all count.
-- A sentence with a condition is spoken only in some states, so it must make sense whichever sentences stand around it. Name the thing again instead of writing "it".
-- Use the game's own names for goods, buildings and species. `assets/locale/<language>/plurals.json` has most of them.
-
-The English is still being corrected now and then. `git log -p assets/looks/en` shows what changed since a translation.
+Every language has them, in `assets/looks/<language>`. `python3 tools/looks/check.py` checks that each translation has the English shape: the same names, states, sentences and conditions. A change to the English needs the same change in every language, or the check fails.
 
 ## Plural forms
 

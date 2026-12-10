@@ -125,7 +125,7 @@ Strings are in `assets/locale`, one folder per language, one file per area. You 
 - Use the game's own words in your language.
 - Keep it short. It is heard, not read.
 
-What F2 says, how things look, is in `assets/looks` and so far only in English. `docs/strings.md` says how to translate it, under "Translating the descriptions".
+What F2 says, how things look, is in `assets/looks`, one folder per language. After a fix there, `python3 tools/looks/check.py` must report no errors.
 
 `docs/strings.md` has the rest: plural forms, what is untranslated, and the checks.
 

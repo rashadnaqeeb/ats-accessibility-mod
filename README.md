@@ -84,7 +84,7 @@ This works for goods, buildings, recipes, effects, species, orders, glade events
 
 ### Descriptions
 
-F2 describes what something looks like, in every menu and on both maps. For now, the descriptions are only in English.
+F2 describes what something looks like, in every menu and on both maps.
 
 ### Type-ahead search
 
