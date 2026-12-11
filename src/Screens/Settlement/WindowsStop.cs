@@ -104,7 +104,10 @@ namespace ATSAccessibility.Screens.Settlement {
 			if (altar != null && !altar.IsShown() && GameMB.AltarService.HasActivePick())
 				b.AddItem(ControlId.Structural("settlement:dismissed:altar"), GraphNodes.Button(() => Loc.T("settlement.waiting.altar", new {
 					altar = GameData.Text("Building_Altar_Name"), time = StatusStop.Duration(GameMB.CalendarService.GetTimeTillNextSeasonChange()) }),
-					altar.OnLeftClicked));
+					() => {
+						MB.SoundsManager.PlayButtonSound(); // the marker's click (MultiButtonSound)
+						altar.OnLeftClicked();
+					}));
 
 			if (GameMB.EffectsService.IsAltarActive() && !GameMB.AltarService.HasActivePick()) {
 				int charge = StatusStop.NextAltarCharge();
@@ -125,6 +128,7 @@ namespace ATSAccessibility.Screens.Settlement {
 						foreach (var post in GameMB.BuildingsService.TradingPosts.Values)
 							if (at == null && post.IsFinished()) at = post;
 					// The handler's own test: in the game's demolish mode a pick destroys the building.
+					MB.SoundsManager.PlayButtonSound(); // the marker's click (MultiButtonSound)
 					if (at != null && !GameMB.ModeService.BuildingDestructionMode.Value) GameMB.GameInputService.Pick(at);
 				}).WithThing(() => visit));
 		}

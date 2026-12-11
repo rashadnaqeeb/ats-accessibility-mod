@@ -140,7 +140,9 @@ namespace ATSAccessibility.Screens.Settlement {
 			if (!Press.CanPress(slot.button) || !SettlementMap.BeginPlacement(model)) {
 				MB.SoundsManager.PlayFailedSound();
 				ControlNodes.Refuse();
+				return;
 			}
+			MB.SoundsManager.PlayButtonSound(); // the slot's click (BuildingSlot.OnLeftClick)
 		}
 
 		// "5 Planks, 2 Bricks", at the cost the settlement's effects make it now.

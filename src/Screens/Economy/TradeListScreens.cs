@@ -76,9 +76,12 @@ namespace ATSAccessibility.Screens.Economy {
 				() => Loc.T("common.amount.of", new { amount = offered(), max = all() }),
 				(sign, large) => {
 					if (!Offer(name, offered() + sign * (large ? 10 : Input.KeyState.Ctrl ? 5 : 1))) ControlNodes.Refuse();
+					else MB.SoundsManager.PlayButtonSound(); // the step buttons' click (AmountButton)
 				});
 			node.StateText = ControlNodes.Unrefused(() => Spoken.Join(offered().ToString(), TraderScreen.Balance(Panel)));
-			node.OnSecondary = () => Offer(name, Side.autoSource(name));
+			node.OnSecondary = () => {
+				if (Offer(name, Side.autoSource(name))) MB.SoundsManager.PlayButtonSound(); // the slot's middle click
+			};
 			node.OnActivate = () => ScanPromptScreen.Open(model.displayName.Text, "", text => {
 				if (int.TryParse(text.Trim(), out int amount) && Offer(name, amount)) Tts.Speak(TraderScreen.Balance(Panel));
 			});

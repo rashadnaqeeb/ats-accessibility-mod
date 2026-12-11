@@ -222,8 +222,10 @@ namespace ATSAccessibility.Screens.Settlement {
 					// With no pump for this water the game's click does nothing at all: say so.
 					Action click = tank.OnActivate;
 					tank.OnActivate = () => {
-						if (bar.GetMatchingExtractor() == null && !MB.InputService.IsTriggering(MB.InputConfig.InputModifierMore))
+						if (bar.GetMatchingExtractor() == null && !MB.InputService.IsTriggering(MB.InputConfig.InputModifierMore)) {
+							MB.SoundsManager.PlayButtonSound(); // the bar still takes the click
 							ControlNodes.Refuse(() => Loc.T("settlement.status.tank.no_pump"));
+						}
 						else click?.Invoke();
 					};
 				}

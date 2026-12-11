@@ -172,11 +172,16 @@ namespace ATSAccessibility.Map.Tools {
 			return true;
 		}
 
-		private static Building BuildingHere(bool sayNone = true) {
+		// The building under the cursor, or null, saying there is none. The game's move, rotate,
+		// mirror and copy keys play the failed sound over no building; its sleep key stays quiet.
+		private static Building BuildingHere(bool failedSound = true) {
 			var tile = SettlementMap.Cursor.Tile;
 			if (tile == null) return null;
 			var building = tile.VisibleBuilding;
-			if (building == null && sayNone) MapToolsRegistration.Say(Loc.T("maptools.building.none"));
+			if (building == null) {
+				if (failedSound) MapToolsRegistration.Refuse(Loc.T("maptools.building.none"));
+				else MapToolsRegistration.Say(Loc.T("maptools.building.none"));
+			}
 			return building;
 		}
 
@@ -282,10 +287,11 @@ namespace ATSAccessibility.Map.Tools {
 			MapToolsRegistration.Say(string.IsNullOrEmpty(reason) ? Loc.T("maptools.copy.cannot", new { name = building.DisplayName }) : reason);
 		}
 
-		// Ctrl+D. BuildingsInputController.TryToSleep; the building plays its own sound.
+		// Ctrl+D. BuildingsInputController.TryToSleep: the building plays its own sound, then the
+		// key its click.
 		private static void SleepHere() {
 			if (Busy()) return;
-			var building = BuildingHere();
+			var building = BuildingHere(failedSound: false);
 			if (building == null) return;
 			string name = building.DisplayName;
 			if (!building.CanSleep()) {
@@ -294,6 +300,7 @@ namespace ATSAccessibility.Map.Tools {
 			}
 			if (building.IsSleeping.Value) building.WakeUp();
 			else building.Sleep();
+			Eremite.MB.SoundsManager.PlayButtonSound();
 			MapToolsRegistration.Say(Screens.Buildings.CommonSections.SleepState(building));
 		}
 

@@ -87,6 +87,7 @@ namespace ATSAccessibility.Map.Tools {
 				return;
 			}
 			change(value);
+			Eremite.MB.SoundsManager.PlayButtonSound(); // the panel's plus or minus click
 			string level = Format(value);
 			MapToolsRegistration.Say(all
 				? Loc.T("maptools.priority.all", new { name, value = level })
