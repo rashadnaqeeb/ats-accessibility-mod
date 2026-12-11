@@ -172,8 +172,7 @@ namespace ATSAccessibility.UI.Controls {
 		// Enter starts and ends an edit, Escape ends one: both must be up before the next reader
 		// of the keyboard takes over.
 		private static bool KeysDown() {
-			var keyboard = Keyboard.current;
-			return keyboard != null && (keyboard.enterKey.isPressed || keyboard.numpadEnterKey.isPressed || keyboard.escapeKey.isPressed);
+			return KeyState.Down(Key.Enter) || KeyState.Down(Key.NumpadEnter) || KeyState.Down(Key.Escape);
 		}
 
 		private static string Shown(string text) => string.IsNullOrEmpty(text) ? Loc.T("common.value.blank") : text;

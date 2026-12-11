@@ -9,7 +9,7 @@ Screen-reader mod for Against the Storm, for blind players. A BepInEx plugin in 
 - Against the Storm, Steam app 1336490. Unity 2021.3.45, Mono, namespace `Eremite`.
 - BepInEx 5.4.23, target `net472`, Harmony from BepInEx.
 - Services are reached through the static `MB` and `GameMB` classes, such as `MB.PopupsService` and `GameMB.NewcomersService`.
-- The game uses Unity's new Input System (`InputService`). The legacy `UnityEngine.Input` class throws. All key reading goes through `Keyboard.current`, inside `src/Input`.
+- The game uses Unity's new Input System (`InputService`). The legacy `UnityEngine.Input` class throws. All key reading goes through `Keyboard.current`, inside `src/Input`: code elsewhere that needs a raw key or a held modifier asks `KeyState`. The dev tools in `src/Dev` are the exception.
 - The developers' debug commands ship in `Eremite.Tools.Runtime` as public static methods. They are for testing only, never for mod features.
 - The owner plays the Windows build on a Mac in CrossOver, with Sommelier for speech.
 

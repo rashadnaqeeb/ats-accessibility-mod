@@ -9,7 +9,6 @@ using Eremite;
 using Eremite.Buildings.UI.Trade;
 using Eremite.Model.Trade;
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 namespace ATSAccessibility.Screens.Economy {
 	/// <summary>
@@ -76,8 +75,7 @@ namespace ATSAccessibility.Screens.Economy {
 			var node = GraphNodes.Slider(() => model.displayName.Text,
 				() => Loc.T("common.amount.of", new { amount = offered(), max = all() }),
 				(sign, large) => {
-					bool ctrl = Keyboard.current != null && Keyboard.current.ctrlKey.isPressed;
-					if (!Offer(name, offered() + sign * (large ? 10 : ctrl ? 5 : 1))) ControlNodes.Refuse();
+					if (!Offer(name, offered() + sign * (large ? 10 : Input.KeyState.Ctrl ? 5 : 1))) ControlNodes.Refuse();
 				});
 			node.StateText = ControlNodes.Unrefused(() => Spoken.Join(offered().ToString(), TraderScreen.Balance(Panel)));
 			node.OnSecondary = () => Offer(name, Side.autoSource(name));

@@ -5,7 +5,6 @@ using ATSAccessibility.Input;
 using ATSAccessibility.Screens;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Graph;
-using UnityEngine.InputSystem;
 using Time = UnityEngine.Time;
 
 namespace ATSAccessibility.Map.Scanner {
@@ -72,32 +71,31 @@ namespace ATSAccessibility.Map.Scanner {
 		}
 
 		public override void OnUpdate() {
-			var kb = Keyboard.current;
 			string typed = TypedText.Take();
 			// The key that opened the prompt may have typed something too: not part of the text.
-			if (kb == null || Time.frameCount == _openFrame) return;
+			if (!KeyState.Present || Time.frameCount == _openFrame) return;
 
-			if (KeyTaps.Pressed(kb, UnityEngine.InputSystem.Key.Escape)) {
+			if (KeyState.Pressed(UnityEngine.InputSystem.Key.Escape)) {
 				Close();
 				Say(Loc.T("common.edit.cancelled", new { value = Shown(_initial) }));
 				return;
 			}
-			if (KeyTaps.Pressed(kb, UnityEngine.InputSystem.Key.Enter) || KeyTaps.Pressed(kb, UnityEngine.InputSystem.Key.NumpadEnter)) {
+			if (KeyState.Pressed(UnityEngine.InputSystem.Key.Enter) || KeyState.Pressed(UnityEngine.InputSystem.Key.NumpadEnter)) {
 				Commit();
 				return;
 			}
-			bool ctrl = kb.ctrlKey.isPressed, alt = kb.altKey.isPressed;
-			if (ctrl && !alt && KeyTaps.Pressed(kb, UnityEngine.InputSystem.Key.V)) {
+			bool ctrl = KeyState.Ctrl, alt = KeyState.Alt;
+			if (ctrl && !alt && KeyState.Pressed(UnityEngine.InputSystem.Key.V)) {
 				Insert(Clean(UnityEngine.GUIUtility.systemCopyBuffer));
 				return;
 			}
-			if (Repeat(kb, UnityEngine.InputSystem.Key.Backspace)) { DeleteBefore(); return; }
-			if (Repeat(kb, UnityEngine.InputSystem.Key.Delete)) { DeleteAfter(); return; }
-			if (Repeat(kb, UnityEngine.InputSystem.Key.LeftArrow)) { MoveTo(_caret - 1); return; }
-			if (Repeat(kb, UnityEngine.InputSystem.Key.RightArrow)) { MoveTo(_caret + 1); return; }
-			if (KeyTaps.Pressed(kb, UnityEngine.InputSystem.Key.Home)) { MoveTo(0); return; }
-			if (KeyTaps.Pressed(kb, UnityEngine.InputSystem.Key.End)) { MoveTo(_text.Length); return; }
-			if (KeyTaps.Pressed(kb, UnityEngine.InputSystem.Key.UpArrow) || KeyTaps.Pressed(kb, UnityEngine.InputSystem.Key.DownArrow)) {
+			if (Repeat(UnityEngine.InputSystem.Key.Backspace)) { DeleteBefore(); return; }
+			if (Repeat(UnityEngine.InputSystem.Key.Delete)) { DeleteAfter(); return; }
+			if (Repeat(UnityEngine.InputSystem.Key.LeftArrow)) { MoveTo(_caret - 1); return; }
+			if (Repeat(UnityEngine.InputSystem.Key.RightArrow)) { MoveTo(_caret + 1); return; }
+			if (KeyState.Pressed(UnityEngine.InputSystem.Key.Home)) { MoveTo(0); return; }
+			if (KeyState.Pressed(UnityEngine.InputSystem.Key.End)) { MoveTo(_text.Length); return; }
+			if (KeyState.Pressed(UnityEngine.InputSystem.Key.UpArrow) || KeyState.Pressed(UnityEngine.InputSystem.Key.DownArrow)) {
 				Say(Shown(_text.ToString()));
 				return;
 			}
@@ -108,14 +106,14 @@ namespace ATSAccessibility.Map.Scanner {
 		}
 
 		// A key that acts again while held, at the system's key repeat.
-		private bool Repeat(Keyboard kb, UnityEngine.InputSystem.Key key) {
-			if (KeyTaps.Pressed(kb, key)) {
+		private bool Repeat(UnityEngine.InputSystem.Key key) {
+			if (KeyState.Pressed(key)) {
 				_held = key;
 				_repeatIn = OsKeyboard.InitialDelay;
 				return true;
 			}
 			if (_held != key) return false;
-			if (!kb[key].isPressed) {
+			if (!KeyState.Down(key)) {
 				_held = UnityEngine.InputSystem.Key.None;
 				return false;
 			}

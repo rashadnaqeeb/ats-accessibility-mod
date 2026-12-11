@@ -552,9 +552,7 @@ namespace ATSAccessibility.UI {
 			// navigation. Shift makes it a large step. Ctrl is a plain step with Ctrl held: where
 			// the step clicks one of the game's buttons, the game reads the held key itself.
 			if ((dir == NavDirection.Left || dir == NavDirection.Right) && KeyGraph.ArrowsAdjust(focusNode)) {
-				var keyboard = UnityEngine.InputSystem.Keyboard.current;
-				bool large = keyboard != null && keyboard.shiftKey.isPressed;
-				if (VtableAdjust(dir == NavDirection.Right ? 1 : -1, large)) return true;
+				if (VtableAdjust(dir == NavDirection.Right ? 1 : -1, large: KeyState.Shift)) return true;
 			}
 
 			bool submenus = Submenus && _graph.HasSubmenus();
@@ -851,15 +849,14 @@ namespace ATSAccessibility.UI {
 				return;
 			}
 
-			var kb = UnityEngine.InputSystem.Keyboard.current;
 			var typed = ATSAccessibility.Input.TypedText.Take();
-			if (kb != null && (kb.ctrlKey.isPressed || kb.altKey.isPressed))
+			if (KeyState.Ctrl || KeyState.Alt)
 				return;
 
-			bool shift = kb != null && kb.shiftKey.isPressed;
+			bool shift = KeyState.Shift;
 			if (_search.IsSearchActive && !shift) {
-				if (kb != null && KeyTaps.Pressed(kb, UnityEngine.InputSystem.Key.Escape)) { ClearSearch(announce: true); return; }
-				if (_search.ResultCount > 0 && TickResultArrows(kb)) return;
+				if (KeyState.Pressed(UnityEngine.InputSystem.Key.Escape)) { ClearSearch(announce: true); return; }
+				if (_search.ResultCount > 0 && TickResultArrows()) return;
 			} else {
 				_searchHeldDir = 0;
 			}
@@ -876,14 +873,13 @@ namespace ATSAccessibility.UI {
 		}
 
 		// Held Up/Down step through the search results with the OS key repeat.
-		private bool TickResultArrows(UnityEngine.InputSystem.Keyboard kb) {
-			int dir = kb == null ? 0 : kb.upArrowKey.isPressed ? -1 : kb.downArrowKey.isPressed ? 1 : 0;
+		private bool TickResultArrows() {
+			int dir = KeyState.Down(UnityEngine.InputSystem.Key.UpArrow) ? -1 : KeyState.Down(UnityEngine.InputSystem.Key.DownArrow) ? 1 : 0;
 			if (dir == 0) {
 				_searchHeldDir = 0;
 				// Pressed and already up again: one step.
-				if (kb == null) return false;
-				if (KeyTaps.Pressed(kb, UnityEngine.InputSystem.Key.UpArrow)) dir = -1;
-				else if (KeyTaps.Pressed(kb, UnityEngine.InputSystem.Key.DownArrow)) dir = 1;
+				if (KeyState.Pressed(UnityEngine.InputSystem.Key.UpArrow)) dir = -1;
+				else if (KeyState.Pressed(UnityEngine.InputSystem.Key.DownArrow)) dir = 1;
 				else return false;
 				SearchKeyNow(); _search.NavigateResults(dir);
 				return true;

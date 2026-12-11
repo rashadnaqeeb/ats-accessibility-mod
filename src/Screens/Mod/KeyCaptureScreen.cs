@@ -81,23 +81,16 @@ namespace ATSAccessibility.Screens.Mod {
 		public override void OnPop() => InputManager.SuppressInput = false;
 
 		public override void OnUpdate() {
-			var keyboard = Keyboard.current;
-			if (keyboard == null || Time.frameCount == _openFrame) return; // the Enter that opened this
-			if (KeyTaps.Pressed(keyboard, UnityEngine.InputSystem.Key.Escape)) {
+			if (!KeyState.Present || Time.frameCount == _openFrame) return; // the Enter that opened this
+			if (KeyState.Pressed(UnityEngine.InputSystem.Key.Escape)) {
 				Close();
 				Say(Loc.T("mod.rebind.cancelled"));
 				return;
 			}
-			foreach (var control in keyboard.allKeys) {
-				if (!Bindable(control.keyCode) || !KeyTaps.Pressed(keyboard, control.keyCode)) continue;
-				// The question mark is bound as the character, so it stays itself on every layout.
-				if (TypedText.Contains('?')) Pressed(new CharBinding('?'));
-				else {
-					KeyTaps.Modifiers(keyboard, control.keyCode, out bool ctrl, out bool shift, out bool alt);
-					Pressed(new KeyboardBinding(control.keyCode, ctrl, shift, alt));
-				}
-				return;
-			}
+			if (!KeyState.FirstPressed(Bindable, out var key, out bool ctrl, out bool shift, out bool alt)) return;
+			// The question mark is bound as the character, so it stays itself on every layout.
+			if (TypedText.Contains('?')) Pressed(new CharBinding('?'));
+			else Pressed(new KeyboardBinding(key, ctrl, shift, alt));
 		}
 
 		private void Pressed(Input.InputBinding key) {
