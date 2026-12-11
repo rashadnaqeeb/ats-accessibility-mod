@@ -1,6 +1,6 @@
 ---
 name: audit
-description: Audit the whole ATS Accessibility codebase (not a diff) against the project's rules - press the game's buttons, read live, typed access, localized speech, reload safety - plus abstraction quality, duplication and complexity. Use when asked to audit, review the codebase's health, or check the rules across all screens.
+description: Audit the whole Stormwatcher codebase (not a diff) against the project's rules - press the game's buttons, read live, typed access, localized speech, reload safety - plus abstraction quality, duplication and complexity. Use when asked to audit, review the codebase's health, or check the rules across all screens.
 ---
 
 # Audit the codebase

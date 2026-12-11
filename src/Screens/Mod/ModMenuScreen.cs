@@ -42,7 +42,7 @@ namespace ATSAccessibility.Screens.Mod {
 			b.AddItem(ControlId.Structural("mod:help"),
 				GraphNodes.Button(() => Loc.T("mod.help.menu"), () => PushChild(new DocsScreen())));
 			b.AddItem(ControlId.Structural("mod:version"),
-				GraphNodes.Text(() => Loc.T("mod.menu.version", new { version = Main.Version })));
+				GraphNodes.Text(() => Loc.T("mod.menu.version", new { name = Main.Name, version = Main.Version })));
 		}
 	}
 }

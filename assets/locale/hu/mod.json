@@ -1,6 +1,6 @@
 {
   "mod.menu.title": "Mod menü",
-  "mod.menu.version": "ATS Accessibility {version}",
+  "mod.menu.version": "{name} {version}",
   "mod.settings.title": "Beállítások",
   "mod.settings.check_updates": "Frissítések keresése a játék indításakor",
   "mod.value.inherited": "{value}, örökölt",

@@ -1,6 +1,6 @@
 {
   "mod.menu.title": "Меню мода",
-  "mod.menu.version": "ATS Accessibility {version}",
+  "mod.menu.version": "{name} {version}",
   "mod.settings.title": "Настройки",
   "mod.settings.general": "Общие",
   "mod.settings.check_updates": "Проверять обновления при запуске игры",

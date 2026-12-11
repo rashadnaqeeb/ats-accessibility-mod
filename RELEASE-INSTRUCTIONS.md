@@ -2,7 +2,7 @@
 
 A release is a GitHub release tagged `vX.Y.Z` with two files:
 
-- `ATSAccessibility-vX.Y.Z-with-BepInEx.zip`, the mod.
+- `Stormwatcher-vX.Y.Z-with-BepInEx.zip`, the mod.
 - `loadstone-release.json`, which the Loadstone mod manager reads. Without it, Loadstone cannot install the release.
 
 Everything runs on the Mac. In Claude Code, `/release X.Y.Z` does all of it (`.claude/skills/release/SKILL.md`). Keep that file and this one in agreement.
@@ -29,8 +29,8 @@ The tag must be `v` plus that version. The mod compares its own version with the
 6. Install the zip in a copy of the game and hear it speak.
 7. Commit `src/Host/Plugin.cs` and `changes.md` as "Release vX.Y.Z". Then `git tag vX.Y.Z` and `git push origin master vX.Y.Z`.
 8. Write the GitHub notes in a file outside the repo: the version's section of `changes.md`, then how to install, from the README. Not the whole `changes.md`.
-9. Publish: `gh release create vX.Y.Z ATSAccessibility-vX.Y.Z-with-BepInEx.zip loadstone-release.json --title "vX.Y.Z" --notes-file NOTES`
-10. Check: `gh release view vX.Y.Z --json tagName,assets` lists both files, and `curl -sL https://github.com/rashadnaqeeb/ats-accessibility-mod/releases/latest/download/loadstone-release.json` has the new version and the zip's sha256.
+9. Publish: `gh release create vX.Y.Z Stormwatcher-vX.Y.Z-with-BepInEx.zip loadstone-release.json --title "vX.Y.Z" --notes-file NOTES`
+10. Check: `gh release view vX.Y.Z --json tagName,assets` lists both files, and `curl -sL https://github.com/rashadnaqeeb/stormwatcher/releases/latest/download/loadstone-release.json` has the new version and the zip's sha256.
 11. Delete the zip, `loadstone-release.json` and the notes file.
 
 If you rebuild the zip, run `package-loadstone.sh` again. The manifest holds the zip's hash, and Loadstone refuses any other file. For the same reason, never replace a published zip. Release a new version instead.

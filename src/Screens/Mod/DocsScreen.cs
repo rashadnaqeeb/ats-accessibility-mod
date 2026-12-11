@@ -8,7 +8,7 @@ namespace ATSAccessibility.Screens.Mod {
 	/// with the same two.
 	/// </summary>
 	public sealed class DocsScreen: ModScreen {
-		private const string Repo = "https://github.com/rashadnaqeeb/ats-accessibility-mod";
+		private const string Repo = "https://github.com/rashadnaqeeb/stormwatcher";
 		internal const string TutorialUrl = Repo + "/blob/master/tutorial.md";
 		internal const string ReadMeUrl = Repo + "#readme";
 

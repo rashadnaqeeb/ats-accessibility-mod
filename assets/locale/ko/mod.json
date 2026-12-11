@@ -1,6 +1,6 @@
 {
   "mod.menu.title": "모드 메뉴",
-  "mod.menu.version": "ATS Accessibility {version}",
+  "mod.menu.version": "{name} {version}",
   "mod.settings.title": "설정",
   "mod.settings.check_updates": "게임을 시작할 때 업데이트 확인",
   "mod.value.inherited": "{value}, 상위 설정 따름",

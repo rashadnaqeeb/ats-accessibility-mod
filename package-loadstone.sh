@@ -9,7 +9,7 @@
 #
 # Usage: ./package-loadstone.sh [options] [VERSION]
 #   VERSION                 X.Y.Z (a leading v is fine). Default: Main.Version in Plugin.cs.
-#   --zip FILE              The release zip. Default: ATSAccessibility-vX.Y.Z-with-BepInEx.zip
+#   --zip FILE              The release zip. Default: Stormwatcher-vX.Y.Z-with-BepInEx.zip
 #                           in the repo root.
 #   --out FILE              Where to write the manifest. Default: loadstone-release.json in the
 #                           repo root.
@@ -56,12 +56,12 @@ if [ "$version" != "$mod_version" ]; then
     echo "package-loadstone: warning: packaging v$version but Plugin.cs says Main.Version $mod_version" >&2
 fi
 
-zip="${zip:-$repo/ATSAccessibility-v$version-with-BepInEx.zip}"
+zip="${zip:-$repo/Stormwatcher-v$version-with-BepInEx.zip}"
 out="${out:-$repo/loadstone-release.json}"
 [ -f "$zip" ] || die "release zip not found: $zip"
 case "$(basename "$zip")" in
-    "ATSAccessibility-v$version-with-BepInEx.zip") ;;
-    *) die "zip must be named ATSAccessibility-v$version-with-BepInEx.zip (Loadstone downloads the asset by this name), got: $(basename "$zip")" ;;
+    "Stormwatcher-v$version-with-BepInEx.zip") ;;
+    *) die "zip must be named Stormwatcher-v$version-with-BepInEx.zip (Loadstone downloads the asset by this name), got: $(basename "$zip")" ;;
 esac
 # The install's own expect step checks this too, but only on a player's machine.
 unzip -Z1 "$zip" | grep -qx 'BepInEx/plugins/ATSAccessibility/ATSAccessibility.dll' ||

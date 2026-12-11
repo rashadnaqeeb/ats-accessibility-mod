@@ -1,6 +1,8 @@
-# ATS Accessibility
+# Stormwatcher
 
 Screen-reader mod for Against the Storm, for blind players. A BepInEx plugin in C#.
+
+Stormwatcher is the name players see: in speech, the docs, the Loadstone list and the release zip. Everything else keeps the old name and is not renamed: the `ATSAccessibility` assemblies, namespaces, plugin and config folders, the plugin GUID `com.accessibility.ats` and the Loadstone id `ats-accessibility`.
 
 `docs/design.md` says why the mod is the way it is, and settles design questions. `docs/screens.md` is the guide for writing a screen.
 

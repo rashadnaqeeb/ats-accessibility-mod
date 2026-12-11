@@ -1,6 +1,6 @@
 {
   "mod.menu.title": "Nabídka modu",
-  "mod.menu.version": "ATS Accessibility {version}",
+  "mod.menu.version": "{name} {version}",
   "mod.settings.title": "Nastavení",
   "mod.settings.check_updates": "Při spuštění hry hledat aktualizace",
   "mod.value.inherited": "{value}, zděděno",

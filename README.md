@@ -1,10 +1,10 @@
-# ATS Accessibility Mod
+# Stormwatcher
 
 A screen reader mod for Against the Storm. It speaks the whole game and lets you play it with the keyboard.
 
 **The game and its DLCs are fully playable with this mod.** All core gameplay mechanics are accessible.
 
-If this is your first time playing, start with the [tutorial](https://github.com/rashadnaqeeb/ats-accessibility-mod/blob/master/tutorial.md). It guides you in detail through the first tutorial mission, and I highly recommend you read it, as it explains each keyboard command at the moment you need it. The rest of this read me is a reference, for when you forget a key or want to know what a screen can do.
+If this is your first time playing, start with the [tutorial](https://github.com/rashadnaqeeb/stormwatcher/blob/master/tutorial.md). It guides you in detail through the first tutorial mission, and I highly recommend you read it, as it explains each keyboard command at the moment you need it. The rest of this read me is a reference, for when you forget a key or want to know what a screen can do.
 
 Both live here on GitHub rather than in your game folder, so they are always up to date. In the game, press Ctrl+M and choose Help to open either one.
 
@@ -17,7 +17,7 @@ Lost in the game? Press the question mark at any time. It lists every key that w
 The easiest way to install is [Loadstone](https://github.com/bradjrenshaw/loadstone), an accessible mod manager for screen reader mods.
 
 1. Download `Loadstone.exe` from [Loadstone's latest release](https://github.com/bradjrenshaw/loadstone/releases/latest) and run it.
-2. Choose ATS Accessibility in the list of mods and press Install. Loadstone finds your Steam copy of the game on its own. For GOG, Epic or a demo, browse to the game folder.
+2. Choose Stormwatcher in the list of mods and press Install. Loadstone finds your Steam copy of the game on its own. For GOG, Epic or a demo, browse to the game folder.
 3. Press Launch in Loadstone, or start the game the way you usually do.
 
 To update, open Loadstone and press Update on the mod's page. This works even if you installed the mod by hand. The same page uninstalls the mod.
@@ -28,7 +28,7 @@ To update, open Loadstone and press Update on the mod's page. This works even if
 2. Find your Against the Storm folder. In Steam, open the game's menu and choose Manage, then Browse local files. It is usually `C:\Program Files (x86)\Steam\steamapps\common\Against the Storm`.
 3. If you had an older version of the mod, delete the folder `BepInEx\plugins\ATSAccessibility`. Old versions also left `README.md`, `tutorial.html`, `tutorial.md` and `nvdaControllerClient64.dll` in the game folder. Delete any of those you find.
 4. Extract the contents of the release zip straight into the game folder.
-5. Start the game. That's it!
+5. Start the game. As it loads, the mod says its name and version. That's it!
 
 To uninstall, delete the `BepInEx` folder, `winhttp.dll`, `doorstop_config.ini` and `.doorstop_version` from the game folder. If you use other BepInEx mods, delete only `BepInEx\plugins\ATSAccessibility`.
 
@@ -490,7 +490,7 @@ Quit the game and delete `BepInEx\config\ATSAccessibility\settings.json`. Every 
 
 ### Reporting a problem
 
-Open an issue at https://github.com/rashadnaqeeb/ats-accessibility-mod/issues. Say what you did, what you heard, and what you expected. Attach `BepInEx\LogOutput.log` from the game folder, copied before you start the game again. For lag, say roughly when it happened: the log notes slow frames.
+Open an issue at https://github.com/rashadnaqeeb/stormwatcher/issues. Say what you did, what you heard, and what you expected. Attach `BepInEx\LogOutput.log` from the game folder, copied before you start the game again. For lag, say roughly when it happened: the log notes slow frames.
 
 ## License
 

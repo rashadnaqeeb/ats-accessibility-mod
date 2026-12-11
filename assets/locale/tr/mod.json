@@ -1,6 +1,6 @@
 {
   "mod.menu.title": "Mod menüsü",
-  "mod.menu.version": "ATS Accessibility {version}",
+  "mod.menu.version": "{name} {version}",
   "mod.settings.title": "Ayarlar",
   "mod.settings.check_updates": "Oyun başlarken güncellemeleri denetle",
   "mod.value.inherited": "{value}, üst ayardan",

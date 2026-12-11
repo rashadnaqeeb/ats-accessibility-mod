@@ -709,7 +709,6 @@
   },
   "4610cad515389634": "Text field",
   "4637d3572e1bb749": "Citadel resources from any world map menu",
-  "464ee6cc13713f10": "ATS Accessibility {version}",
   "465145f16e6eeb50": "{building} shelter places under construction",
   "4657912180d34c7f": "Needed by: {species}",
   "4659cc046ab88b65": {
@@ -2115,6 +2114,7 @@
     "one": "{count} alternative",
     "other": "{count} alternatives"
   },
+  "d269047baded1075": "{name} {version}",
   "d2b436fa3d80c9ea": {
     "one": "{count} minute",
     "other": "{count} minutes"

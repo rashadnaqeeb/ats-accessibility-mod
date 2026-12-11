@@ -1,6 +1,6 @@
 {
   "mod.menu.title": "Menú del mod",
-  "mod.menu.version": "ATS Accessibility {version}",
+  "mod.menu.version": "{name} {version}",
   "mod.settings.title": "Ajustes",
   "mod.settings.check_updates": "Buscar actualizaciones al iniciar el juego",
   "mod.value.inherited": "{value}, heredado",

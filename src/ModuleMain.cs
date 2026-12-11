@@ -112,13 +112,16 @@ namespace ATSAccessibility {
 				throw new InvalidOperationException("dev-fail-load marker present: failing Load on purpose");
 			_startedBefore = true;
 #endif
+			// The first load of a launch says the mod is there, long before the game's first screen.
+			// A reload stays quiet.
+			if (ModuleLoader.Generation == 0) Tts.Speak(Loc.T("mod.menu.version", new { name = Main.Name, version = Main.Version }));
 			Main.Log.Log("module loaded");
 		}
 
 		public void Tick() {
 			if (_bootFocusPending) {
 				FocusMode.Set(true);
-				if (FocusMode.Active) _bootFocusPending = false; // silent: the first screen name says we're live
+				if (FocusMode.Active) _bootFocusPending = false; // silent: Load has already said the mod is there
 			}
 
 			Stage("hitches", Hitches.FrameStart); // first: times the mod's tick, notes a long last frame

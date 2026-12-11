@@ -90,6 +90,10 @@ In the mod menu, "Help" offers the tutorial and the read me, which open on GitHu
 - To force one: a file `speech-backend.txt` in the plugin folder with `loadstar`, `prism`, `sapi` or `clipboard`.
 - Debug builds: `SpeechManager.Describe()` tells the backend, the voice and where the last line went, also while muted.
 
+## The start-up line
+
+The first load of a launch says "Stormwatcher" and the version, the same line as the top of the mod menu. A reload says nothing.
+
 ## The update check
 
 Once per launch, a release build asks GitHub for the latest release and says "A mod update is available. Please run the installer." or "Mod is up to date". The switch is under "General". A debug build never asks by itself.

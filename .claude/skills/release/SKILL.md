@@ -1,6 +1,6 @@
 ---
 name: release
-description: Cut and publish an ATS Accessibility release end to end - set the version, roll changes.md, build and package on the Mac, write loadstone-release.json for the Loadstone mod manager, commit, tag, push, publish the GitHub release with both files, and check that they are live. The argument is the new version, e.g. /release 2.0.0.
+description: Cut and publish a Stormwatcher release end to end - set the version, roll changes.md, build and package on the Mac, write loadstone-release.json for the Loadstone mod manager, commit, tag, push, publish the GitHub release with both files, and check that they are live. The argument is the new version, e.g. /release 2.0.0.
 argument-hint: <version>
 disable-model-invocation: true
 ---
@@ -42,16 +42,16 @@ Stop and report if any of these fails.
 ## Phase 4: publish
 
 13. Write the GitHub notes to a file outside the repo, from the live files:
-    - `# ATS Accessibility v<version>`, then the README's bold "fully playable" line.
+    - `# Stormwatcher v<version>`, then the README's bold "fully playable" line.
     - `## What's changed`, then the `## v<version>` section of `changes.md`, word for word.
     - `## Installing`, shortened from the README: Loadstone first, then by hand, naming this release's zip. Keep the step that deletes the old plugin folder.
-    - A last line: the [README](https://github.com/rashadnaqeeb/ats-accessibility-mod#readme) lists the keys, and the [tutorial](https://github.com/rashadnaqeeb/ats-accessibility-mod/blob/master/tutorial.md) walks new players through the first mission. In the game, Ctrl+M then Help opens either.
-14. `gh release create v<version> ATSAccessibility-v<version>-with-BepInEx.zip loadstone-release.json --title "v<version>" --notes-file <notes file>`
+    - A last line: the [README](https://github.com/rashadnaqeeb/stormwatcher#readme) lists the keys, and the [tutorial](https://github.com/rashadnaqeeb/stormwatcher/blob/master/tutorial.md) walks new players through the first mission. In the game, Ctrl+M then Help opens either.
+14. `gh release create v<version> Stormwatcher-v<version>-with-BepInEx.zip loadstone-release.json --title "v<version>" --notes-file <notes file>`
 
 ## Phase 5: check and clean up
 
-15. `gh release view v<version> --json tagName,assets` lists exactly the two files. Attach a missing one with `gh release upload v<version> <file>`. `gh api repos/rashadnaqeeb/ats-accessibility-mod/releases/latest -q .tag_name` says `v<version>`.
-16. `curl -sL https://github.com/rashadnaqeeb/ats-accessibility-mod/releases/latest/download/loadstone-release.json` has `"version": "<version>"`, and its `sha256` is that of the uploaded zip.
+15. `gh release view v<version> --json tagName,assets` lists exactly the two files. Attach a missing one with `gh release upload v<version> <file>`. `gh api repos/rashadnaqeeb/stormwatcher/releases/latest -q .tag_name` says `v<version>`.
+16. `curl -sL https://github.com/rashadnaqeeb/stormwatcher/releases/latest/download/loadstone-release.json` has `"version": "<version>"`, and its `sha256` is that of the uploaded zip.
 17. Delete the local zip, `loadstone-release.json` and the notes file.
 
 Report the release's address, the zip's sha256, the notes as published, and the result of the checks.

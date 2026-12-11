@@ -1,6 +1,6 @@
 {
   "mod.menu.title": "モッドメニュー",
-  "mod.menu.version": "ATS Accessibility {version}",
+  "mod.menu.version": "{name} {version}",
   "mod.settings.title": "設定",
   "mod.settings.check_updates": "ゲーム起動時にモッドの更新を確認",
   "mod.value.inherited": "{value}、継承",

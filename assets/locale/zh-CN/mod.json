@@ -1,6 +1,6 @@
 {
   "mod.menu.title": "模组菜单",
-  "mod.menu.version": "ATS Accessibility {version}",
+  "mod.menu.version": "{name} {version}",
   "mod.settings.title": "设置",
   "mod.settings.check_updates": "游戏启动时检查更新",
   "mod.value.inherited": "{value}，继承",

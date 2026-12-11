@@ -13,7 +13,7 @@ namespace ATSAccessibility.Screens.Mod {
 	/// <see cref="Start"/> asks once for real and <see cref="Receive"/> plays an answer.
 	/// </summary>
 	internal static class UpdateCheck {
-		private const string Url = "https://api.github.com/repos/rashadnaqeeb/ats-accessibility-mod/releases/latest";
+		private const string Url = "https://api.github.com/repos/rashadnaqeeb/stormwatcher/releases/latest";
 
 		// The first screen's own speech goes first.
 		private const float AnnounceDelay = 3f;
@@ -57,7 +57,7 @@ namespace ATSAccessibility.Screens.Mod {
 		private static void Ask() {
 			try {
 				var request = (HttpWebRequest)WebRequest.Create(Url);
-				request.UserAgent = "ATSAccessibility"; // GitHub refuses a request without one
+				request.UserAgent = "Stormwatcher"; // GitHub refuses a request without one
 				request.Timeout = 10000;
 				using (var response = request.GetResponse())
 				using (var reader = new StreamReader(response.GetResponseStream()))

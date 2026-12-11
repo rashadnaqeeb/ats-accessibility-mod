@@ -1,7 +1,7 @@
 {
   "manifestVersion": 2,
   "id": "ats-accessibility",
-  "name": "ATS Accessibility",
+  "name": "Stormwatcher",
   "description": {
     "en": "Screen-reader accessibility for Against the Storm, for blind and visually-impaired players: speaks menus, popups and the settlement, and adds full keyboard navigation of the map, buildings, workers, orders and the world map.",
     "de": "Screenreader-Barrierefreiheit für Against the Storm, für blinde und sehbehinderte Spieler: liest Menüs, Popups und die Siedlung vor und ergänzt eine vollständige Tastatursteuerung für Karte, Gebäude, Arbeiter, Aufträge und Weltkarte.",
@@ -35,17 +35,17 @@
         {
           "platform": "windows",
           "message": {
-            "en": "ATS Accessibility runs on Windows only.",
-            "de": "ATS Accessibility läuft nur unter Windows.",
-            "es": "ATS Accessibility solo funciona en Windows.",
-            "es-419": "ATS Accessibility solo funciona en Windows.",
-            "fr": "ATS Accessibility fonctionne uniquement sous Windows.",
-            "pl": "ATS Accessibility działa tylko w systemie Windows.",
-            "pt-BR": "O ATS Accessibility funciona apenas no Windows.",
-            "ru": "ATS Accessibility работает только в Windows.",
-            "th": "ATS Accessibility ทำงานได้บน Windows เท่านั้น",
-            "zh-Hans": "ATS Accessibility 仅支持 Windows。",
-            "zh-Hant": "ATS Accessibility 僅支援 Windows。"
+            "en": "Stormwatcher runs on Windows only.",
+            "de": "Stormwatcher läuft nur unter Windows.",
+            "es": "Stormwatcher solo funciona en Windows.",
+            "es-419": "Stormwatcher solo funciona en Windows.",
+            "fr": "Stormwatcher fonctionne uniquement sous Windows.",
+            "pl": "Stormwatcher działa tylko w systemie Windows.",
+            "pt-BR": "O Stormwatcher funciona apenas no Windows.",
+            "ru": "Stormwatcher работает только в Windows.",
+            "th": "Stormwatcher ทำงานได้บน Windows เท่านั้น",
+            "zh-Hans": "Stormwatcher 仅支持 Windows。",
+            "zh-Hant": "Stormwatcher 僅支援 Windows。"
           }
         },
         {

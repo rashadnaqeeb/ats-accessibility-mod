@@ -1,6 +1,6 @@
-Third-party software in ATS Accessibility
+Third-party software in Stormwatcher
 
-ATS Accessibility itself is under the MIT license (LICENSE.txt). The release also contains the software below. Each part keeps its own license. The license texts are in this folder.
+Stormwatcher itself is under the MIT license (LICENSE.txt). The release also contains the software below. Each part keeps its own license. The license texts are in this folder.
 
 BepInEx 5 (BepInEx/core). https://github.com/BepInEx/BepInEx
 LGPL-2.1: LICENSE-BepInEx.txt. Unmodified; the source is at that address.

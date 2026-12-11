@@ -1,5 +1,5 @@
 #!/bin/sh
-# Builds the mod and makes the release zip, ATSAccessibility-vX.Y.Z-with-BepInEx.zip, in the repo
+# Builds the mod and makes the release zip, Stormwatcher-vX.Y.Z-with-BepInEx.zip, in the repo
 # root. Runs on a Mac and needs no Windows. The version is Main.Version in src/Host/Plugin.cs.
 # Nothing is uploaded and no game folder is touched.
 #
@@ -77,7 +77,7 @@ for language in en cs de es es-LATAM fr hu it ja ko pl pt ru th tr ua zh-CN zh-C
     [ -f "$plugin/assets/locale/$language/common.json" ] || die "no strings for $language"
 done
 
-zip="$repo/ATSAccessibility-v$version-with-BepInEx.zip"
+zip="$repo/Stormwatcher-v$version-with-BepInEx.zip"
 rm -f "$zip"
 (cd "$stage" && zip -r -X -q "$zip" .)
 echo "Wrote $zip"

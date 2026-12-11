@@ -1,6 +1,6 @@
 {
   "mod.menu.title": "เมนูม็อด",
-  "mod.menu.version": "ATS Accessibility {version}",
+  "mod.menu.version": "{name} {version}",
   "mod.settings.title": "การตั้งค่า",
   "mod.settings.check_updates": "ตรวจหาอัปเดตเมื่อเปิดเกม",
   "mod.value.inherited": "{value}, ตามค่าหลัก",

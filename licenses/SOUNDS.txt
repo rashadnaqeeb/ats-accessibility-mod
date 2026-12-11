@@ -1,4 +1,4 @@
-Footstep sounds in ATS Accessibility
+Footstep sounds in Stormwatcher
 
 The sounds in assets/sounds/footsteps are listed below with their sources. Three are under Creative Commons Attribution and are credited here: ancient-relic.wav (CC BY 3.0, https://creativecommons.org/licenses/by/3.0/), ore-vein.wav and tree-mushwood.wav (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). The others are under CC0 or were made by the mod's author.
 

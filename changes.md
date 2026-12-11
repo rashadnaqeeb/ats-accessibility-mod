@@ -4,6 +4,8 @@
 
 The mod is rewritten, and most keys changed. The README has the new ones, and the question mark lists those that work at any moment. Old mod settings are not carried over.
 
+The mod is now called Stormwatcher. It says its name and version as the game starts. Its folders and files keep the old name, `ATSAccessibility`.
+
 - All menus share the same keys. Tab moves between sections, arrows move within one, Enter presses or toggles, and Left and Right change values.
 - Ctrl+Home and Ctrl+End go to the top and bottom of a menu, out of any group or submenu.
 - Delete removes a building or resource, and Shift+Delete removes a building without the game asking first.
