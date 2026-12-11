@@ -75,7 +75,7 @@ Nothing else is needed: the switch appears in the settings, and the line is queu
 ### Rules
 
 - Never speak from a hook with `Tts`. `Say` is the only way out, so every event queues and has a switch.
-- Use the game's wording when it has one. The texts of its alerts are in `MB.Settings.monitorsConfig`; `SettlementEvents.GameText(key, args)` fills one in.
+- Use the game's wording when it has one. The texts of its alerts are in `MB.Settings.monitorsConfig`; `GameData.Text(key, args)` fills one in.
 - Do not announce what a screen says. If the game opens a popup, the popup's screen is the announcement.
 - If the game also raises an alert or publishes news for your event, the player would hear it twice. Pair them in `GameFeeds`:
   - an alert: the event calls `GameFeeds.Said(itsEvent)` when it speaks and is named in `OwnerOf`; the alert is then left out, or spoken under the event's switch when the event has not spoken (a save loaded in that state);

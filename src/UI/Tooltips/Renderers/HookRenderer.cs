@@ -63,8 +63,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (hook == null) return null;
 			string text = TextUtil.StripRichText(Description(hook));
 			if (string.IsNullOrEmpty(text) || text.Length <= ShortName) return text;
-			int end = SentenceEnd(text);
-			return end > 0 ? text.Substring(0, end) : text;
+			return TextUtil.FirstSentence(text);
 		}
 
 		// A short description is the title as the game wrote it, so its icons link from there.
@@ -74,16 +73,6 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			string raw = Description(hook);
 			string text = TextUtil.StripRichText(raw);
 			return !string.IsNullOrEmpty(text) && text.Length <= ShortName ? raw : Name(thing);
-		}
-
-		// Where the first sentence ends, its full stop included: a stop followed by a space, or
-		// the full-width stop of Chinese and Japanese. 0 when the text is one sentence.
-		private static int SentenceEnd(string text) {
-			for (int i = 0; i < text.Length - 1; i++) {
-				if (text[i] == '。') return i + 1;
-				if ((text[i] == '.' || text[i] == '!' || text[i] == '?') && text[i + 1] == ' ') return i + 1;
-			}
-			return 0;
 		}
 
 		public override void Render(object thing, DetailsDoc doc) {

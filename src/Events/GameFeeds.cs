@@ -245,7 +245,7 @@ namespace ATSAccessibility.Events {
 		}
 
 		// The game's notice with another line in place of its own reason.
-		private static string Paused(string text) => SettlementEvents.GameText(PauseKey, text);
+		private static string Paused(string text) => ATSAccessibility.UI.Tooltips.GameData.Text(PauseKey, text);
 
 		// The autopause news is the prefix format around one of the game's reasons, and points nowhere.
 		private static bool IsPause(News news) {

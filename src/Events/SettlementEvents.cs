@@ -103,10 +103,8 @@ namespace ATSAccessibility.Events {
 
 		// "3 Beavers, 2 Humans": the game's own singular and plural names.
 		private static string CountByRace(List<Villager> villagers)
-			=> string.Join(", ", villagers.GroupBy(v => v.raceModel).Select(group =>
-				group.Count() == 1
-					? Loc.T("events.count_of", new { count = 1, name = group.Key.displayName.Text })
-					: Loc.T("events.count_of", new { count = group.Count(), name = group.Key.pluralName.Text })));
+			=> string.Join(", ", villagers.GroupBy(v => v.raceModel).Select(group
+				=> Loc.T("events.count_of", new { count = group.Count(), name = group.Key.GetDisplayNameFor(group.Count()) })));
 
 		// Where the game itself points for a lost villager: the last workplace. Failing that, where
 		// the villager stood.
@@ -178,11 +176,11 @@ namespace ATSAccessibility.Events {
 			TraderArrived = GameEvents.Settlement("trader_arrived", "trade", "events.setting.trader_arrived", e => {
 				e.On(GameMB.TradeService.OnTraderArrived, visit => {
 					GameFeeds.Said(TraderArrived);
-					GameFeeds.MayPause(e.Say(GameText(MB.Settings.monitorsConfig.traderAlert.key, TraderName(visit)), TradingPost()));
+					GameFeeds.MayPause(e.Say(ATSAccessibility.UI.Tooltips.GameData.Text(MB.Settings.monitorsConfig.traderAlert.key, TraderName(visit)), TradingPost()));
 				});
 				e.On(GameMB.TradeService.OnExtraTraderAdded, visit => {
 					GameFeeds.Said(TraderArrived);
-					e.Say(GameText(MB.Settings.monitorsConfig.extraTraderAlert.key, TraderName(visit)), SourceOf(visit));
+					e.Say(ATSAccessibility.UI.Tooltips.GameData.Text(MB.Settings.monitorsConfig.extraTraderAlert.key, TraderName(visit)), SourceOf(visit));
 				});
 			});
 
@@ -224,16 +222,6 @@ namespace ATSAccessibility.Events {
 			foreach (var post in GameMB.BuildingsService.TradingPosts.Values)
 				if (post.IsFinished()) return post.Field;
 			return null;
-		}
-
-		/// <summary>One of the game's own texts with its arguments filled in, as the game does it.</summary>
-		internal static string GameText(string key, params object[] args) {
-			string text = MB.TextsService.GetLocaText(key);
-			try {
-				return string.Format(text, args);
-			} catch (FormatException) {
-				return text; // a translation with other placeholders than the English: say it unfilled
-			}
 		}
 
 		// ---- glades and their events ----
