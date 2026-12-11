@@ -48,7 +48,7 @@
   "tooltips.building.upgrade_cost": "Ulepszenie {level}, koszt: {goods}",
   "tooltips.building.perk_bought": "{perk}, kupione",
   "tooltips.species.need_met": "{need}, {count}/{population}",
-  "tooltips.species.need_impact": "{need}, Determinacja {impact}",
+  "tooltips.species.need_impact": "{need}, Determinacja {impact}/{max}",
   "tooltips.species.need_available": "{need}, dostępne: {amount}",
   "tooltips.available.blueprint": "{name} (masz plan budynku)",
   "tooltips.available.standing": "{name} (zbudowano, brak planu budynku)",

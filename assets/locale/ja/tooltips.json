@@ -46,7 +46,7 @@
   "tooltips.building.upgrade_cost": "アップグレード {level}、コスト {goods}",
   "tooltips.building.perk_bought": "{perk}、購入済み",
   "tooltips.species.need_met": "{need}、{count}/{population}",
-  "tooltips.species.need_impact": "{need}、士気 {impact}",
+  "tooltips.species.need_impact": "{need}、士気 {impact}/{max}",
   "tooltips.species.need_available": "{need}、利用可能 {amount}",
   "tooltips.available.blueprint": "{name}（設計図あり）",
   "tooltips.available.standing": "{name}（建設済み、設計図なし）",

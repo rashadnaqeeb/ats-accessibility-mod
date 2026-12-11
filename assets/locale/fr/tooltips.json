@@ -46,7 +46,7 @@
   "tooltips.building.upgrade_cost": "Amélioration {level}, coûte {goods}",
   "tooltips.building.perk_bought": "{perk}, achetée",
   "tooltips.species.need_met": "{need}, {count}/{population}",
-  "tooltips.species.need_impact": "{need}, résolution {impact}",
+  "tooltips.species.need_impact": "{need}, résolution {impact}/{max}",
   "tooltips.species.need_available": "{need}, {amount} disponibles",
   "tooltips.available.blueprint": "{name} (plan obtenu)",
   "tooltips.available.standing": "{name} (bâtiment présent, sans plan)",

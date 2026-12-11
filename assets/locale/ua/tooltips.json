@@ -47,7 +47,7 @@
   "tooltips.building.upgrade_cost": "Покращення {level}, вартість: {goods}",
   "tooltips.building.perk_bought": "{perk}, придбано",
   "tooltips.species.need_met": "{need}, {count}/{population}",
-  "tooltips.species.need_impact": "{need}, настрій {impact}",
+  "tooltips.species.need_impact": "{need}, настрій {impact}/{max}",
   "tooltips.species.need_available": "{need}, доступно {amount}",
   "tooltips.available.blueprint": "{name} (є креслення)",
   "tooltips.available.standing": "{name} (побудовано, немає креслення)",

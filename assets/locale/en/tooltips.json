@@ -65,7 +65,7 @@
 	"tooltips.building.perk_bought": "{perk}, bought",
 	"tooltips.species.need_met": "{need}, {count}/{population}",
 	"_tooltips.species.need": "Added to a need on a species page: the resolve the need gives the species now, and how much there is of the good or service that meets it.",
-	"tooltips.species.need_impact": "{need}, resolve {impact}",
+	"tooltips.species.need_impact": "{need}, resolve {impact}/{max}",
 	"tooltips.species.need_available": "{need}, {amount} available",
 	"_tooltips.available": "Marks in a list of buildings or species on a good's or need's page: the settlement has the blueprint; the building stands here though there is no blueprint for it; the species lives here.",
 	"tooltips.available.blueprint": "{name} (blueprint owned)",

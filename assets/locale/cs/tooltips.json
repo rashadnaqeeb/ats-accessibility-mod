@@ -47,7 +47,7 @@
   "tooltips.building.upgrade_cost": "Vylepšení {level}, cena: {goods}",
   "tooltips.building.perk_bought": "{perk}, zakoupeno",
   "tooltips.species.need_met": "{need}, {count}/{population}",
-  "tooltips.species.need_impact": "{need}, odhodlání {impact}",
+  "tooltips.species.need_impact": "{need}, odhodlání {impact}/{max}",
   "tooltips.species.need_available": "{need}, k dispozici {amount}",
   "tooltips.available.blueprint": "{name} (nákres získán)",
   "tooltips.available.standing": "{name} (postaveno, bez nákresu)",

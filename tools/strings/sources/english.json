@@ -542,7 +542,6 @@
   "3610c0dbab4c53ae": "The mod cannot take over the keyboard in this version of the game. Most of its keys will not work. Check for a mod update.",
   "361e48d0308f20e3": "end",
   "367d0987e0d97785": "Forest mysteries: {positive} positive, {negative} negative",
-  "36c073a27e13a398": "{need}, resolve {impact}",
   "36c79c5944604d98": "due {season}, year {year}, {time} left",
   "36dde745cd4db015": "Forbidden glade revealed",
   "372df3a21e2e81ed": {
@@ -632,6 +631,7 @@
   "3f9457d0379fbf98": "Consumption forbidden",
   "3fa1cc5d89a0f6b2": "Anywhere in a settlement",
   "3fc07705c5f3b7df": "Trader present: {name}",
+  "3fdb0c7ced9c6ff2": "{need}, resolve {impact}/{max}",
   "40e1aea0fb8ba86c": "Apostrophe",
   "40f02b41418d7e1c": {
     "one": "{count} Granary",

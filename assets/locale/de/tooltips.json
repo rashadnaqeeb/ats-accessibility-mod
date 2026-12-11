@@ -46,7 +46,7 @@
   "tooltips.building.upgrade_cost": "Upgrade {level}, Kosten: {goods}",
   "tooltips.building.perk_bought": "{perk}, gekauft",
   "tooltips.species.need_met": "{need}, {count}/{population}",
-  "tooltips.species.need_impact": "{need}, Entschlossenheit {impact}",
+  "tooltips.species.need_impact": "{need}, Entschlossenheit {impact}/{max}",
   "tooltips.species.need_available": "{need}, {amount} verfügbar",
   "tooltips.available.blueprint": "{name} (Entwurf vorhanden)",
   "tooltips.available.standing": "{name} (gebaut, kein Entwurf)",

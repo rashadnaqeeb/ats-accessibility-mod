@@ -45,7 +45,7 @@
   "tooltips.building.upgrade_cost": "升级 {level}，花费 {goods}",
   "tooltips.building.perk_bought": "{perk}，已购买",
   "tooltips.species.need_met": "{need}，{count}/{population}",
-  "tooltips.species.need_impact": "{need}，满意度 {impact}",
+  "tooltips.species.need_impact": "{need}，满意度 {impact}/{max}",
   "tooltips.species.need_available": "{need}，可用 {amount}",
   "tooltips.available.blueprint": "{name}（已有蓝图）",
   "tooltips.available.standing": "{name}（已建造，无蓝图）",

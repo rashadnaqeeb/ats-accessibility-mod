@@ -45,7 +45,7 @@
   "tooltips.building.upgrade_cost": "Yükseltme {level}, maliyet {goods}",
   "tooltips.building.perk_bought": "{perk}, satın alındı",
   "tooltips.species.need_met": "{need}, {count}/{population}",
-  "tooltips.species.need_impact": "{need}, memnuniyet {impact}",
+  "tooltips.species.need_impact": "{need}, memnuniyet {impact}/{max}",
   "tooltips.species.need_available": "{need}, mevcut {amount}",
   "tooltips.available.blueprint": "{name} (planı var)",
   "tooltips.available.standing": "{name} (inşa edilmiş, planı yok)",

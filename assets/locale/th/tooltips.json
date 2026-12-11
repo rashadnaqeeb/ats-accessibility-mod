@@ -45,7 +45,7 @@
   "tooltips.building.upgrade_cost": "อัปเกรด {level}, ราคา {goods}",
   "tooltips.building.perk_bought": "{perk}, ซื้อแล้ว",
   "tooltips.species.need_met": "{need}, {count}/{population}",
-  "tooltips.species.need_impact": "{need}, กำลังใจ {impact}",
+  "tooltips.species.need_impact": "{need}, กำลังใจ {impact}/{max}",
   "tooltips.species.need_available": "{need}, มีอยู่ {amount}",
   "tooltips.available.blueprint": "{name} (มีพิมพ์เขียว)",
   "tooltips.available.standing": "{name} (สร้างไว้แล้ว, ไม่มีพิมพ์เขียว)",

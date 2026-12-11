@@ -98,14 +98,15 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			doc.Fact(label, value, new PlainDetails(label, GameData.Text("GameUI_WikiPopup_Races_Tooltip" + help + "_Desc")));
 		}
 
-		// What the species panel draws on a need's icon: the resolve it gives now, and how much there
-		// is of what meets it.
+		// What the species panel draws on a need's icon: the resolve it gives now out of the most it
+		// could give, and how much there is of what meets it.
 		internal static string NeedLine(RaceModel race, NeedModel need) {
 			string line = Loc.T("tooltips.species.need_met", new {
 				need = need.DisplayName,
 				count = GameMB.NeedsService.CountVillagersWithFulfilled(need, race),
 				population = GameMB.VillagersService.GetRaceAmount(race.Name) });
-			line = Loc.T("tooltips.species.need_impact", new { need = line, impact = SpeciesText.Signed(Impact(race, need)) });
+			line = Loc.T("tooltips.species.need_impact", new { need = line, impact = SpeciesText.Signed(Impact(race, need)),
+				max = SpeciesText.Signed(GameMB.NeedsService.GetMaxResolveImpact(race, need)) });
 			return need.presentation == null ? line
 				: Loc.T("tooltips.species.need_available", new { need = line, amount = need.presentation.GetAmountFor(race) });
 		}

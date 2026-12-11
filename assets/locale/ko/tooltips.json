@@ -45,7 +45,7 @@
   "tooltips.building.upgrade_cost": "업그레이드 {level}, 비용 {goods}",
   "tooltips.building.perk_bought": "{perk}, 구매 완료",
   "tooltips.species.need_met": "{need}, {count}/{population}",
-  "tooltips.species.need_impact": "{need}, 결의 {impact}",
+  "tooltips.species.need_impact": "{need}, 결의 {impact}/{max}",
   "tooltips.species.need_available": "{need}, 이용 가능 {amount}",
   "tooltips.available.blueprint": "{name}(설계도 보유)",
   "tooltips.available.standing": "{name}(건설됨, 설계도 없음)",
