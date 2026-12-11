@@ -44,6 +44,7 @@ namespace ATSAccessibility.Modularity {
 		public static string Reload() {
 			string current = CurrentAssembly?.GetName().Name;
 			string candidate = null;
+			// A file that cannot be read here is refused, with its error, by Prepare below.
 			try { candidate = AssemblyName.GetAssemblyName(_path).Name; } catch { }
 			if (current != null && candidate == current)
 				return "module: gen " + Generation + " unchanged (" + current + "): rebuild the module before reloading\n";

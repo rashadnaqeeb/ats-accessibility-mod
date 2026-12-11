@@ -540,12 +540,8 @@ namespace ATSAccessibility.UI.Graph
                 var anns = n.Vtable?.Announcements;
                 if (anns == null) continue;
                 foreach (var a in anns)
-                    if (a != null && a.Kind == AnnouncementKinds.Selected)
-                    {
-                        string t = null;
-                        try { t = a.Text?.Invoke(); } catch { }
-                        if (!string.IsNullOrEmpty(t)) return n;
-                    }
+                    if (a != null && a.Kind == AnnouncementKinds.Selected && !string.IsNullOrEmpty(GraphAnnouncer.PartText(a)))
+                        return n;
             }
             return null;
         }

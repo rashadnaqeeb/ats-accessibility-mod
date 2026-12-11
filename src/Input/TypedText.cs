@@ -111,6 +111,7 @@ namespace ATSAccessibility.Input {
 
 		private static void Unsubscribe() {
 			if (_subscribed != null) {
+				// The keyboard may already be gone (unplugged, or the game shutting down).
 				try { _subscribed.onTextInput -= Handler; } catch { }
 			}
 			_subscribed = null;

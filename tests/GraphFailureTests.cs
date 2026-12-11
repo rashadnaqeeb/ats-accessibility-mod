@@ -123,6 +123,52 @@ namespace ATSAccessibility.Tests {
 		}
 
 		[Fact]
+		public void ThrowingLivePartIsReportedAndTheRestStillSpeaks() {
+			string value = "off";
+			bool broken = false;
+			var node = new GraphNode {
+				Id = Id("n"),
+				Vtable = new NodeVtable {
+					Announcements = new[] {
+						new NodeAnnouncement(() => broken ? throw new InvalidOperationException("live part gone") : "ready", live: true),
+						new NodeAnnouncement(() => value, live: true),
+					},
+				},
+			};
+			var watch = new LiveWatch();
+			List<string> spoken = null;
+			var reports = CaptureErrors(() => {
+				watch.Poll(node, 0f);
+				broken = true;
+				value = "on";
+				spoken = watch.Poll(node, 0.1f);
+			});
+			Assert.Equal(new[] { "on" }, spoken);
+			Assert.Single(reports);
+			Assert.Contains("live part gone", reports[0]);
+		}
+
+		[Fact]
+		public void ThrowingSelectedPartIsReportedNotSelected() {
+			var render = new GraphRender();
+			var node = new GraphNode {
+				Id = Id("n"),
+				StopKey = "stop",
+				Vtable = new NodeVtable {
+					Announcements = new[] {
+						new NodeAnnouncement(() => throw new InvalidOperationException("selected part gone"), kind: AnnouncementKinds.Selected),
+					},
+				},
+			};
+			render.Order.Add(node);
+			GraphNode found = node;
+			var reports = CaptureErrors(() => found = KeyGraph.SelectedNodeInStop(render, "stop"));
+			Assert.Null(found);
+			Assert.Single(reports);
+			Assert.Contains("selected part gone", reports[0]);
+		}
+
+		[Fact]
 		public void NoMatchKeepsTheSearchUntilItIsCleared() {
 			var items = new[] { "Wood", "Clay", "Planks" };
 			var search = new TypeAheadSearch();

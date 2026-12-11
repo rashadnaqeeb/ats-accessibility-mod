@@ -70,7 +70,9 @@ namespace ATSAccessibility.Input {
 					string name = kb[key].displayName;
 					if (Sayable(name)) return name.Length == 1 ? SignName(name[0]) ?? name : name;
 				}
-			} catch { }
+			} catch {
+				// A key this keyboard lacks has no layout name: the US name below is said instead.
+			}
 			return UsSigns.TryGetValue(key, out char sign) ? SignName(sign) : key.ToString();
 		}
 

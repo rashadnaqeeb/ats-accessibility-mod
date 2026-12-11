@@ -79,8 +79,7 @@ namespace ATSAccessibility.UI.Graph
                     if (baseline) _values.Add(null);
                     continue;
                 }
-                string v = null;
-                try { v = anns[i].Text?.Invoke(); } catch { }
+                string v = GraphAnnouncer.PartText(anns[i]);
                 if (baseline)
                 {
                     _values.Add(v);
@@ -106,8 +105,7 @@ namespace ATSAccessibility.UI.Graph
             var parts = new List<string>();
             foreach (var ann in anns)
             {
-                string text = null;
-                try { text = ann?.Text?.Invoke(); } catch { }
+                string text = GraphAnnouncer.PartText(ann);
                 if (!string.IsNullOrEmpty(text)) parts.Add(text);
             }
             return string.Join(", ", parts);
