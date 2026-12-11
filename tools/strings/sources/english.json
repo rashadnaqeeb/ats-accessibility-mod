@@ -153,6 +153,7 @@
   },
   "100f35e0af0d6c69": "Next building with workers",
   "10382e7f9acdfcc2": "Altar pick during the storm",
+  "103af032c09d4c15": "Go to forest mysteries",
   "10419e51f2903cfe": "Soil: {soil}",
   "104b6eb41be38459": "No orders yet",
   "1053b1dc2d81b30f": {
@@ -1822,6 +1823,7 @@
   "b280033d0dc85ae2": "{need} {name}, {have} in storage",
   "b2df6e47cf625731": "adding one more raises hostility",
   "b2e5773c04cd5024": "Buys: {goods}",
+  "b30b5c95d6007a98": "Woodcutters",
   "b329ff7877fe5dfa": "needs a geyser",
   "b33cc30a99fdc6fd": "Revealed Locations",
   "b353c86ecca83ccd": "leaving",
@@ -2459,6 +2461,7 @@
   "f173db6fca22bfcb": "burns {time}",
   "f19badb6df2335de": "Rewards: {rewards}",
   "f19ec0808a95e2ee": "Next or previous part of the screen",
+  "f1f58e87bdcb612e": "Go to woodcutters",
   "f21ada92aa118282": "Next activation at {reputation} reputation.",
   "f25e410c7a8bf2a4": "Open trade routes",
   "f25f9131c3c33642": {

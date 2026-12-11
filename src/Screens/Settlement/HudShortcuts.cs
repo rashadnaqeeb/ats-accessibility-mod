@@ -14,7 +14,8 @@ namespace ATSAccessibility.Screens.Settlement {
 	/// <summary>
 	/// Straight from the map into a part of the HUD, the old mod's Shift and letter keys:
 	/// Shift+S the status stop, Shift+V the species (resolve, free workers),
-	/// Shift+G the goods in storage.
+	/// Shift+G the goods in storage, Shift+W the woodcutters button, Shift+M the forest mysteries
+	/// (opened).
 	/// Shift+O, Shift+R, Shift+T, Shift+C, Shift+Y and Shift+P press the HUD's own Orders, Recipes,
 	/// Trends, Consumption, Trade routes and Payments buttons. A greyed one says why.
 	/// </summary>
@@ -26,6 +27,12 @@ namespace ATSAccessibility.Screens.Settlement {
 				var hud = HudViews.Get<GoodsHUD>();
 				if (hud == null || !GraphBuilderControls.Shown(hud)) Unavailable("settlement.goods.name");
 				else Navigation.FocusStop(GoodsStop.Key);
+			});
+			Register("woodcutters", "settlement.bind.go.woodcutters", Key.W, () => {
+				if (!StatusStop.GoToWoodcutters()) Unavailable("settlement.go.woodcutters");
+			});
+			Register("mysteries", "settlement.bind.go.mysteries", Key.M, () => {
+				if (!StatusStop.GoToMysteries()) Unavailable("settlement.status.mysteries");
 			});
 			Register("orders", "settlement.bind.go.orders", Key.O, () => {
 				var window = HudViews.Control<OrdersPopupButton>();
@@ -85,7 +92,7 @@ namespace ATSAccessibility.Screens.Settlement {
 
 		private static void Unavailable(string nameKey) => ControlNodes.Refuse(() => Named(nameKey));
 
-		// loc-used: settlement.goods.name, settlement.species.name, settlement.windows.orders, settlement.windows.recipes,
+		// loc-used: settlement.goods.name, settlement.species.name, settlement.go.woodcutters, settlement.status.mysteries, settlement.windows.orders, settlement.windows.recipes,
 		// settlement.windows.consumption, settlement.windows.trends, settlement.windows.routes, settlement.windows.payments
 		private static string Named(string nameKey) => Loc.T("settlement.go.unavailable", new { name = Loc.T(nameKey) });
 	}

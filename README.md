@@ -171,6 +171,8 @@ Direct shortcuts, from the map and from anywhere in the HUD:
 - Shift+S: Status
 - Shift+V: Species
 - Shift+G: Goods
+- Shift+W: The woodcutters button in Status
+- Shift+M: The forest mysteries in Status, opened
 - Shift+O: The orders window
 - Shift+R: The recipes window
 - Shift+T: The trends window

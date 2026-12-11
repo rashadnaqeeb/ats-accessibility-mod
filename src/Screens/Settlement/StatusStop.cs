@@ -41,6 +41,24 @@ namespace ATSAccessibility.Screens.Settlement {
 		private static readonly ControlId EffectsId = ControlId.Structural("settlement:status:effects");
 		private static readonly ControlId PerksId = ControlId.Structural("settlement:status:perks");
 
+		/// <summary>Shift+M: land on the forest mysteries, opened. False when the HUD shows none.</summary>
+		internal static bool GoToMysteries() {
+			if (!AnyMystery()) return false;
+			_openMysteries = true; // the next build opens the group, as if the player had
+			Navigation.FocusNode(MysteriesId);
+			return true;
+		}
+
+		/// <summary>Shift+W: land on the woodcutters button. False when the HUD does not show it.</summary>
+		internal static bool GoToWoodcutters() {
+			var hud = HudViews.Get<WoodcuttersHUD>();
+			if (hud == null || !GraphBuilderControls.Shown(hud) || !GraphBuilderControls.Shown(hud.button)) return false;
+			Navigation.FocusNode(ControlNodes.Id(hud.button));
+			return true;
+		}
+
+		private static bool _openMysteries;
+
 		public static void Build(GraphBuilder b) {
 			b.PushContext(Loc.T("settlement.status.name"));
 			Reputation(b);
@@ -317,6 +335,10 @@ namespace ATSAccessibility.Screens.Settlement {
 		private static void Mysteries(GraphBuilder b) {
 			if (!AnyMystery()) return;
 			var hud = HudViews.Get<SeasonEffectsHUD>();
+			if (_openMysteries) {
+				_openMysteries = false;
+				if (!b.IsExpanded(MysteriesId)) b.Open(MysteriesId);
+			}
 			b.BeginGroup(MysteriesId, GraphNodes.Group(() => Loc.T("settlement.status.mysteries"), searchInside: true));
 			if (b.IsExpanded(MysteriesId)) {
 				foreach (SeasonSimpleEffectSlot slot in hud.simpleSlots) Mystery(b, slot);
