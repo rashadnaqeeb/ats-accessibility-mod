@@ -163,7 +163,8 @@ namespace ATSAccessibility.Map.Scanner {
 						&& SettlementScan.Fog.Contains(highlighted.Relic.field);
 				}
 				case ChaseRelic chase:
-					return ChaseRunning(chase.Glade) && chase.Glade.relics != null && chase.Glade.relics.Contains(chase.Relic);
+					// An opened glade keeps its chase flag: the game stops looking at it (GladesService.RevealGlade).
+					return Hidden(chase.Glade) && ChaseRunning(chase.Glade) && chase.Glade.relics != null && chase.Glade.relics.Contains(chase.Relic);
 				case SealCandidate candidate:
 					if (!Hidden(candidate.Glade) || !SealCandidates.Contains(candidate.Glade)) return false;
 					MoveToNearest(entry, candidate.Glade, cursor);

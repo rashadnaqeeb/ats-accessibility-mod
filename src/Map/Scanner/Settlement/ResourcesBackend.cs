@@ -163,6 +163,12 @@ namespace ATSAccessibility.Map.Scanner {
 				case Lake lake: return lake.Model.displayName.Text;
 				case Ore ore: return ore.Model.displayName.Text;
 				case Spring spring: return spring.Model.displayName.Text;
+				case List<Vector2Int> patch: {
+					// The name counts the patch's tiles: those still free now, as Validate has it.
+					var fog = SettlementScan.Fog;
+					int left = patch.FindAll(tile => IsFreeSoil(tile, fog)).Count;
+					return left > 0 ? SoilName(left) : entry.ItemName;
+				}
 				default: return entry.ItemName;
 			}
 		}
