@@ -16,8 +16,11 @@ namespace ATSAccessibility.Screens.Meta {
 	/// is fixed for the day.
 	/// </summary>
 	public sealed class DailyScreen: PopupScreen<DailyChallengePopup> {
-		// Not the popup's own header text: the game leaves that one in English in other languages.
 		public DailyScreen() : base(titleKey: "meta.daily.title", close: p => p.closeButton) { }
+
+		// Never the popup's own header text: the game leaves that one in English in other languages.
+		// The base class takes a popup's header where it has one, so the title is given here.
+		protected override string Title(DailyChallengePopup popup) => Loc.T("meta.daily.title");
 
 		public override object InitialFocusStop => "challenge";
 
