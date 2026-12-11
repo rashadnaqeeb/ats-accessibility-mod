@@ -217,8 +217,9 @@ namespace ATSAccessibility.Screens.Settlement {
 				b.Button(woodcutters.button, () => Woodcutters(woodcutters))
 					.WoodcutterClicks(woodcutters)
 					.WithResult(() => Woodcutters(woodcutters))
-					// The button's axe turns red when one more would raise the hostility level.
-					.With(new NodeAnnouncement(() => woodcutters.WillNextWoodcutterRaiseHostilityLevel() ? Loc.T("settlement.status.woodcutters.red") : null))
+					// The button's axe turns red when one more would raise the hostility level. Live, so
+					// it is said when it turns red under the focus, as hostility rises.
+					.With(new NodeAnnouncement(() => Red(woodcutters), live: true))
 					.With(GraphNodes.TooltipPart(() => WoodcuttersHint()))
 					// The game's tooltip explains the button by mouse buttons: the mod's own words.
 					.WithDetails(Details.OfText(() => Woodcutters(woodcutters), () => WoodcuttersHint()));
@@ -236,9 +237,14 @@ namespace ATSAccessibility.Screens.Settlement {
 					: hud.CountWoodcutters() >= hud.CountWorkplaces() ? Loc.T("settlement.status.woodcutters.full") : null;
 				ControlNodes.RightClick(hud.button, dead: why != null, () => why);
 			};
-			node.SecondaryText = ControlNodes.Unrefused(() => Woodcutters(hud));
+			// The right click's answer says whether the axe is red now, so assigning one at a time
+			// stops at the right count.
+			node.SecondaryText = ControlNodes.Unrefused(() => Spoken.Join(Woodcutters(hud), Red(hud)));
 			return node;
 		}
+
+		private static string Red(WoodcuttersHUD hud)
+			=> hud.WillNextWoodcutterRaiseHostilityLevel() ? Loc.T("settlement.status.woodcutters.red") : null;
 
 		private static string WoodcuttersHint() => Loc.T("settlement.status.woodcutters.hint", new {
 			press = Input.InputManager.KeyOf("ui.activate"), secondary = Input.InputManager.KeyOf("ui.secondary"),

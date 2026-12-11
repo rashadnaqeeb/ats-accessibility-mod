@@ -164,7 +164,7 @@ Press Tab to go through its parts. A part with nothing in it is skipped.
 
 On an alert in Status, Enter takes you to what it is about, and Backspace dismisses it. Shift+Enter on Corruption stops every rain engine in the settlement.
 
-Be careful with Woodcutters in Status: Enter removes every woodcutter, and Backspace adds one.
+Be careful with Woodcutters in Status: Enter removes every woodcutter, and Backspace adds one. When one more woodcutter would raise the hostility level, it says "adding one more raises hostility", as the game turns the button red. So you can take them all off, then add them back one at a time until you hear it.
 
 Direct shortcuts, from the map and from anywhere in the HUD:
 
