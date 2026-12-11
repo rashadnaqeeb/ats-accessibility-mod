@@ -451,11 +451,26 @@ namespace ATSAccessibility.Map.Scanner {
 		/// or "here" when it is on it already.</summary>
 		public string JumpToEntry() {
 			RebuildAndLocate();
-			EnsureCurrentInstanceValid();
+			ValidateForEntryKey();
 			var instance = CurrentInstance();
 			if (instance != null) return JumpCursorTo(instance.Position);
 			var still = StillThere();
 			return still != null ? JumpCursorTo(still.Value) : NoEntry();
+		}
+
+		// Home and End are about the thing the scanner is on, never its neighbour. Where the list
+		// was just rebuilt, a thing that is gone has left a gap already. A search result is never
+		// rebuilt, so there it is found out only here: it leaves the same gap.
+		private void ValidateForEntryKey() {
+			var before = CurrentInstance();
+			if (before == null) return;
+			int item = _item, instance = _instance;
+			string name = CurrentItem()?.Name;
+			EnsureCurrentInstanceValid();
+			if (ReferenceEquals(before, CurrentInstance())) return;
+			_gap = new Gap { ItemName = name, Entry = before.Entry, Item = item, Instance = instance };
+			_item = -1;
+			_instance = -1;
 		}
 
 		// Where the thing the scanner was on is, when it has left the list but not the map.
@@ -474,7 +489,7 @@ namespace ATSAccessibility.Map.Scanner {
 		/// steps along the axes, whatever the compass setting says: this is the precise answer.</summary>
 		public string DistanceFromCursor() {
 			RebuildAndLocate();
-			EnsureCurrentInstanceValid();
+			ValidateForEntryKey();
 			var instance = CurrentInstance();
 			var target = instance != null ? instance.Position : StillThere();
 			if (target == null) return NoEntry();

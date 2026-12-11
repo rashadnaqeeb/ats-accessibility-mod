@@ -496,6 +496,25 @@ namespace ATSAccessibility.Tests {
 			Assert.Equal("Camp. 3 e. 2 of 3", rig.Nav.CycleInstance(1));
 		}
 
+		// A search result is never rebuilt: the thing is found gone only when Home or End asks.
+		[Fact]
+		public void HomeAndEndSayTheThingIsGoneInSearchResultsToo() {
+			var rig = new ScanRig();
+			rig.Entries = new List<ScanEntry> {
+				rig.Entry("cities", "my", "Camp", 1, 0),
+				rig.Entry("cities", "my", "Camp", 2, 0),
+				rig.Entry("cities", "my", "Camp", 3, 0),
+			};
+			rig.Nav.CycleCategory(0);
+			rig.Nav.ApplySearch("camp");
+			Assert.Equal("Camp. 2 e. 2 of 3", rig.Nav.CycleInstance(1));
+			rig.Backend.Validator = (entry, cursor) => entry.Position.X != 2;
+			Assert.Equal("no longer there", rig.Nav.JumpToEntry());
+			Assert.Equal("no longer there", rig.Nav.DistanceFromCursor());
+			Assert.Empty(rig.Host.Jumps);
+			Assert.Equal("Camp. 3 e. 2 of 2", rig.Nav.CycleInstance(1));
+		}
+
 		// A site that was finished: gone from its list, still on the map.
 		[Fact]
 		public void HomeAndEndStillReachAThingThatLeftTheListButNotTheMap() {
