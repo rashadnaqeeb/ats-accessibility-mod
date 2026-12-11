@@ -109,8 +109,7 @@ namespace ATSAccessibility.Dev {
 			// Do not reference the core assemblies the evaluator already imports: adding them again
 			// imports every type twice and makes even int and Select ambiguous. The seed set doubles
 			// as the dedupe set.
-			var referenced = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
-			{
+			var referenced = new HashSet<string>(StringComparer.OrdinalIgnoreCase) {
 				"mscorlib", "System", "System.Core", "System.Xml", "System.Xml.Linq",
 				"System.Configuration", "System.Data", "Mono.CSharp", "Mono.Security",
 				"netstandard", "mcs",

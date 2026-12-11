@@ -152,8 +152,7 @@ namespace ATSAccessibility.Screens.Economy {
 			=> node.WithRefusal(() => GraphBuilderControls.Shown(popup.lockedText) ? popup.lockedText.text : null);
 
 		// The picture beside the toggle is a button of its own: the game's recipes window for the good.
-		private static void Recipes(NodeVtable node, Component picture)
-		{
+		private static void Recipes(NodeVtable node, Component picture) {
 			node.WithSecondary(() => { if (!Press.Left(picture)) ControlNodes.Refuse(); });
 			// The window that opens speaks for itself; the switch has not changed.
 			node.SecondaryText = () => null;
