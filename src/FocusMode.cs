@@ -76,6 +76,7 @@ namespace ATSAccessibility {
 			Set(false);
 			_patchFailed = false;
 			_swallowFailed = false;
+			_modifierFailed = false;
 		}
 
 		public static void Set(bool on) {
@@ -155,7 +156,7 @@ namespace ATSAccessibility {
 			try {
 				var screen = BlockingScreen;
 				if (screen == null) return false;
-				return action == null || !screen.AllowsGameAction(action.name);
+				return action == null || !screen.AllowsGameAction(action);
 			} catch (Exception e) {
 				if (!_swallowFailed) {
 					_swallowFailed = true;
@@ -184,16 +185,32 @@ namespace ATSAccessibility {
 			// it, and is answered from that click alone. A key the player really holds (Shift held
 			// for the mod's own large step) must not be seen, or a handler testing Shift first would
 			// take the wrong path.
-			if (action != null && UI.Controls.Press.SendingModified && action.name.StartsWith("InputModifier", StringComparison.Ordinal)) {
-				__result = UI.Controls.Press.Simulates(action.name);
+			if (action != null && UI.Controls.Press.SendingModified && IsModifier(action)) {
+				__result = UI.Controls.Press.Simulates(action);
 				return false;
 			}
 			if (!Swallows(action)) return true;
 			// Mouse clicks read these to tell a plain click from a Shift, Ctrl or Alt click.
-			if (action != null && action.name.StartsWith("InputModifier", StringComparison.Ordinal)) return true;
+			if (action != null && IsModifier(action)) return true;
 			__result = false;
 			return false;
 		}
+
+		// Inside the game's input polls, so it must not throw: before the game's config exists,
+		// nothing is a modifier.
+		private static bool IsModifier(InputAction action) {
+			try {
+				return UI.Controls.Press.IsModifier(action);
+			} catch (Exception e) {
+				if (!_modifierFailed) {
+					_modifierFailed = true;
+					Main.Log?.Error("[focus] reading the game's click modifiers threw: " + e);
+				}
+				return false;
+			}
+		}
+
+		private static bool _modifierFailed;
 
 		private static bool KeyPrefix(ref bool __result) {
 			if (!Swallows(null)) return true;

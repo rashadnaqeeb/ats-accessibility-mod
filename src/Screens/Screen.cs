@@ -106,10 +106,10 @@ namespace ATSAccessibility.Screens {
 		/// a HUD list has the focus). Plain letters still go to the type-ahead. Null for none.</summary>
 		public virtual ATSAccessibility.Input.InputCategory? JumpKeys => null;
 
-		/// <summary>Whether a game input action (by the game's own action name) still reaches the game
+		/// <summary>Whether a game input action (one of <c>MB.InputConfig</c>'s) still reaches the game
 		/// while this screen has the keyboard. Focus mode blocks the game's keys; a screen lists the few
 		/// it wants the game to keep handling. Default: none.</summary>
-		public virtual bool AllowsGameAction(string actionName) => false;
+		public virtual bool AllowsGameAction(UnityEngine.InputSystem.InputAction action) => false;
 
 		/// <summary>A window the player opens from the map (orders, trade, recipes): leaving it returns
 		/// to the unfocused map, not to the HUD control that opened it.</summary>

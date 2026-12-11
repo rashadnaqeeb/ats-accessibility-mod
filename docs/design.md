@@ -14,6 +14,14 @@ For example, a trade is made by setting the trader panel's own amounts and press
 
 A service is called directly only where the player has no button to press: building placement, moving, roads, tree marking, the map cursor, and map shortcuts that work with no panel open. Each such call names the game's own handler it follows.
 
+The other exceptions, each commented where it is made:
+
+- The map's worker keys do the same job inside a building's panel. One key has one path: a right click on a worker's slot removes every worker unless Shift is masked, and no single click adds a worker of a chosen species.
+- A window that shows whatever the focus is on calls the view's own handler as the focus moves: the picked recipe in the recipes window, the good in the trends window, the entry in the encyclopedia. A click there would sound on every arrow key.
+- The recipes window empties the game's search through the search bar's own method, which is all its clear button does.
+- The ring of alternative goods has nothing to click, so its own click handler is run (see `docs/screens.md`).
+- A trade offer's amount is set on the trader panel itself, in the mod's own steps. The trade is still the panel's Confirm button.
+
 ## Coverage
 
 - Every popup a player meets has a screen. Popups that share a shape share one generic screen. The rest are a few lines each.

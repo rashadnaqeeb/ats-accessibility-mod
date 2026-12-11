@@ -40,7 +40,9 @@ namespace ATSAccessibility.Screens.Buildings {
 				.AddBinding(UnityEngine.InputSystem.Key.Period);
 			InputManager.Register("buildings.previous", "buildings.status.previous", InputCategory.BuildingPanel, () => Turn(false))
 				.AddBinding(UnityEngine.InputSystem.Key.Comma);
-			// The map's worker keys, on the building the panel shows.
+			// The map's worker keys, on the building the panel shows. They take the map's path to the
+			// villagers service here too, though the worker slots are on show: one key, one path
+			// (docs/design.md lists the exception).
 			Bracket("buildings.workerNext", "maptools.bind.workerNext", "maptools.bind.workerEither", UnityEngine.InputSystem.Key.RightBracket, +1, false);
 			Bracket("buildings.workerPrevious", "maptools.bind.workerPrevious", "maptools.bind.workerEither", UnityEngine.InputSystem.Key.LeftBracket, -1, false);
 			Bracket("buildings.workerAdd", "maptools.bind.workerAdd", "maptools.bind.workerChange", UnityEngine.InputSystem.Key.RightBracket, +1, true);

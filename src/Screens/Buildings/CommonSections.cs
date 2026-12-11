@@ -31,7 +31,7 @@ namespace ATSAccessibility.Screens.Buildings {
 				sections.Add(BuildingSections.Construction, BuildingSections.Order.Construction, "buildings.section.construction", b => Construction(b, panel.constructionPanel), panel.constructionPanel);
 				sections.Add(BuildingSections.Workers, BuildingSections.Order.Workers, "buildings.section.workers", b => Workers(b, panel.workersPanel));
 				sections.Add(BuildingSections.Upgrades, BuildingSections.Order.Upgrades, "buildings.section.upgrades", b => Upgrades(b, panel.upgradesPanel),
-					hintPart: panel.upgradesPanel != null ? panel.upgradesPanel.transform.Find("Levels") : null);
+					hintPart: panel.upgradesPanel != null ? panel.upgradesPanel.levelsParent : null);
 				sections.Add(BuildingSections.Effects, BuildingSections.Order.Effects, "buildings.section.effects", b => Effects(b, panel.effectsPanel), panel.effectsPanel);
 			});
 			BuildingSections.For<ProductionBuildingPanel>((sections, panel) => {

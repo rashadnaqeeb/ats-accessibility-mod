@@ -53,13 +53,20 @@ namespace ATSAccessibility.UI.Controls {
 		/// then answered from <see cref="Simulates"/> alone, whatever keys are really held.</summary>
 		public static bool SendingModified => _modifier != ClickModifier.None;
 
-		/// <summary>Whether the game's modifier action with this name counts as held right now
-		/// because the mod is sending a modified click.</summary>
-		public static bool Simulates(string actionName) {
+		/// <summary>Whether this is one of the game's three click modifier actions.</summary>
+		public static bool IsModifier(UnityEngine.InputSystem.InputAction action) {
+			var config = MB.InputConfig;
+			return action == config.InputModifierMore || action == config.InputModifierControl || action == config.InputModifierAlternative;
+		}
+
+		/// <summary>Whether this modifier action of the game's counts as held right now because the
+		/// mod is sending a modified click.</summary>
+		public static bool Simulates(UnityEngine.InputSystem.InputAction action) {
+			var config = MB.InputConfig;
 			switch (_modifier) {
-				case ClickModifier.More: return actionName == "InputModifierMore";
-				case ClickModifier.Control: return actionName == "InputModifierControl";
-				case ClickModifier.Alternative: return actionName == "InputModifierAlternative";
+				case ClickModifier.More: return action == config.InputModifierMore;
+				case ClickModifier.Control: return action == config.InputModifierControl;
+				case ClickModifier.Alternative: return action == config.InputModifierAlternative;
 				default: return false;
 			}
 		}

@@ -53,8 +53,9 @@ namespace ATSAccessibility.Screens.Economy {
 		private string _missing;
 
 		// The recipes' groups of the last build, by their ids: the related goods follow the one
-		// focus is inside.
-		private static readonly Dictionary<ControlId, IRecipeSlot> _recipes = new Dictionary<ControlId, IRecipeSlot>();
+		// focus is inside. The game deals its rows out again whenever the list changes, so each
+		// answers with its row only while that row still shows the recipe the group was built from.
+		private static readonly Dictionary<ControlId, Func<IRecipeSlot>> _recipes = new Dictionary<ControlId, Func<IRecipeSlot>>();
 
 		public override void OnUpdate() {
 			base.OnUpdate();
@@ -62,10 +63,13 @@ namespace ATSAccessibility.Screens.Economy {
 			var navigator = Navigation.Active as GraphNavigator;
 			if (popup == null || navigator == null) return;
 			foreach (var id in navigator.FocusedGroups) {
-				if (!_recipes.TryGetValue(id, out var slot) || slot == null) continue;
-				// The game's own pick, as a click on the recipe's row makes it. A pooled slot that was
-				// the picked one before it was reused is still the game's current one but no longer
-				// lit: the game ignores it until the pick is cleared.
+				if (!_recipes.TryGetValue(id, out var row)) continue;
+				var slot = row();
+				if (slot == null) return; // dealt to another recipe since the build: the next build finds it
+				// The row's own handler, not a press on its button: this follows the focus, and a
+				// click would sound on every arrow key. A pooled slot that was the picked one before
+				// it was reused is still the game's current one but no longer lit: the game ignores
+				// it until the pick is cleared.
 				if (!Picked(slot)) {
 					popup.ClearPick();
 					popup.OnSlotInteraction(slot);
@@ -316,7 +320,9 @@ namespace ATSAccessibility.Screens.Economy {
 			var head = ControlNodes.Toggle(view.toggleButton, () => state.active, () => slot.buildingNameText.text);
 			Describe(head, owner, recipe, slot.workshop.Base);
 			head.WithValue(() => RecipeSections.Cost(view.ingredientsSlots), live: false);
-			_recipes[ControlId.Structural(key)] = slot;
+			var workshop = slot.workshop;
+			_recipes[ControlId.Structural(key)] = ()
+				=> slot.gameObject.activeInHierarchy && ReferenceEquals(slot.recipe, state) && ReferenceEquals(slot.workshop, workshop) ? slot : null;
 			b.BeginGroup(ControlId.Structural(key), head);
 			Output(b, key, () => view.goodSlot.good, view.timeText);
 			if (GraphBuilderControls.Shown(view.limitPanel)) {
@@ -358,7 +364,9 @@ namespace ATSAccessibility.Screens.Economy {
 			Describe(head, owner, recipe);
 			// What one run costs, every alternative named, as on the recipe's page.
 			head.WithValue(() => ATSAccessibility.UI.Tooltips.Renderers.Recipes.Ingredients(recipe), live: false);
-			_recipes[ControlId.Structural(key)] = slot;
+			var workshop = slot.workshop;
+			_recipes[ControlId.Structural(key)] = ()
+				=> slot.gameObject.activeInHierarchy && ReferenceEquals(slot.recipe, recipe) && ReferenceEquals(slot.workshop, workshop) ? slot : null;
 			b.BeginGroup(ControlId.Structural(key), head);
 			Output(b, key, () => view.finalGood.good, view.timeText);
 			// Clicking one of these in the game only changes which alternative it pictures: the line

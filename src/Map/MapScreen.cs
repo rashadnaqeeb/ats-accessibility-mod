@@ -28,9 +28,6 @@ namespace ATSAccessibility.Map {
 		private static readonly InputCategory[] Covered = { };
 		private static readonly InputCategory[] HudKeys = { InputCategory.UI };
 
-		// The game's name for Escape in its input config (InputConfig.Default.Cancel).
-		private const string GameCancel = "Cancel";
-
 		private readonly InputCategory[] _mapKeys;
 		private readonly InputCategory[] _modeKeys;
 		private readonly MapHud _hud;
@@ -152,8 +149,8 @@ namespace ATSAccessibility.Map {
 		// The game keeps Escape (its menu, closing its own panels and popups) while the bare map
 		// has the keyboard or a popup of the game's covers it. Not an Escape that already did
 		// something here or on the screen that just closed: the game polls the same press later.
-		public override bool AllowsGameAction(string actionName) {
-			if (actionName != GameCancel) return false;
+		public override bool AllowsGameAction(UnityEngine.InputSystem.InputAction action) {
+			if (action != Eremite.MB.InputConfig.Cancel) return false; // the game's Escape
 			if (!GamePopupOpen && (HudFocused || _modes.Active)) return false;
 			return !EscapeSpent();
 		}
