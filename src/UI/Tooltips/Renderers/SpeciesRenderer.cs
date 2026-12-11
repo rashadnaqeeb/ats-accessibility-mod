@@ -106,7 +106,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				count = GameMB.NeedsService.CountVillagersWithFulfilled(need, race),
 				population = GameMB.VillagersService.GetRaceAmount(race.Name) });
 			line = Loc.T("tooltips.species.need_impact", new { need = line, impact = SpeciesText.Signed(Impact(race, need)),
-				max = SpeciesText.Signed(GameMB.NeedsService.GetMaxResolveImpact(race, need)) });
+				max = GameMB.NeedsService.GetMaxResolveImpact(race, need) }); // a ceiling, not a change: no plus
 			return need.presentation == null ? line
 				: Loc.T("tooltips.species.need_available", new { need = line, amount = need.presentation.GetAmountFor(race) });
 		}
