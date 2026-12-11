@@ -38,11 +38,11 @@ namespace ATSAccessibility.UI.Tooltips {
 		public static Action OfControl(Component control) => () => OpenControl(control);
 
 		/// <summary>What Space does on a node whose details are plain text read live.</summary>
-		public static Action OfText(Func<string> text) => () => Open(text?.Invoke());
+		public static Action OfText(Func<string> text) => () => Open(text == null ? null : new Renderers.LiveText(null, text));
 
 		/// <summary>The same for text with a header: the header is the page's first line.</summary>
 		public static Action OfText(Func<string> header, Func<string> body) =>
-			() => Open(new Renderers.PlainDetails(header?.Invoke(), body?.Invoke()));
+			() => Open(new Renderers.LiveText(header, body));
 
 		/// <summary>Open the details of a thing now: speak a single plain line, or open the reader
 		/// on the focused screen.</summary>

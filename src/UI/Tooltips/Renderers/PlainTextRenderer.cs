@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 
 namespace ATSAccessibility.UI.Tooltips.Renderers {
@@ -6,6 +7,30 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		protected override string Name(string text) => text;
 		protected override string Title(string text) => null;
 		protected override void Render(string text, DetailsDoc doc) => doc.Text(text);
+	}
+
+	/// <summary>
+	/// Text a screen composes from the game's live state (a countdown, a count), with or without a
+	/// header. It carries the functions, not their result, so its page reads them again at each
+	/// refresh.
+	/// </summary>
+	public sealed class LiveText {
+		public readonly Func<string> Header;
+		public readonly Func<string> Body;
+
+		public LiveText(Func<string> header, Func<string> body) {
+			Header = header;
+			Body = body;
+		}
+	}
+
+	public sealed class LiveTextRenderer: DetailsRenderer<LiveText> {
+		protected override string Name(LiveText text) {
+			string header = text.Header?.Invoke();
+			return string.IsNullOrWhiteSpace(TextUtil.StripRichText(header)) ? text.Body?.Invoke() : header;
+		}
+		protected override string Title(LiveText text) => text.Header?.Invoke();
+		protected override void Render(LiveText text, DetailsDoc doc) => doc.Text(text.Body?.Invoke());
 	}
 
 	/// <summary>

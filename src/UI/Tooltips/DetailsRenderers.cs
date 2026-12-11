@@ -7,6 +7,7 @@ namespace ATSAccessibility.UI.Tooltips {
 		private static readonly DetailsRenderer[] All = {
 			new PlainTextRenderer(),
 			new PlainDetailsRenderer(),
+			new LiveTextRenderer(),
 			new GoodRenderer(),
 			new HostilityRenderer(),
 			new NewcomersRenderer(),
