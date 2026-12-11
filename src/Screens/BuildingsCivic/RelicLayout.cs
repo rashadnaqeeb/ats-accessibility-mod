@@ -82,12 +82,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 		// effect that can be looked at on the map), Enter presses it.
 		private static void Effect(GraphBuilder b, EffectSlot slot, string part, Func<string, string> phrase = null, Func<string> value = null) {
 			if (!GraphBuilderControls.Shown(slot) || slot.model == null) return;
-			Func<string> name = () => Spoken.Effect(slot.model);
-			Func<string> text = phrase != null ? () => phrase(name()) : name;
-			var node = ControlNodes.ButtonOrLine(slot.interactionButton, GraphBuilderControls.Shown(slot.interactionButton), text);
-			node.SearchText = name;
-			if (value != null) node.WithValue(value);
-			b.AddItem(BuildingNodes.Id(slot, part), node.WithThing(() => slot.model));
+			b.AddItem(BuildingNodes.Id(slot, part), ControlNodes.Effect(slot, phrase, value));
 		}
 
 		// ---- the decision ----

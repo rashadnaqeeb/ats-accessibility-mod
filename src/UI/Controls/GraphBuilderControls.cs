@@ -133,9 +133,17 @@ namespace ATSAccessibility.UI.Controls {
 		public static NodeVtable Good(this GraphBuilder b, GoodSlot slot)
 			=> b.Line(slot, () => Spoken.Good(slot)).WithThing(() => slot.good);
 
-		/// <summary>An effect slot as a line: its name and amount, with the effect's details.</summary>
+		/// <summary>An effect slot as a line: its name and amount, with the effect's details. In a
+		/// building's panel, where Enter presses the slot's preview button, it is
+		/// <see cref="ControlNodes.Effect"/>.</summary>
 		public static NodeVtable Effect(this GraphBuilder b, EffectSlot slot)
 			=> b.Line(slot, () => Spoken.Effect(slot.model)).WithThing(() => slot.model);
+
+		/// <summary>A label and its value, as the game pairs them in its statistics lists:
+		/// "Production time: 00:30". Space reads the slot's tooltip where it has one.</summary>
+		public static NodeVtable LabelValue(this GraphBuilder b, LabelValueSlot slot)
+			=> b.Line(slot, () => string.IsNullOrWhiteSpace(slot.value.text) ? null
+				: Loc.T("tooltips.fact", new { label = slot.label.text, value = slot.value.text })).WithControlDetails(slot);
 
 		/// <summary>A dialogue's close button. Most are a cross with no text and no tooltip, which
 		/// nothing would name: those read "Close". A window with Tab stops has none: Escape is

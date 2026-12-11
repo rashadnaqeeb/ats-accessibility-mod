@@ -192,6 +192,20 @@ namespace ATSAccessibility.UI.Controls {
 		public static NodeVtable ButtonOrLine(Component button, bool pressable, Func<string> label)
 			=> pressable ? Button(button, label) : GraphNodes.Text(label);
 
+		/// <summary>An effect slot in a building's panel: the effect in a few words as everywhere
+		/// in the mod ("6 Tools", "Reinforced Axes: +35%"), its page on Space. Where the game
+		/// gives the slot its preview button (an effect that can be looked at on the map or in
+		/// the encyclopedia), Enter presses it. <paramref name="phrase"/> puts the effect's words into
+		/// a longer line; <paramref name="value"/> is said after it.</summary>
+		public static NodeVtable Effect(Eremite.View.HUD.EffectSlot slot, Func<string, string> phrase = null, Func<string> value = null, bool live = true) {
+			Func<string> name = () => Spoken.Effect(slot.model);
+			Func<string> text = phrase != null ? () => phrase(name()) : name;
+			var node = ButtonOrLine(slot.interactionButton, GraphBuilderControls.Shown(slot.interactionButton), text);
+			node.SearchText = name;
+			if (value != null) node.WithValue(value, live);
+			return node.WithThing(() => slot.model);
+		}
+
 		/// <summary>Say more in answer to a press or a step: <paramref name="answer"/> is given the
 		/// node's own answer (its new state) and returns the whole line. When the node has nothing
 		/// to say, as after a refusal, nothing is said.</summary>

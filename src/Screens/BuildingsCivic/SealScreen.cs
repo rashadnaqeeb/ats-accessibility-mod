@@ -125,19 +125,14 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 
 		// ---- the reward and the threat ----
 
-		// "Next Reward: Box of Tools, 6". An effect that gives a building has a preview button;
+		// "Next Reward: 6 Tools". An effect that gives a building has a preview button;
 		// Enter presses it.
 		private static NodeVtable Effect(GraphBuilder b, EffectSlot slot, Func<string> heading) {
-			Func<string> label = () => {
+			var node = ControlNodes.Effect(slot, name => {
 				string head = heading();
-				return string.IsNullOrWhiteSpace(head) ? slot.model.DisplayName : BuildingNodes.Fact(head, slot.model.DisplayName);
-			};
-			bool shown = GraphBuilderControls.Shown(slot) && slot.model != null;
-			var node = shown && GraphBuilderControls.Shown(slot.interactionButton)
-				? ControlNodes.Button(slot.interactionButton, label)
-				: GraphNodes.Text(label);
-			node.WithValue(() => slot.model.GetAmountText()).WithThing(() => slot.model);
-			if (shown) b.AddItem(BuildingNodes.Id(slot, "effect"), node);
+				return string.IsNullOrWhiteSpace(head) ? name : BuildingNodes.Fact(head, name);
+			});
+			if (GraphBuilderControls.Shown(slot) && slot.model != null) b.AddItem(BuildingNodes.Id(slot, "effect"), node);
 			return node;
 		}
 	}

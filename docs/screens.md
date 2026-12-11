@@ -111,6 +111,8 @@ Each of these skips a control that is null or that the game is not showing (inac
 - `b.Line("key", () => text)`: a line you compose from the game's models and your strings.
 - `b.Line(slot, () => text)`: the same for a line that stands for a game object which is not a control (a slot, a row): it takes that object's identity, so focus follows the object. Without the text it is every shown text under the object, joined.
 - `b.Good(goodSlot)`, `b.Effect(effectSlot)`: the game's two commonest slots as lines, "10 Planks" and the effect's name and amount, with details on Space.
+- `b.LabelValue(labelValueSlot)`: a label and its value from one of the game's statistics lists, "Production time: 00:30".
+- `ControlNodes.Effect(effectSlot)`: an effect slot in a building's panel, in the same words as `b.Effect`. Enter presses the slot's preview button where the game shows one. Add it with `b.AddItem`.
 - `b.Dialogue(bubbleObject, popup)` or `b.Dialogue(popup, "Dialogue")`: the speech bubble a popup opens with, as one line.
 - `b.Close(popup.closeButton)`: a dialogue's close button, last; a cross with no name reads "Close". A window with Tab stops has none: Escape is enough.
 

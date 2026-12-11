@@ -275,12 +275,7 @@ namespace ATSAccessibility.Screens.Buildings {
 		/// that can be previewed on the map), Enter presses it.</summary>
 		public static void Effect(GraphBuilder b, EffectSlot slot) {
 			if (!GraphBuilderControls.Shown(slot) || slot.model == null) return;
-			System.Func<string> name = () => slot.model.DisplayName;
-			var node = ControlNodes.ButtonOrLine(slot.interactionButton, GraphBuilderControls.Shown(slot.interactionButton), name);
-			node.SearchText = name;
-			b.AddItem(BuildingNodes.Id(slot, "effect"), node
-				.WithValue(() => slot.amountText != null && slot.amountText.textMesh != null ? slot.amountText.textMesh.text : null)
-				.WithThing(() => slot.model));
+			b.AddItem(BuildingNodes.Id(slot, "effect"), ControlNodes.Effect(slot));
 		}
 
 		// ---- objectives ----
@@ -313,8 +308,7 @@ namespace ATSAccessibility.Screens.Buildings {
 					continue;
 				}
 				var value = child.GetComponent<LabelValueSlot>();
-				if (value != null)
-					b.Line(value, "stat", () => BuildingNodes.Fact(value.label.text, value.value.text)).WithControlDetails(value);
+				if (value != null) b.LabelValue(value);
 			}
 		}
 	}

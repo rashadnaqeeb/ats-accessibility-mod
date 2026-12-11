@@ -109,7 +109,7 @@ namespace ATSAccessibility.Screens.Choices {
 			// A score line: what was counted and the points it gave; its page says how.
 			.On<ScoreSlot>(slot => b.Line(slot, () => Spoken.Join(new[] { slot.label.text, slot.score.text }))
 				.WithText(() => slot.label.text, () => slot.data?.tooltip))
-			.On<LabelValueSlot>(slot => b.Line(slot, () => Spoken.Join(new[] { slot.label.text, slot.value.text })))
+			.On<LabelValueSlot>(slot => b.LabelValue(slot))
 			.On<GoalProgressionSlot>(slot => b.Line(slot, () => slot.amountText.text)
 				.WithText(() => slot.model.displayName.Text, () => slot.model.Description))
 			.On<MetaRewardProgressionSlot>(slot => b.Line(slot, () => slot.amountText.text)

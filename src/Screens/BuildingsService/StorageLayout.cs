@@ -112,7 +112,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 						continue;
 					}
 					var value = child.GetComponent<LabelValueSlot>();
-					if (value != null) b.Line(value, () => BuildingNodes.Fact(value.label.text, value.value.text));
+					if (value != null) b.LabelValue(value);
 				}
 			if (open) b.PopContext();
 		}
