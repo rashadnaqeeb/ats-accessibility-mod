@@ -119,7 +119,7 @@ The second argument of most is `label`: a closure giving the name. Leave it out 
 Adjusting a node, chained after any of the above:
 
 - `.WithValue(() => text)`: a live value spoken after the name ("Change Profile, Default"). A value that changes while focused is spoken.
-- `.WithDetails(Details.Of(model))`: what Space reads (see "Details"). Import `ATSAccessibility.UI.Controls` in the file, as every screen does for the one-line methods.
+- `.WithThing(() => model)`: what Space reads, for a thing of the game's (see "Details"). It also says what the thing does. `.WithDetails(action)` is for anything else, such as `Details.OfText(...)`. Import `ATSAccessibility.UI.Controls` in the file, as every screen does for the one-line methods.
 - `.WithRightClick(control)`, `.WithModifiedClick(control, ClickModifier.More)` or `.WithSecondary(action)`: what Backspace does, when the factory cannot see it. The first two take a result to say after the click (`.WithModifiedClick(button, ClickModifier.More, () => text)`); without one the node says its state line, as after Enter.
 - `.WithLiveName()`: the name is spoken again when it changes under the focus (a slot that fills). Not for a name that changes by itself all the time.
 - `.Pressing(control)` or `.Pressing(control, ClickModifier.More)`: make Enter click this control, for a node that was not built over it.
@@ -198,7 +198,7 @@ All in `ATSAccessibility.UI.Controls`. The one-line methods already use them; yo
 - `Press.CanPress(control)`: shown, enabled, not blocked from above (the tutorial's locks), and its own gate open.
 - `Press.Usable(control)`: what a node's `enabled` should be: `CanPress`, or the control is not shown at all. A control the game hides is going away with the next render and must not be read as "disabled" meanwhile. Combine your own conditions with it (`model.CanConstruct() && Press.Usable(slot.button)`).
 - `Press.Hold(chargedButton)`: for hold-to-confirm buttons.
-- `Set.Slider`, `Set.SliderStep`, `Set.Dropdown`, `Set.Toggle`, `Set.Text`: write through the Unity control so the game's listeners run.
+- `Set.Slider`, `Set.SliderStep`, `Set.Dropdown`, `Set.Text`: write through the Unity control so the game's listeners run.
 
 Facts about the game's controls that decide what works:
 

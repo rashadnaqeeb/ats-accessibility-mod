@@ -48,7 +48,7 @@ A service is called directly only where the player has no button to press: build
 
 ## Sounds
 
-Screens play no game sounds, because the pressed controls do. The mod plays one itself in two cases: map tools with no control to press, and the mod's own windows, which open and close with the game's popup sounds. The scanner's beep is the mod's own.
+Screens play no game sounds, because the pressed controls do. The mod plays one itself in three cases: map tools with no control to press, the mod's own windows, which open and close with the game's popup sounds, and a move of the focus, which plays the game's hover sound, or its marking sound when the move wraps round a list. The scanner's beep is the mod's own.
 
 ## Other models
 

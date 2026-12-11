@@ -226,7 +226,7 @@ namespace ATSAccessibility.Map.Tools {
 			Eremite.MB.SoundsManager.PlaySoundEffect(Eremite.MB.Sounds.BuildingRotated);
 		}
 
-		// R and Shift+R. BuildingsInputController.TryToRotate, for either direction: the game's
+		// R. BuildingsInputController.TryToRotate, for either direction: the game's
 		// own test of the turned footprint, then BuildingMover's rotate in place (off the grid,
 		// turn, back on the grid, with the move events around it).
 		private static void RotateHere(bool clockwise) {

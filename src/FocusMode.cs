@@ -16,7 +16,7 @@ namespace ATSAccessibility {
 	/// The game reads its hotkeys through <c>InputService</c>. Its own input lock is not enough:
 	/// Escape (BackableService), the tutorial's Space and Enter, and F11 all pass
 	/// <c>ignoreLock</c>, and holding the lock also stops mouse clicks on the world map and the
-	/// Shift, Ctrl and Alt click modifiers. So four methods are patched instead, with a Harmony id
+	/// Shift, Ctrl and Alt click modifiers. So these methods are patched instead, with a Harmony id
 	/// per module generation, removed again in <see cref="Set"/>(false):
 	///
 	/// - <c>WasTriggered</c>: false for every action the focused screen does not let through.

@@ -31,7 +31,7 @@ Two things to know about the order:
 - Home: move the cursor to the entry. Says what the cursor reads there, or "here".
 - Backspace: put the cursor back where it was before the jump. With the cursor following the scanner (the auto-move setting), that is where the cursor was before the walk began.
 - End: distance and direction from the cursor to the entry.
-- Alt+I: details of the entry, without moving the cursor.
+- Alt+I: quick info on the entry, without moving the cursor. Shift+Alt+I opens its details.
 - Ctrl+F: search. Type a name, Enter. The matches become a category "Search results", whose subcategories are the categories the matches came from. Changing category leaves the search. Enter with nothing typed cancels.
 
 ### Distance and direction
@@ -107,7 +107,7 @@ A backend is a class that finds one kind of thing.
    - `Data`: your own handle, such as the game object.
 3. Add it to `CreateBackends` of `SettlementScanner` or `WorldScanner`.
 4. Skip what the player cannot see. On the settlement that is every tile in `SettlementScan.Fog`.
-5. Details: Alt+I opens the details of the entry's tile or hex.
+5. Details: Alt+I says the quick info of the entry's tile or hex, and Shift+Alt+I opens its details.
 
 ### Add a category
 

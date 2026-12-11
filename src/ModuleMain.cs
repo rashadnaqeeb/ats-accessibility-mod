@@ -9,7 +9,8 @@ namespace ATSAccessibility {
 	/// The module entry: the host creates it, calls Load once, Tick every frame, and Dispose before a
 	/// reload swaps in the next generation. Load may also run again on this same assembly after
 	/// Dispose (the loader rolls back to the old generation when a new build fails to start), so
-	/// Dispose returns every static it touches to its empty state.
+	/// Dispose undoes every hook into the game and the host. A few caches of views are not emptied
+	/// there: each checks that its object is still alive, and the maps reset theirs at the next Load.
 	///
 	/// Each area registers through its own class, beside its code.
 	/// </summary>

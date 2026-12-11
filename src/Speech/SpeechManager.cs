@@ -37,7 +37,7 @@ namespace ATSAccessibility.Speech {
 	/// The voice and its settings are the root Speech settings (<see cref="Default"/>). Every line
 	/// reaches a backend through <see cref="Output"/>, the single chokepoint that strips rich text, records the
 	/// line for the dev server and honours <see cref="Main.SpeechMuted"/>. <see cref="Tts"/> is the
-	/// call-site facade. Nothing here needs a per-frame tick.
+	/// call-site facade. The module ticks <see cref="Flush"/> last in each frame, so the frame's lines go out as one.
 	/// </summary>
 	public static class SpeechManager {
 		/// <summary>The environment variable that forces a backend: <c>loadstar</c>, <c>prism</c>, <c>sapi</c> or <c>clipboard</c>.</summary>

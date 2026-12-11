@@ -67,8 +67,8 @@ namespace ATSAccessibility.UI {
 			return this;
 		}
 
-		/// <summary>One row: the interactive/primary cell's vtable plus the metadata cell values (their
-		/// count should match the region's columns). Metadata cells are read-only text.
+		/// <summary>One row: the primary cell's vtable, then a node for each further column (their
+		/// count should match the region's columns). A null cell leaves its column empty.
 		/// <paramref name="rowRef"/> is the row's DOMAIN OBJECT (the good, the recipe, the save) and should
 		/// be passed whenever rows can appear/vanish/reorder: keys derive from it, so a removed row's
 		/// focus slides to a genuinely different identity and the differ announces the landing — index
@@ -78,26 +78,8 @@ namespace ATSAccessibility.UI {
 		/// A class instance is keyed by reference identity, so two distinct objects never share a key
 		/// however they compare. A string or a struct has no identity to follow: it is keyed by value,
 		/// so two rows with equal strings or equal structs collide (the builder numbers the second,
-		/// and its focus does not follow the row). Pass the game object itself, not its name.</summary>
-		public GraphSheet Row(NodeVtable primary, object rowRef, params Func<string>[] cells) {
-			BeginRow(primary, rowRef);
-			if (cells != null)
-				for (int i = 0; i < cells.Length; i++) {
-					var v = cells[i];
-					if (v == null) continue; // sparse: an empty logical column isn't landable
-					EmitCell(new NodeVtable {
-						ControlType = ControlTypes.Text,
-						Announcements = new[] { GraphNodes.LabelPart(() => Blank(v?.Invoke())) },
-						SearchText = _rowName, // type-ahead matches the row's name from any cell
-					}, i + 1);
-				}
-			WireVertical();
-			return this;
-		}
-
-		/// <summary>One row whose cells are nodes of their own: what the text cells of the other
-		/// <see cref="Row(NodeVtable, object, Func{string}[])"/> can't have, such as details on Space.
-		/// A null cell leaves its column empty. No cell takes Left and Right for itself; a switch,
+		/// and its focus does not follow the row). Pass the game object itself, not its name.
+		/// No cell takes Left and Right for itself; a switch,
 		/// which takes Enter, may be one.</summary>
 		public GraphSheet Row(NodeVtable primary, object rowRef, NodeVtable[] cells) {
 			BeginRow(primary, rowRef);
@@ -271,6 +253,5 @@ namespace ATSAccessibility.UI {
 			public override string ToString() => _prefix + "row(" + _row + ")c" + _col;
 		}
 
-		private static string Blank(string v) => string.IsNullOrWhiteSpace(v) ? Loc.T("common.value.blank") : v;
 	}
 }

@@ -68,9 +68,6 @@ namespace ATSAccessibility.Input {
 			return action == null || action.Bindings.Count == 0 ? Loc.T("common.key.none") : action.Bindings[0].DisplayName;
 		}
 
-		/// <summary><see cref="KeyOf"/> for several actions, as a list ("Up, Down, Left, Right").</summary>
-		public static string KeysOf(params string[] actionKeys) => string.Join(", ", Array.ConvertAll(actionKeys, KeyOf));
-
 		// The frame's live state, rebuilt at the top of Tick.
 		private static readonly List<InputCategory> _activeCats = new List<InputCategory>();
 		private static readonly HashSet<InputBinding> _live = new HashSet<InputBinding>();

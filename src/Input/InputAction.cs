@@ -17,7 +17,7 @@ namespace ATSAccessibility.Input {
 		public string LabelKey { get; }
 
 		/// <summary>The string-table key of the line this action shares with others in the key help
-		/// ("Rotate clockwise or counter-clockwise: R, Shift+R"). Actions with the same label share a
+		/// ("Game speed 1x, 1.5x, 2x, 3x", for the four speed keys). Actions with the same label share a
 		/// line by themselves.</summary>
 		public string HelpKey => _helpKey ?? LabelKey;
 		private string _helpKey;

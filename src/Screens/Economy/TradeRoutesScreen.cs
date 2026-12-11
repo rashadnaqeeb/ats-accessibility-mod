@@ -46,8 +46,6 @@ namespace ATSAccessibility.Screens.Economy {
 				if (GraphBuilderControls.Shown(slot)) Town(b, slot);
 			b.PopContext();
 
-			b.BeginStop("buttons");
-
 			Storage(b, popup);
 		}
 

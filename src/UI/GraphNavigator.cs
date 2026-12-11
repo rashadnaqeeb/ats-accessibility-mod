@@ -636,7 +636,7 @@ namespace ATSAccessibility.UI {
 			return true;
 		}
 
-		// Ctrl+Home/End: the top or bottom of the whole menu, out of any group or submenu.
+		// Shift+Up and Shift+Down: the focused node's own move (a priority, a place in an order).
 		private bool Move(int sign) {
 			var move = _graph?.CurrentNode?.Vtable.OnMove;
 			if (move == null) return false;
@@ -645,6 +645,7 @@ namespace ATSAccessibility.UI {
 			return true;
 		}
 
+		// Ctrl+Home/End: the top or bottom of the whole menu, out of any group or submenu.
 		private bool JumpTop(bool first) {
 			if (_graph?.CurrentNode == null) return false;
 			var move = _graph.MoveToStopEdge(first, topLevel: Submenus);
