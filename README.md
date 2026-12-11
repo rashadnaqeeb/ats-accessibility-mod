@@ -80,7 +80,7 @@ A few things about Enter worth knowing:
 
 ### Details
 
-Space opens the details of whatever you are on, as a list of lines. Many lines name something else, such as a good in a recipe or a building in an effect. Press Space or Enter on such a line to read that thing too, and Escape to go back one step. If a link leads to a page you already opened on the way, it takes you back to it rather than opening another copy.
+Space opens the details of whatever you are on, as a list of lines. Many lines name something else, such as a good in a recipe or a building in an effect. Press Space or Enter on such a line to read that thing too, and Escape to go back one step.
 
 This works for goods, buildings, recipes, effects, species, orders, glade events, traders and more, wherever they appear.
 
@@ -184,7 +184,7 @@ Choose a building in Build, or press C on one you already have. You are now in b
 
 - Arrows: Move it. Each tile starts with what is in the way, if anything is. You hold the building by its south-west corner, so it extends east and north of the cursor.
 - R: Rotate it, and hear its new shape
-- F: Mirror it
+- F: Mirror it. If the entrance faces north and is on the easternmost tile, it moves to the westernmost tile.
 - E: Where its entrance would be
 - D: What the building would reach from here. For a gathering camp, this is the resources in range.
 - Space: Place it, and keep placing more
@@ -192,7 +192,7 @@ Choose a building in Build, or press C on one you already have. You are now in b
 - Delete: Remove what is under the cursor, such as a road you laid in the wrong place
 - Escape: Stop placing
 
-Roads and farm fields are laid one tile at a time: Space on each tile, then Enter or Escape when you are done. If you cannot afford another, or you have reached the building's limit, the mod tells you.
+If you cannot afford another, or you have reached the building's limit, the mod tells you.
 
 ### Building Interaction
 
@@ -235,7 +235,7 @@ For construction sites, gathering nodes and fishing ponds, you can change the pr
 - Shift+Equals/Minus: Change every one of that kind
 - Ctrl+Shift+Equals/Minus: Every one of that kind, straight to the highest or lowest
 
-Note: on keyboards where Shift+Minus types a question mark, such as German ones, that key opens the key list instead. Use Shift with the numpad's minus.
+Note: on keyboards where Shift+Minus types a question mark, such as German ones, that key opens the key list instead. To fix this, give the priority key another binding under Key Bindings in the mod menu (Ctrl+M).
 
 ### Marking Trees
 
@@ -470,25 +470,7 @@ The mod speaks the language you choose in the game, and it has all 18: English, 
 
 ---
 
-## Troubleshooting
-
-### The mod says nothing
-
-1. Make sure your screen reader was running before the game started, and restart the game.
-2. Check that `winhttp.dll` and the `BepInEx` folder are in the folder that holds `Against the Storm.exe`.
-3. Check that `BepInEx\plugins\ATSAccessibility` holds `ATSAccessibility.dll`, `prism.dll`, `loadstar.dll`, and the folders `module` and `assets`.
-4. Some antivirus programs remove `winhttp.dll`. If it is gone, restore it or install again.
-5. On a Mac, run Set Up in Sommelier again.
-
-### The mod says it cannot take over the keyboard
-
-A game update changed something the mod relies on. Look for a mod update.
-
-### Settings are broken
-
-Quit the game and delete `BepInEx\config\ATSAccessibility\settings.json`. Every setting goes back to its default.
-
-### Reporting a problem
+## Reporting a problem
 
 Open an issue at https://github.com/rashadnaqeeb/stormwatcher/issues. Say what you did, what you heard, and what you expected. Attach `BepInEx\LogOutput.log` from the game folder, copied before you start the game again. For lag, say roughly when it happened: the log notes slow frames.
 
