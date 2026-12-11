@@ -11,12 +11,12 @@ using Eremite.View.HUD;
 
 namespace ATSAccessibility.Screens.Settlement {
 	/// <summary>
-	/// The HUD's fourth stop: the species living in the settlement. A table with a row for each
-	/// species slot the HUD shows. Right goes along the row, each cell saying what it is: resolve
+	/// The HUD's fourth stop: the species living in the settlement. A first line of the
+	/// settlement's totals, then a table with a row for each species slot the HUD shows. Right goes along the row, each cell saying what it is: resolve
 	/// as V reads it, the villagers with free places in the species' own houses, the favouring
 	/// switch, then a cell for each need with the numbers the species panel draws on its icon
 	/// (<see cref="SpeciesNeeds"/>). Then a row of the needs two or more species share, those under
-	/// the species' own needs, and a last line of the settlement's totals. Space on a species reads
+	/// the species' own needs. Space on a species reads
 	/// its details, on a need the need's. Enter on a species lists where its
 	/// villagers work (<see cref="WorkplacesScreen"/>).
 	///
@@ -28,7 +28,8 @@ namespace ATSAccessibility.Screens.Settlement {
 	///
 	/// For a sighted onlooker, the panel of the species whose row has the focus is open
 	/// (<see cref="FollowFocus"/>): the mod opens it on arriving at the row and closes it on leaving,
-	/// for another row, another stop or the map. Every other species' panel is kept closed.
+	/// for another row, another stop or the map. Every other species' panel is kept closed. Arriving
+	/// at a species' row also plays that species' call, the game's sound for picking it.
 	/// </summary>
 	internal static class SpeciesStop {
 		public const string Key = "species";
@@ -62,6 +63,10 @@ namespace ATSAccessibility.Screens.Settlement {
 			foreach (RaceModel race in races) width = Math.Max(width, Fixed + SpeciesNeeds.Of(race).Count);
 			var sheet = new GraphSheet(b, "settlement:species:");
 			sheet.Region(Loc.T("settlement.species.name"), new string[width]);
+			// The totals the HUD shows over the species, first and on one line.
+			var totals = HudViews.Get<RacesStatsHUD>();
+			if (totals != null && GraphBuilderControls.Shown(totals))
+				sheet.Line(GraphNodes.Text(() => Spoken.Join(Loc.T("settlement.species.all"), Villagers(null))));
 			foreach (RacesHUDSlot slot in slots) {
 				RaceModel race = slot.GetRaceModel();
 				string name = race.Name;
@@ -79,10 +84,6 @@ namespace ATSAccessibility.Screens.Settlement {
 				for (int i = 0; i < shared.Count; i++) cells[Fixed + i] = SpeciesNeeds.SharedCell(shared[i].Key, shared[i].Value);
 				sheet.Row(GraphNodes.Text(() => Loc.T("settlement.species.needs.shared")), SharedRow, cells);
 			}
-			// The totals the HUD shows over the species, last and on one line.
-			var totals = HudViews.Get<RacesStatsHUD>();
-			if (totals != null && GraphBuilderControls.Shown(totals))
-				sheet.Line(GraphNodes.Text(() => Spoken.Join(Loc.T("settlement.species.all"), Villagers(null))));
 			sheet.Finish();
 			b.SetRegion(null);
 		}
@@ -211,8 +212,12 @@ namespace ATSAccessibility.Screens.Settlement {
 			var hud = HudViews.Get<RacesHUD>();
 			RacesHUDSlot focused = FocusedSlot(hud);
 			if (focused == _followed && hud == _hud) return;
+			bool landed = focused != null && hud == _hud;
 			_followed = focused;
 			_hud = hud;
+			// Arriving at a species' row plays the species' own call, as picking it in the game's
+			// species row does (RacesHUD.PlayPickSound).
+			if (landed) Call(focused.GetRaceModel());
 			// A tutorial opens and closes the panels itself, and keeps the player's hands off them.
 			if (hud == null || MB.TutorialService.IsActive()) return;
 			foreach (RacesHUDSlot slot in hud.slots) {
@@ -221,6 +226,16 @@ namespace ATSAccessibility.Screens.Settlement {
 				bool open = GameMB.RacesService.IsPanelEnabledFor(race);
 				if (slot == focused && !open) slot.ShowRacePanel();
 				else if (slot != focused && open) slot.HideRacePanel();
+			}
+		}
+
+		private static void Call(RaceModel race) {
+			var call = race != null ? race.avatarClickSound : null;
+			if (call == null) return;
+			try {
+				MB.SoundsManager.PlaySoundEffect(call.GetSound());
+			} catch (Exception e) {
+				Main.Log?.Log("[species] the call of " + race.Name + " did not play: " + e.Message);
 			}
 		}
 

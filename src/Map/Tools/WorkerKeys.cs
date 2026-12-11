@@ -275,9 +275,6 @@ namespace ATSAccessibility.Map.Tools {
 			}
 			int at = species.IndexOf(ChosenSpecies());
 			_species = species[(at + direction + species.Count) % species.Count];
-			// The species' own call, as picking it in the game's species row plays (RacesHUD.PlayPickSound).
-			var call = _species.avatarClickSound;
-			if (call != null) MB.SoundsManager.PlaySoundEffect(call.GetSound());
 			int count = FreeOf(_species);
 			string line = Loc.T("maptools.workers.species_free", new { species = _species.displayName.Text, count });
 			string specialty = SpecialtyOf(_species, building);
