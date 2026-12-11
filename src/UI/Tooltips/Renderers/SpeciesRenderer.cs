@@ -98,26 +98,22 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			doc.Fact(label, value, new PlainDetails(label, GameData.Text("GameUI_WikiPopup_Races_Tooltip" + help + "_Desc")));
 		}
 
-		// What the species panel draws on a need's icon: the resolve it gives now out of the most it
-		// could give, and how much there is of what meets it.
+		// The species panel's line for a need: how many it meets, the resolve it gives now out of the
+		// most it could give, and how much there is of what meets it. The two resolve figures are the
+		// game's own pair from the need's tooltip (Average and Max), so consumption control counts in
+		// both: a forbidden need gives its penalty, and its most is that penalty.
 		internal static string NeedLine(RaceModel race, NeedModel need) {
+			var needs = GameMB.NeedsService;
 			string line = Loc.T("tooltips.species.need_met", new {
 				need = need.DisplayName,
-				count = GameMB.NeedsService.CountVillagersWithFulfilled(need, race),
+				count = needs.CountVillagersWithFulfilled(need, race),
 				population = GameMB.VillagersService.GetRaceAmount(race.Name) });
-			line = Loc.T("tooltips.species.need_impact", new { need = line, impact = SpeciesText.Signed(Impact(race, need)),
-				max = GameMB.NeedsService.GetMaxResolveImpact(race, need) }); // a ceiling, not a change: no plus
+			line = Loc.T("tooltips.species.need_impact", new {
+				need = line,
+				impact = SpeciesText.Signed(needs.GetCurrentResolveImpact(race, need)),
+				max = GameData.Signed(needs.GetMaxResolveImpact(race, need)) }); // a limit, not a change: no plus
 			return need.presentation == null ? line
 				: Loc.T("tooltips.species.need_available", new { need = line, amount = need.presentation.GetAmountFor(race) });
-		}
-
-		/// <summary>The resolve a need gives the species now, on average, as the species panel
-		/// writes it on the need's icon.</summary>
-		public static int Impact(RaceModel race, NeedModel need) {
-			var resolve = GameMB.ResolveService;
-			return need.fallbackEffect != null
-				? resolve.GetRoundedAverageResolveImpact(race.Name, need.effect, need.fallbackEffect)
-				: resolve.GetRoundedAverageResolveImpact(race.Name, need.effect);
 		}
 
 		// What the HUD's species tooltip shows.
