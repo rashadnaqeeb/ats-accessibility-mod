@@ -456,7 +456,8 @@ namespace ATSAccessibility.UI.Graph {
 			return false;
 		}
 
-		private List<object> StopOrder() {
+		/// <summary>The Tab stops of the current render, in declaration order.</summary>
+		public List<object> StopOrder() {
 			var stops = new List<object>();
 			foreach (var n in _current.Order)
 				if (n.StopKey != null && !stops.Contains(n.StopKey)) stops.Add(n.StopKey);

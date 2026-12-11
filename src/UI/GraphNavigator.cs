@@ -591,9 +591,7 @@ namespace ATSAccessibility.UI {
 				return false;
 			}
 
-			var stops = new List<object>();
-			foreach (var n in _graph.Current.Order)
-				if (n.StopKey != null && !stops.Contains(n.StopKey)) stops.Add(n.StopKey);
+			var stops = _graph.StopOrder();
 			if (stops.Count == 0) return false;
 
 			var curNode = wasUnfocused ? null : _graph.CurrentNode;
@@ -604,33 +602,34 @@ namespace ATSAccessibility.UI {
 				return LandOnStop(stops[step >= 0 ? 0 : stops.Count - 1]);
 			}
 
-			int ni = idx + step;
-			if (ni < 0 || ni >= stops.Count) {
-				if (Screen != null && Screen.StartUnfocused) {
-					Blur(); // truly unfocused: the keyboard goes back to the map
-					if (!string.IsNullOrEmpty(Screen.ScreenName)) Speak(Screen.ScreenName, interrupt: true);
-					return true;
-				}
-				// Nowhere else to go: the only stop stays where it is, silently.
-				if (stops.Count == 1) return true;
-				ni = ((ni % stops.Count) + stops.Count) % stops.Count;
+			if (Screen != null && Screen.StartUnfocused) {
+				int ni = idx + step;
+				if (ni >= 0 && ni < stops.Count) return LandOnStop(stops[ni]);
+				Blur(); // past the last list: the keyboard goes back to the map
+				if (!string.IsNullOrEmpty(Screen.ScreenName)) Speak(Screen.ScreenName, interrupt: true);
+				return true;
 			}
-			return LandOnStop(stops[ni]);
+			// A window: the graph's own stop cycle, going round at the ends. Its only stop stays
+			// where it is, silently.
+			if (_graph.MoveStop(step, wrap: true).Moved) SayLanding();
+			return true;
 		}
 
-		// Land on a stop (Tab cycling).
+		// Enter a stop from outside it, or from another list around a map.
 		private bool LandOnStop(object stopKey) {
 			// Remembered position → SELECTED member → first node (the shared StopLanding — so Tab
 			// into a radio/tab group lands on the current pick, not the top).
 			var land = Enter(stopKey);
-			if (land == null || !_graph.Focus(land.Id)) return true;
+			if (land != null && _graph.Focus(land.Id)) SayLanding();
+			return true;
+		}
 
+		private void SayLanding() {
 			var node = _graph.CurrentNode;
 			Controls.FocusShow.Moved(FocusedControl);
 			Speak(ComposeMove(_lastSpokenNode, node, entry: false), interrupt: true);
 			_lastSpokenKey = node.Id;
 			_lastSpokenNode = node;
-			return true;
 		}
 
 		// Shift+Up and Shift+Down: the focused node's own move (a priority, a place in an order).
