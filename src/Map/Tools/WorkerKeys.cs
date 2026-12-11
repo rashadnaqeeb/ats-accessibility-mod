@@ -80,7 +80,7 @@ namespace ATSAccessibility.Map.Tools {
 		private static void Summary() {
 			var tile = SettlementMap.Cursor.Tile;
 			if (tile == null) return;
-			var building = tile.Hidden ? null : tile.Building;
+			var building = tile.VisibleBuilding;
 			MapToolsRegistration.Say(building == null ? Loc.T("maptools.workers.no_building") : SummaryOf(building));
 		}
 
@@ -89,7 +89,7 @@ namespace ATSAccessibility.Map.Tools {
 		private static void Bracket(int direction, bool shift) {
 			var tile = SettlementMap.Cursor.Tile;
 			if (tile == null) return;
-			Bracket(tile.Hidden ? null : tile.Building, direction, shift);
+			Bracket(tile.VisibleBuilding, direction, shift);
 		}
 
 		/// <summary>The same keys in a building's panel, on the building it shows.</summary>

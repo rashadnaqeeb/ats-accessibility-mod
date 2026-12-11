@@ -32,7 +32,7 @@ namespace ATSAccessibility.Map.Tools {
 			if (!SettlementMap.Loaded) return;
 			var tile = SettlementMap.Cursor.Tile;
 			if (tile == null) return;
-			var building = tile.Hidden ? null : tile.Building;
+			var building = tile.VisibleBuilding;
 			MapToolsRegistration.Say(building != null ? ForBuilding(building) : ForTile(tile));
 		}
 

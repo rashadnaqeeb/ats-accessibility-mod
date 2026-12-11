@@ -159,8 +159,7 @@ namespace ATSAccessibility.Map.Tools {
 		private void PlaceTile(GroupRequest group, bool finish) {
 			var cursor = SettlementMap.Cursor.Position;
 			if (!CanTake(group, cursor)) {
-				Eremite.MB.SoundsManager.PlayFailedSound();
-				MapToolsRegistration.Say(Loc.T("maptools.place.refused", new { reason = Loc.T("maptools.place.no.blocked") }));
+				MapToolsRegistration.Refuse(Loc.T("maptools.place.refused", new { reason = Loc.T("maptools.place.no.blocked") }));
 				return;
 			}
 			_finish = finish;

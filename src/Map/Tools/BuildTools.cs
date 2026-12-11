@@ -175,7 +175,7 @@ namespace ATSAccessibility.Map.Tools {
 		private static Building BuildingHere(bool sayNone = true) {
 			var tile = SettlementMap.Cursor.Tile;
 			if (tile == null) return null;
-			var building = tile.Hidden ? null : tile.Building;
+			var building = tile.VisibleBuilding;
 			if (building == null && sayNone) MapToolsRegistration.Say(Loc.T("maptools.building.none"));
 			return building;
 		}
@@ -189,13 +189,11 @@ namespace ATSAccessibility.Map.Tools {
 			var construction = GameMB.ConstructionService;
 			string unmovable = MoveRefusal(building);
 			if (unmovable != null) {
-				Eremite.MB.SoundsManager.PlayFailedSound();
-				MapToolsRegistration.Say(unmovable);
+				MapToolsRegistration.Refuse(unmovable);
 				return;
 			}
 			if (!construction.CanAffordMove(building)) {
-				Eremite.MB.SoundsManager.PlayFailedSound();
-				MapToolsRegistration.Say(Loc.T("maptools.move.cannotAfford", new { cost = MoveMode.Cost(building) }));
+				MapToolsRegistration.Refuse(Loc.T("maptools.move.cannotAfford", new { cost = MoveMode.Cost(building) }));
 				return;
 			}
 			if (!GamePointer.Hold()) return;
@@ -240,8 +238,7 @@ namespace ATSAccessibility.Map.Tools {
 				: MoveRefusal(building)
 				?? (construction.IsGridEmptyToRotate(building, building.Field, rotation, building.IsMirrored) ? null : Loc.T("maptools.place.no.blocked"));
 			if (refusal != null) {
-				Eremite.MB.SoundsManager.PlayFailedSound();
-				MapToolsRegistration.Say(refusal);
+				MapToolsRegistration.Refuse(refusal);
 				return;
 			}
 			var mover = new BuildingMover();
@@ -261,8 +258,7 @@ namespace ATSAccessibility.Map.Tools {
 				: MoveRefusal(building)
 				?? (GameMB.ConstructionService.CanBeMirroredInPlace(building) ? null : Loc.T("maptools.place.no.blocked"));
 			if (refusal != null) {
-				Eremite.MB.SoundsManager.PlayFailedSound();
-				MapToolsRegistration.Say(refusal);
+				MapToolsRegistration.Refuse(refusal);
 				return;
 			}
 			new BuildingMover().MirrorBuildingInPlace(building);
@@ -293,8 +289,7 @@ namespace ATSAccessibility.Map.Tools {
 			if (building == null) return;
 			string name = building.DisplayName;
 			if (!building.CanSleep()) {
-				Eremite.MB.SoundsManager.PlayFailedSound();
-				MapToolsRegistration.Say(Loc.T("maptools.sleep.cannot", new { name }));
+				MapToolsRegistration.Refuse(Loc.T("maptools.sleep.cannot", new { name }));
 				return;
 			}
 			if (building.IsSleeping.Value) building.WakeUp();
@@ -309,7 +304,7 @@ namespace ATSAccessibility.Map.Tools {
 		private static void EntranceHere() {
 			var tile = SettlementMap.Cursor.Tile;
 			if (tile == null) return;
-			var building = tile.Hidden ? null : tile.Building;
+			var building = tile.VisibleBuilding;
 			if (building != null) {
 				MapToolsRegistration.Say(Footprint.Entrance(building, tile.Position));
 				return;

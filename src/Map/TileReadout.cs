@@ -29,6 +29,10 @@ namespace ATSAccessibility.Map {
 
 		public bool Hidden => HiddenGlade != null;
 		public Building Building => Object as Building;
+
+		/// <summary>The building a key may act on or name: none under fog, where a sighted player
+		/// sees nothing. Map tools ask this, not <see cref="Building"/>.</summary>
+		public Building VisibleBuilding => Hidden ? null : Building;
 		public NaturalResource NaturalResource => Object as NaturalResource;
 		public ResourceDeposit Deposit => Object as ResourceDeposit;
 		public Lake Lake => Object as Lake;

@@ -48,5 +48,11 @@ namespace ATSAccessibility.Map.Tools {
 		internal static void Say(string text) {
 			if (!string.IsNullOrEmpty(text)) Tts.Speak(text, interrupt: true);
 		}
+
+		/// <summary>A key the game would refuse: its failed sound, then why.</summary>
+		internal static void Refuse(string reason) {
+			Eremite.MB.SoundsManager.PlayFailedSound();
+			Say(reason);
+		}
 	}
 }

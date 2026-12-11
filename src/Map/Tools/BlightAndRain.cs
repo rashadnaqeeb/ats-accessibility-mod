@@ -30,7 +30,7 @@ namespace ATSAccessibility.Map.Tools {
 			if (tile != null) MapToolsRegistration.Say(read(tile));
 		}
 
-		private static Building BuildingOn(TileInfo tile) => tile.Hidden ? null : tile.Building;
+		private static Building BuildingOn(TileInfo tile) => tile.VisibleBuilding;
 
 		// The way to the building, by the same steps the direction is counted in.
 		private static int Steps(Vector2Int from, Building building) {

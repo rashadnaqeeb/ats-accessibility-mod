@@ -149,8 +149,7 @@ namespace ATSAccessibility.Map.Tools {
 			var verdict = ghost.Field == cursor ? Footprint.Check(ghost)
 				: new Verdict { Why = Refusal.OffMap }; // the game left it where it last fitted the map
 			if (verdict.Fits) return true;
-			Eremite.MB.SoundsManager.PlayFailedSound();
-			MapToolsRegistration.Say(Loc.T("maptools.place.refused", new { reason = Footprint.Reason(verdict) }));
+			MapToolsRegistration.Refuse(Loc.T("maptools.place.refused", new { reason = Footprint.Reason(verdict) }));
 			return false;
 		}
 
