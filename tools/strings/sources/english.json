@@ -594,6 +594,7 @@
     "other": "{count} Haunted Fox Houses"
   },
   "3bdef712f3461f6c": "New cycle. {cycle}",
+  "3c14fb8a28813883": "Every minute",
   "3c1c466b2b21a70e": "Renamed to {name}",
   "3c39518f0ddf27ba": "Picked: {name}. Next pick: {next}",
   "3c52ab6056928f1f": {
@@ -968,6 +969,7 @@
   "5c17050165a26b5d": "{count} east",
   "5c1df39b8c00c0a8": "Purchased {name}",
   "5c2a98182c42f2ed": "No glade events with workers",
+  "5c493c4a18b187ef": "{amount} in storage, highest {max}, lowest {min} over 30 minutes",
   "5c5b89d2fddf274c": {
     "one": "{count} Frog House",
     "other": "{count} Frog Houses"
@@ -1477,6 +1479,7 @@
     "one": "{count} Wine",
     "other": "{count} Wine"
   },
+  "9252f7be5bef572f": "Every 10 seconds",
   "926047678efc5299": "Keys: {keys}. {press} sets a new key, {secondary} adds, clears or resets",
   "92686717d3e1a8ff": "No range information",
   "9294e05a6da46177": {
