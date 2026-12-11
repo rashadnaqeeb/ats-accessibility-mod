@@ -151,8 +151,16 @@ namespace ATSAccessibility.Screens.Economy {
 				int amount = source.Amount;
 				var node = GameMB.StorageOperationsService.HasPreview(operation)
 					// Only a building's line is ever refused: the building is gone.
+					// StorageOperationSlot.OnClick, in full. The game's own slot cannot be pressed: its
+					// list is filled only by a mouse click at a place on the graph.
 					? GraphNodes.Button(() => name, () => {
-						if (!GameMB.StorageOperationsService.ExecutePreview(operation)) ControlNodes.Refuse(() => Loc.T("economy.trends.gone"));
+						if (!GameMB.StorageOperationsService.ExecutePreview(operation)) {
+							MB.SoundsManager.PlayFailedSound();
+							ControlNodes.Refuse(() => Loc.T("economy.trends.gone"));
+							return;
+						}
+						MB.SoundsManager.PlayButtonSound();
+						GameMB.GameBlackboardService.TrendsPopupCloseRequested.OnNext(UniRx.Unit.Default);
 					})
 					: GraphNodes.Text(() => name);
 				b.AddItem(ControlId.Structural(key + ":" + source.Key), node
