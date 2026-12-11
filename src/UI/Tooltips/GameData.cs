@@ -51,6 +51,10 @@ namespace ATSAccessibility.UI.Tooltips {
 			return true;
 		}
 
+		/// <summary>True for a game text with nothing to say once its markup is gone: empty, or
+		/// what <see cref="IsMissing"/> rejects.</summary>
+		public static bool IsBlank(string text) => IsMissing(TextUtil.StripRichText(text));
+
 		/// <summary>A whole number that can be below zero (a priority), with the minus in the
 		/// language's own form: some voices leave a bare "-" out.</summary>
 		public static string Signed(int value)

@@ -62,7 +62,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 	public sealed class AscensionModifierRenderer: DetailsRenderer<AscensionModifierModel> {
 		protected override string Name(AscensionModifierModel model) {
 			string name = model.effect != null ? model.effect.DisplayName : null;
-			return string.IsNullOrWhiteSpace(TextUtil.StripRichText(name)) ? model.shortDesc.Text : name;
+			return GameData.IsBlank(name) ? model.shortDesc.Text : name;
 		}
 
 		public override string Does(object thing) => EffectFacts.OneLine(((AscensionModifierModel)thing).shortDesc.Text);
@@ -170,7 +170,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (perk != null) {
 				// The villager effect's page is its name and description: both are here.
 				string description = EffectFacts.Try(() => perk.Description);
-				if (string.IsNullOrWhiteSpace(TextUtil.StripRichText(description))) doc.Line(perk.displayName.Text);
+				if (GameData.IsBlank(description)) doc.Line(perk.displayName.Text);
 				else doc.Fact(perk.displayName.Text, description);
 			}
 

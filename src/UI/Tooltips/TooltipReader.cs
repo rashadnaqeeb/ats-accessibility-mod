@@ -148,7 +148,7 @@ namespace ATSAccessibility.UI.Tooltips {
 			return all;
 		}
 
-		private static bool Empty(string text) => string.IsNullOrWhiteSpace(TextUtil.StripRichText(text));
+		private static bool Empty(string text) => GameData.IsBlank(text);
 
 		/// <summary>One read. It finds the game's tooltip objects once, however many triggers it
 		/// drives.</summary>
@@ -373,7 +373,7 @@ namespace ATSAccessibility.UI.Tooltips {
 				}
 			}
 			var text = at.GetComponent<TMP_Text>();
-			if (text != null && text.enabled && !string.IsNullOrWhiteSpace(TextUtil.StripRichText(text.text))) {
+			if (text != null && text.enabled && !GameData.IsBlank(text.text)) {
 				// Where the words are drawn, not the text box: a box is often larger than its words
 				// and overlaps its neighbours.
 				text.ForceMeshUpdate();

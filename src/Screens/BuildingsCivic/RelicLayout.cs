@@ -124,7 +124,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 		// Space reads the game's note on the option's tag where it has one, else the event's page.
 		private static NodeVtable Option(Relic relic, Button button, TMP_Text label, SimpleTooltipRemoteTrigger tag, int index, string lone = null) {
 			var node = ControlNodes.Choice(button, () => relic.state.decisionIndex == index, () => {
-				if (!string.IsNullOrWhiteSpace(TextUtil.StripRichText(label.text))) return label.text;
+				if (!GameData.IsBlank(label.text)) return label.text;
 				return lone ?? Loc.T("common.pick.option", new { number = index + 1 });
 			});
 			// While none is chosen, each says so: the event cannot start before one is.

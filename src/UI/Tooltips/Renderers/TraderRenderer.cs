@@ -144,7 +144,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			bool can = GameData.InSettlement ? GameMB.EffectsService.CanAttackTrader(model) : model.canAssault;
 			if (can) return;
 			string reason = SpeciesText.Of(model.assaultLockedTooltipText);
-			if (string.IsNullOrWhiteSpace(TextUtil.StripRichText(reason))) doc.Line(Loc.T("tooltips.trader.cannot_assault"));
+			if (GameData.IsBlank(reason)) doc.Line(Loc.T("tooltips.trader.cannot_assault"));
 			else doc.Text(reason);
 		}
 	}

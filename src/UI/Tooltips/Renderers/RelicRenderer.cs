@@ -444,7 +444,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				label = decision.label != null ? decision.label.displayName.Text : "";
 				if (decision.decisionTag != null) label += " (" + decision.decisionTag.GetTextIcon() + ")";
 			}
-			return string.IsNullOrWhiteSpace(TextUtil.StripRichText(label))
+			return GameData.IsBlank(label)
 				? Loc.T("tooltips.relic.decision_number", new { number = index + 1 })
 				: label;
 		}
@@ -521,7 +521,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		/// or for goods the amount and the good, which is what the game's slot shows.</summary>
 		internal static string EffectName(EffectModel effect) {
 			string name = effect.DisplayName;
-			return string.IsNullOrWhiteSpace(TextUtil.StripRichText(name)) ? effect.Description : OrderRenderer.FullLine(effect);
+			return GameData.IsBlank(name) ? effect.Description : OrderRenderer.FullLine(effect);
 		}
 
 		// One link per line, to what the line says: the good where the line is "15 Amber", the

@@ -407,11 +407,11 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					// The footnote of the perk's tooltip, joined as the game joins one to a
 					// description where it has a single text for both (RewardPickSlot).
 					string footnote = EffectFacts.Try(perk.GetTooltipFootnote);
-					if (!string.IsNullOrWhiteSpace(TextUtil.StripRichText(footnote)))
-						description = string.IsNullOrWhiteSpace(TextUtil.StripRichText(description))
+					if (!GameData.IsBlank(footnote))
+						description = GameData.IsBlank(description)
 							? footnote
 							: description + " (" + footnote + ")";
-					if (string.IsNullOrWhiteSpace(TextUtil.StripRichText(description))) doc.Line(name);
+					if (GameData.IsBlank(description)) doc.Line(name);
 					else doc.Fact(name, description);
 				}
 			}

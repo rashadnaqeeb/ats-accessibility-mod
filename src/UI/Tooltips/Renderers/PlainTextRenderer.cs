@@ -27,7 +27,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 	public sealed class LiveTextRenderer: DetailsRenderer<LiveText> {
 		protected override string Name(LiveText text) {
 			string header = text.Header?.Invoke();
-			return string.IsNullOrWhiteSpace(TextUtil.StripRichText(header)) ? text.Body?.Invoke() : header;
+			return GameData.IsBlank(header) ? text.Body?.Invoke() : header;
 		}
 		protected override string Title(LiveText text) => text.Header?.Invoke();
 		protected override void Render(LiveText text, DetailsDoc doc) => doc.Text(text.Body?.Invoke());
@@ -51,15 +51,15 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		}
 
 		public bool IsEmpty =>
-			string.IsNullOrWhiteSpace(TextUtil.StripRichText(Header))
-			&& string.IsNullOrWhiteSpace(TextUtil.StripRichText(Body))
+			GameData.IsBlank(Header)
+			&& GameData.IsBlank(Body)
 			&& Lines.Count == 0;
 	}
 
 	public sealed class PlainDetailsRenderer: DetailsRenderer<PlainDetails> {
 		protected override string Name(PlainDetails text) {
-			if (!string.IsNullOrWhiteSpace(TextUtil.StripRichText(text.Header))) return text.Header;
-			if (!string.IsNullOrWhiteSpace(TextUtil.StripRichText(text.Body))) return text.Body;
+			if (!GameData.IsBlank(text.Header)) return text.Header;
+			if (!GameData.IsBlank(text.Body)) return text.Body;
 			return text.Lines.Count > 0 ? text.Lines[0].Text : null;
 		}
 		protected override string Title(PlainDetails text) => text.Header;
