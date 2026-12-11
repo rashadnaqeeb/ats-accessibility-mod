@@ -75,10 +75,11 @@ namespace ATSAccessibility.Screens.Settlement {
 						time = StatusStop.Duration(GameMB.CalendarService.GetSecondsLeftTo(next.Date)), season = next.season.Localize(), year = next.year }));
 			}
 
-			// The game keeps its button on the HUD between visits, greyed out.
+			// The game keeps its button on the HUD between visits, greyed out. The line is that
+			// button's, so its tooltip, the same wait, shows for an onlooker.
 			var newcomers = HudViews.Control<NewcomersPopupButton>();
 			if (newcomers != null && GraphBuilderControls.Shown(newcomers) && !GameMB.NewcomersService.AreNewcomersWaitning())
-				b.Line("settlement:coming:newcomers", () => Loc.T("settlement.coming.newcomers", new { time = StatusStop.Duration(GameMB.NewcomersService.GetTimeToNextVisit()) }));
+				b.Line(newcomers.button, () => Loc.T("settlement.coming.newcomers", new { time = StatusStop.Duration(GameMB.NewcomersService.GetTimeToNextVisit()) }));
 
 			// The game shows who is on the way at a trading post.
 			var trade = GameMB.TradeService;

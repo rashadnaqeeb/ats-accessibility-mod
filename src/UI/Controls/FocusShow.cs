@@ -9,12 +9,27 @@ using UnityEngine.UI;
 
 namespace ATSAccessibility.UI.Controls {
 	/// <summary>
-	/// Shows the game where the mod's focus is, as the mouse resting there would: the hover sound on
-	/// each move, the control's own highlight, and its list scrolled so that it can be seen. Tooltips
-	/// stay closed: some of the game's are small windows of their own, and Space reads the details.
+	/// Shows the game where the mod's focus is, as the mouse resting there would, for a sighted
+	/// onlooker: the hover sound on each move, the control's own highlight, its list scrolled so
+	/// that it can be seen, and its tooltip when that is one of the game's plain text boxes. The
+	/// game's larger tooltips, small windows of their own, would cover what is being moved over:
+	/// they show while the control's details are open (<see cref="Pin"/>), Space being the
+	/// player's way to them.
+	///
+	/// A tooltip is the control's own or, when it has none, the nearest one above it: the mouse
+	/// over a control is over the slot that holds it too.
 	/// </summary>
 	public static class FocusShow {
+		// How far above a control the trigger of its tooltip may be.
+		private const int MaxAncestors = 4;
+
 		private static Component _shown;
+		private static bool _shownWhole; // with every tooltip, not only a plain one
+		private static List<IPointerEnterHandler> _tips; // the tooltip triggers sent the pointer
+
+		// The control whose details are open, and the page: its tooltips stay up until the page closes.
+		private static Component _pinned;
+		private static Screens.Screen _pinPage;
 
 		/// <summary>The game's sound for the mouse coming over a button. For a move the player made,
 		/// to this control (null for a line with no game object).</summary>
@@ -44,19 +59,55 @@ namespace ATSAccessibility.UI.Controls {
 
 		/// <summary>The game object focus is on now, or null for none. Called every frame.</summary>
 		public static void On(Component control) {
-			if (ReferenceEquals(control, _shown)) return;
+			bool whole = false;
+			if (_pinPage != null) {
+				if (_pinPage.ParentScreen != null && _pinned != null) {
+					control = _pinned;
+					whole = true;
+				} else {
+					_pinPage = null;
+					_pinned = null;
+				}
+			}
+			if (ReferenceEquals(control, _shown) && whole == _shownWhole) return;
 			var left = _shown;
+			bool moved = !ReferenceEquals(control, left);
 			_shown = control;
+			_shownWhole = whole;
 			try {
-				if (left != null) Point(left, over: false);
+				Tips(over: false);
+				if (left != null && moved) Point(left, over: false);
 				if (control == null) return;
-				Point(control, over: true);
-				ScrollTo(control);
+				if (moved) {
+					Point(control, over: true);
+					ScrollTo(control);
+				}
+				_tips = TipsOf(control, whole);
+				Tips(over: true);
 			} catch (Exception e) {
 				Graph.GraphErrors.Report("showing the focus threw: " + e.Message);
 			}
 		}
 
+		/// <summary>Keep the tooltips of <paramref name="control"/> up, every one of them, while the
+		/// details <paramref name="page"/> opened from it is open.</summary>
+		public static void Pin(Component control, Screens.Screen page) {
+			if (control == null || page == null) return;
+			_pinned = control;
+			_pinPage = page;
+		}
+
+		/// <summary>The tooltip shown for the focus was taken down by a read of it (the pointer's
+		/// exit, as <see cref="Tooltips.TooltipReader"/> sends it): bring it back.</summary>
+		public static void Again() {
+			try {
+				Tips(over: true);
+			} catch (Exception e) {
+				Graph.GraphErrors.Report("showing the tooltip again threw: " + e.Message);
+			}
+		}
+
+		// The control's highlight and the like: its pointer handlers that show no tooltip.
 		private static void Point(Component control, bool over) {
 			var eventSystem = EventSystem.current;
 			if (eventSystem == null) return;
@@ -70,6 +121,47 @@ namespace ATSAccessibility.UI.Controls {
 				else if (handler is IPointerExitHandler exit) exit.OnPointerExit(pointer);
 			}
 		}
+
+		private static void Tips(bool over) {
+			var tips = _tips;
+			if (!over) _tips = null;
+			if (tips == null || tips.Count == 0) return;
+			var eventSystem = EventSystem.current;
+			if (eventSystem == null) return;
+			var pointer = new PointerEventData(eventSystem);
+			foreach (var tip in tips) {
+				if (!(tip is Behaviour behaviour) || behaviour == null || !behaviour.isActiveAndEnabled) continue;
+				try {
+					if (over) tip.OnPointerEnter(pointer);
+					else if (tip is IPointerExitHandler exit) exit.OnPointerExit(pointer);
+				} catch (Exception e) {
+					// A trigger whose tooltip is not in this scene throws: it has nothing to show.
+					Main.Log?.Log("[focus] tooltip of " + behaviour.name + " refused the pointer: " + e.Message);
+				}
+			}
+		}
+
+		// The tooltip triggers of the control, or of the nearest object above it that has any: only
+		// those of the game's plain text boxes, unless every tooltip is wanted.
+		private static List<IPointerEnterHandler> TipsOf(Component control, bool whole) {
+			var tips = new List<IPointerEnterHandler>();
+			Transform at = control.transform;
+			for (int i = 0; i <= MaxAncestors && at != null; i++, at = at.parent) {
+				bool any = false;
+				foreach (var handler in at.GetComponents<IPointerEnterHandler>()) {
+					if (TooltipSources.NeverATooltip(handler)) continue;
+					if (handler is Behaviour behaviour && !behaviour.isActiveAndEnabled) continue;
+					any = true;
+					if (whole || Plain(handler)) tips.Add(handler);
+				}
+				if (any || at.GetComponent<Canvas>() != null) break;
+			}
+			return tips;
+		}
+
+		// The triggers of the game's plain tooltip, a box of a header and some text.
+		private static bool Plain(IPointerEnterHandler handler)
+			=> handler is Eremite.View.HUD.SimpleTooltipTrigger || handler is Eremite.View.HUD.SimpleTooltipRemoteTrigger;
 
 		// Move every list the control is in just far enough that the whole control is inside its window.
 		private static void ScrollTo(Component control) {
@@ -97,7 +189,11 @@ namespace ATSAccessibility.UI.Controls {
 			return min < low ? low - min : 0f;
 		}
 
-		/// <summary>Take the highlight off (module Dispose).</summary>
-		public static void Reset() => On(null);
+		/// <summary>Take the highlight and the tooltip off (module Dispose).</summary>
+		public static void Reset() {
+			_pinned = null;
+			_pinPage = null;
+			On(null);
+		}
 	}
 }

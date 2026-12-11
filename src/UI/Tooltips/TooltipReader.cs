@@ -235,6 +235,8 @@ namespace ATSAccessibility.UI.Tooltips {
 					if (tooltip is Tooltip flat) flat.ForceHide();
 					else if (tooltip is WorldTooltip world) world.ForceHide();
 				}
+				// The exit took down the tooltip shown for the focus too, if this was it.
+				Controls.FocusShow.Again();
 				return read;
 			}
 

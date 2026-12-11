@@ -480,7 +480,11 @@ namespace ATSAccessibility.UI {
 					if (_graph?.CurrentNode == null) return false;
 					if (_graph.CurrentNode.Vtable.OnDetails != null) {
 						Tooltips.Details.OpenedFrom = _graph.CurrentNode.Vtable.Look?.Invoke();
+						var control = FocusedControl;
+						var before = Screen?.ActiveChild;
 						try { _graph.Details(); } finally { Tooltips.Details.OpenedFrom = null; }
+						// The control's tooltips, the larger ones too, show while its details are open.
+						if (Screen?.ActiveChild is Tooltips.DetailsScreen page && page != before) Controls.FocusShow.Pin(control, page);
 					} else Speak(Loc.T("common.nav.no_details"), interrupt: true);
 					return true;
 				default:
