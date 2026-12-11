@@ -2,7 +2,7 @@
 
 Welcome, new player!
 
-This guide walks you through the two tutorial missions and your first visit to the world map, using the Stormwatcher. It's meant to be followed along as you play. Besides reminding you what the tutorial wants from you, it tries to explain what's happening and why, and which keys make it happen.
+This guide walks you through the two tutorial missions and your first visit to the world map, using the Stormwatcher mod. It's meant to be followed along as you play. Besides reminding you what the tutorial wants from you, it tries to explain what's happening and why, and which keys make it happen.
 
 If you're ever confused about why something is happening, or not happening, this guide tries to answer that. If you already know some of this, skip around with heading navigation.
 
