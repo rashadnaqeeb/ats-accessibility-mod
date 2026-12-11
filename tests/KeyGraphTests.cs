@@ -345,8 +345,10 @@ namespace ATSAccessibility.Tests {
 			Assert.Equal(Id("b1"), r.To.Id);
 			g.Move(GraphDir.Down); // b2
 
+			Assert.False(r.Wrapped);
 			r = g.MoveStop(-1, wrap: false);
 			Assert.Equal(Id("a2"), r.To.Id); // remembered, not the stop's first node
+			Assert.False(r.Wrapped);
 
 			r = g.MoveStop(-1, wrap: false); // at the first stop, no wrap
 			Assert.False(r.Moved);
@@ -354,6 +356,7 @@ namespace ATSAccessibility.Tests {
 			r = g.MoveStop(-1, wrap: true); // wraps to the last stop's memory
 			Assert.True(r.Moved);
 			Assert.Equal(Id("b2"), r.To.Id);
+			Assert.True(r.Wrapped);
 		}
 
 		[Fact]

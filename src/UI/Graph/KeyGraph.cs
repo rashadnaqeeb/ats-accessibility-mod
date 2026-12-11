@@ -398,6 +398,7 @@ namespace ATSAccessibility.UI.Graph {
 			SetCurrent(dest);
 			result.To = dest;
 			result.Moved = true;
+			result.Wrapped = ni != idx + dir;
 			return result;
 		}
 

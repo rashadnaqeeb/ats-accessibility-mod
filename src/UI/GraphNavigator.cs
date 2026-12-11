@@ -609,9 +609,11 @@ namespace ATSAccessibility.UI {
 				if (!string.IsNullOrEmpty(Screen.ScreenName)) Speak(Screen.ScreenName, interrupt: true);
 				return true;
 			}
-			// A window: the graph's own stop cycle, going round at the ends. Its only stop stays
-			// where it is, silently.
-			if (_graph.MoveStop(step, wrap: true).Moved) SayLanding();
+			// A window: the graph's own stop cycle, going round at the ends with the wrap sound.
+			// Its only stop stays where it is, silently. Around a map, above, there is no wrap:
+			// past the last list the keyboard goes back to the map.
+			var move = _graph.MoveStop(step, wrap: true);
+			if (move.Moved) SayLanding(move.Wrapped);
 			return true;
 		}
 
@@ -624,9 +626,10 @@ namespace ATSAccessibility.UI {
 			return true;
 		}
 
-		private void SayLanding() {
+		private void SayLanding(bool wrapped = false) {
 			var node = _graph.CurrentNode;
-			Controls.FocusShow.Moved(FocusedControl);
+			if (wrapped) Controls.FocusShow.Wrapped();
+			else Controls.FocusShow.Moved(FocusedControl);
 			Speak(ComposeMove(_lastSpokenNode, node, entry: false), interrupt: true);
 			_lastSpokenKey = node.Id;
 			_lastSpokenNode = node;

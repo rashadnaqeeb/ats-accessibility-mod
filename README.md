@@ -56,7 +56,7 @@ Every menu, window and panel in the game works the same way.
 
 A screen is split into parts. Tab and Shift+Tab move between the parts, and the arrow keys move around inside one. Some lists are trees: a group starts closed, Right opens it and Left closes it again. If you would rather have plain submenus than groups that open and close, see Rashad hates treeviews mode under Settings.
 
-- Tab / Shift+Tab: Next and previous part of the screen
+- Tab / Shift+Tab: Next and previous part of the screen. Past the last part you wrap round, with the same sound as in a list.
 - Up/Down: Move through a list. Past the end you wrap round to the other end, with a sound. A setting turns this off.
 - Right/Left: Open and close a group, or move along the columns of a table
 - Enter: Press a button, flip a switch, pick a choice
