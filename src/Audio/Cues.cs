@@ -22,6 +22,12 @@ namespace ATSAccessibility.Audio {
 	internal static class Cues {
 		private const float MasterGain = 0.5f;
 
+		/// <summary>What a cue's gain is multiplied by to come out as loud as the same samples at the
+		/// same volume through Unity: the output's master gain undone, and the centre of the pan,
+		/// which puts each side at its square root of one half, made up. For the game's own sounds,
+		/// whose volumes are set for Unity; the mod's own were set by ear.</summary>
+		public const float AsUnity = 1f / (MasterGain * 0.70710678f);
+
 		private static AudioDevice _device;
 		private static uint _space, _bus;
 		private static bool _tried;

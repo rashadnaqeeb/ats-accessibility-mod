@@ -72,7 +72,7 @@ namespace ATSAccessibility.UI.Controls {
 			});
 			if (buffer == null) return false;
 			if (Eremite.MB.SoundsManager is SoundsManager manager && manager.AreSoundsLocked) return true; // silent, as the game is
-			float gain = model.GetVolume() * Eremite.MB.ClientPrefsService.EffectsVolume.Value * AudioListener.volume * scale;
+			float gain = model.GetVolume() * Eremite.MB.ClientPrefsService.EffectsVolume.Value * AudioListener.volume * scale * Audio.Cues.AsUnity;
 			Audio.Cues.Fire(Audio.Cues.Interface, buffer, gain, model.GetPitch(), 0f);
 			return true;
 		}
