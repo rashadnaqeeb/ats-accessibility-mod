@@ -205,7 +205,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		public static string RewardLine(EffectModel effect) {
 			if (effect == null) return null;
 			string name = effect.DisplayName;
-			string amount = TextUtil.StripRichText(OrderObjectiveRenderer.Read(() => effect.GetAmountText()));
+			string amount = TextUtil.StripRichText(EffectFacts.Try(() => effect.GetAmountText()));
 			switch (effect) {
 				case GoodsEffectModel goods when goods.good != null && goods.good.good != null && !string.IsNullOrEmpty(amount):
 					return GameData.Amount(amount, goods.good.DisplayName);
@@ -232,7 +232,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (does == null) return RewardLine(effect);
 			string name = TextUtil.StripRichText(effect.DisplayName);
 			if (GameData.IsMissing(name)) return does;
-			string number = System.Text.RegularExpressions.Regex.Match(TextUtil.StripRichText(OrderObjectiveRenderer.Read(() => effect.GetAmountText())) ?? "", @"\d+").Value;
+			string number = System.Text.RegularExpressions.Regex.Match(TextUtil.StripRichText(EffectFacts.Try(() => effect.GetAmountText())) ?? "", @"\d+").Value;
 			return Spoken.Join(does.Contains(number) ? name : RewardLine(effect), does);
 		}
 	}
@@ -251,7 +251,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 
 		public override string Name(object thing) {
 			var logic = Objective(thing).Logic;
-			return logic == null ? null : Read(() => logic.DisplayName);
+			return logic == null ? null : EffectFacts.Try(() => logic.DisplayName);
 		}
 
 		public override void Render(object thing, DetailsDoc doc) {
@@ -259,9 +259,9 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			var logic = objective.Logic;
 			if (logic == null) return;
 
-			doc.Text(Read(() => logic.Description));
+			doc.Text(EffectFacts.Try(() => logic.Description));
 			if (objective.State != null) doc.Fact(Loc.T("tooltips.relic.progress"), Progress(logic, objective.State));
-			else doc.Fact(Loc.T("tooltips.order.required"), Read(() => logic.GetAmountText()));
+			else doc.Fact(Loc.T("tooltips.order.required"), EffectFacts.Try(() => logic.GetAmountText()));
 			doc.Fact(Loc.T("tooltips.stored"), Stored(logic));
 			doc.Line(Warning(logic));
 			WriteConcerns(logic, doc);
@@ -284,7 +284,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		/// tooltip.</summary>
 		public static string Text(OrderLogic logic, ObjectiveState state) {
 			if (logic == null) return null;
-			string amount = TextUtil.StripRichText(Read(() => logic.GetAmountText()));
+			string amount = TextUtil.StripRichText(EffectFacts.Try(() => logic.GetAmountText()));
 			string text = Todo(logic, amount);
 			string value = state != null ? Progress(logic, state)
 				// Nothing started yet: the number, where the sentence does not have it.
@@ -302,7 +302,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			int.TryParse(amount, out int count);
 			string Of(BuildingModel building) => Localization.Plurals.Counted("building", building.Name, building.displayName.Text, count, amount);
 			switch (logic) {
-				case GoodLogic _: return Read(() => logic.DisplayName); // "Deliver 10 Planks"
+				case GoodLogic _: return EffectFacts.Try(() => logic.DisplayName); // "Deliver 10 Planks"
 				// The tooltip of these describes the building.
 				case BuildingOwningLogic l when l.building != null: return Loc.T("tooltips.order.build", new { building = Of(l.building) });
 				case BuildingConstructionLogic l when l.building != null: return Loc.T("tooltips.order.build", new { building = Of(l.building) });
@@ -311,14 +311,14 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				// The tooltip of this one has no amount.
 				case GoodProducedLogic l when l.good != null: return Loc.T("tooltips.order.produce", new { good = GameData.Amount(amount, l.good.DisplayName) });
 			}
-			string text = EffectFacts.Sentence(Read(() => logic.Description));
-			return GameData.IsMissing(text) ? Read(() => logic.DisplayName) : text;
+			string text = EffectFacts.Sentence(EffectFacts.Try(() => logic.Description));
+			return GameData.IsMissing(text) ? EffectFacts.Try(() => logic.DisplayName) : text;
 		}
 
 		// "3/5", or "Done". While an objective that must hold for a time holds, the game writes the
 		// clock in the number's place; one that must happen again in time has both.
 		private static string Progress(OrderLogic logic, ObjectiveState state) {
-			string shown = TextUtil.StripRichText(Read(() => logic.GetAmountText(state)));
+			string shown = TextUtil.StripRichText(EffectFacts.Try(() => logic.GetAmountText(state)));
 			if (state.completed || !(logic.Timed || logic.IsInTimeLogic)) return shown;
 			if (state.complyTime <= 0f) {
 				// Met, and the clock not started yet: it runs only while the game does, so a paused
@@ -328,7 +328,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					: Spoken.Join(shown, Loc.T("tooltips.order.time_left", new { time = TextUtil.StripRichText(MB.RichTextService.GetMinSecTimer(hold.Value)) }));
 			}
 			string left = Loc.T("tooltips.order.time_left", new { time = shown });
-			return logic.IsInTimeLogic ? Spoken.Join(state.amount + "/" + TextUtil.StripRichText(Read(() => logic.GetAmountText())), left) : left;
+			return logic.IsInTimeLogic ? Spoken.Join(state.amount + "/" + TextUtil.StripRichText(EffectFacts.Try(() => logic.GetAmountText())), left) : left;
 		}
 
 		// How long a timed objective must hold: a "time" field each such logic declares for itself
@@ -348,7 +348,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		// The game shows the stored amount only inside a settlement, where the storage is.
 		private static string Stored(OrderLogic logic) {
 			if (!GameData.InSettlement) return null;
-			return Read(() => {
+			return EffectFacts.Try(() => {
 				if (!logic.HasStoredAmount) return null;
 				string amount = logic.GetStoredAmount.ToString();
 				// An objective about a need does not name the good that is counted: "0 Ale".
@@ -360,19 +360,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		/// <summary>The objective slot's warning (a building the settlement cannot build), or
 		/// null. It reads the settlement's content, so there is none outside one.</summary>
 		public static string Warning(OrderLogic logic) =>
-			GameData.InSettlement ? Read(() => logic.GetWarningText()) : null;
-
-		/// <summary>A text of an objective or an effect. Some of them read the settlement's
-		/// statistics as they are built and cannot be had anywhere else: outside a settlement such
-		/// a text is left out, inside one a failure is logged.</summary>
-		internal static string Read(Func<string> text) {
-			try {
-				return text();
-			} catch (Exception e) {
-				if (GameData.InSettlement) Main.Log?.Error("[details] order text threw: " + e);
-				return null;
-			}
-		}
+			GameData.InSettlement ? EffectFacts.Try(() => logic.GetWarningText()) : null;
 
 		// What the objective is about, each a line that opens it.
 		private static void WriteConcerns(OrderLogic logic, DetailsDoc doc) {

@@ -48,9 +48,6 @@ namespace ATSAccessibility.UI {
 
 		// ---- failure containment: a screen that throws reads as empty (or loses one part) instead of
 		// aborting the module tick. Each distinct failure is logged once per screen, not every frame.
-		private readonly HashSet<string> _loggedErrors = new HashSet<string>();
-		private const int MaxLoggedErrors = 256; // a fault whose message varies cannot grow this forever
-
 		private void LogOnce(Screens.Screen screen, string message, Exception full = null) {
 			string key;
 			try {
@@ -58,8 +55,8 @@ namespace ATSAccessibility.UI {
 			} catch {
 				key = screen.GetType().Name;
 			}
-			if (_loggedErrors.Count >= MaxLoggedErrors || !_loggedErrors.Add(key + "|" + message)) return;
-			Main.Log?.Error("[nav] " + key + ": " + (full != null ? message + "\n" + full : message));
+			if (full != null) ATSAccessibility.LogOnce.Error("[nav] " + key + ": " + message, full);
+			else ATSAccessibility.LogOnce.Error("[nav] " + key + ": " + message);
 		}
 
 

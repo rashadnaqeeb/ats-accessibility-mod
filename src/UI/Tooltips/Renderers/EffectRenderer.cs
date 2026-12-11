@@ -154,13 +154,15 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		/// <summary>A text's first sentence, without its full stop.</summary>
 		public static string Sentence(string raw) => TextUtil.FirstSentence(OneLine(raw));
 
-		/// <summary>Reads a text of the game's that may fail. Some effects ask the settlement's
-		/// services for the numbers in their texts and throw outside one: that line is then left
-		/// out and the rest of the page still stands.</summary>
+		/// <summary>Reads a text of the game's that may fail. Some effects and objectives ask the
+		/// settlement's services for the numbers in their texts and throw outside one: that line is
+		/// then left out and the rest of the page still stands. Inside a settlement a failure is
+		/// not expected, and is logged once.</summary>
 		public static string Try(Func<string> read) {
 			try {
 				return read();
-			} catch (Exception) {
+			} catch (Exception e) {
+				if (GameData.InSettlement) LogOnce.Error("[details] a game text threw", e);
 				return null;
 			}
 		}

@@ -140,7 +140,6 @@ namespace ATSAccessibility.Events {
 			_world = null;
 			_registrations.Clear();
 			_switches.Clear();
-			EventSession.Forget();
 			_pipeline = null;
 			_ticked = false;
 			_hushedUntil = 0;
@@ -201,17 +200,11 @@ namespace ATSAccessibility.Events {
 		}
 
 		// One event that throws must not take the others with it. The same failure is logged once.
-		private static readonly HashSet<string> _reported = new HashSet<string>();
-
-		/// <summary>Start logging failures afresh (module Dispose).</summary>
-		public static void Forget() => _reported.Clear();
-
 		public static void Guard(string owner, Action run) {
 			try {
 				run();
 			} catch (Exception e) {
-				if (_reported.Add(owner + ": " + e.GetType().Name + ": " + e.Message))
-					Main.Log?.Error("[events] " + owner + ": " + e);
+				LogOnce.Error("[events] " + owner, e);
 			}
 		}
 

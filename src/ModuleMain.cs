@@ -143,10 +143,6 @@ namespace ATSAccessibility {
 			Stage("hitches end", Hitches.FrameEnd);
 		}
 
-		// The last failure of each stage, so a stage that throws every frame is logged once, not 60 times a second.
-		private static readonly System.Collections.Generic.Dictionary<string, string> _stageErrors
-			= new System.Collections.Generic.Dictionary<string, string>();
-
 		private static void Stage(string what, Action run) {
 			try {
 #if DEBUG
@@ -158,10 +154,7 @@ namespace ATSAccessibility {
 #endif
 				run();
 			} catch (Exception e) {
-				string message = e.GetType().Name + ": " + e.Message;
-				if (_stageErrors.TryGetValue(what, out string last) && last == message) return;
-				_stageErrors[what] = message;
-				Main.Log?.Error("[tick] " + what + ": " + e);
+				LogOnce.Error("[tick] " + what, e); // a stage that throws every frame is logged once
 			}
 		}
 
@@ -188,7 +181,7 @@ namespace ATSAccessibility {
 			Step("settings", Settings.ModSettings.Reset);
 			Step("announcer", CoreSettings.Reset);
 			Step("speech", Speech.SpeechManager.Shutdown);
-			_stageErrors.Clear();
+			LogOnce.Reset();
 		}
 
 		private static void Step(string what, Action undo) {

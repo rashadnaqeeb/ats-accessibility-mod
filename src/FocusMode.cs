@@ -75,8 +75,6 @@ namespace ATSAccessibility {
 		public static void Reset() {
 			Set(false);
 			_patchFailed = false;
-			_swallowFailed = false;
-			_modifierFailed = false;
 		}
 
 		public static void Set(bool on) {
@@ -158,15 +156,10 @@ namespace ATSAccessibility {
 				if (screen == null) return false;
 				return action == null || !screen.AllowsGameAction(action);
 			} catch (Exception e) {
-				if (!_swallowFailed) {
-					_swallowFailed = true;
-					Main.Log?.Error("[focus] deciding whether the game gets a key threw; the game keeps it: " + e);
-				}
+				LogOnce.Error("[focus] deciding whether the game gets a key threw; the game keeps it", e);
 				return false;
 			}
 		}
-
-		private static bool _swallowFailed;
 
 		private static bool KeyHintPrefix(InputAction action, ref string __result) {
 			if (!Swallows(action)) return true;
@@ -202,15 +195,10 @@ namespace ATSAccessibility {
 			try {
 				return UI.Controls.Press.IsModifier(action);
 			} catch (Exception e) {
-				if (!_modifierFailed) {
-					_modifierFailed = true;
-					Main.Log?.Error("[focus] reading the game's click modifiers threw: " + e);
-				}
+				LogOnce.Error("[focus] reading the game's click modifiers threw", e);
 				return false;
 			}
 		}
-
-		private static bool _modifierFailed;
 
 		private static bool KeyPrefix(ref bool __result) {
 			if (!Swallows(null)) return true;

@@ -29,7 +29,6 @@ namespace ATSAccessibility.Map {
 		private readonly string _what;
 		private readonly Func<T, bool> _hidden;
 		private readonly List<Piece> _pieces = new List<Piece>();
-		private readonly HashSet<string> _logged = new HashSet<string>();
 
 		/// <param name="what">Names the readout in the log ("tile", "hex").</param>
 		/// <param name="hidden">Whether a place is under fog.</param>
@@ -65,8 +64,7 @@ namespace ATSAccessibility.Map {
 				try {
 					text = piece.Text(place);
 				} catch (Exception e) {
-					if (_logged.Add(piece.Key + "|" + e.GetType().Name + "|" + e.Message))
-						Main.Log?.Error("[map] " + _what + " readout piece '" + piece.Key + "' threw: " + e);
+					LogOnce.Error("[map] " + _what + " readout piece '" + piece.Key + "' threw", e);
 					continue;
 				}
 				if (!string.IsNullOrEmpty(text)) parts.Add(text);
@@ -76,7 +74,6 @@ namespace ATSAccessibility.Map {
 
 		internal void Clear() {
 			_pieces.Clear();
-			_logged.Clear();
 		}
 	}
 }

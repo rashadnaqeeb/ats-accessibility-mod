@@ -168,7 +168,7 @@ namespace ATSAccessibility.Screens {
 				try {
 					layer = s.Layer;
 				} catch (Exception e) {
-					LogOnce("Screen.Layer threw for '" + s.Key + "': " + e.Message);
+					LogOnce.Error("Screen.Layer threw for '" + s.Key + "'", e);
 					continue;
 				}
 				if (layer < floor) { _underFloor.Add(s); continue; } // still showing, only standing aside
@@ -196,18 +196,11 @@ namespace ATSAccessibility.Screens {
 		// stack for that reason keeps its place: it comes back on the control the player left.
 		private static readonly HashSet<Screen> _underFloor = new HashSet<Screen>();
 
-		// The polls run every frame: a poll that keeps throwing is logged once, not sixty times a second.
-		private static readonly HashSet<string> _logged = new HashSet<string>();
-
-		private static void LogOnce(string message) {
-			if (_logged.Count < 256 && _logged.Add(message)) Main.Log?.Error(message);
-		}
-
 		private static int SafeFloor() {
 			try {
 				return Floor != null ? Floor() : int.MinValue;
 			} catch (Exception e) {
-				LogOnce("ScreenManager.Floor threw: " + e.Message);
+				LogOnce.Error("ScreenManager.Floor threw", e);
 				return int.MinValue;
 			}
 		}
@@ -216,7 +209,7 @@ namespace ATSAccessibility.Screens {
 			try {
 				return Suspended != null && Suspended();
 			} catch (Exception e) {
-				LogOnce("ScreenManager.Suspended threw: " + e.Message);
+				LogOnce.Error("ScreenManager.Suspended threw", e);
 				return false;
 			}
 		}
@@ -227,7 +220,7 @@ namespace ATSAccessibility.Screens {
 				value = read();
 				return true;
 			} catch (Exception e) {
-				LogOnce("Screen." + what + " threw for '" + (s?.Key ?? "?") + "': " + e.Message);
+				LogOnce.Error("Screen." + what + " threw for '" + (s?.Key ?? "?") + "'", e);
 				value = default(T);
 				return false;
 			}
@@ -237,7 +230,7 @@ namespace ATSAccessibility.Screens {
 			try {
 				return s.IsActive();
 			} catch (Exception e) {
-				LogOnce("Screen.IsActive threw for '" + s.Key + "': " + e.Message);
+				LogOnce.Error("Screen.IsActive threw for '" + s.Key + "'", e);
 				return false;
 			}
 		}
@@ -336,9 +329,7 @@ namespace ATSAccessibility.Screens {
 		/// used by <see cref="Screen"/> for its child screens' hooks.</summary>
 		internal static void Safe(Action a, Screen s, string hook) {
 			try { a(); } catch (Exception e) {
-				// The stack is only written out for a new fault, not on every frame it repeats.
-				string what = "Screen." + hook + " threw for '" + (s?.Key ?? "?") + "': ";
-				if (_logged.Count < 256 && _logged.Add(what + UI.Graph.GraphErrors.Brief(e))) Main.Log?.Error(what + e);
+				LogOnce.Error("Screen." + hook + " threw for '" + (s?.Key ?? "?") + "'", e);
 			}
 		}
 
@@ -360,7 +351,6 @@ namespace ATSAccessibility.Screens {
 			_restart.Clear();
 			_hadFocus.Clear();
 			_underFloor.Clear();
-			_logged.Clear();
 			Suspended = null;
 			Floor = null;
 			Safe(UI.Controls.TextEntry.Reset, null, "TextEntry.Reset");

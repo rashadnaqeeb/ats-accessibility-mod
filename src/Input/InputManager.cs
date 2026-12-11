@@ -170,7 +170,7 @@ namespace ATSAccessibility.Input {
 			try {
 				jump = ATSAccessibility.Screens.ScreenManager.Current?.JumpKeys;
 			} catch (Exception e) {
-				Main.Log?.Error("[input] JumpKeys threw: " + e.Message);
+				LogOnce.Error("[input] JumpKeys threw", e);
 			}
 			if (jump == null || _activeCats.Contains(jump.Value)) return;
 			int rank = _activeCats.Count;
@@ -200,7 +200,7 @@ namespace ATSAccessibility.Input {
 			try {
 				return MapAnywhere?.Invoke();
 			} catch (Exception e) {
-				Main.Log?.Error("[input] MapAnywhere threw: " + e.Message);
+				LogOnce.Error("[input] MapAnywhere threw", e);
 				return null;
 			}
 		}
@@ -217,7 +217,7 @@ namespace ATSAccessibility.Input {
 			try {
 				return ATSAccessibility.UI.Navigation.Active is ATSAccessibility.UI.GraphNavigator nav && nav.TypeaheadLive;
 			} catch (Exception e) {
-				Main.Log?.Error("[input] type-ahead check threw: " + e.Message);
+				LogOnce.Error("[input] type-ahead check threw", e);
 				return false;
 			}
 		}
@@ -250,7 +250,7 @@ namespace ATSAccessibility.Input {
 			try {
 				typing = TypingInGameField != null && TypingInGameField();
 			} catch (Exception e) {
-				Main.Log?.Error("[input] TypingInGameField threw: " + e.Message);
+				LogOnce.Error("[input] TypingInGameField threw", e);
 			}
 			if (typing) return "typing in a game text field";
 			if (SuppressInput) return "a mod text entry owns the keyboard";
