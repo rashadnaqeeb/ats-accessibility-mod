@@ -84,7 +84,7 @@ Note: After the tutorial, every settlement starts with the Woodcutters' Camp Blu
 
 ### Unpausing and Time Controls
 
-Pausing and unpausing may be what you do most in this game. While paused, nothing in the world gets better or worse, so you can take as long as you need to plan, look around, make decisions, or step away from the computer.
+While paused, nothing in the world gets better or worse, so you can take as long as you need to plan, look around, make decisions, or step away from the computer.
 
 Press Space to unpause. You'll hear your settlement come to life.
 
@@ -243,7 +243,7 @@ Every requirement of an Order has to be met at the same moment you deliver it. I
 
 When the last tree between your explored area and a Glade falls, the fog vanishes and everything inside becomes reachable. Any timers in that Glade start counting from that moment. More on that later.
 
-Your woodcutters would eventually open two Glades by accident just by clearing the forest, but you'll get there much faster by pointing them at the right trees. They cut trees automatically within their range, but they prioritize marked trees, so mark the ones between your explored area and the Glade you want.
+Your woodcutters would eventually open Glades by accident just by clearing the forest, but you'll get there much faster by pointing them at the right trees. They cut trees automatically within their range, but they prioritize marked trees, so mark the ones between your explored area and the Glade you want.
 
 Use the scanner to locate a Small Glade, press Home to jump there, then move your cursor toward your camps to find the trees in between. The mod announces tree tiles as you pass them. You can also press D on a tree to see if it is in range of a Woodcutters' Camp.
 
@@ -267,7 +267,7 @@ Tip: Make sure the trees you mark are within range of a Woodcutters' Camp. Press
 
 Tip: You can move most buildings in the game for free. When focused on a building, press M. This picks it up so you can place it anywhere you like. Moving is instant, though its workers will have to start over on whatever they were doing.
 
-In the tutorial, woodcutters cut down every tree in range. In regular missions, you can change how they treat the forest, for example so they clear trees but never open a Glade until you mark it.
+In the tutorial, woodcutters cut down every tree in range. In regular missions, you can change how they treat the forest, for example so they clear trees but never open a Glade until you mark it. You can find this in the game's options, under gameplay. I recommend setting it to avoid all Glades except marked ones.
 
 ### Delivering the Order
 
@@ -275,19 +275,19 @@ Once you've opened 2 Glades and have 5 Beavers assigned, deliver the Order with 
 
 ### Third Order: Gathering Food
 
-Your food has been shrinking, because so far your villagers have only gathered Wood, and Wood isn't food. In the tutorial you have plenty, but in regular missions you'll need to get food coming in quickly. Your new Order requires building a Small Foragers' Camp and gathering 5 Vegetables.
+Your food has been shrinking, because so far your villagers have only gathered Wood, and no one, not even the beavers, eats wood. In the tutorial you have plenty, but in regular missions you'll need to get food coming in quickly. Your new Order requires building a Small Foragers' Camp and gathering 5 Vegetables.
 
 Go to "Waiting" to pick your new Blueprints. Select the Small Foragers' Camp (and the Shelter if offered).
 
 #### Finding Vegetable Deposits
 
-Press Ctrl+PageUp/Down to switch to the Resources category. Use Shift+PageUp/Down to reach Small Gathering Nodes. Vegetables grow on a Moss Broccoli Patch. Look through until you find one, then press Home to move your cursor there. If you aren't sure what a node gives, press Alt+I.
+Press Ctrl+PageUp/Down to switch to the Resources category. Use Shift+PageUp/Down to reach Small Gathering Nodes. Vegetables grow on a Moss Broccoli Patch. Look through until you find one, then press Home to move your cursor there. If you aren't sure what a node gives, press Alt+I, which reads the tooltip for the item selected by the scanner.
 
 #### Placing the Foragers' Camp
 
 Press Tab until Build, type "forag," and select Small Foragers' Camp. Move near the Vegetables deposit. Press D to make sure it's in range; the mod tells you which resources this camp can reach.
 
-Press Enter to place it, then assign workers. Like the Woodcutters' Camp, this camp has a specialization, Farming. Which species has it? Humans, so they make the best foragers.
+Press Enter to place it, then assign workers. Like the Woodcutters' Camp, this camp has a specialization, Farming. Which species has it? Humans, so they make the best foragers. In reality it's only a 10 percent chance of doubling yields per harvest, but every little bit helps.
 
 #### Completing the Order
 
@@ -313,11 +313,11 @@ Every year, the game goes through three seasons:
 * Clearance: 4 minutes, neutral
 * Storm: 2 minutes, negative effects
 
-If you'd like to see what these effects are, press Shift+S for Status and go down to Forest Mysteries. They are not shown in this first tutorial.
+If you'd like to see what these effects are in a regular game, press Shift+S for Status and go down to Forest Mysteries. They are not shown in this first tutorial.
 
-Resolve is how content a species is: one number for all the villagers of that species. During the Storm, every species loses Resolve to an effect called Looming Darkness. Press V to hear each species' Resolve; press it again to go to the next species.
+Resolve is how content a species is: one number for all the villagers of that species. During the Storm, every species loses Resolve to an always-present negative forest mystery called Looming Darkness. This effect applies minus 4 resolve to all villagers, stacking as the forest's hostility towards you grows over the years. Press V to hear each species' Resolve; press it again to go to the next species.
 
-If a species' Resolve drops to zero, its villagers start leaving one by one, and each one that leaves raises Impatience. In the tutorial, this won't cause you problems, so don't worry about it yet. In regular missions, you'll need to prepare for the Storm every year. Resolve gets a proper introduction in the second mission.
+If a species' Resolve drops to zero, its villagers start leaving one by one, and each one that leaves raises Impatience. In the tutorial, this won't cause you problems, so don't worry about it yet. In regular missions, you'll need to prepare for the Storm every year. Resolve gets a more in-depth introduction in the second mission.
 
 ### Your First Cornerstone
 
@@ -359,7 +359,7 @@ Every production building has its own fixed set of recipes. Unlike Blueprints, t
 * Bricks (from Clay or Stone)
 * Pipes (from Copper Bars or Crystalized Dew)
 
-Many recipes have swappable ingredients, and it's worth getting used to them early. Press Right on a recipe to open it. An ingredient names the goods it may use, and says how many others are switched off. Press Enter on it to hear all of them, and Enter on each one to allow or forbid it. You can use any combination, for example both Clay and Stone for Bricks, and your workers will use whatever happens to be available. You can also adjust the priorities in which the ingredients are used, and in which the recipes are worked on, but I'll leave you to mess with that some other time.
+Many recipes have swappable ingredients, for example being able to make bricks out of either clay or stone. The final product is the same, allowing you to use the ingredient you have more of. Press Right on a recipe to open it. Press Enter on an ingredient to see its alternatives, and Enter on each one to allow or forbid it. You can use any combination, and your workers will use whatever happens to be available. You can also adjust the priorities in which the ingredients are used, and in which the recipes are worked on, but I'll leave you to mess with that some other time.
 
 Enable the recipes you want by pressing Enter to toggle them on. Make sure you enable ingredients you actually have.
 
@@ -383,13 +383,13 @@ The last Order of this mission: open a Dangerous Glade and bring back an Ancient
 
 Use the scanner: Ctrl+PageUp/Down to Glades category, then Shift+PageUp/Down until you reach "Dangerous Glades". Press Home to jump there.
 
-What makes a Glade dangerous isn't its size. A Dangerous Glade always holds a Glade Event with a threat you'll have to deal with, and in return it's far more rewarding than a Small Glade.
+A Dangerous Glade always holds a Glade Event with a threat you'll have to deal with, and in return it's far more rewarding than a Small Glade.
 
 #### Opening the Glade
 
 Make sure your Woodcutters' Camps have workers and can reach the trees around this Glade. It's worth checking with D before you sit back and wait.
 
-When the Glade opens, the mod announces what's inside. In the tutorial, that's an Ancient Shrine, a Glade Event. Pause the game and read the next part before carrying on. (If you didn't pause, and a lot of things just happened that surprised you, this is where you find out what you missed.)
+When the Glade opens, the mod announces what's inside. In the tutorial, that's an Ancient Shrine, a Glade Event.
 
 ### Understanding Glade Events
 
@@ -398,33 +398,29 @@ Go to the Ancient Shrine with the arrow keys or the scanner (Glade Events and Ru
 Glade Events have multiple sections that you move between with Tab:
 
 * **Threats**: What the event does now (as long as it is on the map), and what it does next and when.
-* **Decision**: If multiple options exist, choose one with Enter. This determines required goods and effects. The tutorial only has one decision, so this section is called Requirements instead.
-* **Requirements**: Goods needed, and the working effects (things that'll happen during investigation). Press Enter on a good with alternatives to choose another.
-* **Rewards**: What you receive upon completion.
+* **Decision**: If multiple options exist, choose one with Enter. This determines required goods and effects. You can expand each decision to see its requirements and effects. In this case, there is only one, because this is a tutorial, but usually there are two.
 * **Workers**: The event needs at least one worker before it can start.
-* **The start button**: Press Enter to begin. If something is missing, it says what.
+* **The start button**: Press Enter to begin.
 
 #### The Threat Timer
 
-A Glade Event's threat timer starts the moment you open the Glade, whether or not you've looked at the event. So learn to notice when a Dangerous Glade opens. Generally, the sooner you start working an event, the better your chances of avoiding its threat.
+A Glade Event's threat timer starts the moment you open the Glade, whether or not you've looked at the event. A useful option in the game options is the auto pause feature, allowing you to force the game to pause the second a glade like this is revealed. I recommend switching it on. Generally, the sooner you start working an event, the better your chances of avoiding its threat.
 
 The threat here: when the timer runs out, 3 random villagers die to magic missiles. The tutorial's timer is too short to beat, on purpose. It wants you to see what a threat does before you meet one for real. In a regular game, the goal is to finish the event before the timer goes off, and avoid the threat entirely.
 
 #### Swapping Required Goods
 
-The Ancient Shrine requires Scrolls, which you don't have. Just like recipes, most Glade Events let you swap the goods they ask for. Go to Requirements, find the Scrolls requirement, press Enter to see alternatives (including Fabric), and press Enter to select Fabric, which your Crude Workstation can make.
+The Ancient Shrine requires Scrolls, which you don't have. Just like recipes, most Glade Events let you swap the goods they ask for. Find the Scrolls requirement, press Enter to see alternatives (including Fabric), and press Enter to select Fabric, which your Crude Workstation can make. It's worth noting swappable ingredients like this don't allow you to mix and match. You can't provide half scrolls and half fabric, in the same way you can't make a brick out of one clay and one stone.
 
 #### Starting the Investigation
 
 Assign workers in the Workers section. Unlike in a building, where each worker produces on their own, workers on an event share the work, so more workers finish it faster. Then go to the start button and press Enter.
 
-Once started, Requirements shows delivery progress for the required goods, and the start button becomes Cancel. Hold Enter on it to stop the investigation.
-
 Workers fetch the required goods from your Warehouse, often in several trips, and only then start the actual work. Keep that carrying time in mind whenever you're racing a threat timer.
 
 #### The Curse Happens
 
-The mod warns you 30 seconds before a threat strikes. When the timer runs out, 3 villagers die, and the mod announces each death. A new threat timer then starts, and if you don't finish before it runs out, 3 more villagers die.
+The mod warns you 30 seconds before a threat strikes. When the timer runs out, 3 villagers die. A new threat timer then starts, and if you don't finish before it runs out, 3 more villagers die. This one you should be able to beat.
 
 The curse picks its victims at random, and that can include your event workers, or whoever is making your Fabric. If it does, replace them right away.
 
