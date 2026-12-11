@@ -25,6 +25,10 @@ namespace ATSAccessibility.Screens.Settlement {
 	/// Left and Right still move along the row. It is the favouring button of that species'
 	/// panel. The button lives inside the panel, so when the panel is closed Enter opens it
 	/// first, with the HUD's own button for that, and then clicks.
+	///
+	/// For a sighted onlooker, the panel of the species whose row has the focus is open
+	/// (<see cref="FollowFocus"/>): the mod opens it on arriving at the row and closes it on leaving,
+	/// for another row, another stop or the map. A panel the player had open stays open.
 	/// </summary>
 	internal static class SpeciesStop {
 		public const string Key = "species";
@@ -190,6 +194,47 @@ namespace ATSAccessibility.Screens.Settlement {
 			var resolve = GameMB.ResolveService;
 			if (!resolve.IsFavoringOnCooldown()) return null;
 			return Loc.T("settlement.species.favor_cooldown", new { time = TextUtil.StripRichText(MB.RichTextService.GetMinSecTimer(resolve.GetFavorCooldownLeft())) });
+		}
+
+		// ---- the panel follows the focus ----
+
+		// The slot whose row has the focus, and the slot whose panel the mod opened for it. The
+		// game keeps which panels are open in the save, so only a panel the mod opened is closed.
+		private static RacesHUDSlot _followed;
+		private static RacesHUDSlot _opened;
+
+		/// <summary>Every frame the settlement is the focused screen: open the panel of the species
+		/// whose row has the focus, and close the one the mod opened for the row before. While
+		/// another screen covers the settlement, the panel stays as it is.</summary>
+		internal static void FollowFocus() {
+			RacesHUDSlot slot = FocusedSlot();
+			if (slot == _followed) return;
+			_followed = slot;
+			Close();
+			// A tutorial opens and closes the panels itself, and keeps the player's hands off them.
+			if (slot == null || slot.racePanel == null || MB.TutorialService.IsActive()) return;
+			if (GameMB.RacesService.IsPanelEnabledFor(slot.GetRaceModel())) return; // the player's own
+			slot.ShowRacePanel();
+			_opened = slot;
+		}
+
+		private static void Close() {
+			RacesHUDSlot slot = _opened;
+			_opened = null;
+			if (slot == null || MB.TutorialService.IsActive()) return;
+			if (GameMB.RacesService.IsPanelEnabledFor(slot.GetRaceModel())) slot.HideRacePanel();
+		}
+
+		// The slot of the species whose row, any cell of it, has the focus; null anywhere else.
+		private static RacesHUDSlot FocusedSlot() {
+			var navigator = Navigation.Active as GraphNavigator;
+			if (navigator == null || !Equals(navigator.FocusedStop, Key)) return null;
+			if (!(GraphSheet.RowOf(navigator.FocusedNodeId) is RaceModel race)) return null;
+			var hud = HudViews.Get<RacesHUD>();
+			if (hud == null) return null;
+			foreach (RacesHUDSlot slot in hud.slots)
+				if (slot != null && slot.GetRaceModel() == race) return slot;
+			return null;
 		}
 
 		private static void Favor(RacesHUDSlot slot, FavoringButton favoring) {

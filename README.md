@@ -158,7 +158,7 @@ Press Tab to go through its parts. A part with nothing in it is skipped.
 1. Waiting: Everything that waits for you. Blueprints, cornerstones, newcomers, orders to pick or deliver, trade routes to collect or start, a trader in the village, a pick at the Forsaken Altar.
 2. Build: The buildings you can build, with their cost. Right opens a category, or type a building's name from anywhere in Build. Enter starts placing it.
 3. Status: Reputation, impatience, hostility, season, difficulty, corruption, rainwater, woodcutters. Then lists that Right opens: alerts, forest mysteries, the biome's land, effects, and cornerstones and perks.
-4. Species: A row for each species, with its resolve, villagers, favoring and needs. Enter on a species lists where its villagers work, and Enter on a building there takes you to it on the map.
+4. Species: A row for each species, with its resolve, villagers, favoring and needs. Enter on a species lists where its villagers work, and Enter on a building there takes you to it on the map. For anyone watching, the species' panel opens on screen while you are on its row and closes when you leave.
 5. Goods: What is in storage, by category, and whether each is rising or falling. Type a good's name to find it. Enter on a good opens its recipes.
 6. Game screens: Orders, recipes, trade routes, consumption, payments and trends. Then when the next blueprints, cornerstones, newcomers, trader and altar charge come. Each moves to Waiting once it needs you. At the end are the game's Read More topics: Enter opens one, Backspace dismisses it.
 

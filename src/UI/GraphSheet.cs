@@ -124,6 +124,10 @@ namespace ATSAccessibility.UI {
 		/// <summary>Close the final region. Call once after the last row.</summary>
 		public void Finish() => CloseRegion();
 
+		/// <summary>The domain object of the row a node is a cell of, for a row given one (see Row);
+		/// null for any other node.</summary>
+		public static object RowOf(ControlId id) => (id?.StructuralKey as RowCellKey)?.Row;
+
 		private void CloseRegion() {
 			if (_contextOpen) { _b.PopContext(); _contextOpen = false; }
 			// Rows chain across region boundaries: the last row of a region wires to the first of the
@@ -237,6 +241,8 @@ namespace ATSAccessibility.UI {
 				_col = col;
 				_byValue = row is string || row is ValueType;
 			}
+
+			public object Row => _row;
 
 			public bool Equals(RowCellKey other) {
 				if (other == null || _col != other._col || _prefix != other._prefix) return false;

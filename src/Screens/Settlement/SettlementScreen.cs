@@ -32,6 +32,11 @@ namespace ATSAccessibility.Screens.Settlement {
 
 		protected override CameraFollow Camera => SettlementMap.Camera;
 
+		public override void OnUpdate() {
+			base.OnUpdate();
+			SpeciesStop.FollowFocus();
+		}
+
 		public override bool IsActive() => SettlementMap.Loaded;
 
 		protected override object MapIdentity => SettlementMap.Loaded ? GameController.Instance : null;
