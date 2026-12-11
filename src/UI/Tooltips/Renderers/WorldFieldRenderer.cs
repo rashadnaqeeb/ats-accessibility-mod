@@ -244,7 +244,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			if (least.preparationPointsPenalty != 0)
 				doc.Fact(Loc.T("worldmap.embark.points"), least.preparationPointsPenalty.ToString());
 			Biome(field, doc, withEffects: false);
-			int negative = Effects(field, doc);
+			int negative = Effects(field, doc, decide: true);
 			doc.Heading(GameData.Text("WorldUI_FieldPanel_Rewards"));
 			if (negative > 0) doc.Fact(GameData.Text("WorldUI_ModifierRewardsPopup_Header"), negative.ToString());
 
@@ -267,16 +267,16 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			var biome = field.Biome;
 			doc.Text(biome.description.Text);
 			doc.Fact(GameData.Text("WorldUI_FieldPanel_Soil"), biome.soilGrade.Text);
-			if (withEffects) Effects(field, doc);
+			if (withEffects) Effects(field, doc, decide: false);
 		}
 
 		// The effects on a field as the tooltip orders them: those of the modifiers within one
 		// field, then the biome's own, the negative before the positive. Each line opens its
 		// modifier or its effect. Returns the number of negative modifiers.
-		private static int Effects(WorldField field, DetailsDoc doc) {
+		private static int Effects(WorldField field, DetailsDoc doc, bool decide) {
 			var lines = new List<KeyValuePair<EffectModel, object>>();
 			int negativeModifiers = 0;
-			foreach (string name in MB.WorldStateService.GetModifiersInfluencing(field.CubicPos)) {
+			foreach (string name in Influencing(field.CubicPos, decide)) {
 				var modifier = name.IsNone() ? null : GameData.Settings.GetModifier(name);
 				if (modifier == null || modifier.effect == null) continue;
 				if (!modifier.effect.IsPositive) negativeModifiers++;
@@ -293,6 +293,19 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 					if (line.Key.IsPositive == positive)
 						doc.Line(Spoken.Join(EffectFacts.Polarity(positive), OrderRenderer.FullLine(line.Key)), new DetailLink(line.Value, line.Key.DisplayName));
 			return negativeModifiers;
+		}
+
+		// The modifiers within one field of this one. The game's own getter decides those the fog
+		// still hides: it picks a model, writes it to the save and counts it as seen. The game's
+		// tooltip calls it only for a field that can be settled, and so does this, with
+		// <paramref name="decide"/>. For any other field only what is decided and in view is read.
+		private static IEnumerable<string> Influencing(Vector3Int pos, bool decide) {
+			if (decide) return MB.WorldStateService.GetModifiersInfluencing(pos);
+			var names = new List<string>();
+			foreach (WorldModifierState state in MB.WorldStateService.Modifiers.Values)
+				if (state.field.CubicDistanceTo(pos) <= 1 && !state.model.IsNone() && WorldMB.WorldMapService.IsRevealed(state.field, 1))
+					names.Add(state.model);
+			return names;
 		}
 
 		private static void Rewards(MetaCurrencyRef[] rewards, DetailsDoc doc) {
