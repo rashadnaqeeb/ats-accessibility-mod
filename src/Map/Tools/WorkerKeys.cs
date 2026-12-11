@@ -332,7 +332,10 @@ namespace ATSAccessibility.Map.Tools {
 				if (chosen != null && villager.raceModel == chosen) { target = villager; break; }
 			}
 			target = target ?? fallback;
-			if (target == null) return Loc.T("maptools.workers.no_workers");
+			if (target == null) {
+				MB.SoundsManager.PlayFailedSound(); // BuildingWorkerSlot.OnRightClick on an empty slot
+				return Loc.T("maptools.workers.no_workers");
+			}
 
 			string name = NameOf(target);
 			GameMB.VillagersService.ReleaseFromProfession(target);

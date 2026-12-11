@@ -80,14 +80,20 @@ namespace ATSAccessibility.Screens.Settlement {
 			return node;
 		}
 
+		// The slot is not clicked: placement starts on the mod's own cursor. A refusal plays the
+		// failed sound the slot's own click would (BuildingSlot.OnLeftClick).
 		private static void Start(BuildingModel model, BuildingCategorySlot slot) {
 			if (!model.CanConstruct()) {
+				MB.SoundsManager.PlayFailedSound();
 				Tts.Speak(model.GetConstructionBlockDesc() ?? Loc.T("common.press.unavailable"), interrupt: true);
 				return;
 			}
-			GameMB.GameContentService.NewBuildings.Remove(model);
+			GameMB.GameContentService.NewBuildings.Remove(model); // as the pointer over the slot does
 			// The starter says nothing when it refuses; what it starts announces itself.
-			if (!Press.CanPress(slot.button) || !SettlementMap.BeginPlacement(model)) ControlNodes.Refuse();
+			if (!Press.CanPress(slot.button) || !SettlementMap.BeginPlacement(model)) {
+				MB.SoundsManager.PlayFailedSound();
+				ControlNodes.Refuse();
+			}
 		}
 
 		// "5 Planks, 2 Bricks", at the cost the settlement's effects make it now.
