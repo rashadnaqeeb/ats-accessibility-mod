@@ -91,11 +91,6 @@
   "economy.recipes.grade": {
     "other": "{count} ดาว"
   },
-  "economy.recipes.unlimited": "ไม่จำกัด",
-  "economy.recipes.own_limit": "ขีดจำกัดแยกต่างหาก",
-  "economy.recipes.output": "ผลิต {goods} ใน {time}",
-  "economy.recipes.ingredient": "วัตถุดิบ: {goods}",
-  "economy.recipes.lacking": "ไม่พอ",
   "economy.recipes.recipes_for": "สูตรของ {name}",
   "economy.recipes.go": "ไปที่สิ่งปลูกสร้าง",
   "economy.recipes.not_built": "ยังไม่ได้สร้าง",

@@ -100,12 +100,6 @@
     "few": "{count} зірки",
     "many": "{count} зірок"
   },
-  "economy.recipes.unlimited": "без обмеження",
-  "economy.recipes.own_limit": "Власне обмеження",
-  "economy.recipes.output": "Виробляє: {goods}, за {time}",
-  "economy.recipes.ingredient": "Інгредієнт: {goods}",
-  "economy.recipes.ingredient_none": "Немає",
-  "economy.recipes.lacking": "недостатньо",
   "economy.recipes.recipes_for": "Рецептури: {name}",
   "economy.recipes.go": "Перейти до будівлі",
   "economy.recipes.not_built": "не побудовано",

@@ -92,12 +92,6 @@
   "economy.recipes.grade": {
     "other": "{count} yıldız"
   },
-  "economy.recipes.unlimited": "sınırsız",
-  "economy.recipes.own_limit": "Kendi limiti",
-  "economy.recipes.output": "Üretilen: {goods}, süre {time}",
-  "economy.recipes.ingredient": "Malzeme: {goods}",
-  "economy.recipes.ingredient_none": "Yok",
-  "economy.recipes.lacking": "yetersiz",
   "economy.recipes.recipes_for": "Tarifler: {name}",
   "economy.recipes.go": "Binaya git",
   "economy.recipes.not_built": "inşa edilmedi",

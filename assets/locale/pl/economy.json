@@ -100,11 +100,6 @@
     "few": "{count} gwiazdki",
     "many": "{count} gwiazdek"
   },
-  "economy.recipes.unlimited": "bez limitu",
-  "economy.recipes.own_limit": "Własny limit",
-  "economy.recipes.output": "Produkuje: {goods}, czas {time}",
-  "economy.recipes.ingredient": "Składnik: {goods}",
-  "economy.recipes.lacking": "za mało",
   "economy.recipes.recipes_for": "Przepisy: {name}",
   "economy.recipes.go": "Przejdź do budynku",
   "economy.recipes.not_built": "nie zbudowano",

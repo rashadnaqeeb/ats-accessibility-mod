@@ -91,11 +91,6 @@
   "economy.recipes.grade": {
     "other": "{count} 星"
   },
-  "economy.recipes.unlimited": "不限",
-  "economy.recipes.own_limit": "单独限额",
-  "economy.recipes.output": "生产 {goods}，用时 {time}",
-  "economy.recipes.ingredient": "原料：{goods}",
-  "economy.recipes.lacking": "不足",
   "economy.recipes.recipes_for": "{name} 的配方",
   "economy.recipes.go": "前往建筑",
   "economy.recipes.not_built": "未建造",

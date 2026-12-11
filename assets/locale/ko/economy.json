@@ -91,11 +91,6 @@
   "economy.recipes.grade": {
     "other": "별 {count}개"
   },
-  "economy.recipes.unlimited": "무제한",
-  "economy.recipes.own_limit": "개별 한도",
-  "economy.recipes.output": "생산: {goods}, 시간 {time}",
-  "economy.recipes.ingredient": "재료: {goods}",
-  "economy.recipes.lacking": "부족",
   "economy.recipes.recipes_for": "{name} 제조법",
   "economy.recipes.go": "건물로 이동",
   "economy.recipes.not_built": "건설 안 됨",

@@ -94,12 +94,15 @@ namespace ATSAccessibility.Screens.Buildings {
 		public static void Output(GraphBuilder b, BaseRecipeSlot slot) {
 			var product = slot.goodSlot;
 			if (product == null) return;
-			b.Line(slot.recipeState, "output", () => {
-				string goods = Spoken.Good(product.good);
-				return GraphBuilderControls.Shown(slot.timeText) && !string.IsNullOrWhiteSpace(slot.timeText.text)
-					? Loc.T("buildings.recipe.output_timed", new { goods, time = slot.timeText.text })
-					: Loc.T("buildings.recipe.output", new { goods });
-			}).WithThing(() => product.good);
+			b.Line(slot.recipeState, "output", () => OutputText(product.good, slot.timeText)).WithThing(() => product.good);
+		}
+
+		/// <summary>"Produces 2 Planks in 00:30", or without the time where the game shows none.</summary>
+		internal static string OutputText(Eremite.Model.Good good, TMPro.TMP_Text time) {
+			string goods = Spoken.Good(good);
+			return GraphBuilderControls.Shown(time) && !string.IsNullOrWhiteSpace(time.text)
+				? Loc.T("buildings.recipe.output_timed", new { goods, time = time.text })
+				: Loc.T("buildings.recipe.output", new { goods });
 		}
 
 		/// <summary>The priority of a recipe among the building's recipes, 0 to 3. Shift and Ctrl
@@ -122,36 +125,20 @@ namespace ATSAccessibility.Screens.Buildings {
 		/// one, the switch between the building's own limit and the limit shared by all buildings.</summary>
 		public static void Limit(GraphBuilder b, object recipe, BaseRecipeLimitPanel limit) {
 			if (!GraphBuilderControls.Shown(limit)) return;
-			Func<string> name = () => Loc.T("buildings.recipe.limit");
 			// The game writes no limit as a dash.
-			Func<string> value = () => limit.Limit == 0 ? Loc.T("buildings.recipe.limit.none") : limit.input.text;
-			var node = ControlNodes.Stepper(name, value, limit.minusButton, limit.plusButton);
-			// The value is read on arrival and after each step, not watched: typing into the field
-			// already speaks every change and the result.
-			node.Announcements = new List<NodeAnnouncement> {
-				GraphNodes.LabelPart(name),
-				GraphNodes.ValuePart(value, live: false),
-				GraphNodes.DisabledPart(() => Press.Usable(limit.minusButton) || Press.Usable(limit.plusButton)),
-			};
-			var afterStep = node.StateText;
-			node.StateText = () => _editFrame == Time.frameCount ? null : afterStep();
-			node.OnActivate = () => {
-				_editFrame = Time.frameCount;
-				if (!TextEntry.Begin(limit.input, name)) ControlNodes.Refuse();
-			};
-			b.AddItem(BuildingNodes.Id(recipe, "limit"), node);
-
+			b.AddItem(BuildingNodes.Id(recipe, "limit"), ControlNodes.TypedStepper(() => Loc.T("buildings.recipe.limit"),
+				() => limit.Limit == 0 ? Loc.T("buildings.recipe.limit.none") : limit.input.text, limit.minusButton, limit.plusButton, limit.input));
 			// The blight post's limit is always the shared one: its lock is shown but dead.
-			if (Press.CanPress(limit.lockButton)) {
-				// Its tooltip only repeats the name and the state (and in some languages says the opposite).
-				var own = ControlNodes.Toggle(limit.lockButton, () => limit.IsLimitLocal, () => Loc.T("buildings.recipe.limit.own")).NoDescription();
-				own.OnDetails = null;
-				b.AddItem(BuildingNodes.Id(recipe, "limit.own"), own);
-			}
+			if (Press.CanPress(limit.lockButton)) b.AddItem(BuildingNodes.Id(recipe, "limit.own"), OwnLimit(limit.lockButton, () => limit.IsLimitLocal));
 		}
 
-		// The frame Enter started an edit of a limit: the edit speaks for itself on that frame.
-		private static int _editFrame = -1;
+		/// <summary>The switch between a recipe's own limit and the limit shared by all buildings.</summary>
+		internal static NodeVtable OwnLimit(Component lockButton, Func<bool> isLocal) {
+			// Its tooltip only repeats the name and the state (and in some languages says the opposite).
+			var own = ControlNodes.Toggle(lockButton, isLocal, () => Loc.T("buildings.recipe.limit.own")).NoDescription();
+			own.OnDetails = null;
+			return own;
+		}
 
 		/// <summary>The ingredient slots of a recipe. A slot with alternatives is a button that
 		/// opens the game's ring of ingredients, where each is allowed or forbidden; a slot with
@@ -160,16 +147,19 @@ namespace ATSAccessibility.Screens.Buildings {
 			if (slots == null) return;
 			foreach (var slot in slots) {
 				if (!GraphBuilderControls.Shown(slot) || slot.state == null) continue;
-				var ingredient = slot;
-				Func<string> label = () => Loc.T("buildings.recipe.ingredient", new { goods = Allowed(ingredient.state) });
-				// The slot marks an ingredient no allowed good of which is in stock.
-				Func<string> lacking = () => Lacking(ingredient.highlight) ? Loc.T("buildings.cost.lacking") : null;
-				Action details = Details.Of(() => ingredient.GetGood());
-				var node = ingredient.button.enabled ? ControlNodes.Button(ingredient.button, label) : GraphNodes.Text(label);
 				// Keyed by the recipe's own ingredient list, so it moves with the recipe.
-				b.AddItem(BuildingNodes.Id(ingredient.state, "ingredient"), node.WithValue(lacking)
-					.WithValue(() => Choices(ingredient), live: false).WithDetails(details));
+				b.AddItem(BuildingNodes.Id(slot.state, "ingredient"), Ingredient(slot));
 			}
+		}
+
+		/// <summary>One ingredient slot's line: "Ingredient: 2 Grain, 2 Wheat", "not enough" where
+		/// the slot marks that no allowed good is in stock, and how many goods are switched off.</summary>
+		internal static NodeVtable Ingredient(IngredientSlot slot) {
+			Func<string> label = () => Loc.T("buildings.recipe.ingredient", new { goods = Allowed(slot.state) });
+			var node = slot.button.enabled ? ControlNodes.Button(slot.button, label) : GraphNodes.Text(label);
+			return node.WithValue(() => Lacking(slot.highlight) ? Loc.T("buildings.cost.lacking") : null)
+				.WithValue(() => Choices(slot), live: false)
+				.WithThing(() => slot.GetGood());
 		}
 
 		/// <summary>What one run costs, for the recipe's own line: each ingredient's allowed goods, the

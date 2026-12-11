@@ -95,12 +95,6 @@
     "one": "{count} stella",
     "other": "{count} stelle"
   },
-  "economy.recipes.unlimited": "nessuno",
-  "economy.recipes.own_limit": "Limite proprio",
-  "economy.recipes.output": "Produce {goods} in {time}",
-  "economy.recipes.ingredient": "Ingrediente: {goods}",
-  "economy.recipes.ingredient_none": "Nessuno",
-  "economy.recipes.lacking": "non basta",
   "economy.recipes.recipes_for": "Ricette per {name}",
   "economy.recipes.go": "Vai all'edificio",
   "economy.recipes.not_built": "non costruito",

@@ -91,11 +91,6 @@
   "economy.recipes.grade": {
     "other": "星{count}個"
   },
-  "economy.recipes.unlimited": "無制限",
-  "economy.recipes.own_limit": "個別の上限",
-  "economy.recipes.output": "生産 {goods}、{time}",
-  "economy.recipes.ingredient": "素材：{goods}",
-  "economy.recipes.lacking": "不足",
   "economy.recipes.recipes_for": "{name}のレシピ",
   "economy.recipes.go": "建物へ移動",
   "economy.recipes.not_built": "未建設",

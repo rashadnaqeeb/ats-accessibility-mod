@@ -99,11 +99,6 @@
     "few": "{count} hvězdy",
     "other": "{count} hvězd"
   },
-  "economy.recipes.unlimited": "bez limitu",
-  "economy.recipes.own_limit": "Vlastní limit",
-  "economy.recipes.output": "Vyrábí: {goods}, za {time}",
-  "economy.recipes.ingredient": "Přísada: {goods}",
-  "economy.recipes.lacking": "nedostatek",
   "economy.recipes.recipes_for": "Recepty na výrobu: {name}",
   "economy.recipes.go": "Přejít k budově",
   "economy.recipes.not_built": "nepostaveno",

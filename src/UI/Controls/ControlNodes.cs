@@ -288,6 +288,28 @@ namespace ATSAccessibility.UI.Controls {
 			return node;
 		}
 
+		/// <summary>A stepper whose number can also be typed: Enter types into the game's own
+		/// field. The value is read on arrival and after each step, not watched: typing into the
+		/// field already speaks every change and the result.</summary>
+		public static NodeVtable TypedStepper(Func<string> label, Func<string> value, Component minus, Component plus, TMP_InputField input) {
+			var node = Stepper(label, value, minus, plus);
+			node.Announcements = new List<NodeAnnouncement> {
+				GraphNodes.LabelPart(label),
+				GraphNodes.ValuePart(value, live: false),
+				GraphNodes.DisabledPart(() => Press.Usable(minus) || Press.Usable(plus)),
+			};
+			var stepped = node.StateText;
+			node.StateText = () => _typingFrame == Time.frameCount ? null : stepped();
+			node.OnActivate = () => {
+				_typingFrame = Time.frameCount;
+				if (!TextEntry.Begin(input, label)) Refuse();
+			};
+			return node;
+		}
+
+		// The frame Enter started typing into a stepper's field: the edit speaks for itself on that frame.
+		private static int _typingFrame = -1;
+
 		// ---- dropdowns ----
 
 		/// <summary>A dropdown. Enter opens its options as a list, starting on the current one;

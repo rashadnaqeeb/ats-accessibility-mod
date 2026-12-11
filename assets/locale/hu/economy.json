@@ -92,12 +92,6 @@
   "economy.recipes.grade": {
     "other": "{count} csillag"
   },
-  "economy.recipes.unlimited": "korlátlan",
-  "economy.recipes.own_limit": "Saját korlát",
-  "economy.recipes.output": "Termel: {goods}, idő: {time}",
-  "economy.recipes.ingredient": "Összetevő: {goods}",
-  "economy.recipes.ingredient_none": "Nincs",
-  "economy.recipes.lacking": "nincs elég",
   "economy.recipes.recipes_for": "Receptek: {name}",
   "economy.recipes.go": "Ugrás az épülethez",
   "economy.recipes.not_built": "nincs megépítve",

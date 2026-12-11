@@ -96,12 +96,6 @@
     "one": "{count} Stern",
     "other": "{count} Sterne"
   },
-  "economy.recipes.unlimited": "unbegrenzt",
-  "economy.recipes.own_limit": "Eigenes Limit",
-  "economy.recipes.output": "Produziert {goods} in {time}",
-  "economy.recipes.ingredient": "Zutat: {goods}",
-  "economy.recipes.ingredient_none": "keine",
-  "economy.recipes.lacking": "nicht genug",
   "economy.recipes.recipes_for": "Rezepte für {name}",
   "economy.recipes.go": "Zum Gebäude",
   "economy.recipes.not_built": "nicht gebaut",

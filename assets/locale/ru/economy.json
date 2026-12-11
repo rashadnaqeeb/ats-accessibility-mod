@@ -100,12 +100,6 @@
     "few": "{count} звезды",
     "many": "{count} звёзд"
   },
-  "economy.recipes.unlimited": "без лимита",
-  "economy.recipes.own_limit": "Свой лимит",
-  "economy.recipes.output": "Производит: {goods} за {time}",
-  "economy.recipes.ingredient": "Ингредиент: {goods}",
-  "economy.recipes.ingredient_none": "нет",
-  "economy.recipes.lacking": "не хватает",
   "economy.recipes.recipes_for": "Рецептуры: {name}",
   "economy.recipes.go": "Перейти к зданию",
   "economy.recipes.not_built": "не построено",

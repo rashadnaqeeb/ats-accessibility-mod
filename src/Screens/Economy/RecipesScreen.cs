@@ -262,26 +262,10 @@ namespace ATSAccessibility.Screens.Economy {
 
 		// ---- limits ----
 
-		// The frame Enter started an edit of a limit: the edit speaks for itself on that frame.
-		private static int _editFrame = -1;
-
 		// A production limit: Left and Right press its minus and plus (Shift ten, Ctrl five, as in the
 		// game), Enter types into its field. The game writes no limit as a dash.
 		private static NodeVtable Limit(GraphBuilder b, string key, Func<string> label, Func<int> amount, TMP_InputField input, Component minus, Component plus) {
-			Func<string> value = () => amount() == 0 ? Loc.T("economy.recipes.unlimited") : amount().ToString();
-			var node = ControlNodes.Stepper(label, value, minus, plus);
-			// Not live: typing into the field already speaks every change.
-			node.Announcements = new List<NodeAnnouncement> {
-				GraphNodes.LabelPart(label),
-				GraphNodes.ValuePart(value, live: false),
-				GraphNodes.DisabledPart(() => Press.Usable(minus) || Press.Usable(plus)),
-			};
-			var stepped = node.StateText;
-			node.StateText = () => _editFrame == Time.frameCount ? null : stepped();
-			node.OnActivate = () => {
-				_editFrame = Time.frameCount;
-				if (!TextEntry.Begin(input, label)) ControlNodes.Refuse();
-			};
+			var node = ControlNodes.TypedStepper(label, () => amount() == 0 ? Loc.T("buildings.recipe.limit.none") : amount().ToString(), minus, plus, input);
 			b.AddItem(ControlId.Structural(key), node);
 			return node;
 		}
@@ -327,13 +311,10 @@ namespace ATSAccessibility.Screens.Economy {
 			Output(b, key, () => view.goodSlot.good, view.timeText);
 			if (GraphBuilderControls.Shown(view.limitPanel)) {
 				var limit = view.limitPanel;
-				Limit(b, key + ":limit", () => Loc.T("economy.recipes.limit"), () => state.limit, limit.input, limit.minusButton, limit.plusButton);
+				Limit(b, key + ":limit", () => Loc.T("buildings.recipe.limit"), () => state.limit, limit.input, limit.minusButton, limit.plusButton);
 				// Its own limit, or the one set above for every workshop.
-				if (GraphBuilderControls.Shown(limit.lockButton)) {
-					var own = ControlNodes.Toggle(limit.lockButton, () => state.isLimitLocal, () => Loc.T("economy.recipes.own_limit")).NoDescription();
-					own.OnDetails = null; // the tooltip only repeats this line
-					b.AddItem(ControlId.Structural(key + ":own"), own);
-				}
+				if (GraphBuilderControls.Shown(limit.lockButton))
+					b.AddItem(ControlId.Structural(key + ":own"), RecipeSections.OwnLimit(limit.lockButton, () => state.isLimitLocal));
 			} else if (slot.noLimitPanel.activeInHierarchy) {
 				// The blight post has no limit of its own; the game says so in this place.
 				var text = slot.noLimitPanel.GetComponentInChildren<TMP_Text>(false);
@@ -341,7 +322,7 @@ namespace ATSAccessibility.Screens.Economy {
 			}
 			int index = 0;
 			foreach (var ingredient in view.ingredientsSlots)
-				if (GraphBuilderControls.Shown(ingredient)) Ingredient(b, key + ":ingredient:" + index++, ingredient);
+				if (GraphBuilderControls.Shown(ingredient)) b.AddItem(ControlId.Structural(key + ":ingredient:" + index++), RecipeSections.Ingredient(ingredient));
 			if (view.finalProductButton != null && Press.CanPress(view.finalProductButton)) {
 				string product = recipe.producedGood.Name;
 				var node = ControlNodes.Button(view.finalProductButton, () => Loc.T("economy.recipes.recipes_for", new { name = recipe.producedGood.DisplayName }));
@@ -373,7 +354,7 @@ namespace ATSAccessibility.Screens.Economy {
 			// names them all.
 			for (int i = 0; i < recipe.requiredGoods.Length; i++) {
 				var set = recipe.requiredGoods[i];
-				b.Line(key + ":ingredient:" + i, () => Loc.T("economy.recipes.ingredient", new { goods = Details.NameOf(set) }))
+				b.Line(key + ":ingredient:" + i, () => Loc.T("buildings.recipe.ingredient", new { goods = Details.NameOf(set) }))
 					.WithDetails(Details.Of(set));
 			}
 			if (GraphBuilderControls.Shown(slot.buildButton))
@@ -392,32 +373,8 @@ namespace ATSAccessibility.Screens.Economy {
 		}
 
 		private static void Output(GraphBuilder b, string key, Func<Good> good, TMP_Text time)
-			=> b.Line(key + ":output", () => Loc.T("economy.recipes.output", new { goods = Details.NameOf(good()), time = time.text }))
+			=> b.Line(key + ":output", () => RecipeSections.OutputText(good(), time))
 				.WithDetails(Details.Of(good));
-
-		// A slot with alternatives is a button that opens the game's ring of ingredients
-		// (IngredientsMenuScreen); a slot with one good is only a line.
-		private static void Ingredient(GraphBuilder b, string key, IngredientSlot slot) {
-			Func<string> label = () => Loc.T("economy.recipes.ingredient", new { goods = Allowed(slot.state) });
-			var node = slot.button.enabled ? ControlNodes.Button(slot.button, label) : GraphNodes.Text(label);
-			b.AddItem(ControlId.Structural(key), node
-				.WithValue(() => Lacking(slot.highlight) ? Loc.T("economy.recipes.lacking") : null)
-				.WithValue(() => RecipeSections.Choices(slot), live: false)
-				.WithThing(() => slot.GetGood()));
-		}
-
-		// The slot marks an ingredient none of whose allowed goods is in stock.
-		private static bool Lacking(GoodsSetSlotHighlight highlight)
-			=> highlight != null && (highlight.activeHighlight.gameObject.activeSelf || highlight.lockedHighlight.gameObject.activeSelf);
-
-		// The goods a slot may use, by priority, highest first, as the slot picks its picture.
-		private static string Allowed(IngredientState[] options) {
-			var names = new List<string>();
-			for (int priority = 3; priority >= 0; priority--)
-				foreach (var option in options)
-					if (option.allowed && option.priority == priority) names.Add(Details.NameOf(option.good));
-			return names.Count == 0 ? Loc.T("economy.recipes.ingredient_none") : string.Join(", ", names);
-		}
 
 		// ---- the goods related to the picked recipe ----
 
