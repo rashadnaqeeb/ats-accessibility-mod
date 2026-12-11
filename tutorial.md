@@ -1,20 +1,24 @@
 # Against the Storm Tutorial Walkthrough for Screen Reader Users
 
-This guide walks you through the two tutorial missions and your first visit to the world map using the ATS Accessibility Mod.
+Welcome, new player!
 
-If you're feeling confused about why certain things are happening, this guide attempts to answer those questions. Skip around using heading navigation if you're already familiar with some concepts.
+This guide walks you through the two tutorial missions and your first visit to the world map, using the ATS Accessibility Mod. It's meant to be followed along as you play. Besides reminding you what the tutorial wants from you, it tries to explain what's happening and why, and which keys make it happen.
 
-Before you begin, familiarize yourself with the basic navigation model: Tab moves between the parts of a screen, arrow keys move inside a part, Enter presses what you are on, Space reads its details, and Escape backs out. Shift+/ (question mark) at any time gives you a list of available hotkeys for the screen you're on, useful if you're completely lost.
+If you're ever confused about why something is happening, or not happening, this guide tries to answer that. If you already know some of this, skip around with heading navigation.
+
+This guide doesn't go into strategy. It sticks to the basics, and once you're comfortable with those, you'll be ready to learn the rest by playing.
+
+Before you begin, get to know the basic navigation model: Tab moves between the parts of a screen, arrow keys move inside a part, Enter presses what you are on, Space reads its details, and Escape backs out. If you're ever completely lost, Shift+/ (question mark) lists the hotkeys for the screen you're on.
 
 ## Starting the Tutorial
 
-From the main menu, navigate to Play and press Enter. After loading, an intro sequence plays explaining the game's premise: the world is plagued by the Blightstorm, and you are a viceroy sent to establish settlements for the Scorched Queen.
+From the main menu, go to Play and press Enter. After loading, an intro plays, explaining the game's premise. The world is plagued by the Blightstorm, a vile cycle of destruction, and the only safe haven is the Smoldering City, ruled by the Scorched Queen. You are one of her viceroys, a pioneer sent into the wilds to found new settlements for the crown.
 
-Once in the tutorial, the game will begin displaying its tutorial boxes, which have been rewritten with the mod in mind. If at any point you accidentally close these, or forget what the tutorial wants from you, press F1.
+Once the tutorial starts, the game shows its tutorial boxes, which have been rewritten with the mod in mind. If you close one by accident, or forget what the tutorial wants from you, press F1.
 
 ## Orientation
 
-The first part of the tutorial orients you to four core mechanics:
+The first part of the tutorial gets you oriented with four core things:
 
 * Moving around your settlement
 * Winning and losing the game
@@ -23,7 +27,7 @@ The first part of the tutorial orients you to four core mechanics:
 
 ### Settlement Navigation
 
-You navigate the settlement map using the arrow keys to move a cursor tile by tile. The mod announces what's at each tile as you move.
+The first step is knowing how to look around. You move a cursor around the settlement map tile by tile with the arrow keys, and the mod tells you what's on each tile as you go. Right now everything you own is close by, but you'll soon need to look out into the forest to plan where to expand.
 
 Key commands for navigation:
 
@@ -44,39 +48,45 @@ The keyboard starts on the map. Press Tab to go through the other parts of the s
 5. Goods: what you have in storage.
 6. Game screens: orders, recipes and others, and when the next rewards and newcomers come.
 
-Some of these are hidden during the tutorial. Press Escape to return to the map.
+Some of these are hidden during the tutorial. Press Escape to get back to the map.
 
 ### The Queen's Impatience and Losing
 
-The Queen's Impatience represents your time limit. It starts at zero and gradually increases. When it fills completely, you lose the mission.
+The Queen's Impatience is your time limit. It starts at zero and slowly fills as the game runs. If it fills completely, you lose the mission, and you can't keep playing that settlement. You'll have to start a new one.
 
-Press S to hear your settlement summary, which includes your current Impatience level. The Impatience value increases slowly over time, but certain events can cause sudden jumps. There are also ways to reduce it.
+Most of the time it just creeps up at a slow, steady rate. Some things make it jump all at once, like failing to finish something in time, and there are also ways to bring it back down. Press S for your settlement summary, which includes where your Impatience stands.
+
+Impatience doesn't rise while the game is paused, and the tutorial starts paused, so nothing is ticking yet.
 
 ### Reputation and Winning
 
-Reputation represents your progress toward victory. You gain Reputation by completing objectives, making good decisions, and keeping villagers happy.
+Reputation is your progress toward winning. Your settlement earns it by completing objectives, through some of the decisions you make, and when your villagers are especially happy.
 
-Press S to hear your current Reputation in the settlement summary. When Reputation fills before Impatience, you win.
+Unlike Impatience, Reputation doesn't trickle in by itself from the start. You have to earn it, which means it's possible to run out of time before you've gained a single point.
 
-Important: Gaining a full point of Reputation also reduces Impatience by one point.
+Press S to hear your current Reputation in the settlement summary. If Reputation fills before Impatience, you win. If Impatience fills first, you lose.
+
+The good news: you can never lose Reputation once you have it, and every full point you gain also takes one point off the Queen's Impatience.
 
 ### Blueprints
 
-A Blueprint unlocks your ability to construct a specific building. Most buildings require you to earn their Blueprint before you can build them.
+A Blueprint lets you construct a particular building. Most buildings need their Blueprint before you can build them in a settlement. For example, before you can place a Small Farm, your settlement has to get the Blueprint for it.
 
-When you earn a Blueprint choice, press Tab until you hear "Waiting", the pending rewards menu, and press Enter on Blueprints. Navigate the options with Up/Down arrows. The tutorial will tell you which Blueprint to pick; in regular missions, you choose from random options.
+You choose a few Blueprints at the start of a settlement, and you earn more each time your Reputation passes a milestone. When you have one to choose, press Tab until you hear "Waiting", the pending rewards menu, and press Enter on Blueprints. Move through the options with Up and Down arrows.
 
-Blueprint choice is a core mechanic. You cannot get every building in a mission—you must adapt to the Blueprints you're offered.
+Blueprint choice is one of the core mechanics of the game. You won't get every building in a mission, not even close, and you might never be offered one you think you need. Every settlement has to adapt to the Blueprints it's offered. In the tutorial, though, there's no choice to make: the tutorial tells you which one to pick.
 
 ### Choosing Your First Blueprint
 
-Press Tab until "Waiting" and press Enter on Blueprints. Navigate to the Woodcutters' Camp and press Enter to select it. This Blueprint is now available in your building menu. Press Escape to return to the map.
+Press Tab until "Waiting" and press Enter on Blueprints. Go to the Woodcutters' Camp and press Enter to pick it. It's now in your building menu. Press Escape to get back to the map.
 
-Note: After the tutorial, every settlement starts with the Woodcutters' Camp Blueprint automatically.
+Note: After the tutorial, every settlement starts with the Woodcutters' Camp Blueprint automatically, so you never have to spend a choice on it. The game also never wastes one of your options on a Blueprint you already have.
 
 ### Unpausing and Time Controls
 
-Press Space to unpause the game. You'll hear the ambient sounds of your settlement come to life.
+Pausing and unpausing may be what you do most in this game. While paused, nothing in the world gets better or worse, so you can take as long as you need to plan, look around, make decisions, or step away from the computer.
+
+Press Space to unpause. You'll hear your settlement come to life.
 
 Time controls:
 
@@ -87,7 +97,9 @@ Time controls:
 * 4: 3x speed
 * Alt+Space: Pause/Resume from inside a menu
 
-When you unpause with Space, the game returns to whatever speed you last selected.
+When you unpause with Space, the game goes back to whatever speed you last picked.
+
+Playing faster doesn't give you an advantage or a disadvantage. Everything speeds up together, from timers to how fast villagers walk and how often they eat. It's purely up to you, and whatever speed you play at, you'll still find yourself pausing a lot.
 
 ## First Tutorial Mission: Orders, Gathering, and Glades
 
@@ -103,7 +115,7 @@ This mission teaches:
 
 ### Building a Woodcutters' Camp
 
-Your objectives are:
+The tutorial gives you three objectives:
 
 1. Build a Woodcutters' Camp
 2. Explore the forest
@@ -111,47 +123,51 @@ Your objectives are:
 
 #### Placing the Camp
 
-Press Tab until Build, the building menu. You can navigate categories with Up/Down and open one with Right, or type a building name directly. Type "wood" and the Woodcutters' Camp should appear. Press Enter to select it.
+Camps are the cheap, inefficient, yet essential buildings that nearly every settlement uses to get started. Right now your only camp is the Woodcutters' Camp, since you just got its Blueprint.
 
-You're now in build mode. Use arrow keys to move your cursor to where you want to place the building. Each tile tells you if something is in the way. Press D to hear what resources would be in range of the camp at this location—for the Woodcutters' Camp, this tells you which trees the workers can reach.
+Press Tab until Build, the building menu. You can move through categories with Up and Down and open one with Right, or just type a building name. Type "wood" and the Woodcutters' Camp should come up. Press Enter to select it.
 
-You will always be holding a building by the bottom left corner, no matter how you rotate it.
+You're now in build mode. Move your cursor with the arrow keys to where you want the building. Each tile tells you if something is in the way. Press D to hear what resources would be in range of the camp from here. For the Woodcutters' Camp, that tells you which trees its workers can reach.
 
-Press R to rotate the building if needed. Press Enter to place the building and exit build mode.
+You always hold a building by its bottom left corner, however you rotate it.
 
-Tip: If you place the building and want to place another of the same type, use space to place but stay in build mode. Press Escape when done placing buildings.
+Press R to rotate the building if you like. Press Enter to place it and leave build mode.
+
+Tip: To place another of the same building, press Space instead. That places it but keeps you in build mode. Press Escape when you're done.
 
 #### Construction by Villagers
 
-Once placed, villagers without other jobs will automatically collect the required materials (2 Parts from the Main Warehouse) and construct the camp. Unpause if you haven't already and wait for construction to finish. You can press I on a building to view its construction status.
+You don't need to tell anyone to build it. In fact, you can't give orders to villagers at all in this game. Villagers with nothing else to do build automatically: one fetches the 2 Parts the camp needs from the Main Warehouse and starts building, and others join in to speed it up.
 
-The mod will announce when the building is complete.
+Unpause if you haven't already, and wait. Press I on a building to check how its construction is going. The mod tells you when it's finished.
 
 #### Assigning Workers
 
-Move your cursor to the Woodcutters' Camp using arrow keys. Press W to hear the current worker status—it should report empty slots.
+No trees get cut until the camp has workers. Move your cursor to the Woodcutters' Camp and press W to hear its worker status. It should report empty slots. You have plenty of idle villagers right now, so you might as well put as many to work as you can.
 
-There are two ways to assign workers. One is by pressing Enter on the building, pressing Tab until the workers section, and assigning a worker to each empty slot one by one using Enter and arrow keys. But there is also a faster way (because assigning and unassigning workers is the main mechanic of this game).
+There are two ways to assign workers. One is to press Enter on the building, Tab to the workers section, and fill each empty slot with Enter and the arrow keys. But there's a faster way, because assigning and unassigning workers is what you'll spend most of this game doing.
 
 To assign workers without opening the building panel:
 
 * Press Right Bracket or Left Bracket to cycle through available species
 * Press Shift+Right Bracket or Shift+Left Bracket to add or remove a worker
 
-Tip: Beavers are ideal for the Woodcutters' Camp because they have the Woodworking specialization, giving them a chance for bonus wood.
+Tip: Beavers are the best choice for the Woodcutters' Camp. They have its specialization, Woodworking, which gives them a chance of bringing in bonus wood.
 
 ## Your First Orders
 
-The mod will announce when new Orders arrive. Press Shift+O to open the Orders window.
+Every so often, the Citadel sends you new Orders. Completing them is the most reliable way to earn Reputation. In the tutorial, each Order is like a chapter that introduces something new.
+
+The mod tells you when new Orders arrive. Press Shift+O to open the Orders window.
 
 ### Understanding Orders
 
-In the tutorial, Orders are assigned to you. In regular missions, you choose from random options— usually two or three per order slot.
+In regular missions, you choose each Order from random options, usually two or three per order slot, and just like with Blueprints, every settlement has to adapt to the ones it's offered. In the tutorial, they're simply given to you.
 
 Your first Order requires:
 
 * Two Woodcutters' Camps built
-* 10 Wood gathered by those camps (starting Wood doesn't count)
+* 10 Wood gathered by those camps. The Wood you started with doesn't count; your camps have to gather 10 new Wood.
 
 Rewards for completing this Order:
 
@@ -159,19 +175,21 @@ Rewards for completing this Order:
 * A perk improving wood gathering speed
 * 1 Reputation point
 
-To toggle tracking, press Right on an Order, then Enter on Tracked. Press O from the settlement map to hear tracked Order progress at any time. Orders start tracked by default. (In a normal game, you can have up to twelve orders at once, so it is useful to only track what you're actively working on.)
+To toggle tracking, press Right on an Order, then Enter on Tracked. Press O from the settlement map to hear tracked Order progress at any time. Orders start tracked by default. (In a normal game, you can have up to twelve orders at once, so it's useful to only track what you're actively working on.)
 
-Tip: all stat keys, S, V, T, and O, can be accessed from inside menus (simply press them with alt).
+Tip: all stat keys, S, V, T, and O, can be used from inside menus too. Just press them with Alt.
 
 ### Building the Second Camp and Gathering Wood
 
-Press Tab until Build, type "wood," select Woodcutters' Camp, and place a second one. Assign workers to both camps.
+Press Tab until Build, type "wood," select the Woodcutters' Camp, and place a second one. Assign workers to both. Keep both camps fully staffed. You have villagers to spare, and it'll cut down your waiting.
 
-Press O periodically to check your Order progress. When both objectives show as complete, the Order is ready to deliver. The mod will announce the completion status, as well. To review mod announcements, use Alt+Up and Down arrows.
+Building and gathering happen at the same time, since idle villagers build while your woodcutters gather. Press O now and then to check your progress. When both objectives are complete, the Order is ready to deliver, and the mod tells you so. To review what the mod has said, use Alt+Up and Down arrows.
 
 ### Delivering Your First Order
 
-Press Shift+O, find your completable Order, and press Enter to deliver it. You can also deliver it from "Waiting".
+Press Shift+O, find the Order that's ready, and press Enter to deliver it. You can also deliver it from "Waiting".
+
+This Order asked you to gather Wood, so delivering it doesn't take any Wood away. In regular missions, many Orders ask you to hand over goods, so read them carefully.
 
 You receive:
 
@@ -179,15 +197,19 @@ You receive:
 * The woodcutting perk
 * 1 Reputation point (which also reduces Impatience by 1)
 
-Since you gained Reputation, check "Waiting" for a new Blueprint reward.
+A few things just happened at once. You gained Reputation, so Impatience went down. You also passed a Reputation milestone, which earns you a new Blueprint; in this mission, every Order does. Check "Waiting" for it. And a new Order has already arrived.
 
 ## Exploring the Forest
 
-Your next objectives involve opening Glades. Glades are clearings in the forest containing resources, villagers, ruined buildings, and Glade Events. You open them by cutting the trees between your explored area and the Glade. Before cutting them open, they're visually hidden by clouds of fog.
+Your next objectives involve opening Glades. You explore the forest by cutting down trees, which also clears space to build and gives you Wood.
+
+Glades are clearings in the forest. Each one holds a random mix of things, depending on its size: resource deposits, fertile soil for farming, lost villagers you can take in, ruined buildings, and Glade Events, which set you timed objectives with penalties and rewards. You open a Glade by cutting the trees between your explored area and the Glade. Until then, it's hidden in fog, and you get nothing from it.
+
+Most Orders push you out of your starting area, either by asking you to open Glades directly or by needing resources you don't have yet. That makes Glades one of the main ways your settlement grows.
 
 ### Using the Scanner to Find Glades
 
-The settlement scanner is essential for navigation. It organizes map contents into categories, subcategories, items, and the individual instances of an item, sorted by distance.
+The settlement scanner is your main way of finding things. It sorts everything on the map into categories, subcategories, items, and the individual instances of each item, nearest first.
 
 Scanner controls:
 
@@ -204,7 +226,7 @@ Press Ctrl+PageUp or Ctrl+PageDown until you reach the Glades category. Use Shif
 
 Press End to hear the direction and distance to a glade, or press Home to jump your cursor there.
 
-If you prefer, the scanner can auto-move your cursor as you navigate between items. Turn this on in the mod menu (Ctrl+M), under Settings, Scanner.
+If you prefer, the scanner can move your cursor for you as you go between items. Turn this on in the mod menu (Ctrl+M), under Settings, Scanner.
 
 ### Second Order: More Workers and Opening Glades
 
@@ -213,13 +235,17 @@ Press Shift+O and review your new Order. Requirements:
 * Open 2 Glades
 * Have 5 Beavers assigned as woodcutters simultaneously
 
-If you already assigned Beavers, you may partially satisfy this. Navigate to your Woodcutters' Camps and use Shift+Right Bracket to add Beavers until you have 5 total across both camps.
+Now and then you'll be pleasantly surprised by an Order you've already partly done. If you put Beavers in your camps earlier, you may be most of the way there. If not, go to your Woodcutters' Camps and use Shift+Right Bracket to add Beavers until you have 5 across both camps.
+
+Every requirement of an Order has to be met at the same moment you deliver it. If you take Beavers out of the camps before the second Glade opens, you won't be able to deliver until you put them back.
 
 ### Opening Glades
 
-Your woodcutters will cut trees automatically within their range, but they prioritize marked trees. To open specific Glades faster, mark the trees between your explored area and the Glade you want to open.
+When the last tree between your explored area and a Glade falls, the fog vanishes and everything inside becomes reachable. Any timers in that Glade start counting from that moment. More on that later.
 
-Use the scanner to locate a Small Glade, press Home to jump there, then move your cursor toward your camps to identify trees in between. The mod announces tree tiles as you pass them. You can also press D on a tree to see if it is in range of a Woodcutters' Camp.
+Your woodcutters would eventually open two Glades by accident just by clearing the forest, but you'll get there much faster by pointing them at the right trees. They cut trees automatically within their range, but they prioritize marked trees, so mark the ones between your explored area and the Glade you want.
+
+Use the scanner to locate a Small Glade, press Home to jump there, then move your cursor toward your camps to find the trees in between. The mod announces tree tiles as you pass them. You can also press D on a tree to see if it is in range of a Woodcutters' Camp.
 
 #### Marking Trees
 
@@ -229,139 +255,147 @@ To mark trees for harvesting:
 2. **Rectangle mode (default)**: Press Space on one tree to set the first corner, move to another tree and press Space to set the opposite corner. This selects all trees in the rectangle. Press Enter to confirm the selection. If some of these trees are at the edge of a glade, the mod warns you, and Enter again confirms.
 3. **Single select mode**: Press Tab while in tree marking mode to switch to single select. Move to individual trees and press Space to toggle each one. Press Enter when finished.
 
-To unmark trees, press Enter on an already-marked tree. This enters unmarking mode, which works the same way—use rectangle or single select to choose which trees to unmark.
+To unmark trees, press Enter on an already-marked tree. This enters unmarking mode, which works the same way: use rectangle or single select to choose which trees to unmark.
 
-You can also toggle the status of individual trees using X, without entering the special tree marking mode.
+You can also toggle individual trees with X, without entering tree marking mode at all.
 
 #### Strategy for Opening Glades
 
-Use the scanner to find the Glade you want to open, press Home to jump there, then navigate toward your Woodcutters' Camp. Mark trees in a line or path between the camp and the Glade. Your woodcutters will prioritize these marked trees, cutting a path to open the Glade faster.
+Use the scanner to find the Glade you want to open, press Home to jump there, then make your way toward your Woodcutters' Camp. Mark trees in a line or path between the camp and the Glade. Your woodcutters will go for these first, cutting a path to the Glade.
 
-Tip: Make sure the trees you mark are within range of a Woodcutters' Camp. Press D while on a camp to hear its gathering range, or navigate to trees and check if they're announced as being in range of a camp, also with D.
+Tip: Make sure the trees you mark are within range of a Woodcutters' Camp. Press D on a camp to hear its gathering range, or press D on a tree to hear whether a camp can reach it.
 
-Tip: You can move most buildings in the game with no penalty. When focused on a building, press M. This picks up the building and allows you to place it anywhere you wish.
+Tip: You can move most buildings in the game for free. When focused on a building, press M. This picks it up so you can place it anywhere you like. Moving is instant, though its workers will have to start over on whatever they were doing.
+
+In the tutorial, woodcutters cut down every tree in range. In regular missions, you can change how they treat the forest, for example so they clear trees but never open a Glade until you mark it.
 
 ### Delivering the Order
 
-Once you've opened 2 Glades and have 5 Beavers assigned, deliver the Order via Shift+O. You receive 3 Humans, 30 Meat, and 1 Reputation point.
+Once you've opened 2 Glades and have 5 Beavers assigned, deliver the Order with Shift+O. You receive 3 Humans, 30 Meat, and 1 Reputation point.
 
 ### Third Order: Gathering Food
 
-Your new Order requires building a Small Foragers' Camp and gathering 5 Vegetables.
+Your food has been shrinking, because so far your villagers have only gathered Wood, and Wood isn't food. In the tutorial you have plenty, but in regular missions you'll need to get food coming in quickly. Your new Order requires building a Small Foragers' Camp and gathering 5 Vegetables.
 
 Go to "Waiting" to pick your new Blueprints. Select the Small Foragers' Camp (and the Shelter if offered).
 
 #### Finding Vegetable Deposits
 
-Press Ctrl+PageUp/Down to switch to the Resources category. Use Shift+PageUp/Down to reach Small Gathering Nodes. Vegetables grow on a Moss Broccoli Patch. Navigate until you find one, then press Home to move your cursor there. If you aren't sure what a node gives, press Alt+I.
+Press Ctrl+PageUp/Down to switch to the Resources category. Use Shift+PageUp/Down to reach Small Gathering Nodes. Vegetables grow on a Moss Broccoli Patch. Look through until you find one, then press Home to move your cursor there. If you aren't sure what a node gives, press Alt+I.
 
 #### Placing the Foragers' Camp
 
-Press Tab until Build, type "forag," and select Small Foragers' Camp. Move to a location near the Vegetables deposit. Press D to confirm the deposit is in range—the mod will announce which resources this camp can reach.
+Press Tab until Build, type "forag," and select Small Foragers' Camp. Move near the Vegetables deposit. Press D to make sure it's in range; the mod tells you which resources this camp can reach.
 
-Press Enter to place, then assign workers. Humans have the Farming specialization, making them ideal for this camp.
+Press Enter to place it, then assign workers. Like the Woodcutters' Camp, this camp has a specialization, Farming. Which species has it? Humans, so they make the best foragers.
 
 #### Completing the Order
 
-Wait for your foragers to gather 5 Vegetables. Press O to check progress, then deliver via Shift+O.
+Wait for your foragers to gather 5 Vegetables. Press O to check progress, then deliver with Shift+O.
 
 ### Fourth Order: Gathering Clay
 
-Similar process:
+Just like last time, delivering an Order gets you another Blueprint, and the next Order needs it. Same process as before:
 
 1. Go to "Waiting" to get the Stonecutters' Camp Blueprint
 2. Use the scanner (Resources category, Small Gathering Nodes subcategory) to find a Clay Node
 3. Press Tab until Build, type "stone," place a Stonecutters' Camp in range of Clay
-4. Assign workers (the Stonecutters' Camp has no specialization, so any species works equally)
+4. Assign workers. The Stonecutters' Camp has no specialization, so every species works it equally well
 5. Gather 5 Clay and deliver the Order
 
 ### The Storm
 
-Around this time, the first Storm season arrives. Press T to hear the current year and season.
+Around this time, or maybe a little earlier, the first Storm arrives. Press T to hear the current year and season.
 
-The game cycles through three seasons each year:
+Every year, the game goes through three seasons:
 
 * Drizzle: 4 minutes, beneficial effects
 * Clearance: 4 minutes, neutral
 * Storm: 2 minutes, negative effects
 
-If you would like to see what these effects are, you can press Shift+S for Status and go down to Forest Mysteries. They are not shown in this first tutorial.
+If you'd like to see what these effects are, press Shift+S for Status and go down to Forest Mysteries. They are not shown in this first tutorial.
 
-During the Storm, all villagers lose Resolve due to the Looming Darkness effect. Press V to hear species Resolve values—press it multiple times to cycle through species.
+Resolve is how content a species is: one number for all the villagers of that species. During the Storm, every species loses Resolve to an effect called Looming Darkness. Press V to hear each species' Resolve; press it again to go to the next species.
 
-If Resolve drops to zero, villagers start leaving, causing Impatience penalties. For the tutorial, Resolve loss shouldn't cause problems. In regular missions, you must prepare for each Storm.
+If a species' Resolve drops to zero, its villagers start leaving one by one, and each one that leaves raises Impatience. In the tutorial, this won't cause you problems, so don't worry about it yet. In regular missions, you'll need to prepare for the Storm every year. Resolve gets a proper introduction in the second mission.
 
 ### Your First Cornerstone
 
-At the start of Year 2 (beginning of Drizzle), you earn a Cornerstone. Go to "Waiting" to see your options.
+After the Storm comes Year 2, and Drizzle returns. At the start of every year, you earn a Cornerstone. Go to "Waiting" to see your options.
 
-Cornerstones are permanent bonuses for your settlement chosen from random options. Examples include production bonuses, Resolve improvements, or Impatience reduction.
+Cornerstones are permanent bonuses you choose for your settlement. There's a huge variety: production bonuses, Resolve boosts, slower Impatience, and many, many more. And the pattern continues: just like Blueprints and Orders, you choose from random options, and every settlement adapts to what it's offered. As you play more, you'll start spotting powerful combinations of Blueprints, Orders and Cornerstones.
 
 The tutorial offers:
 
 * Exploration Contract: Gain 20 Reed and 20 Clay when opening new Glades
 * Carpenter's Tools: Faster production in the Crude Workstation
 
-Navigate with Up/Down and press Enter to select one.
+Pick whichever you like: Up and Down to choose, Enter to select. Choose wisely, though, because you can't change it later.
 
 ### Fifth Order: Gathering Plant Fiber
 
-Go to "Waiting" to collect the Harvesters' Camp Blueprint. Plant Fiber comes from a Flax Field. Use the scanner to find one, place a Harvesters' Camp in range, assign workers, gather 5 Plant Fiber, and deliver.
+Another Order, another camp. The Harvesters' Camp gathers plants used for crafting rather than for food. Go to "Waiting" to collect its Blueprint. Plant Fiber comes from a Flax Field. Use the scanner to find one, place a Harvesters' Camp in range, assign workers, gather 5 Plant Fiber, and deliver. Like the Stonecutters' Camp, it has no specialization.
+
+If you've built extra camps, you may be running short of idle villagers, and with none free, nobody can build. Take someone off a job; you'll need a worker for the new camp anyway.
 
 ### Sixth Order: Producing Building Materials
 
-Go to "Waiting" to collect the Crude Workstation Blueprint. This is your first production building—it transforms raw materials into building materials.
+Now it's time to put all that Wood, Clay and Plant Fiber to good use. Go to "Waiting" to collect the Crude Workstation Blueprint. This is your first production building. It turns raw materials into building materials, which you'll need for almost every advanced building.
 
 #### Placing the Crude Workstation
 
-Press Tab until Build, type "crude," and place the Crude Workstation. Unlike camps, production buildings don't have gathering range. Instead, workers fetch ingredients from nearby buildings or the Main Warehouse. For example, if a Woodcutters' Camp is in range, workers would fetch wood for Planks directly from the Woodcutters' Camp rather than first taking the wood to the warehouse then to the workstation. You can check what suppliers are in range with D.
+Press Tab until Build, type "crude," and place the Crude Workstation. Unlike camps, production buildings don't have gathering range. Instead, workers fetch ingredients from nearby buildings or the Main Warehouse. For example, if a Woodcutters' Camp is in range, workers fetch wood for Planks straight from the camp rather than waiting for it to go to the warehouse first. You can check which suppliers are in range with D. If your settlement has none of an ingredient anywhere, work stops until you get some.
+
+For now, don't worry too much about where exactly to put it. Anywhere near the middle of your settlement is fine.
 
 #### Understanding Recipes
 
 Press Enter on the Crude Workstation to open its panel. Press Tab until the Recipes section.
 
-The Crude Workstation can produce:
+Every production building has its own fixed set of recipes. Unlike Blueprints, they aren't random, so you'll soon remember which building makes what. The Crude Workstation can produce:
 
 * Planks (from Wood)
 * Fabric (from Plant Fiber, Reed, or Algae)
 * Bricks (from Clay or Stone)
 * Pipes (from Copper Bars or Crystalized Dew)
 
-Many recipes have swappable ingredients. Press Right on a recipe to open it. An ingredient names the goods it may use, and says how many others are switched off. Press Enter on it to hear all of them, and Enter on each one to allow or forbid it. You can use any combination, for example both Clay and Stone for Bricks, and your workers will use whatever happens to be available. You can also adjust the priorities in which the ingredients are used, and in which the recipes are worked on, but I'll leave you to mess with that some other time.
+Many recipes have swappable ingredients, and it's worth getting used to them early. Press Right on a recipe to open it. An ingredient names the goods it may use, and says how many others are switched off. Press Enter on it to hear all of them, and Enter on each one to allow or forbid it. You can use any combination, for example both Clay and Stone for Bricks, and your workers will use whatever happens to be available. You can also adjust the priorities in which the ingredients are used, and in which the recipes are worked on, but I'll leave you to mess with that some other time.
 
 Enable the recipes you want by pressing Enter to toggle them on. Make sure you enable ingredients you actually have.
 
 #### Production Efficiency
 
-Recipes have star ratings indicating efficiency. The Crude Workstation has zero-star (lowest) efficiency—it uses more ingredients and takes longer than dedicated buildings. However, having access to a recipe at low efficiency beats having no access at all.
+Recipes have star ratings showing how efficient they are, from zero stars up to three. The Crude Workstation is zero stars, the lowest: it uses more ingredients and takes longer than dedicated buildings. A Carpenter, for example, makes the same 2 Planks from just 5 Wood instead of 8.
+
+Still, a recipe at low efficiency beats not having it at all. So when you're choosing Blueprints, getting a new recipe can matter more than getting a better version of one you already have.
 
 #### Completing the Order
 
-Assign workers, enable appropriate recipes with ingredients you have, and wait for production. The Order requires 4 of each building material (Planks, Fabric, Bricks).
+Assign workers, enable recipes with ingredients you have, and wait for production. The Order requires 4 of each building material (Planks, Fabric, Bricks). You won't need Pipes in the tutorial. If you took Carpenter's Tools as your Cornerstone, your workstation will be faster than usual.
 
 Press O to check progress, then deliver when complete.
 
 ### Final Order: The Dangerous Glade
 
-Your final Order requires opening a Dangerous Glade and retrieving an Ancient Tablet from the Ancient Shrine inside.
+The last Order of this mission: open a Dangerous Glade and bring back an Ancient Tablet from the Ancient Shrine inside. That'll make more sense once the Glade is open, and you already know how to point your woodcutters at a Glade, so start there.
 
 #### Finding the Dangerous Glade
 
 Use the scanner: Ctrl+PageUp/Down to Glades category, then Shift+PageUp/Down until you reach "Dangerous Glades". Press Home to jump there.
 
-Dangerous Glades always contain a Glade Event with potential threats—but also better rewards than Small Glades.
+What makes a Glade dangerous isn't its size. A Dangerous Glade always holds a Glade Event with a threat you'll have to deal with, and in return it's far more rewarding than a Small Glade.
 
 #### Opening the Glade
 
-Ensure your Woodcutters' Camps have workers and can reach trees bordering this Glade. Wait for them to cut through.
+Make sure your Woodcutters' Camps have workers and can reach the trees around this Glade. It's worth checking with D before you sit back and wait.
 
-When the Glade opens, the mod announces its contents. The tutorial's Dangerous Glade contains an Ancient Shrine—a Glade Event.
+When the Glade opens, the mod announces what's inside. In the tutorial, that's an Ancient Shrine, a Glade Event. Pause the game and read the next part before carrying on. (If you didn't pause, and a lot of things just happened that surprised you, this is where you find out what you missed.)
 
 ### Understanding Glade Events
 
-Navigate to the Ancient Shrine using arrow keys or the scanner (Glade Events and Ruins category), then press Enter to open the Glade Event panel.
+Go to the Ancient Shrine with the arrow keys or the scanner (Glade Events and Ruins category), then press Enter to open the Glade Event panel.
 
-Glade Events have multiple sections that you navigate with Tab:
+Glade Events have multiple sections that you move between with Tab:
 
 * **Threats**: What the event does now (as long as it is on the map), and what it does next and when.
 * **Decision**: If multiple options exist, choose one with Enter. This determines required goods and effects. The tutorial only has one decision, so this section is called Requirements instead.
@@ -372,41 +406,45 @@ Glade Events have multiple sections that you navigate with Tab:
 
 #### The Threat Timer
 
-Glade Events have threat timers (active effects) that start when you open the Glade—not when you interact with the event. The tutorial's Ancient Shrine has a short threat timer you cannot beat, demonstrating how threats work.
+A Glade Event's threat timer starts the moment you open the Glade, whether or not you've looked at the event. So learn to notice when a Dangerous Glade opens. Generally, the sooner you start working an event, the better your chances of avoiding its threat.
 
-The threat here: after the timer expires, 3 random villagers die to magic missiles. This is unavoidable in the tutorial. In a regular game, the goal would be to complete the event before this timer goes off, thus avoiding the negative effects.
+The threat here: when the timer runs out, 3 random villagers die to magic missiles. The tutorial's timer is too short to beat, on purpose. It wants you to see what a threat does before you meet one for real. In a regular game, the goal is to finish the event before the timer goes off, and avoid the threat entirely.
 
 #### Swapping Required Goods
 
-The Ancient Shrine requires Scrolls, which you don't have. Navigate to Requirements, find the Scrolls requirement, press Enter to see alternatives (including Fabric), and press Enter to select Fabric, which your crude workstation can produce.
+The Ancient Shrine requires Scrolls, which you don't have. Just like recipes, most Glade Events let you swap the goods they ask for. Go to Requirements, find the Scrolls requirement, press Enter to see alternatives (including Fabric), and press Enter to select Fabric, which your Crude Workstation can make.
 
 #### Starting the Investigation
 
-Assign workers in the Workers section—more workers means faster completion. Then navigate to the start button and press Enter.
+Assign workers in the Workers section. Unlike in a building, where each worker produces on their own, workers on an event share the work, so more workers finish it faster. Then go to the start button and press Enter.
 
 Once started, Requirements shows delivery progress for the required goods, and the start button becomes Cancel. Hold Enter on it to stop the investigation.
 
-Workers will fetch the required goods from your Warehouse and begin working the event.
+Workers fetch the required goods from your Warehouse, often in several trips, and only then start the actual work. Keep that carrying time in mind whenever you're racing a threat timer.
 
 #### The Curse Happens
 
-The mod warns you 30 seconds before a threat strikes. When the threat timer expires, 3 villagers die. The mod announces each death. A new threat timer starts—if you don't finish before it expires, 3 more villagers die.
+The mod warns you 30 seconds before a threat strikes. When the timer runs out, 3 villagers die, and the mod announces each death. A new threat timer then starts, and if you don't finish before it runs out, 3 more villagers die.
 
-With workers assigned and goods delivered, the investigation should complete before the second timer expires.
+The curse picks its victims at random, and that can include your event workers, or whoever is making your Fabric. If it does, replace them right away.
+
+With workers assigned and goods delivered, the investigation should finish well before the second timer runs out.
 
 #### Completion
 
-When investigation finishes, the Goods to collect section shows goods remaining for pickup. Workers will automatically collect the rewards (the Ancient Tablet) and return them to storage.
+When the investigation finishes, the threat goes away, and the Goods to collect section shows what's left to pick up. Workers automatically carry the rewards (here, the Ancient Tablet) back to storage.
 
 ### Delivering the Final Order
 
-Once the Ancient Tablet reaches your Warehouse, the Order becomes completable. Press Shift+O and deliver it.
+Once the Ancient Tablet reaches your Warehouse, the Order is ready. Press Shift+O and deliver it.
 
-You receive 30 Amber (trading currency) and 1 Reputation point—enough to win the tutorial.
+You receive 30 Amber, the money used for trading, and 1 Reputation point, which is enough to win the tutorial.
 
 ### Victory
 
-The victory screen announces your success and shows metaprogression rewards: experience points and unlocks for future missions.
+Congratulations! You finished the first tutorial mission.
+
+The victory screen shows your success and your metaprogression rewards: experience points and unlocks for future missions.
 
 You've permanently unlocked Blueprints for:
 
@@ -424,13 +462,15 @@ Press Tab until the buttons at the end, and press Enter to continue to the secon
 
 ## Keep the Fire Going
 
-One objective was never explicitly explained: keeping the fire going at the Ancient Hearth. A worker at the Hearth delivers fuel to keep the fire lit. If the fire goes out, all villagers suffer massive Resolve penalties.
+One more word about those first objectives. The third one, keep the fire going, never got any explanation.
 
-Use the scanner (Buildings category) to find the Ancient Hearth. Ensure it always has a worker assigned. You can also press H to jump back to the hearth from anywhere in the settlement.
+A worker at the Ancient Hearth, in the middle of your settlement, keeps it fuelled. If you took that worker away to put them somewhere else, and the Hearth sat empty long enough, the fire may have gone out, which hits every villager's Resolve hard. If nothing else, it's a reminder that settlements are fragile, and things can go wrong quickly in this game.
+
+Use the scanner (Buildings category) to find the Ancient Hearth, and make sure it always has a worker. You can also press H to jump back to the hearth from anywhere in the settlement.
 
 ## Key Concepts Recap
 
-You learned:
+You learned a lot in that first mission:
 
 * **Navigation**: Arrow keys move the cursor, scanner finds things quickly, Tab reaches everything around the map
 * **Win/Lose**: Fill Reputation before Impatience fills
@@ -442,6 +482,8 @@ You learned:
 * **Seasons**: Storm reduces Resolve, prepare accordingly
 * **Cornerstones**: Yearly perks from "Waiting", adapt to options given
 * **Glade Events**: Interactions with threats, requirements, and rewards
+
+There's plenty still to learn, and the second mission picks up right where this one leaves off.
 
 ## Second Tutorial Mission: Needs and Resolve
 
