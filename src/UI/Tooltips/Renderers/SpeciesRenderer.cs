@@ -110,8 +110,8 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 				population = GameMB.VillagersService.GetRaceAmount(race.Name) });
 			line = Loc.T("tooltips.species.need_impact", new {
 				need = line,
-				impact = SpeciesText.Signed(needs.GetCurrentResolveImpact(race, need)),
-				max = GameData.Signed(needs.GetMaxResolveImpact(race, need)) }); // a limit, not a change: no plus
+				impact = GameData.Signed(needs.GetCurrentResolveImpact(race, need)),
+				max = GameData.Signed(needs.GetMaxResolveImpact(race, need)) }); // a sign only when below zero
 			return need.presentation == null ? line
 				: Loc.T("tooltips.species.need_available", new { need = line, amount = need.presentation.GetAmountFor(race) });
 		}
