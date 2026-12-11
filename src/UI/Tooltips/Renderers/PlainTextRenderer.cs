@@ -37,11 +37,15 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 	/// Text that has a header and a body, as most of the game's tooltips do, or lines read once
 	/// from a tooltip the game was asked to show. Unlike the other things, this one carries its
 	/// text: the game built it for the moment the tooltip was shown, and there is no model behind
-	/// it to read again.
+	/// it to read again. The exception is a trigger that holds functions, read at rest: that one
+	/// gives <see cref="Again"/>, and its page follows the game.
 	/// </summary>
 	public sealed class PlainDetails {
 		public string Header;
 		public string Body;
+		/// <summary>Reads the same texts afresh, or null when they can no longer be read. Null
+		/// for a text read once.</summary>
+		public Func<PlainDetails> Again;
 		/// <summary>Further lines after the body, with the things they name.</summary>
 		public readonly List<DetailLine> Lines = new List<DetailLine>();
 
@@ -57,14 +61,19 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 	}
 
 	public sealed class PlainDetailsRenderer: DetailsRenderer<PlainDetails> {
+		// The texts as they are now, where they can be read again; else as they were read.
+		private static PlainDetails Now(PlainDetails text) => text.Again?.Invoke() ?? text;
+
 		protected override string Name(PlainDetails text) {
+			text = Now(text);
 			if (!GameData.IsBlank(text.Header)) return text.Header;
 			if (!GameData.IsBlank(text.Body)) return text.Body;
 			return text.Lines.Count > 0 ? text.Lines[0].Text : null;
 		}
-		protected override string Title(PlainDetails text) => text.Header;
+		protected override string Title(PlainDetails text) => Now(text).Header;
 
 		protected override void Render(PlainDetails text, DetailsDoc doc) {
+			text = Now(text);
 			doc.Text(text.Body);
 			foreach (var line in text.Lines) {
 				if (line.Heading) doc.Heading(line.Text);

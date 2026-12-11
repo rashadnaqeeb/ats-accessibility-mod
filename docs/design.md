@@ -18,7 +18,7 @@ The other exceptions, each commented where it is made:
 
 - The map's worker keys do the same job inside a building's panel. One key has one path: a right click on a worker's slot removes every worker unless Shift is masked, and no single click adds a worker of a chosen species.
 - A window that shows whatever the focus is on calls the view's own handler as the focus moves: the picked recipe in the recipes window, the good in the trends window, the entry in the encyclopedia. A click there would sound on every arrow key.
-- The recipes window empties the game's search through the search bar's own method, which is all its clear button does.
+- The recipes window empties the game's search through the search bar's own method, which is all its clear button does. It also keeps the game on its first category, All, through the category's handler: the mod groups the goods by category itself and shows no category buttons.
 - The ring of alternative goods has nothing to click, so its own click handler is run (see `docs/screens.md`).
 - A trade offer's amount is set on the trader panel itself, in the mod's own steps. The trade is still the panel's Confirm button.
 
@@ -33,7 +33,7 @@ The other exceptions, each commented where it is made:
 
 - The same keys in every menu. `src/Input/CoreInput.cs` has them.
 - No Plus and Minus keys. Left and Right change a value. A value Left and Right change never sits in a table, where they move between columns. A switch, which takes Enter, may: the favouring switches in the HUD's species table.
-- Space reads details, Enter acts. There are no special keys for one window.
+- Space reads details, Enter acts. A window has no keys of its own. The one exception is a building's panel (`InputCategory.BuildingPanel`), which takes keys the map already has: Comma and Period for the previous and next building, and the brackets for workers.
 - The map has the keyboard by default. Tab enters the HUD.
 - World map: six keys for six directions, since its hexes are flat-topped. No arrow keys.
 - Brackets are for workers. Minus and Equals are for priority. Digits are for bookmarks and speed.

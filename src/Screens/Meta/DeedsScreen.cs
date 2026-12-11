@@ -52,7 +52,10 @@ namespace ATSAccessibility.Screens.Meta {
 				node = ControlNodes.Toggle(toggle, () => slot.nameText.text).NoDescription().SaysTracked(() => toggle.isOn);
 				// Off is every deed's usual state: only "tracked" is said.
 				var parts = new System.Collections.Generic.List<NodeAnnouncement>(node.Announcements);
-				parts[1] = GraphNodes.ValuePart(() => toggle.isOn ? Loc.T("common.state.tracked") : null);
+				int state = parts.FindIndex(part => part.Kind == AnnouncementKinds.Value);
+				var tracked = GraphNodes.ValuePart(() => toggle.isOn ? Loc.T("common.state.tracked") : null);
+				if (state >= 0) parts[state] = tracked;
+				else parts.Add(tracked);
 				node.Announcements = parts;
 			} else
 				node = GraphNodes.Text(() => slot.nameText.text);

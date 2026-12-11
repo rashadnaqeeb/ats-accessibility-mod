@@ -44,8 +44,9 @@ namespace ATSAccessibility.UI.Tooltips {
 		static TooltipSources() {
 			// Plain text triggers. One without a description key shows its tooltip with the texts
 			// the prefab holds, whatever its header key: that one is left to be driven and read.
-			Rest<SimpleTooltipTrigger>(t => string.IsNullOrEmpty(t.descKey) ? null : Plain(Key(t.headerKey), t.GetDesc()));
-			Rest<SimpleTooltipRemoteTrigger>(t => OfferValue(t) ?? Plain(t.headerSource?.Invoke(), t.descSource?.Invoke()));
+			Rest<SimpleTooltipTrigger>(t => string.IsNullOrEmpty(t.descKey) ? null : Live(t, () => Plain(Key(t.headerKey), t.GetDesc())));
+			// This one holds functions, which the game calls each time it shows the tooltip.
+			Rest<SimpleTooltipRemoteTrigger>(t => Live(t, () => OfferValue(t) ?? Plain(t.headerSource?.Invoke(), t.descSource?.Invoke())));
 			Rest<SimpleTooltipWorldTrigger>(t => string.IsNullOrEmpty(t.descKey) ? null : Plain(Key(t.headerKey), Key(t.descKey)));
 
 			// Goods.
@@ -205,6 +206,14 @@ namespace ATSAccessibility.UI.Tooltips {
 		private static string Key(string key) => string.IsNullOrEmpty(key) ? null : GameData.Text(key);
 
 		private static PlainDetails Plain(string header, string body) => new PlainDetails(header, body);
+
+		// A plain text whose page reads it again while the trigger lives, so a number in it
+		// follows the game.
+		private static PlainDetails Live(Component trigger, Func<PlainDetails> read) {
+			var text = read();
+			if (text != null) text.Again = () => trigger != null ? read() : null;
+			return text;
+		}
 
 		private static object Some(Good good) => good.IsNone() ? null : (object)good;
 	}
