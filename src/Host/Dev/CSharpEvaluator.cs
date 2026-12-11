@@ -15,7 +15,7 @@ namespace ATSAccessibility.Dev {
 	/// compiles against is the real one, not the publicized copy. Use reflection, or a public
 	/// helper in the module, to reach private state.
 	///
-	/// Three rules keep a session of many thousand evals healthy:
+	/// Four rules keep a session of many thousand evals healthy:
 	///
 	/// 1. The process's console is never touched. BepInEx patches <c>Console.SetOut</c>: a call
 	///    does not replace the console writer, it only re-parents BepInEx's own writer. Saving
@@ -34,6 +34,13 @@ namespace ATSAccessibility.Dev {
 	/// 3. Evaluated code cannot hang the game for good. It runs on the main thread, so a loop that
 	///    never ends freezes every frame. <see cref="Interrupt"/> aborts it from another thread.
 	///
+	/// 4. A failed compile leaves nothing broken behind. It stops halfway through building its
+	///    class, and the dynamic assembly it started then holds an unfinished type, on which
+	///    <c>Assembly.GetTypes</c> throws for good. Anything that scans every loaded assembly's
+	///    types trips over it: the game's Quantum Console does when the main menu loads, and the
+	///    game reports a crash. After each failed compile <see cref="MendAssemblies"/> finishes
+	///    such a type or, failing that, drops it from its module.
+	///
 	/// Main thread only, except <see cref="Interrupt"/> and the counters.
 	/// </summary>
 	public sealed class CSharpEvaluator {
@@ -50,6 +57,14 @@ namespace ATSAccessibility.Dev {
 		// is the only way to know when cached code went stale.
 		private static readonly FieldInfo SessionFields =
 			typeof(Evaluator).GetField("fields", BindingFlags.Instance | BindingFlags.NonPublic);
+
+		private static readonly FieldInfo ModuleTypes =
+			typeof(System.Reflection.Emit.ModuleBuilder).GetField("types", BindingFlags.Instance | BindingFlags.NonPublic);
+		private static readonly FieldInfo ModuleTypeCount =
+			typeof(System.Reflection.Emit.ModuleBuilder).GetField("num_types", BindingFlags.Instance | BindingFlags.NonPublic);
+
+		// Dynamic assemblies already found whole, or mended: each is looked at once.
+		private readonly HashSet<Assembly> _sound = new HashSet<Assembly>();
 
 		// What a compiled eval leaves in its result slot when it produced no value.
 		private static readonly object NoValue = new object();
@@ -165,6 +180,7 @@ namespace ATSAccessibility.Dev {
 				remainder = _evaluator.Compile(source, out method);
 			} catch (Exception e) {
 				error = "[compile] " + e.Message;
+				MendAssemblies();
 				return null;
 			}
 			string diagnostics = _report.ToString().Trim();
@@ -173,6 +189,7 @@ namespace ATSAccessibility.Dev {
 			if (method == null) {
 				// Errors, or nothing runnable (a using directive, which may still warn).
 				if (diagnostics.Length > 0) error = "[compile] " + diagnostics;
+				MendAssemblies();
 				return null;
 			}
 			if (diagnostics.Length > 0) warnings = diagnostics; // it compiled: these are warnings
@@ -188,6 +205,57 @@ namespace ATSAccessibility.Dev {
 				_compiled[source] = method;
 			}
 			return method;
+		}
+
+		/// <summary>Make every dynamic assembly not yet looked at answer <c>GetTypes</c> again (rule 4).</summary>
+		private void MendAssemblies() {
+			try {
+				foreach (Assembly asm in AppDomain.CurrentDomain.GetAssemblies()) {
+					if (!asm.IsDynamic || _sound.Contains(asm)) continue;
+					if (Mend(asm)) _sound.Add(asm);
+				}
+			} catch (Exception e) {
+				Main.Log?.Error("[eval] mending the evaluator's assemblies threw: " + e);
+			}
+		}
+
+		// First finish each unfinished type (on this runtime even a failed CreateType marks it done
+		// for GetTypes), then, if GetTypes still throws, drop the unfinished ones from the module.
+		private static bool Mend(Assembly asm) {
+			if (Whole(asm)) return true;
+			if (ModuleTypes == null || ModuleTypeCount == null) return false;
+			foreach (Module module in asm.GetModules()) {
+				if (!(module is System.Reflection.Emit.ModuleBuilder builder)) continue;
+				var types = ModuleTypes.GetValue(builder) as System.Reflection.Emit.TypeBuilder[];
+				int count = (int)ModuleTypeCount.GetValue(builder);
+				for (int i = 0; types != null && i < count; i++) {
+					if (types[i] == null || types[i].IsCreated()) continue;
+					try { types[i].CreateType(); } catch { /* a method with no body: dropped below if need be */ }
+				}
+			}
+			if (Whole(asm)) return true;
+			foreach (Module module in asm.GetModules()) {
+				if (!(module is System.Reflection.Emit.ModuleBuilder builder)) continue;
+				var types = ModuleTypes.GetValue(builder) as System.Reflection.Emit.TypeBuilder[];
+				int count = (int)ModuleTypeCount.GetValue(builder);
+				int kept = 0;
+				for (int i = 0; types != null && i < count; i++)
+					if (types[i] != null && types[i].IsCreated()) types[kept++] = types[i];
+				for (int i = kept; types != null && i < count; i++) types[i] = null;
+				ModuleTypeCount.SetValue(builder, kept);
+			}
+			if (Whole(asm)) return true;
+			Main.Log?.Error("[eval] " + asm.GetName().Name + " still has an unfinished type: anything that lists every loaded type may fail");
+			return false;
+		}
+
+		private static bool Whole(Assembly asm) {
+			try {
+				asm.GetTypes();
+				return true;
+			} catch (ReflectionTypeLoadException) {
+				return false;
+			}
 		}
 
 		/// <summary>Run compiled code on this thread so that <see cref="Interrupt"/> can stop it.
