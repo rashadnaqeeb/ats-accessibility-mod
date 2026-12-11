@@ -28,7 +28,8 @@ namespace ATSAccessibility.Input {
 
 		/// <summary>The player cannot change its keys: the menu keys and what else moves the player
 		/// about with arrows, Tab, Home, End and the Page keys. It is not in the key bindings list,
-		/// and no other action can take its keys.</summary>
+		/// and no action that could be live with it in the same place can take its keys
+		/// (<see cref="KeyClashes"/>).</summary>
 		public bool IsFixed { get; private set; }
 
 		public InputAction Fixed() { IsFixed = true; return this; }

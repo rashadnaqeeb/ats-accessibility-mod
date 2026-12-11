@@ -100,7 +100,7 @@ namespace ATSAccessibility.Screens.Mod {
 				return;
 			}
 			var owners = KeyRebinding.Owners(action, key);
-			if (owners.Any(o => o.IsFixed)) {
+			if (owners.Any(o => o.IsFixed) || KeyRebinding.EntersHud(action, key)) {
 				Say(Loc.T("mod.rebind.fixed", new { key = key.DisplayName }));
 				return;
 			}

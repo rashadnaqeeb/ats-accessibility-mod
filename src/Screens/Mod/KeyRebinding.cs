@@ -14,6 +14,7 @@ namespace ATSAccessibility.Screens.Mod {
 	///   key is meant: the focused screen decides.
 	/// - Taking a key from its owner takes its Shift and Ctrl variants too.
 	/// - A fixed action (<see cref="InputAction.IsFixed"/>) keeps its keys.
+	/// - A map key cannot be Tab or Shift+Tab: the maps leave those to the menus, to reach the HUD.
 	/// - The mod menu always keeps one key, or the player could not get back here to repair it.
 	/// - Menu keys, building panel keys and "everywhere" keys cannot be bare letters, which search in menus.
 	/// </summary>
@@ -35,6 +36,13 @@ namespace ATSAccessibility.Screens.Mod {
 		/// <summary>Whether this key cannot be this action's because it types a search in menus.</summary>
 		public static bool TypesSearch(InputAction action, InputBinding key)
 			=> InputManager.TypesCharacter(key) && KeyClashes.Clash(action.Category, InputCategory.UI);
+
+		/// <summary>Whether this key cannot be this action's because the map needs it to reach its
+		/// HUD. Tab and Shift+Tab are menu keys, and a map key on the same chord is asked first, so it
+		/// would hide them. (Placement mode has keys of its own there, and gives them back when it ends.)</summary>
+		public static bool EntersHud(InputAction action, InputBinding key)
+			=> (action.Category == InputCategory.Settlement || action.Category == InputCategory.WorldMap)
+				&& InputManager.Actions.Any(a => (a.Key == "ui.next" || a.Key == "ui.prev") && Has(a, key));
 
 		/// <summary>Give the action this key, in place of its keys or beside them, taking it from any
 		/// other owner. A bare key brings the Shift and Ctrl variants the action has by default
