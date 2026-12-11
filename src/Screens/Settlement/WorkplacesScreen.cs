@@ -24,22 +24,21 @@ namespace ATSAccessibility.Screens.Settlement {
 			public int Count;
 		}
 
-		private readonly string _title;
-		private readonly List<Line> _lines;
+		// Only the species is kept: the game runs on while the list is open, so each render gathers
+		// the villagers anew.
+		private readonly RaceModel _race;
 
-		private WorkplacesScreen(string title, List<Line> lines) {
-			_title = title;
-			_lines = lines;
+		private WorkplacesScreen(RaceModel race) {
+			_race = race;
 		}
 
 		/// <summary>Open the list for a species, or say there is nobody when it has no villagers.</summary>
 		public static void Open(RaceModel race) {
-			var lines = Gather(race.Name);
-			if (lines.Count == 0) {
+			if (Gather(race.Name).Count == 0) {
 				Tts.Speak(Loc.T("settlement.species.works.none"), interrupt: true);
 				return;
 			}
-			ScreenManager.Current?.PushChild(new WorkplacesScreen(race.pluralName.Text, lines));
+			ScreenManager.Current?.PushChild(new WorkplacesScreen(race));
 		}
 
 		// The species' living villagers, one line per workplace and job; those with no workplace
@@ -66,7 +65,7 @@ namespace ATSAccessibility.Screens.Settlement {
 		}
 
 		public override string Key => "settlement.workplaces";
-		public override string ScreenName => _title;
+		public override string ScreenName => _race.pluralName.Text;
 		public override bool IsActive() => false; // only ever a child screen
 
 		// Closing on a jump lands on the map, not back on the species' row.
@@ -79,12 +78,19 @@ namespace ATSAccessibility.Screens.Settlement {
 
 		private void Close() => ParentScreen?.RemoveChild(this);
 
+		// A line is known by its building and job, not by its place in the list, so the focus stays
+		// on it when another line's count overtakes it.
 		public override void Build(GraphBuilder b) {
-			for (int i = 0; i < _lines.Count; i++) {
-				Line line = _lines[i];
+			var lines = Gather(_race.Name);
+			if (lines.Count == 0) {
+				// The last of them died or left while the list was open.
+				b.AddItem(ControlId.Structural("workplaces:none"), GraphNodes.Text(() => Loc.T("settlement.species.works.none")));
+				return;
+			}
+			foreach (Line line in lines) {
 				string job = line.Profession.displayName.Text;
 				if (line.Building == null) {
-					b.AddItem(ControlId.Structural("workplaces:" + i),
+					b.AddItem(ControlId.Structural("workplaces:free:" + line.Profession.Name),
 						GraphNodes.Text(() => Loc.T("settlement.species.works.free", new { count = line.Count, profession = job })));
 					continue;
 				}
@@ -93,7 +99,7 @@ namespace ATSAccessibility.Screens.Settlement {
 					() => Go(line.Building));
 				node.OnDetails = Details.Of(line.Building);
 				node.Look = () => line.Building;
-				b.AddItem(ControlId.Structural("workplaces:" + i), node);
+				b.AddItem(ControlId.Structural("workplaces:" + line.Building.Id + ":" + line.Profession.Name), node);
 			}
 		}
 
