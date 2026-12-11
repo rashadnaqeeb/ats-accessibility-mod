@@ -41,17 +41,21 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			return amount > 0 ? GameData.Amount(amount, name) : name;
 		}
 
-		public override void Render(object thing, DetailsDoc doc) {
-			var model = Model(thing, out _);
-			if (model == null) return;
-
-			// The description lists where the good is made, where it is used up and who needs
-			// it, in words: those lines link to the buildings and species they name.
+		/// <summary>The good's description. It lists where the good is made, where it is used up and
+		/// who needs it, in words: those lines link to the buildings and species they name.</summary>
+		public static void Describe(GoodModel model, DetailsDoc doc) {
 			var named = new List<object>();
 			foreach (var building in MB.StaticRecipesService.GetSourcesFor(model.Name)) named.Add(building);
 			foreach (var building in MB.StaticRecipesService.GetInstitutionsSinksFor(model.Name)) named.Add(building);
 			foreach (var race in MB.StaticRecipesService.GetRacesWithNeedFor(model.Name)) named.Add(race);
 			doc.Text(Availability.Say(Screens.Guidance.OperatingTexts.Good(model)), named);
+		}
+
+		public override void Render(object thing, DetailsDoc doc) {
+			var model = Model(thing, out _);
+			if (model == null) return;
+
+			Describe(model, doc);
 			if (model.category != null)
 				doc.Line(model.category.displayName.Text);
 

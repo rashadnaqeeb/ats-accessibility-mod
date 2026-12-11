@@ -259,7 +259,10 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 			var logic = objective.Logic;
 			if (logic == null) return;
 
-			doc.Text(EffectFacts.Try(() => logic.Description));
+			// A delivery's description is the good's, with the buildings that make it: linked as on
+			// the good's own page.
+			if (logic is GoodLogic delivery && delivery.goodRef?.good != null) GoodRenderer.Describe(delivery.goodRef.good, doc);
+			else doc.Text(EffectFacts.Try(() => logic.Description));
 			if (objective.State != null) doc.Fact(Loc.T("tooltips.relic.progress"), Progress(logic, objective.State));
 			else doc.Fact(Loc.T("tooltips.order.required"), EffectFacts.Try(() => logic.GetAmountText()));
 			doc.Fact(Loc.T("tooltips.stored"), Stored(logic));
