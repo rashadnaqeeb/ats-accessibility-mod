@@ -19,7 +19,7 @@ namespace ATSAccessibility.Dev {
 		private static readonly Dictionary<string, Row> _rows = new Dictionary<string, Row>();
 		private static readonly Stopwatch _watch = new Stopwatch();
 		private static long _frameStartMem = -1, _frameBytes;
-		private static int _frameStartGc, _frames, _framesMeasured, _collections, _startGc;
+		private static int _frameStartGc, _frames, _framesMeasured, _startGc;
 
 		public static void Start() {
 			_rows.Clear();

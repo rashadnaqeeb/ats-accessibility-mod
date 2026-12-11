@@ -16,3 +16,9 @@ csharp_new_line_before_finally = false
 csharp_new_line_between_query_expression_clauses = false
 csharp_space_before_colon_in_inheritance_clause = false
 dotnet_diagnostic.CS8604.severity = none
+
+# Vendored unchanged, to be re-copied: it keeps its own style, and formatters leave it alone.
+[src/Audio/Loadstar/Audio.cs]
+indent_style = space
+indent_size = 4
+generated_code = true
