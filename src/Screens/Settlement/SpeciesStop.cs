@@ -28,7 +28,7 @@ namespace ATSAccessibility.Screens.Settlement {
 	///
 	/// For a sighted onlooker, the panel of the species whose row has the focus is open
 	/// (<see cref="FollowFocus"/>): the mod opens it on arriving at the row and closes it on leaving,
-	/// for another row, another stop or the map. A panel the player had open stays open.
+	/// for another row, another stop or the map. Every other species' panel is kept closed.
 	/// </summary>
 	internal static class SpeciesStop {
 		public const string Key = "species";
@@ -198,40 +198,38 @@ namespace ATSAccessibility.Screens.Settlement {
 
 		// ---- the panel follows the focus ----
 
-		// The slot whose row has the focus, and the slot whose panel the mod opened for it. The
-		// game keeps which panels are open in the save, so only a panel the mod opened is closed.
+		// The slot whose row had the focus when the panels were last set, and the HUD they were set
+		// on: a new settlement's are set afresh, closing any its save left open.
 		private static RacesHUDSlot _followed;
-		private static RacesHUDSlot _opened;
+		private static RacesHUD _hud;
 
-		/// <summary>Every frame the settlement is the focused screen: open the panel of the species
-		/// whose row has the focus, and close the one the mod opened for the row before. While
-		/// another screen covers the settlement, the panel stays as it is.</summary>
+		/// <summary>Every frame the settlement is the focused screen: the panel of the species whose
+		/// row has the focus is open and every other species' panel is closed, set each time the focus
+		/// moves. A panel open with no sign of it would be no use to the player, who cannot see it.
+		/// While another screen covers the settlement, the panels stay as they are.</summary>
 		internal static void FollowFocus() {
-			RacesHUDSlot slot = FocusedSlot();
-			if (slot == _followed) return;
-			_followed = slot;
-			Close();
+			var hud = HudViews.Get<RacesHUD>();
+			RacesHUDSlot focused = FocusedSlot(hud);
+			if (focused == _followed && hud == _hud) return;
+			_followed = focused;
+			_hud = hud;
 			// A tutorial opens and closes the panels itself, and keeps the player's hands off them.
-			if (slot == null || slot.racePanel == null || MB.TutorialService.IsActive()) return;
-			if (GameMB.RacesService.IsPanelEnabledFor(slot.GetRaceModel())) return; // the player's own
-			slot.ShowRacePanel();
-			_opened = slot;
-		}
-
-		private static void Close() {
-			RacesHUDSlot slot = _opened;
-			_opened = null;
-			if (slot == null || MB.TutorialService.IsActive()) return;
-			if (GameMB.RacesService.IsPanelEnabledFor(slot.GetRaceModel())) slot.HideRacePanel();
+			if (hud == null || MB.TutorialService.IsActive()) return;
+			foreach (RacesHUDSlot slot in hud.slots) {
+				RaceModel race = slot != null && slot.racePanel != null ? slot.GetRaceModel() : null;
+				if (race == null) continue;
+				bool open = GameMB.RacesService.IsPanelEnabledFor(race);
+				if (slot == focused && !open) slot.ShowRacePanel();
+				else if (slot != focused && open) slot.HideRacePanel();
+			}
 		}
 
 		// The slot of the species whose row, any cell of it, has the focus; null anywhere else.
-		private static RacesHUDSlot FocusedSlot() {
+		private static RacesHUDSlot FocusedSlot(RacesHUD hud) {
+			if (hud == null) return null;
 			var navigator = Navigation.Active as GraphNavigator;
 			if (navigator == null || !Equals(navigator.FocusedStop, Key)) return null;
 			if (!(GraphSheet.RowOf(navigator.FocusedNodeId) is RaceModel race)) return null;
-			var hud = HudViews.Get<RacesHUD>();
-			if (hud == null) return null;
 			foreach (RacesHUDSlot slot in hud.slots)
 				if (slot != null && slot.GetRaceModel() == race) return slot;
 			return null;
