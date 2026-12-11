@@ -143,12 +143,7 @@ namespace ATSAccessibility.Screens.Economy {
 				.WithValue(() => Unsaid(slot.model), live: false)
 				.With(GraphNodes.TooltipPart(() => slot.model.Description))
 				.WithThing(() => slot.model);
-			var press = node.OnActivate;
-			node.OnActivate = () => {
-				bool refused = !slot.state.sold && !slot.CanAfford();
-				press();
-				if (refused) Tts.Speak(EconomyParts.NotEnough(MB.Settings.tradeCurrency.displayName.Text), interrupt: true);
-			};
+			node.WithDeadClick(() => !slot.state.sold && !slot.CanAfford() ? EconomyParts.NotEnough(MB.Settings.tradeCurrency.displayName.Text) : null);
 		}
 	}
 }

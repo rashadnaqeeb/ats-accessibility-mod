@@ -165,7 +165,7 @@ namespace ATSAccessibility.Screens.Meta {
 			foreach (var category in panel.categorySlots) {
 				if (!GraphBuilderControls.Shown(category)) continue;
 				var header = GraphNodes.Group(() => category.label.text);
-				header.OnExpand = header.OnCollapse = () => { if (!Press.Left(category.button)) ControlNodes.Refuse(); };
+				header.OnExpand = header.OnCollapse = () => ControlNodes.Click(category.button);
 				b.BeginGroup(ControlNodes.Id(category), header, expanded: category.IsOn());
 				foreach (var slot in panel.slots)
 					if (slot.modifier != null && slot.modifier.type == category.type)

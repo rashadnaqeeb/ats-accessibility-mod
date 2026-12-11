@@ -143,7 +143,7 @@ namespace ATSAccessibility.Screens.Common {
 					// count is asked of the same service the slot asks.
 					var node = GraphNodes.Button(
 						() => Loc.T("common.pick.counted", new { name = slot.race.displayName.Text, count = Free(slot) }),
-						() => { if (!Press.Left(slot.button)) ControlNodes.Refuse(); },
+						() => ControlNodes.Click(slot.button),
 						() => Free(slot) > 0 && Press.CanReceive(slot.button), pressWhenDisabled: true);
 					node.OnDetails = Details.Of(() => slot.race);
 					b.AddItem(ControlNodes.Id(slot.button),
@@ -236,12 +236,7 @@ namespace ATSAccessibility.Screens.Common {
 				node.With(GraphNodes.DisabledPart(() => !Press.Usable(slot.button) || slot.model.CanConstruct()));
 				if (GraphBuilderControls.Shown(slot.counter)) node.WithValue(() => slot.counter.text);
 				node.With(new NodeAnnouncement(() => Blocked(slot)));
-				var press = node.OnActivate;
-				node.OnActivate = () => {
-					string blocked = Blocked(slot); // asked first: a taken click closes the list
-					press();
-					if (blocked != null) Tts.Speak(blocked, interrupt: true);
-				};
+				node.WithDeadClick(() => Blocked(slot));
 			}
 		}
 

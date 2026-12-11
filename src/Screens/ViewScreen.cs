@@ -96,7 +96,7 @@ namespace ATSAccessibility.Screens {
 		protected virtual void Close(T view) {
 			var control = CloseControl(view);
 			if (control != null) {
-				if (!Press.Left(control)) ControlNodes.Refuse();
+				ControlNodes.Click(control);
 			} else if (view is IBackable backable) {
 				backable.Back();
 			}

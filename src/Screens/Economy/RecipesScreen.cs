@@ -152,10 +152,7 @@ namespace ATSAccessibility.Screens.Economy {
 		private static string Changed(RecipesPopup popup, string state)
 			=> string.IsNullOrEmpty(state) ? null : Loc.T("economy.recipes.changed", new { state, found = Found(popup) });
 
-		private static void FiltersList(NodeVtable node, RecipesPopup popup) {
-			var state = node.StateText;
-			if (state != null) node.StateText = () => Changed(popup, state());
-		}
+		private static void FiltersList(NodeVtable node, RecipesPopup popup) => node.WithAnswer(state => Changed(popup, state));
 
 		private static void Filter(GraphBuilder b, RecipesPopup popup) {
 			var bar = popup.searchBar;

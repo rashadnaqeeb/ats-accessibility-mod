@@ -138,14 +138,8 @@ namespace ATSAccessibility.Screens.Economy {
 
 		// Forbidding a need costs resolve, which the game shows by changing the numbers beside the
 		// toggle: the answer to the press says them too.
-		private static NodeVtable SayImpact(NodeVtable node, Func<string> impact) {
-			var state = node.StateText;
-			node.StateText = () => {
-				string now = state();
-				return now == null ? null : Loc.T("economy.consumption.switched", new { state = now, impact = impact() });
-			};
-			return node;
-		}
+		private static NodeVtable SayImpact(NodeVtable node, Func<string> impact)
+			=> node.WithAnswer(state => Loc.T("economy.consumption.switched", new { state, impact = impact() }));
 
 		// A press while consumption control is blocked is answered with the game's reason.
 		private static NodeVtable Explain(ConsumptionPopup popup, NodeVtable node)
@@ -153,7 +147,7 @@ namespace ATSAccessibility.Screens.Economy {
 
 		// The picture beside the toggle is a button of its own: the game's recipes window for the good.
 		private static void Recipes(NodeVtable node, Component picture) {
-			node.WithSecondary(() => { if (!Press.Left(picture)) ControlNodes.Refuse(); });
+			node.WithSecondary(() => ControlNodes.Click(picture));
 			// The window that opens speaks for itself; the switch has not changed.
 			node.SecondaryText = () => null;
 		}

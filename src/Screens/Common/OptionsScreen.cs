@@ -116,7 +116,7 @@ namespace ATSAccessibility.Screens.Common {
 			b.AddItem(ControlNodes.Id(picker), GraphNodes.Dropdown(name,
 				() => picked() >= 0 ? option(slots[picked()]) : Loc.T("common.value.blank"),
 				() => ChoiceSubmenuScreen.Open(name(), slots.ConvertAll(slot => option(slot)), picked(), i => {
-					if (!Press.Left(slots[i].button)) ControlNodes.Refuse();
+					ControlNodes.Click(slots[i].button);
 				})));
 		}
 	}

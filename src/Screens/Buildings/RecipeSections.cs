@@ -156,7 +156,7 @@ namespace ATSAccessibility.Screens.Buildings {
 		/// the slot marks that no allowed good is in stock, and how many goods are switched off.</summary>
 		internal static NodeVtable Ingredient(IngredientSlot slot) {
 			Func<string> label = () => Loc.T("buildings.recipe.ingredient", new { goods = Allowed(slot.state) });
-			var node = slot.button.enabled ? ControlNodes.Button(slot.button, label) : GraphNodes.Text(label);
+			var node = ControlNodes.ButtonOrLine(slot.button, slot.button.enabled, label);
 			return node.WithValue(() => Lacking(slot.highlight) ? Loc.T("buildings.cost.lacking") : null)
 				.WithValue(() => Choices(slot), live: false)
 				.WithThing(() => slot.GetGood());

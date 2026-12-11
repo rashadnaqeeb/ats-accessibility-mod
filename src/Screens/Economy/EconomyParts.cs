@@ -21,16 +21,8 @@ namespace ATSAccessibility.Screens.Economy {
 		/// <summary>Make a node over a building's move button say why a move is refused. The game
 		/// answers a move the village cannot pay for with its failed sound only; the button's own
 		/// tooltip has the words ("Can't afford to move").</summary>
-		public static NodeVtable WithMoveRefusal(this NodeVtable node, BuildingMoveButton move) {
-			var press = node.OnActivate;
-			if (press == null) return node;
-			node.OnActivate = () => {
-				bool refused = move.CantAffordToMove();
-				press();
-				if (refused) ControlNodes.Refuse(move.GetMovingButtonDescSufix);
-			};
-			return node;
-		}
+		public static NodeVtable WithMoveRefusal(this NodeVtable node, BuildingMoveButton move)
+			=> node.WithDeadClick(() => move.CantAffordToMove() ? move.GetMovingButtonDescSufix() : null);
 
 		/// <summary>Why a price is refused: "Not enough Amber". Null when the storage has it.</summary>
 		public static string NotEnough(Good price)

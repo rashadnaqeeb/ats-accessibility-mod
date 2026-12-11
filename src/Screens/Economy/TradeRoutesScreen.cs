@@ -140,15 +140,12 @@ namespace ATSAccessibility.Screens.Economy {
 			var amount = ControlNodes.Stepper(() => Loc.T("common.amount.label"), () => state.amount.ToString(), slot.lessButton, slot.moreButton);
 			// A step changes every number of the offer, so it answers with all of them. The
 			// stepper's own answer is empty when the game refused the step.
-			var stepped = amount.StateText;
-			amount.StateText = () => {
-				string number = stepped();
-				if (string.IsNullOrEmpty(number)) return null;
+			amount.WithAnswer(number => {
 				string reason = blocked(), offer = Describe(Find(popup, state));
 				return string.IsNullOrEmpty(reason)
 					? Loc.T("economy.routes.stepped", new { number, offer })
 					: Loc.T("economy.routes.stepped_blocked", new { number, reason, offer });
-			};
+			});
 			amount.WithDetails(Details.Of(model));
 			b.AddItem(ControlId.Structural((state, "amount")), amount);
 			b.EndGroup();

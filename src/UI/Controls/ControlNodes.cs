@@ -145,12 +145,64 @@ namespace ATSAccessibility.UI.Controls {
 		/// player hears).</summary>
 		public static Func<string> Unrefused(Func<string> state) => () => Refused ? null : state();
 
-		private static void Click(Component control) {
+		/// <summary>A left click on a game control, with <see cref="Refuse"/> when the control
+		/// cannot be used. This is what a node's Enter does; a screen that presses a control from
+		/// a handler of its own calls it too, so the refusal is never forgotten.</summary>
+		public static void Click(Component control) {
 			if (!Press.Left(control)) Refuse();
 		}
 
-		private static void RightClick(Component control) {
+		/// <summary>The same for a right click.</summary>
+		public static void RightClick(Component control) {
 			if (!Press.Right(control)) Refuse();
+		}
+
+		/// <summary>A click the game may take and answer only with its failed sound.
+		/// <paramref name="dead"/> is what the caller found before the press: this click will do
+		/// nothing. It is then refused with <paramref name="why"/> (null: the usual words).</summary>
+		public static void Click(Component control, bool dead, Func<string> why) {
+			if (!Press.Left(control)) Refuse();
+			else if (dead) Refuse(why);
+		}
+
+		/// <summary>The same for a right click.</summary>
+		public static void RightClick(Component control, bool dead, Func<string> why) {
+			if (!Press.Right(control)) Refuse();
+			else if (dead) Refuse(why);
+		}
+
+		/// <summary>For a node whose press the game may take and answer only with its failed
+		/// sound. <paramref name="why"/> is asked before the press (a taken click can change the
+		/// answer, or close the list); when it gives a reason, that is spoken as the refusal
+		/// after the press, and the node's own answer stays quiet.</summary>
+		public static NodeVtable WithDeadClick(this NodeVtable node, Func<string> why) {
+			var press = node.OnActivate;
+			if (press == null) return node;
+			node.OnActivate = () => {
+				string reason = Safely(why);
+				press();
+				if (!string.IsNullOrEmpty(reason) && !Refused) Refuse(() => reason);
+			};
+			return node;
+		}
+
+		/// <summary>A button while the game lets it be pressed, else a plain line with the same
+		/// words. The game switches such a slot's button on and off; under one id the node keeps
+		/// its place either way.</summary>
+		public static NodeVtable ButtonOrLine(Component button, bool pressable, Func<string> label)
+			=> pressable ? Button(button, label) : GraphNodes.Text(label);
+
+		/// <summary>Say more in answer to a press or a step: <paramref name="answer"/> is given the
+		/// node's own answer (its new state) and returns the whole line. When the node has nothing
+		/// to say, as after a refusal, nothing is said.</summary>
+		public static NodeVtable WithAnswer(this NodeVtable node, Func<string, string> answer) {
+			var state = node.StateText;
+			if (state == null) return node;
+			node.StateText = () => {
+				string said = state();
+				return string.IsNullOrEmpty(said) ? null : answer(said);
+			};
+			return node;
 		}
 
 		// The enabled state a node says: the control can be used, or it is not shown at all. A

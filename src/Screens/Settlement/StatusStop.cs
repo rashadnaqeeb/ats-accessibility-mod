@@ -229,14 +229,12 @@ namespace ATSAccessibility.Screens.Settlement {
 		private static NodeVtable WoodcutterClicks(this NodeVtable node, WoodcuttersHUD hud) {
 			node.OnActivate = () => {
 				bool none = hud.CountWoodcutters() <= 0;
-				if (!Press.Left(hud.button)) ControlNodes.Refuse();
-				else if (none) ControlNodes.Refuse(() => Loc.T("settlement.status.woodcutters.none"));
+				ControlNodes.Click(hud.button, dead: none, () => Loc.T("settlement.status.woodcutters.none"));
 			};
 			node.OnSecondary = () => {
 				string why = GameMB.VillagersService.GetDefaultProfessionAmount() <= 0 ? Loc.T("maptools.workers.no_free")
 					: hud.CountWoodcutters() >= hud.CountWorkplaces() ? Loc.T("settlement.status.woodcutters.full") : null;
-				if (!Press.Right(hud.button)) ControlNodes.Refuse();
-				else if (why != null) ControlNodes.Refuse(() => why);
+				ControlNodes.RightClick(hud.button, dead: why != null, () => why);
 			};
 			node.SecondaryText = ControlNodes.Unrefused(() => Woodcutters(hud));
 			return node;

@@ -132,13 +132,11 @@ namespace ATSAccessibility.Screens.Buildings {
 			// Backspace say which end; Left and Right stay silent there, as on any value.
 			Action<bool> raise = told => {
 				bool full = engine.RequestedLevel >= engine.MaxLevel;
-				if (!Press.Left(gauge)) ControlNodes.Refuse();
-				else if (full) ControlNodes.Refuse(() => told ? Loc.T("maptools.priority.maximum") : null);
+				ControlNodes.Click(gauge, dead: full, () => told ? Loc.T("maptools.priority.maximum") : null);
 			};
 			Action<bool> lower = told => {
 				bool off = engine.RequestedLevel <= 0f;
-				if (!Press.Right(gauge)) ControlNodes.Refuse();
-				else if (off) ControlNodes.Refuse(() => told ? Loc.T("maptools.priority.minimum") : null);
+				ControlNodes.RightClick(gauge, dead: off, () => told ? Loc.T("maptools.priority.minimum") : null);
 			};
 			var node = GraphNodes.Slider(name, value, (sign, large) => { if (sign > 0) raise(false); else lower(false); }, () => Press.Usable(gauge));
 			node.StateText = ControlNodes.Unrefused(value);

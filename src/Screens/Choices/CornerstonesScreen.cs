@@ -33,7 +33,7 @@ namespace ATSAccessibility.Screens.Choices {
 					.WithThing(() => slot.model);
 				node.OnActivate = () => {
 					CornerstonesLimitScreen.Asked = popup.ShouldLimitPick() ? slot.nameText.text : null;
-					if (!Press.Left(slot.button)) ControlNodes.Refuse();
+					ControlNodes.Click(slot.button);
 				};
 				node.WithPick(slot, popup.IsShown, () => Names(popup), () => slot.nameText.text, () => Line(slot), () => First(popup))
 					.WithRefusal(() => ChoiceParts.PollRefusal(GameMB.CornerstonesService.GetCurrentPick(), slot.index));

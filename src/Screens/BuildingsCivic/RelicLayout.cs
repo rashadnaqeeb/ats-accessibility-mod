@@ -84,7 +84,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			if (!GraphBuilderControls.Shown(slot) || slot.model == null) return;
 			Func<string> name = () => Spoken.Effect(slot.model);
 			Func<string> text = phrase != null ? () => phrase(name()) : name;
-			var node = GraphBuilderControls.Shown(slot.interactionButton) ? ControlNodes.Button(slot.interactionButton, text) : GraphNodes.Text(text);
+			var node = ControlNodes.ButtonOrLine(slot.interactionButton, GraphBuilderControls.Shown(slot.interactionButton), text);
 			node.SearchText = name;
 			if (value != null) node.WithValue(value);
 			b.AddItem(BuildingNodes.Id(slot, part), node.WithThing(() => slot.model));
@@ -183,7 +183,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			Func<string> inStorage = () => slot.set != null ? null : Loc.T("buildingscivic.goods.stored", new { amount = stored() });
 			Func<string> choices = () => slot.set != null ? Spoken.Alternatives(slot.set.goods.Length - 1) : null;
 			// One identity either way: the game switches the slot's button off at the start.
-			var node = slot.button.enabled ? ControlNodes.Button(slot.button, label) : GraphNodes.Text(label);
+			var node = ControlNodes.ButtonOrLine(slot.button, slot.button.enabled, label);
 			node.SearchText = () => Spoken.GoodName(slot.current);
 			b.AddItem(BuildingNodes.Id(slot, "good"), node
 				.WithValue(inStorage, live: false)

@@ -198,7 +198,7 @@ namespace ATSAccessibility.Screens.Settlement {
 				return;
 			}
 			if (GraphBuilderControls.Shown(favoring.button)) {
-				if (!Press.Left(favoring.button)) ControlNodes.Refuse();
+				ControlNodes.Click(favoring.button);
 				return;
 			}
 			// The species' panel is closed: open it with the slot's own button, then click. During a

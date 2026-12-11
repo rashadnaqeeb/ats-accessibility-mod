@@ -139,13 +139,7 @@ namespace ATSAccessibility.Screens.Economy {
 		private static string BloodPrice() => GameData.Text("GameUI_AltarPanel_BloodPrice");
 
 		// A switch changes what is available in all: "off, 230 citadel resources".
-		private static void SayTotal(NodeVtable node, TMP_Text total) {
-			var state = node.StateText;
-			node.StateText = () => {
-				string said = state?.Invoke();
-				return said == null ? null : said + ", " + total.text;
-			};
-		}
+		private static void SayTotal(NodeVtable node, TMP_Text total) => node.WithAnswer(state => state + ", " + total.text);
 
 		// ---- skip ----
 

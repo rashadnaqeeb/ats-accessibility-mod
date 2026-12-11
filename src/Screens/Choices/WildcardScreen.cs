@@ -35,11 +35,7 @@ namespace ATSAccessibility.Screens.Choices {
 					.WithValue(() => BuildingRenderer.Blueprint(slot.model), live: false)
 					.WithThing(() => slot.model);
 				// How many are marked now, after each one.
-				var state = node.StateText;
-				node.StateText = () => {
-					string now = state?.Invoke();
-					return string.IsNullOrEmpty(now) ? now : Spoken.Join(now, popup.picksText.text);
-				};
+				node.WithAnswer(now => Spoken.Join(now, popup.picksText.text));
 				b.Button(slot.previewButton, () => Loc.T("choices.encyclopedia"));
 				b.EndRow();
 			}

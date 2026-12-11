@@ -203,7 +203,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 		// A requirement that takes one of several goods: a button that opens the game's ring of
 		// goods, or a line where there is only one.
 		private static NodeVtable Good(GraphBuilder b, ControlId id, GoodsSetSlot slot, Func<string> label) {
-			var node = slot.button.enabled ? ControlNodes.Button(slot.button, label) : GraphNodes.Text(label);
+			var node = ControlNodes.ButtonOrLine(slot.button, slot.button.enabled, label);
 			node.WithThing(() => slot.current);
 			b.AddItem(id, node);
 			return node;

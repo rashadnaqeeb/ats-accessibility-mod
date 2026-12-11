@@ -126,10 +126,14 @@ Adjusting a node, chained after any of the above:
 - `.WithPrice(goodSlot)`: the price a good slot shows, after the name ("Reroll, 10 Amber").
 - `.WithResult(() => text)`: what to say after a press the control took (see "Saying what a press did").
 - `.WithRefusal(() => reason)`: when the press is refused, say why instead of "Unavailable": the game's own reason where it shows one ("Not enough Amber"), else a few words of the mod's own in the game's terms ("No charges left"). Return null when that reason does not hold, so other refusals fall through. Put it last in the line.
+- `.WithAnswer(state => text)`: say more in answer to a press or a step. It is given the node's own answer and stays silent when the node does, as after a refusal ("off, 230 citadel resources").
+- `.WithDeadClick(() => reason)`: for a control whose click the game takes and answers only with its failed sound. The reason is asked before the press and spoken as the refusal after it. Return null when the click will do its job.
 - `.With(part)`: any other announcement part (`GraphNodes.SelectedPart`, `GraphNodes.TooltipPart`).
 - A node of your own where Backspace deletes typed text (a line the player types into the mod, not a game field) sets `SecondaryRepeats = true`, so holding Backspace keeps deleting. A right click never repeats.
 
-A node that is not over one control: build it with `GraphNodes` (`Button`, `Toggle`, `ChoiceOption`, `Text`, `Heading`) and add it with `b.AddItem(id, node)`. Its actions must still press game controls (`Press.Left`, `Set`).
+A node that is not over one control: build it with `GraphNodes` (`Button`, `Toggle`, `ChoiceOption`, `Text`, `Heading`) and add it with `b.AddItem(id, node)`. Its actions must still press game controls: `ControlNodes.Click(control)` and `ControlNodes.RightClick(control)` press and speak the refusal, and `Set` changes a value.
+
+Other node factories in `ControlNodes`: `ButtonOrLine(button, pressable, label)` for a slot whose button the game switches on and off, and `TypedStepper(label, value, minus, plus, field)` for a number that Left and Right step and Enter types.
 
 ### Saying what a press did
 

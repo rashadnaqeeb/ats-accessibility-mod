@@ -67,11 +67,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 				.WithDetails(Hint(box))
 				// The game fixes the level once the expedition is started.
 				.WithRefusal(() => port.WasDecisionMade() ? Loc.T("buildingscivic.already_started") : null);
-			var stepped = level.StateText;
-			level.StateText = () => {
-				string now = stepped?.Invoke();
-				return string.IsNullOrEmpty(now) ? null : Spoken.Join(now, duration()); // empty after a refusal
-			};
+			level.WithAnswer(now => Spoken.Join(now, duration()));
 
 			Goods(b, box.strider, "GameUI_PortPanel_Requirements_StriderHeader");
 			Goods(b, box.crew, "GameUI_PortPanel_Requirements_CrewHeader");
@@ -103,7 +99,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 						need = good().amount,
 						have = GameMB.StorageService.GetStorage().GetAmount(good().name),
 					});
-					node = slot.button.enabled ? ControlNodes.Button(slot.button, label) : GraphNodes.Text(label);
+					node = ControlNodes.ButtonOrLine(slot.button, slot.button.enabled, label);
 					if (slot.button.enabled) choices = () => Spoken.Alternatives(side.Set[set].goods.Length - 1);
 				}
 				node.SearchText = () => Spoken.GoodName(good());
@@ -151,7 +147,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			var category = box.categoryButton;
 			if (GraphBuilderControls.Shown(category)) {
 				Func<string> label = () => Loc.T("buildingscivic.port.category");
-				var node = category.button.enabled ? ControlNodes.Button(category.button, label) : GraphNodes.Text(label);
+				var node = ControlNodes.ButtonOrLine(category.button, category.button.enabled, label);
 				b.AddItem(BuildingNodes.Id(category, "category"), node
 					.WithValue(() => category.current != null ? category.current.displayName.Text : Loc.T("buildingscivic.port.no_category"))
 					.WithDetails(Hint(box)));

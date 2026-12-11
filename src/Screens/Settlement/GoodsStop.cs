@@ -99,7 +99,7 @@ namespace ATSAccessibility.Screens.Settlement {
 		private static void Open(GoodsHUD hud, GoodsCategoryHUDSlot category, GoodModel good) {
 			GoodsHUDSlot shown = hud.current == category ? SlotOf(hud, good) : null;
 			if (shown != null) {
-				if (!Press.Left(shown.button)) ControlNodes.Refuse();
+				ControlNodes.Click(shown.button);
 				return;
 			}
 			// Another category is open in the HUD, or none: open this one, as the player would,

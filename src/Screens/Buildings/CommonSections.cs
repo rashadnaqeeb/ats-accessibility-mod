@@ -155,14 +155,12 @@ namespace ATSAccessibility.Screens.Buildings {
 				// right click on an empty slot, only with its failed sound: say why.
 				node.OnActivate = () => {
 					bool bound = worker.actor != null && worker.actor.IsBoundToWorkplace;
-					if (!Press.Left(worker.button)) ControlNodes.Refuse();
-					else if (bound) ControlNodes.Refuse(() => Loc.T("buildings.worker.bound"));
+					ControlNodes.Click(worker.button, dead: bound, () => Loc.T("buildings.worker.bound"));
 				};
 				node.OnSecondary = () => {
 					bool none = worker.actor == null;
 					bool bound = !none && worker.actor.IsBoundToWorkplace;
-					if (!Press.Right(worker.button)) ControlNodes.Refuse();
-					else if (none || bound) ControlNodes.Refuse(() => Loc.T(none ? "maptools.destroy.nothing" : "buildings.worker.bound"));
+					ControlNodes.RightClick(worker.button, dead: none || bound, () => Loc.T(none ? "maptools.destroy.nothing" : "buildings.worker.bound"));
 				};
 				if (worker.actor is Villager) node.WithThing(() => worker.actor);
 				else node.WithControlDetails(worker);
@@ -249,7 +247,7 @@ namespace ATSAccessibility.Screens.Buildings {
 				? Loc.T("buildings.cost.lacking") : null;
 			// One identity either way: the game switches the slot's button on and off as the
 			// picked perk changes.
-			var node = slot.button.enabled ? ControlNodes.Button(slot.button, label) : GraphNodes.Text(label);
+			var node = ControlNodes.ButtonOrLine(slot.button, slot.button.enabled, label);
 			b.AddItem(BuildingNodes.Id(slot, "cost"), node.WithValue(lacking)
 				.WithValue(() => slot.button.enabled && slot.set != null ? Spoken.Alternatives(slot.set.goods.Length - 1) : null, live: false)
 				.WithThing(() => slot.current));
@@ -278,7 +276,7 @@ namespace ATSAccessibility.Screens.Buildings {
 		public static void Effect(GraphBuilder b, EffectSlot slot) {
 			if (!GraphBuilderControls.Shown(slot) || slot.model == null) return;
 			System.Func<string> name = () => slot.model.DisplayName;
-			var node = GraphBuilderControls.Shown(slot.interactionButton) ? ControlNodes.Button(slot.interactionButton, name) : GraphNodes.Text(name);
+			var node = ControlNodes.ButtonOrLine(slot.interactionButton, GraphBuilderControls.Shown(slot.interactionButton), name);
 			node.SearchText = name;
 			b.AddItem(BuildingNodes.Id(slot, "effect"), node
 				.WithValue(() => slot.amountText != null && slot.amountText.textMesh != null ? slot.amountText.textMesh.text : null)
