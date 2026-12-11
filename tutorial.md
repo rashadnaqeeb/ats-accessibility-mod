@@ -666,4 +666,6 @@ Press Enter on a tile in range to open the embark screen. Tab through it:
 
 Press Enter on Embark to set off. From here on, you're on your own. Remember, there is always a way out. Experiment and adapt.
 
-The read me has a full key list as a reference.
+The [read me](README.md) has a full key list as a reference.
+
+I also recommend [this strategy guide](https://benedictjacka.co.uk/other-writing/against-the-storm-strategy-guide/), which does a really good job of covering the strategy required for higher-level play.
