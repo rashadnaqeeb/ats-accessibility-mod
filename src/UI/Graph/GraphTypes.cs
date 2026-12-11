@@ -126,6 +126,11 @@ namespace ATSAccessibility.UI.Graph {
 		/// <see cref="OnDetails"/> is about.</summary>
 		public Func<object> Look;
 
+		/// <summary>Optional. The game object to show the focus on, for a sighted onlooker, when the
+		/// node's id names none (FocusShow): the slot or button, a Unity component, that shows what
+		/// the line reads. Asked every frame while focused, so it must be cheap; null for none.</summary>
+		public Func<object> Shows;
+
 		/// <summary>Optional. Value adjust (a slider, a number): sign is -1 (decrease) / +1 (increase),
 		/// large requests a coarse step. Left and Right call it (Shift for large), with priority over any
 		/// navigation, so a node that adjusts never sits in a table row.</summary>

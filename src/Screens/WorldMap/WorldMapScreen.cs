@@ -35,5 +35,9 @@ namespace ATSAccessibility.Screens.WorldMap {
 			=> GameCamera == null || MB.InputService.IsWorldDragging(MB.ClientPrefsService.CameraMovementMouseButton.Value);
 
 		protected override bool CameraLocked => GameCamera == null || GameCamera.MovementLock.IsLocked();
+
+		protected override object CursorPlace => HexMap.Loaded ? (object)HexMap.Cursor.Position : null;
+
+		protected override bool IsWorld => true;
 	}
 }

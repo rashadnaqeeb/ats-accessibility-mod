@@ -454,10 +454,19 @@ namespace ATSAccessibility.Screens.Settlement {
 					var node = GraphNodes.Text(() => PerkName(perk)).WithValue(() => {
 						var effect = GameData.Effect(perk.name);
 						return effect != null ? EffectFacts.Polarity(effect) : null;
-					}, live: false).WithThing(() => perk);
+					}, live: false).WithThing(() => perk).WithShows(() => PerkSlotOf(perk));
 					b.AddItem(ControlId.Referenced(perk, "settlement:status:perk:" + perk.name), node);
 				}
 			b.EndGroup();
+		}
+
+		// The perk's icon in the HUD's row, or null while the row does not show it.
+		private static UnityEngine.Component PerkSlotOf(PerkState perk) {
+			var row = HudViews.Get<Eremite.View.HUD.Perks.PerksHUD>();
+			if (row == null) return null;
+			foreach (var slot in row.slots)
+				if (slot != null && slot.state == perk && slot.gameObject.activeInHierarchy) return slot;
+			return null;
 		}
 
 		private static bool AnyPerk() {

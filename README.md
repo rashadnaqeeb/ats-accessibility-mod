@@ -84,7 +84,7 @@ Space opens the details of whatever you are on, as a list of lines. Many lines n
 
 This works for goods, buildings, recipes, effects, species, orders, glade events, traders and more, wherever they appear.
 
-For anyone watching, the game shows where you are as it would for a mouse: the control lights up, and its tooltip appears when it is a short one. A larger tooltip appears while you have its details open.
+For anyone watching, the game shows where you are as it would for a mouse: the control lights up, and its tooltip appears when it is a short one. A larger tooltip appears while you have its details open. In the build menu, the game's own list for the category opens, with the building you are on lit. On both maps, the game marks what is under your cursor as if the mouse rested there, until the mouse itself moves or clicks.
 
 ### Descriptions
 

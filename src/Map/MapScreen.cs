@@ -89,6 +89,13 @@ namespace ATSAccessibility.Map {
 		/// capital): the cursor waits.</summary>
 		protected abstract bool CameraLocked { get; }
 
+		/// <summary>The cursor's place (a tile, a hex), shown to the game as the mouse resting there
+		/// (<see cref="Tools.MapHover"/>); null for none.</summary>
+		protected abstract object CursorPlace { get; }
+
+		/// <summary>True on the world map, false on the settlement's.</summary>
+		protected abstract bool IsWorld { get; }
+
 		protected abstract CameraFollow Camera { get; }
 
 		private bool IsCurrent => ReferenceEquals(ScreenManager.Current, this);
@@ -206,6 +213,7 @@ namespace ATSAccessibility.Map {
 			}
 			ReleaseEmptyHud();
 			SayOwedMap();
+			Tools.MapHover.Tick(this, CursorPlace, IsWorld);
 			if (Camera.Active) {
 				if (CameraTaken) Camera.Stop();
 				else if (!CameraLocked) Camera.Tick(CameraRig);

@@ -175,9 +175,10 @@ namespace ATSAccessibility.UI.Tooltips {
 		/// <summary>Pointer-enter handlers that never show a tooltip: Unity's own controls and the
 		/// game's buttons built on them (a highlight), and the game's hover sounds and
 		/// animations. MultiButton is the exception among the controls: views hang their tooltips
-		/// on its pointer-enter listeners.</summary>
+		/// on its pointer-enter listeners, so it is one only when it has none.</summary>
 		public static bool NeverATooltip(IPointerEnterHandler handler) {
-			if (handler is Selectable && !(handler is MultiButton)) return true;
+			if (handler is MultiButton multi) return multi.onPointerEnter == null;
+			if (handler is Selectable) return true;
 			return handler is ButtonSound || handler is MultiButtonSound || handler is ButtonScaleAnimator
 				|| handler is ButtonHighlightAnimator || handler is ButtonMaterial || handler is ButtonAdvMaterial;
 		}

@@ -8,7 +8,9 @@ using ATSAccessibility.UI.Tooltips;
 using Eremite;
 using Eremite.Buildings;
 using Eremite.Model;
+using Eremite.View.HUD;
 using Eremite.View.HUD.Construction;
+using UnityEngine;
 
 namespace ATSAccessibility.Screens.Settlement {
 	/// <summary>
@@ -45,7 +47,7 @@ namespace ATSAccessibility.Screens.Settlement {
 					if (model.category != category || !construction.ShouldShowInShop(model)) continue;
 					if (!open) {
 						var id = ControlId.Referenced(category, "settlement:build:category:" + category.Name);
-						b.BeginGroup(id, GraphNodes.Group(() => category.displayName.Text, searchInside: true));
+						b.BeginGroup(id, GraphNodes.Group(() => category.displayName.Text, searchInside: true).WithShows(() => slot.button));
 						open = true;
 						// A closed category shows no buildings: they are not built at all, as the HUD
 						// is built several times a second. A search builds them all (RenderAll).
@@ -72,12 +74,57 @@ namespace ATSAccessibility.Screens.Settlement {
 			node.With(GraphNodes.TooltipPart(() => TextUtil.StripRichText(
 				model.hasTooltipDesription ? model.tooltipDescription.Text : model.Description)));
 			node.Look = () => model;
+			node.Shows = () => SlotOf(model);
 			var details = Details.Of(model);
 			node.OnDetails = () => {
 				GameMB.GameContentService.NewBuildings.Remove(model); // as the pointer over the slot does
 				details();
 			};
 			return node;
+		}
+
+		// ---- the game's list follows the focus ----
+
+		// The category whose list the focus last asked for, and the panel it was set on.
+		private static BuildingCategoryModel _followed;
+		private static BuildingsPanel _panel;
+
+		/// <summary>Every frame the settlement is the focused screen: while a building of the menu
+		/// has the focus, the game's own list of its category is open, for a sighted onlooker, with
+		/// that building's slot lit (<see cref="NodeVtable.Shows"/>); it closes when the focus
+		/// leaves the buildings. Set each time the focus moves, so a list opened with the mouse
+		/// stays until then.</summary>
+		internal static void FollowFocus() {
+			var panel = HudViews.Get<BuildingsPanel>();
+			BuildingCategoryModel category = FocusedCategory(panel);
+			if (category == _followed && panel == _panel) return;
+			bool first = panel != _panel;
+			_followed = category;
+			_panel = panel;
+			// A tutorial opens the menu's categories itself.
+			if (panel == null || MB.TutorialService.IsActive()) return;
+			var list = MB.TooltipsService.Get<BuildingsSmallListTooltip>();
+			if (list == null) return;
+			if (category != null) {
+				if (!list.isShown || list.GetShownModel() != category) list.Show(category);
+			} else if (list.isShown && !first) list.Hide();
+		}
+
+		// The category of the building that has the focus; null anywhere else.
+		private static BuildingCategoryModel FocusedCategory(BuildingsPanel panel) {
+			if (panel == null || !GraphBuilderControls.Shown(panel)) return null;
+			var navigator = Navigation.Active as GraphNavigator;
+			if (navigator == null || !Equals(navigator.FocusedStop, Key)) return null;
+			return (navigator.FocusedNodeId?.Reference as BuildingModel)?.category;
+		}
+
+		// The slot of the game's open list that shows the building, or null.
+		private static Component SlotOf(BuildingModel model) {
+			var list = MB.TooltipsService.Get<BuildingsSmallListTooltip>();
+			if (list == null || !list.isShown) return null;
+			foreach (BuildingSlot slot in list.slots)
+				if (slot != null && slot.model == model && slot.gameObject.activeInHierarchy) return slot.button;
+			return null;
 		}
 
 		// The slot is not clicked: placement starts on the mod's own cursor. A refusal plays the

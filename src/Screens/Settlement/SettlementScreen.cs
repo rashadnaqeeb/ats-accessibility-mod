@@ -35,6 +35,7 @@ namespace ATSAccessibility.Screens.Settlement {
 		public override void OnUpdate() {
 			base.OnUpdate();
 			SpeciesStop.FollowFocus();
+			BuildStop.FollowFocus();
 		}
 
 		public override bool IsActive() => SettlementMap.Loaded;
@@ -60,5 +61,9 @@ namespace ATSAccessibility.Screens.Settlement {
 		}
 
 		protected override bool CameraLocked => GameCamera == null || GameCamera.MovementLock.IsLocked();
+
+		protected override object CursorPlace => SettlementMap.Loaded ? (object)SettlementMap.Cursor.Position : null;
+
+		protected override bool IsWorld => false;
 	}
 }

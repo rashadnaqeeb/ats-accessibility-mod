@@ -39,6 +39,7 @@ namespace ATSAccessibility.Map.Tools {
 		public static void Dispose() {
 			BuildTools.Dispose();
 			GamePointer.Dispose();
+			MapHover.Dispose();
 			HeldModifiers.Dispose();
 			Bookmarks.Reset();
 			WorkerKeys.Reset();

@@ -178,7 +178,21 @@ namespace ATSAccessibility.UI {
 
 		/// <summary>The game object behind the focused node, or null when it has none (a line the
 		/// screen composed, a mod menu).</summary>
-		internal UnityEngine.Component FocusedControl => FocusMode.Active ? _graph?.CurrentNode?.Id.Reference as UnityEngine.Component : null;
+		internal UnityEngine.Component FocusedControl => FocusMode.Active ? Shown(_graph?.CurrentNode) : null;
+
+		// The game object a node stands for: the control its id names, or the one it says it shows.
+		private static UnityEngine.Component Shown(GraphNode node) {
+			if (node == null) return null;
+			if (node.Id.Reference is UnityEngine.Component control) return control;
+			if (node.Vtable?.Shows == null) return null;
+			try {
+				var shown = node.Vtable.Shows() as UnityEngine.Component;
+				return shown != null ? shown : null; // a destroyed object is none
+			} catch (Exception e) {
+				Graph.GraphErrors.Report("a node's shown object threw: " + e.Message);
+				return null;
+			}
+		}
 
 		/// <summary>The live render and focused node id (dev inspection).</summary>
 		internal GraphRender CurrentRender => _graph?.Current;

@@ -497,6 +497,12 @@ namespace ATSAccessibility.UI.Controls {
 		}
 
 		/// <summary>What the look key (F2) describes on a node whose details are not about a thing.</summary>
+		/// <summary>The game object the focus shows on while this line has it (<see cref="NodeVtable.Shows"/>).</summary>
+		public static NodeVtable WithShows(this NodeVtable node, Func<Component> shows) {
+			node.Shows = shows;
+			return node;
+		}
+
 		public static NodeVtable WithLook(this NodeVtable node, Func<object> thing) {
 			node.Look = thing;
 			return node;

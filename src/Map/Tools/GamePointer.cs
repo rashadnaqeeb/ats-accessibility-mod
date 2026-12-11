@@ -73,6 +73,11 @@ namespace ATSAccessibility.Map.Tools {
 			input.PointerRoundedPosition.Value = new Vector3(tile.x, 0f, tile.y);
 		}
 
+		/// <summary>Install the patches without holding the pointer: the map cursor's stand-in for a
+		/// resting mouse (<see cref="MapHover"/>) works through the same one. False when the game
+		/// could not be patched.</summary>
+		internal static bool EnsurePatched() => Patch();
+
 		private static bool Patch() {
 			if (_harmony != null) return true;
 			if (_patchFailed) return false;
@@ -101,13 +106,29 @@ namespace ATSAccessibility.Map.Tools {
 		// These run inside the game's per-frame loops, which one exception ends for good: they
 		// never throw. On any failure the game keeps its own pointer.
 		private static bool PointerPrefix(GameInputService __instance) {
-			if (!Held) return true;
+			if (!Held) return Hover(__instance);
 			try {
 				if (!SettlementMap.Loaded || GameMB.MapService.Fields == null) return true;
 				Write(__instance);
 				return false;
 			} catch (Exception e) {
 				Fail(e);
+				return true;
+			}
+		}
+
+		// The cursor as the mouse resting on its tile (MapHover): the object there is the one the
+		// game marks and outlines. Not while the game has an object of its own under focus (the
+		// pointer over a building's name in a list).
+		private static bool Hover(GameInputService input) {
+			try {
+				if (!MapHover.Driving(world: false) || !SettlementMap.Loaded || GameMB.MapService.Fields == null) return true;
+				if (input.currentFocus != null) return true;
+				input.MouseoverObject.Value = GameMB.MapService.GetObjectOn(SettlementMap.Cursor.Position);
+				return false;
+			} catch (Exception e) {
+				if (!_failLogged) Main.Log?.Error("[maptools] the cursor's stand-in for the mouse failed: " + e);
+				_failLogged = true;
 				return true;
 			}
 		}
