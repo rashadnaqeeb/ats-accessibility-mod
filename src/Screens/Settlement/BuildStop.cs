@@ -85,9 +85,17 @@ namespace ATSAccessibility.Screens.Settlement {
 
 		// ---- the game's list follows the focus ----
 
-		// The category whose list the focus last asked for, and the panel it was set on.
+		// The category whose list the focus last asked for, the panel it was set on, and the
+		// category of the list the mod opened, which stays the mod's until it closes.
 		private static BuildingCategoryModel _followed;
 		private static BuildingsPanel _panel;
+		private static BuildingCategoryModel _opened;
+
+		/// <summary>True while the game's list is open because the mod opened it for the focus: the
+		/// list's own screen (BuildingListScreen) then stays out, and the keyboard stays in the
+		/// menu.</summary>
+		internal static bool OpenedForFocus(BuildingsSmallListTooltip list)
+			=> _opened != null && list != null && list.isShown && list.GetShownModel() == _opened;
 
 		/// <summary>Every frame the settlement is the focused screen: while a building of the menu
 		/// has the focus, the game's own list of its category is open, for a sighted onlooker, with
@@ -105,9 +113,17 @@ namespace ATSAccessibility.Screens.Settlement {
 			if (panel == null || MB.TutorialService.IsActive()) return;
 			var list = MB.TooltipsService.Get<BuildingsSmallListTooltip>();
 			if (list == null) return;
+			bool ours = OpenedForFocus(list);
 			if (category != null) {
+				// Not over a list the game opened itself (a tutorial, the mouse): that one is the
+				// player's, with its own screen.
+				if (list.isShown && !ours) return;
 				if (!list.isShown || list.GetShownModel() != category) list.Show(category);
-			} else if (list.isShown && !first) list.Hide();
+				_opened = category;
+			} else {
+				if (ours && !first) list.Hide();
+				_opened = null;
+			}
 		}
 
 		// The category of the building that has the focus; null anywhere else.

@@ -225,7 +225,9 @@ namespace ATSAccessibility.Screens.Common {
 		// the keyboard goes to the map, not back to the HUD control that opened the list.
 		public override bool IsPlayerWindow => true;
 
-		protected override bool IsShown(BuildingsSmallListTooltip view) => view.isShown && view.gameObject.activeInHierarchy;
+		// Not while the list is open only to show an onlooker the building the build menu's focus is on.
+		protected override bool IsShown(BuildingsSmallListTooltip view)
+			=> view.isShown && view.gameObject.activeInHierarchy && !Settlement.BuildStop.OpenedForFocus(view);
 		protected override string Title(BuildingsSmallListTooltip view) => view.model != null ? view.model.displayName.Text : null;
 
 		protected override void Build(GraphBuilder b, BuildingsSmallListTooltip view) {
