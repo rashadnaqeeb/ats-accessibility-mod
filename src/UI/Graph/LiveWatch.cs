@@ -49,7 +49,13 @@ namespace ATSAccessibility.UI.Graph {
 		/// part order, or null when nothing is to be said.</summary>
 		public List<string> Poll(GraphNode node, float now) {
 			if (node == null) return null;
-			var anns = GraphAnnouncer.EffectiveAnnouncements(node); // type-merged and settings-filtered
+			// Type-merged and settings-filtered. Asked every frame, so the list is kept while the
+			// node's vtable is the same object: a render makes new ones, and so a new list.
+			if (_parts == null || !ReferenceEquals(node.Vtable, _partsOf)) {
+				_partsOf = node.Vtable;
+				_parts = GraphAnnouncer.EffectiveAnnouncements(node);
+			}
+			var anns = _parts;
 			if (anns.Count == 0) return null;
 			// The same node with another number of parts has changed its shape under the focus (a
 			// button that became a line of text, a line that gained a counter). The parts cannot be
@@ -90,6 +96,9 @@ namespace ATSAccessibility.UI.Graph {
 
 		// What the node says in full, at the last baseline.
 		private string _whole;
+
+		private NodeVtable _partsOf;
+		private List<NodeAnnouncement> _parts;
 
 		private static string Whole(List<NodeAnnouncement> anns) {
 			var parts = new List<string>();

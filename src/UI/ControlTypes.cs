@@ -19,9 +19,16 @@ namespace ATSAccessibility.UI {
 			AnnouncementKinds.Position,
 		};
 
-		// The role word "common.role.<key>" for a type key.
-		private static NodeAnnouncement[] RoleWord(string key)
-			=> new[] { new NodeAnnouncement(() => Loc.T("common.role." + key), kind: AnnouncementKinds.Role) };
+		// The role word "common.role.<key>" for a type key. Made once per key: the live watch asks
+		// for the focused node's parts every frame.
+		private static NodeAnnouncement[] RoleWord(string key) {
+			if (!_roleWords.TryGetValue(key, out var parts))
+				_roleWords[key] = parts = new[] { new NodeAnnouncement(() => Loc.T("common.role." + key), kind: AnnouncementKinds.Role) };
+			return parts;
+		}
+
+		private static readonly System.Collections.Generic.Dictionary<string, NodeAnnouncement[]> _roleWords
+			= new System.Collections.Generic.Dictionary<string, NodeAnnouncement[]>();
 
 		public static readonly ControlType Button = new ControlType {
 			Key = "button",
