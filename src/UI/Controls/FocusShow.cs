@@ -37,7 +37,7 @@ namespace ATSAccessibility.UI.Controls {
 			// A hold button plays a hover sound of its own when the pointer comes over it (Point).
 			if (to is Eremite.ChargedButton hold && hold.mouseoverSound != null && !ReferenceEquals(to, _shown)) return;
 			try {
-				Eremite.MB.SoundsManager?.PlayButtonMouseoverSound();
+				if (!Quick(Eremite.MB.Sounds.ButtonMouseover, 1f)) Eremite.MB.SoundsManager?.PlayButtonMouseoverSound();
 			} catch (Exception e) {
 				Graph.GraphErrors.Report("hover sound threw: " + e.Message);
 			}
@@ -47,14 +47,34 @@ namespace ATSAccessibility.UI.Controls {
 		/// the other.</summary>
 		public static void Wrapped() {
 			try {
+				// The game has it far louder than its other menu sounds: at half.
+				if (Quick(Eremite.MB.Sounds.ObjectMark, 0.5f)) return;
 				var sounds = Eremite.MB.SoundsManager as SoundsManager;
 				if (sounds == null) return;
 				sounds.PlaySimpleEffect(sounds.buttonAudioSource, Eremite.MB.Sounds.ObjectMark);
-				// The game has it far louder than its other menu sounds. Each sound sets its own volume.
-				sounds.buttonAudioSource.volume *= 0.5f;
+				sounds.buttonAudioSource.volume *= 0.5f; // each sound sets its own volume
 			} catch (Exception e) {
 				Graph.GraphErrors.Report("wrap sound threw: " + e.Message);
 			}
+		}
+
+		// A game sound of the focus moving, played through the mod's own output (Audio.Cues) rather
+		// than Unity's, which comes tens of milliseconds behind the speech: at the volume the game
+		// gives it (its own, the effects slider, the master slider), cutting the last such sound as
+		// the game's one button source does. False when it cannot (no output, a clip whose samples
+		// cannot be read): the caller plays it through the game.
+		private static bool Quick(Eremite.Model.Sound.SoundModel model, float scale) {
+			var clip = model != null ? model.Clip : null;
+			if (clip == null || !Audio.Cues.Available) return false;
+			uint? buffer = Audio.Cues.Buffer("game/" + clip.name, () => {
+				var samples = new float[clip.samples * clip.channels];
+				return clip.GetData(samples, 0) ? (samples, clip.channels, clip.frequency) : ((float[])null, 1, 1);
+			});
+			if (buffer == null) return false;
+			if (Eremite.MB.SoundsManager is SoundsManager manager && manager.AreSoundsLocked) return true; // silent, as the game is
+			float gain = model.GetVolume() * Eremite.MB.ClientPrefsService.EffectsVolume.Value * AudioListener.volume * scale;
+			Audio.Cues.Fire(Audio.Cues.Interface, buffer, gain, model.GetPitch(), 0f);
+			return true;
 		}
 
 		/// <summary>The game object focus is on now, or null for none. Called every frame.</summary>

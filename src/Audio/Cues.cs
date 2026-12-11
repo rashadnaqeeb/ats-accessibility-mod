@@ -5,7 +5,8 @@ using Loadstar.Audio;
 
 namespace ATSAccessibility.Audio {
 	/// <summary>
-	/// The mod's own sounds (footsteps, the scanner's beep) through Loadstar's audio output: a
+	/// The mod's own sounds (footsteps, the scanner's beep), and the game's sounds of the focus
+	/// moving (FocusShow), through Loadstar's audio output: a
 	/// native mixer on its own thread with the shortest period the system gives, where Unity's
 	/// mixer adds tens of milliseconds between a key and its sound (in this game a buffer of 1024
 	/// frames, four deep). One planar space, the listener at its middle, and every cue fired
@@ -58,7 +59,7 @@ namespace ATSAccessibility.Audio {
 		}
 
 		/// <summary>The cues' ids: firing one again cuts its last sound.</summary>
-		public const ulong Footstep = 1, FootstepLayer = 2, ScannerBeep = 3;
+		public const ulong Footstep = 1, FootstepLayer = 2, ScannerBeep = 3, Interface = 4;
 
 		/// <summary>The buffer for <paramref name="key"/>, made by <paramref name="make"/> the first
 		/// time: interleaved samples, their channels and rate. Null when there is nothing to play (a
