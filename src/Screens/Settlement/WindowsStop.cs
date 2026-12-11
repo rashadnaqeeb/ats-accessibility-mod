@@ -123,7 +123,8 @@ namespace ATSAccessibility.Screens.Settlement {
 					else
 						foreach (var post in GameMB.BuildingsService.TradingPosts.Values)
 							if (at == null && post.IsFinished()) at = post;
-					if (at != null) GameMB.GameInputService.Pick(at);
+					// The handler's own test: in the game's demolish mode a pick destroys the building.
+					if (at != null && !GameMB.ModeService.BuildingDestructionMode.Value) GameMB.GameInputService.Pick(at);
 				}).WithThing(() => visit));
 		}
 
