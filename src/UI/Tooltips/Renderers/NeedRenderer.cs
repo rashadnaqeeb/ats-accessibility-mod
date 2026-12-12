@@ -126,7 +126,7 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 
 		// Where the need is fulfilled, in the game's own order of buildings: the houses a housing
 		// need names, the service buildings with a recipe for it, then any house or hearth that
-		// serves it. Only buildings this copy of the game has.
+		// serves it. Only buildings this copy of the game has, and that the game would name.
 		private static List<BuildingModel> ServedIn(NeedModel need) {
 			var found = new List<BuildingModel>();
 			var settings = GameData.Settings;
@@ -156,8 +156,18 @@ namespace ATSAccessibility.UI.Tooltips.Renderers {
 		}
 
 		private static void Add(List<BuildingModel> found, BuildingModel building) {
-			if (building == null || !building.isActive || !building.HasAccessTo()) return;
+			if (building == null || !building.isActive || !building.HasAccessTo() || !Shown(building)) return;
 			if (!found.Contains(building)) found.Add(building);
+		}
+
+		// The game's rule for naming a building as a source: some, such as the Holy Market rebuilt
+		// from a haunted ruin, it names only once the settlement has one.
+		private static bool Shown(BuildingModel building) {
+			switch (building.sourcePreviewMode) {
+				case GoodSourcePreviewMode.Never: return false;
+				case GoodSourcePreviewMode.Always: return true;
+				default: return GameData.InSettlement && GameMB.BuildingsService.HasAny(building);
+			}
 		}
 	}
 }
