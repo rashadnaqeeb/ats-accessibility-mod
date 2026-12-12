@@ -157,6 +157,11 @@ namespace ATSAccessibility.Screens.Buildings {
 		internal static NodeVtable Ingredient(IngredientSlot slot) {
 			Func<string> label = () => Loc.T("buildings.recipe.ingredient", new { goods = Allowed(slot.state) });
 			var node = ControlNodes.ButtonOrLine(slot.button, slot.button.enabled, label);
+			// A slot with nothing to choose opens nothing: Enter gives the stock instead.
+			if (!slot.button.enabled) node.OnActivate = () => {
+				var good = slot.GetGood();
+				if (good != null) Tts.Speak(Loc.T("economy.stored", new { amount = Eremite.GameMB.StorageService.Main.GetAmount(good.Name) }), interrupt: true);
+			};
 			return node.WithValue(() => Lacking(slot.highlight) ? Loc.T("buildings.cost.lacking") : null)
 				.WithValue(() => Choices(slot), live: false)
 				.WithThing(() => slot.GetGood());
