@@ -41,7 +41,6 @@
   "buildings.rainpunk.perk": "{level}. szint: {name}",
   "buildings.blight.fuel": "raktárban {goods}, {cysts}",
   "buildings.farm.build": "Építés: {building}",
-  "buildings.rainpunk.asked": "beállítva: {level}",
   "buildings.rainpunk.stopped": "Motorok leállítva",
   "buildings.upgrade.done": "Fejlesztve"
 }

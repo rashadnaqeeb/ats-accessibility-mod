@@ -42,7 +42,6 @@
   "buildings.rainpunk.perk": "Stufe {level}: {name}",
   "buildings.blight.fuel": "{goods} auf Lager, {cysts}",
   "buildings.farm.build": "{building} bauen",
-  "buildings.rainpunk.asked": "eingestellt auf {level}",
   "buildings.rainpunk.stopped": "Maschinen gestoppt",
   "buildings.upgrade.done": "Upgrade abgeschlossen"
 }

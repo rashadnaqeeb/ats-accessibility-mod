@@ -40,7 +40,6 @@
   "buildings.rainpunk.perk": "레벨 {level}: {name}",
   "buildings.blight.fuel": "재고 {goods}, {cysts}",
   "buildings.farm.build": "{building} 건설",
-  "buildings.rainpunk.asked": "설정 {level}",
   "buildings.rainpunk.stopped": "엔진 정지됨",
   "buildings.upgrade.done": "업그레이드 완료"
 }

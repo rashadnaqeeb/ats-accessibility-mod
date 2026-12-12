@@ -43,7 +43,6 @@
   "buildings.rainpunk.perk": "Livello {level}: {name}",
   "buildings.blight.fuel": "In deposito {goods}, {cysts}",
   "buildings.farm.build": "Costruisci {building}",
-  "buildings.rainpunk.asked": "impostato su {level}",
   "buildings.rainpunk.stopped": "Motori fermati",
   "buildings.upgrade.done": "Migliorato"
 }

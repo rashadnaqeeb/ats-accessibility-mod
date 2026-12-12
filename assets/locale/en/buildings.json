@@ -60,7 +60,6 @@
 	"buildings.rainpunk.blight": "@GameUI_RainpunkPanel_BlightBar_Tooltip_Header Blightrot Progress",
 	"buildings.blight.fuel": "{goods} in storage, {cysts}",
 	"buildings.farm.build": "Build {building}",
-	"buildings.rainpunk.asked": "set to {level}",
 	"buildings.rods.charge": "@GameUI_FuelRodPanel_Bar_Label Power left",
 	"buildings.section.rods": "@GameUI_FuelRodsPanel_Header Fuel Rod",
 	"buildings.rainpunk.stopped": "Engines stopped",

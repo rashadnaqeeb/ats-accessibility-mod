@@ -123,11 +123,20 @@ namespace ATSAccessibility.Screens.Buildings {
 		private static void Engine(GraphBuilder b, EnginePanel engine, int number) {
 			var gauge = engine.pressureButton;
 			// The game's own label carries the engine's name and the level it runs at, "Engine I
-			// (1/3)". The value is the level asked for, which is what the gauge sets.
+			// (1/3)". The value is the level asked for, which is what the gauge sets, and the perk
+			// that level adds.
 			Func<string> name = () => engine.labelText != null && !string.IsNullOrWhiteSpace(engine.labelText.text)
 				? engine.labelText.text
 				: Loc.T("buildings.rainpunk.engine", new { number });
-			Func<string> value = () => Loc.T("buildings.rainpunk.asked", new { level = Mathf.RoundToInt(engine.RequestedLevel) });
+			Func<string> value = () => {
+				int asked = Mathf.RoundToInt(engine.RequestedLevel);
+				int shown = 0;
+				foreach (var perk in engine.perksSlots) {
+					if (!GraphBuilderControls.Shown(perk) || ++shown != asked) continue;
+					return Spoken.Join(asked.ToString(), PerkOf(perk)?.DisplayName);
+				}
+				return asked.ToString();
+			};
 			// At either end the game takes the click and only plays its failed sound. Enter and
 			// Backspace say which end; Left and Right stay silent there, as on any value.
 			Action<bool> raise = told => {

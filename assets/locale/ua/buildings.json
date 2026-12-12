@@ -44,7 +44,6 @@
   "buildings.rainpunk.perk": "Рівень {level}: {name}",
   "buildings.blight.fuel": "У сховищі: {goods}, {cysts}",
   "buildings.farm.build": "Побудувати: {building}",
-  "buildings.rainpunk.asked": "встановлено {level}",
   "buildings.rainpunk.stopped": "Двигуни зупинено",
   "buildings.upgrade.done": "Покращено"
 }

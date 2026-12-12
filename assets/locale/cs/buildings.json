@@ -43,7 +43,6 @@
   "buildings.rainpunk.perk": "Úroveň {level}: {name}",
   "buildings.blight.fuel": "{goods} na skladě, {cysts}",
   "buildings.farm.build": "Postavit: {building}",
-  "buildings.rainpunk.asked": "nastaveno na {level}",
   "buildings.rainpunk.stopped": "Motory zastaveny",
   "buildings.upgrade.done": "Vylepšeno"
 }

@@ -41,7 +41,6 @@
   "buildings.rainpunk.perk": "等级 {level}：{name}",
   "buildings.blight.fuel": "库存 {goods}，{cysts}",
   "buildings.farm.build": "建造 {building}",
-  "buildings.rainpunk.asked": "设为 {level}",
   "buildings.rainpunk.stopped": "发动机已停止",
   "buildings.upgrade.done": "已升级"
 }

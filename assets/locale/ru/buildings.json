@@ -45,7 +45,6 @@
   "buildings.rainpunk.perk": "Уровень {level}: {name}",
   "buildings.blight.fuel": "{goods} на складе, {cysts}",
   "buildings.farm.build": "Построить: {building}",
-  "buildings.rainpunk.asked": "задан уровень {level}",
   "buildings.rainpunk.stopped": "Двигатели остановлены",
   "buildings.upgrade.done": "Улучшено"
 }

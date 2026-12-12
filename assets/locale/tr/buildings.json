@@ -41,7 +41,6 @@
   "buildings.rainpunk.perk": "Seviye {level}: {name}",
   "buildings.blight.fuel": "{goods} depoda, {cysts}",
   "buildings.farm.build": "İnşa et: {building}",
-  "buildings.rainpunk.asked": "ayarlanan: {level}",
   "buildings.rainpunk.stopped": "Motorlar durduruldu",
   "buildings.upgrade.done": "Yükseltildi"
 }

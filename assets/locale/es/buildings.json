@@ -42,7 +42,6 @@
   "buildings.rainpunk.perk": "Nivel {level}: {name}",
   "buildings.blight.fuel": "{goods} en el almacén, {cysts}",
   "buildings.farm.build": "Construir {building}",
-  "buildings.rainpunk.asked": "ajustado a {level}",
   "buildings.rainpunk.stopped": "Motores parados",
   "buildings.upgrade.done": "Mejorado"
 }

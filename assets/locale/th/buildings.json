@@ -41,7 +41,6 @@
   "buildings.rainpunk.perk": "เลเวล {level}: {name}",
   "buildings.blight.fuel": "มี {goods}, {cysts}",
   "buildings.farm.build": "สร้าง {building}",
-  "buildings.rainpunk.asked": "ตั้งไว้ที่ {level}",
   "buildings.rainpunk.stopped": "หยุดเครื่องยนต์แล้ว",
   "buildings.upgrade.done": "อัปเกรดแล้ว"
 }

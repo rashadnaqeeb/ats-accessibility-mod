@@ -43,7 +43,6 @@
   "buildings.rainpunk.perk": "Poziom {level}: {name}",
   "buildings.blight.fuel": "{goods} w magazynie, {cysts}",
   "buildings.farm.build": "Zbuduj: {building}",
-  "buildings.rainpunk.asked": "ustawiono na {level}",
   "buildings.rainpunk.stopped": "Silniki zatrzymane",
   "buildings.upgrade.done": "Ulepszono"
 }
