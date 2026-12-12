@@ -10,7 +10,7 @@ namespace ATSAccessibility.Map.Scanner {
 	/// Everything in the game's building list: finished buildings (category "buildings", by the
 	/// game's build menu category), construction sites ("construction"), and glade events, ruins
 	/// and the like ("relics", by the game's kind). A building is at its origin tile, where the
-	/// hearth key puts the cursor too.
+	/// hearth key puts the cursor too, unless that tile is not part of it (<see cref="Tools.Footprint.Landing(Building, Vector2Int)"/>).
 	/// </summary>
 	internal sealed class BuildingsBackend: IScanBackend, IScanStillThere {
 		private readonly SettlementScanner _scanner;
@@ -44,6 +44,7 @@ namespace ATSAccessibility.Map.Scanner {
 					Backend = this,
 					Data = building,
 					Position = SettlementScan.Pos(building.Field),
+					NearestTo = NearestOf(building),
 					Category = category,
 					Subcategory = sub,
 					ItemName = building.DisplayName,
@@ -57,7 +58,7 @@ namespace ATSAccessibility.Map.Scanner {
 			if (!Present(building)) return false;
 			if (!GameMB.BuildingsService.Buildings.TryGetValue(building.Id, out var live) || !ReferenceEquals(live, building)) return false;
 			if (CategoryOf(building) != entry.Category) return false; // a site that was finished since
-			entry.Position = SettlementScan.Pos(building.Field);      // a building that was moved
+			entry.Position = Place(building, cursor);                // a building that was moved
 			return true;
 		}
 
@@ -69,8 +70,16 @@ namespace ATSAccessibility.Map.Scanner {
 		internal static ScanPos? At(Building building) {
 			if (!Present(building)) return null;
 			if (!GameMB.BuildingsService.Buildings.TryGetValue(building.Id, out var live) || !ReferenceEquals(live, building)) return null;
-			return SettlementScan.Pos(building.Field);
+			return Place(building, null);
 		}
+
+		/// <summary>Where the cursor goes for a building, from a tile or else from the cursor.</summary>
+		internal static ScanPos Place(Building building, ScanPos? from)
+			=> SettlementScan.Pos(from != null
+				? Tools.Footprint.Landing(building, SettlementScan.Field(from.Value))
+				: Tools.Footprint.Landing(building));
+
+		internal static System.Func<ScanPos, ScanPos> NearestOf(Building building) => to => Place(building, to);
 	}
 
 	/// <summary>
@@ -176,6 +185,7 @@ namespace ATSAccessibility.Map.Scanner {
 			Backend = this,
 			Data = building,
 			Position = SettlementScan.Pos(building.Field),
+			NearestTo = BuildingsBackend.NearestOf(building),
 			Category = SettlementScanner.Attention,
 			Subcategory = problem,
 			SubcategoryOnly = problem != ScanTaxonomy.All,
@@ -186,7 +196,7 @@ namespace ATSAccessibility.Map.Scanner {
 		public bool Validate(ScanEntry entry, ScanPos? cursor) {
 			var building = (Building)entry.Data;
 			if (!BuildingsBackend.Present(building) || !Has(building, entry.Subcategory)) return false;
-			entry.Position = SettlementScan.Pos(building.Field);
+			entry.Position = BuildingsBackend.Place(building, cursor);
 			return true;
 		}
 

@@ -34,7 +34,7 @@ namespace ATSAccessibility.Map.Tools {
 
 		// The way to the building, by the same steps the direction is counted in.
 		private static int Steps(Vector2Int from, Building building) {
-			Vector2Int way = building.Field - from;
+			Vector2Int way = Footprint.Landing(building, from) - from;
 			return Mathf.Abs(way.x) + Mathf.Abs(way.y);
 		}
 
@@ -54,7 +54,7 @@ namespace ATSAccessibility.Map.Tools {
 			}
 			string all = Loc.T("maptools.blight.total", new { total, percent = GameMB.BlightService.GetPredictedPercentageCorruption().RoundToPerc() });
 			return nearest == null ? all
-				: Spoken.Join(nearest.Owner.DisplayName, Cysts(nearest), Way.Between(tile.Position, nearest.Owner.Field)) + ". " + all;
+				: Spoken.Join(nearest.Owner.DisplayName, Cysts(nearest), Way.Between(tile.Position, Footprint.Landing(nearest.Owner, tile.Position))) + ". " + all;
 		}
 
 		private static string Cysts(BuildingBlight blight) {
@@ -83,7 +83,7 @@ namespace ATSAccessibility.Map.Tools {
 				if (nearest == null || Steps(tile.Position, workshop) < Steps(tile.Position, nearest)) nearest = workshop;
 			}
 			return nearest == null ? Loc.T("maptools.engines.none_running")
-				: Spoken.Join(nearest.DisplayName, Way.Between(tile.Position, nearest.Field));
+				: Spoken.Join(nearest.DisplayName, Way.Between(tile.Position, Footprint.Landing(nearest, tile.Position)));
 		}
 
 		// Asked to run, as the panel's Stop button counts it: an engine waiting for water too.

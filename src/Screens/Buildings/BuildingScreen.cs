@@ -100,7 +100,7 @@ namespace ATSAccessibility.Screens.Buildings {
 			var map = ATSAccessibility.Map.SettlementMap.Cursor;
 			var tile = map?.Tile;
 			if (map != null && building != null && (tile == null || tile.Hidden || !ReferenceEquals(tile.Building, building)))
-				map.JumpTo(building.Field, announce: false);
+				map.JumpTo(ATSAccessibility.Map.Tools.Footprint.Landing(building), announce: false);
 			base.Close(panel);
 			if (!IsShown(panel)) panel.PlayHideSound();
 		}

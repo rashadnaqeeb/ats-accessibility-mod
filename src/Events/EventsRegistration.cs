@@ -61,7 +61,9 @@ namespace ATSAccessibility.Events {
 				Tts.Speak(Loc.T("events.history.no_place"), interrupt: true);
 				return;
 			}
-			Scanners.Settlement.JumpCursor(SettlementScan.Pos(new Vector2Int(place.Value.X, place.Value.Y)));
+			var tile = new Vector2Int(place.Value.X, place.Value.Y);
+			var cursor = Map.SettlementMap.Cursor;
+			Scanners.Settlement.JumpCursor(SettlementScan.Pos(Map.Tools.Footprint.Landing(tile, cursor != null ? cursor.Position : tile)));
 		}
 	}
 }

@@ -36,6 +36,45 @@ namespace ATSAccessibility.Map.Tools {
 	/// is already on the grid, and the player must not hear its name.
 	/// </summary>
 	internal static class Footprint {
+		/// <summary>The tile to put the cursor on to reach a building from a tile: its corner, the
+		/// tile the game places it by, which jumps have always landed on. A building of irregular
+		/// shape that is turned (a Leatherworker, a Shelter) can leave that corner empty; then its
+		/// own tile nearest the one given.</summary>
+		public static Vector2Int Landing(Building building, Vector2Int from) {
+			var origin = building.Field;
+			IMapObject shape = building;
+			if (!shape.HasUnregularGrid() || shape.BlocksField(0, 0, building.Rotation, building.IsMirrored)) return origin;
+			var size = building.Size;
+			var best = origin;
+			int bestDistance = int.MaxValue;
+			for (int i = 0; i < size.x; i++) {
+				for (int j = 0; j < size.y; j++) {
+					if (!shape.BlocksField(i, j, building.Rotation, building.IsMirrored)) continue;
+					var tile = new Vector2Int(origin.x + i, origin.y + j);
+					int distance = Mathf.Abs(tile.x - from.x) + Mathf.Abs(tile.y - from.y);
+					if (distance >= bestDistance) continue;
+					bestDistance = distance;
+					best = tile;
+				}
+			}
+			return best;
+		}
+
+		/// <summary>The same, from where the map's cursor is.</summary>
+		public static Vector2Int Landing(Building building) {
+			var cursor = SettlementMap.Cursor;
+			return Landing(building, cursor != null ? cursor.Position : building.Field);
+		}
+
+		/// <summary>A place kept as a building's corner (an event's), moved onto the building when
+		/// the corner is not part of it.</summary>
+		public static Vector2Int Landing(Vector2Int place, Vector2Int from) {
+			if (GameMB.MapService.GetObjectOn(place) is Building) return place;
+			foreach (var building in GameMB.BuildingsService.Buildings.Values)
+				if (building != null && !building.Destroyed && building.Field == place) return Landing(building, from);
+			return place;
+		}
+
 		/// <summary>The game's answer for the building where it stands now.</summary>
 		public static Verdict Check(Building ghost) {
 			var origin = ghost.Field;

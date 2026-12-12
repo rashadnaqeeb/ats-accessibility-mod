@@ -110,7 +110,7 @@ namespace ATSAccessibility.Screens.Settlement {
 				Close();
 				return;
 			}
-			var position = SettlementScan.Pos(building.Field);
+			var position = SettlementScan.Pos(Map.Tools.Footprint.Landing(building));
 			_jumped = true;
 			Map.SettlementMap.Screen?.OnReturn(() => Scanners.Settlement.JumpCursor(position));
 			Close();

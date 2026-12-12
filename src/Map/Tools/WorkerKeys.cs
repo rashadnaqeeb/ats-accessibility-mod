@@ -427,7 +427,7 @@ namespace ATSAccessibility.Map.Tools {
 			_visited = next;
 			_visitedName = next.DisplayName;
 			_visitedField = next.Field;
-			SettlementMap.Cursor.JumpTo(next.Field, announce: false);
+			SettlementMap.Cursor.JumpTo(Footprint.Landing(next), announce: false);
 			MapToolsRegistration.Say(Loc.T("maptools.workers.visit", new { name = next.DisplayName, summary = SummaryOf(next) }));
 		}
 
