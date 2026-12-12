@@ -45,6 +45,7 @@
   "buildings.blight.fuel": "{goods} на складе, {cysts}",
   "buildings.farm.build": "Построить: {building}",
   "buildings.rainpunk.rate": "{amount} в минуту",
+  "buildings.rainpunk.idle": "не работает",
   "buildings.rainpunk.stopped": "Двигатели остановлены",
   "buildings.upgrade.done": "Улучшено"
 }

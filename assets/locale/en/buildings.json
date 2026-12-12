@@ -60,6 +60,7 @@
 	"buildings.blight.fuel": "{goods} in storage, {cysts}",
 	"buildings.farm.build": "Build {building}",
 	"buildings.rainpunk.rate": "{amount} per minute",
+	"buildings.rainpunk.idle": "not running",
 	"buildings.rods.charge": "@GameUI_FuelRodPanel_Bar_Label Power left",
 	"buildings.section.rods": "@GameUI_FuelRodsPanel_Header Fuel Rod",
 	"buildings.rainpunk.stopped": "Engines stopped",

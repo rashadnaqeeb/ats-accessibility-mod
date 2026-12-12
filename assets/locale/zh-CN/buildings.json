@@ -41,6 +41,7 @@
   "buildings.blight.fuel": "库存 {goods}，{cysts}",
   "buildings.farm.build": "建造 {building}",
   "buildings.rainpunk.rate": "每分钟 {amount}",
+  "buildings.rainpunk.idle": "未运行",
   "buildings.rainpunk.stopped": "发动机已停止",
   "buildings.upgrade.done": "已升级"
 }

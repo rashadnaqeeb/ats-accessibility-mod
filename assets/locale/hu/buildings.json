@@ -41,6 +41,7 @@
   "buildings.blight.fuel": "raktárban {goods}, {cysts}",
   "buildings.farm.build": "Építés: {building}",
   "buildings.rainpunk.rate": "percenként {amount}",
+  "buildings.rainpunk.idle": "nem működik",
   "buildings.rainpunk.stopped": "Motorok leállítva",
   "buildings.upgrade.done": "Fejlesztve"
 }

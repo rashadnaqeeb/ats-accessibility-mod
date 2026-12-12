@@ -41,6 +41,7 @@
   "buildings.blight.fuel": "在庫 {goods}、{cysts}",
   "buildings.farm.build": "{building}を建設",
   "buildings.rainpunk.rate": "毎分 {amount}",
+  "buildings.rainpunk.idle": "停止中",
   "buildings.rainpunk.stopped": "エンジンを停止",
   "buildings.upgrade.done": "アップグレード完了"
 }

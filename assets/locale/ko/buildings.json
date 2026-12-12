@@ -40,6 +40,7 @@
   "buildings.blight.fuel": "재고 {goods}, {cysts}",
   "buildings.farm.build": "{building} 건설",
   "buildings.rainpunk.rate": "분당 {amount}",
+  "buildings.rainpunk.idle": "작동 안 함",
   "buildings.rainpunk.stopped": "엔진 정지됨",
   "buildings.upgrade.done": "업그레이드 완료"
 }

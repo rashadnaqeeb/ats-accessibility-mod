@@ -43,6 +43,7 @@
   "buildings.blight.fuel": "{goods} na skladě, {cysts}",
   "buildings.farm.build": "Postavit: {building}",
   "buildings.rainpunk.rate": "{amount} za minutu",
+  "buildings.rainpunk.idle": "neběží",
   "buildings.rainpunk.stopped": "Motory zastaveny",
   "buildings.upgrade.done": "Vylepšeno"
 }

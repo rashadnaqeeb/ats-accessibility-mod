@@ -43,6 +43,7 @@
   "buildings.blight.fuel": "In deposito {goods}, {cysts}",
   "buildings.farm.build": "Costruisci {building}",
   "buildings.rainpunk.rate": "{amount} al minuto",
+  "buildings.rainpunk.idle": "fermo",
   "buildings.rainpunk.stopped": "Motori fermati",
   "buildings.upgrade.done": "Migliorato"
 }

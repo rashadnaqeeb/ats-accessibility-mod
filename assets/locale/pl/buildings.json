@@ -43,6 +43,7 @@
   "buildings.blight.fuel": "{goods} w magazynie, {cysts}",
   "buildings.farm.build": "Zbuduj: {building}",
   "buildings.rainpunk.rate": "{amount} na minutę",
+  "buildings.rainpunk.idle": "nie działa",
   "buildings.rainpunk.stopped": "Silniki zatrzymane",
   "buildings.upgrade.done": "Ulepszono"
 }

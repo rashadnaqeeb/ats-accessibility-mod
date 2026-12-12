@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Text.RegularExpressions;
 using ATSAccessibility.Screens.Economy;
 using ATSAccessibility.UI;
 using ATSAccessibility.UI.Controls;
@@ -132,12 +133,14 @@ namespace ATSAccessibility.Screens.Buildings {
 
 		private static void Engine(GraphBuilder b, EnginePanel engine, int number) {
 			var gauge = engine.pressureButton;
-			// The game's own label carries the engine's name and the level it runs at, "Engine I
-			// (1/3)". The value is the level asked for, which is what the gauge sets, and the perk of
-			// that level and what it does.
-			Func<string> name = () => engine.labelText != null && !string.IsNullOrWhiteSpace(engine.labelText.text)
-				? engine.labelText.text
-				: Loc.T("buildings.rainpunk.engine", new { number });
+			// The game's own label is the engine's name and a counter, "Engine I (1/3)": the level it
+			// runs at and its highest. The counter goes: the value is the level asked for, which is
+			// what the gauge sets, with the perk of that level and what it does; the description is
+			// what the engine does now.
+			Func<string> name = () => {
+				string label = engine.labelText != null ? Counter.Replace(engine.labelText.text ?? "", "").Trim() : "";
+				return label.Length > 0 ? label : Loc.T("buildings.rainpunk.engine", new { number });
+			};
 			Func<string> value = () => {
 				int asked = Mathf.RoundToInt(engine.RequestedLevel);
 				int shown = 0;
@@ -163,8 +166,53 @@ namespace ATSAccessibility.Screens.Buildings {
 			node.StateText = ControlNodes.Unrefused(value);
 			node.OnActivate = () => raise(true);
 			node.OnSecondary = () => lower(true);
-			if (engine.usageTooltipTrigger != null) node.WithControlDetails(engine.usageTooltipTrigger);
+			node.With(GraphNodes.TooltipPart(() => Running(engine)));
+			if (engine.usageTooltipTrigger != null) node.OnDetails = Details.OfControl(engine.usageTooltipTrigger);
 			b.AddItem(ControlNodes.Id(gauge), node);
+		}
+
+		// The counter at the end of an engine's label, in round or full-width brackets.
+		private static readonly Regex Counter = new Regex(@"\s*[(（][^(（]*/[^(（]*[)）]\s*$");
+
+		// What an engine does now: the perk of each level it runs at, added up where two levels
+		// give the same one, and the water it uses.
+		private static string Running(EnginePanel engine) {
+			var workshop = engine.workshop;
+			var state = engine.state;
+			if (workshop == null || state == null) return null;
+			if (state.level <= 0) return state.requestedLevel > 0 ? Loc.T("buildings.rainpunk.idle") : null;
+			var perks = new List<BuildingPerkModel>();
+			var counts = new List<int>();
+			foreach (var level in workshop.model.GetRainpunkLevelsFor(state.index)) {
+				if (level.level > state.level) continue;
+				var perk = GameMB.RainpunkService.GetPerkFor(workshop, state.index, level);
+				if (perk == null) continue;
+				int at = perks.IndexOf(perk);
+				if (at >= 0) { counts[at]++; continue; }
+				perks.Add(perk);
+				counts.Add(1);
+			}
+			var parts = new List<string>();
+			for (int i = 0; i < perks.Count; i++) {
+				var perk = perks[i];
+				string amount = Times(EffectFacts.OneLine(EffectFacts.Try(() => perk.GetAmountText())), counts[i]);
+				parts.Add(string.IsNullOrEmpty(amount) ? perk.DisplayName : perk.DisplayName + " " + amount);
+			}
+			float perMinute = workshop.model.GetEngineFor(state.index).waterPerSec * workshop.GetEngineCurrentLevel(state.index) * 60f;
+			parts.Add(Loc.T("buildings.rainpunk.rate", new { amount = Mathf.Round(perMinute * 10f) / 10f }));
+			return Spoken.Join(parts);
+		}
+
+		// An amount ("+50%") as many times over: the number in it multiplied.
+		private static string Times(string amount, int times) {
+			if (string.IsNullOrEmpty(amount) || times == 1) return amount;
+			var number = Regex.Match(amount, @"\d+(?:[.,]\d+)?");
+			if (!number.Success) return amount;
+			bool comma = number.Value.Contains(",");
+			float value = float.Parse(number.Value.Replace(',', '.'), System.Globalization.CultureInfo.InvariantCulture) * times;
+			string text = value.ToString(System.Globalization.CultureInfo.InvariantCulture);
+			if (comma) text = text.Replace('.', ',');
+			return amount.Substring(0, number.Index) + text + amount.Substring(number.Index + number.Length);
 		}
 
 		// The perk an engine level gives in this workshop, asked the way the slot itself asks.

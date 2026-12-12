@@ -41,6 +41,7 @@
   "buildings.blight.fuel": "มี {goods}, {cysts}",
   "buildings.farm.build": "สร้าง {building}",
   "buildings.rainpunk.rate": "นาทีละ {amount}",
+  "buildings.rainpunk.idle": "ไม่ทำงาน",
   "buildings.rainpunk.stopped": "หยุดเครื่องยนต์แล้ว",
   "buildings.upgrade.done": "อัปเกรดแล้ว"
 }
