@@ -36,10 +36,12 @@ namespace ATSAccessibility.Dev {
 	///
 	/// 4. A failed compile leaves nothing broken behind. It stops halfway through building its
 	///    class, and the dynamic assembly it started then holds an unfinished type, on which
-	///    <c>Assembly.GetTypes</c> throws for good. Anything that scans every loaded assembly's
-	///    types trips over it: the game's Quantum Console does when the main menu loads, and the
-	///    game reports a crash. After each failed compile <see cref="MendAssemblies"/> finishes
-	///    such a type or, failing that, drops it from its module.
+	///    <c>Assembly.GetTypes</c> throws for good, or, once a failed attempt to finish it marked
+	///    it done, lists as null. Anything that scans every loaded assembly's types trips over it:
+	///    the game's Quantum Console does when the main menu loads, and the game reports a crash;
+	///    the pathfinder does when a settlement loads, and the settlement never finishes loading.
+	///    After each failed compile <see cref="MendAssemblies"/> finishes such a type or, failing
+	///    that, drops it from its module.
 	///
 	/// Main thread only, except <see cref="Interrupt"/> and the counters.
 	/// </summary>
@@ -185,7 +187,11 @@ namespace ATSAccessibility.Dev {
 			}
 			string diagnostics = _report.ToString().Trim();
 			_report.GetStringBuilder().Length = 0;
-			if (remainder != null) { error = "[compile] incomplete input (an unclosed bracket, brace or string?)"; return null; }
+			if (remainder != null) {
+				error = "[compile] incomplete input (an unclosed bracket, brace or string?)";
+				MendAssemblies();
+				return null;
+			}
 			if (method == null) {
 				// Errors, or nothing runnable (a using directive, which may still warn).
 				if (diagnostics.Length > 0) error = "[compile] " + diagnostics;
@@ -240,7 +246,7 @@ namespace ATSAccessibility.Dev {
 				int count = (int)ModuleTypeCount.GetValue(builder);
 				int kept = 0;
 				for (int i = 0; types != null && i < count; i++)
-					if (types[i] != null && types[i].IsCreated()) types[kept++] = types[i];
+					if (Finished(types[i])) types[kept++] = types[i];
 				for (int i = kept; types != null && i < count; i++) types[i] = null;
 				ModuleTypeCount.SetValue(builder, kept);
 			}
@@ -249,11 +255,24 @@ namespace ATSAccessibility.Dev {
 			return false;
 		}
 
+		// Every type listed, none of them null: a type whose finishing failed lists as null.
 		private static bool Whole(Assembly asm) {
 			try {
-				asm.GetTypes();
+				foreach (var type in asm.GetTypes())
+					if (type == null) return false;
 				return true;
 			} catch (ReflectionTypeLoadException) {
+				return false;
+			}
+		}
+
+		// Finished into a real type. CreateType on a finished one answers what it made, which is
+		// null when making it failed.
+		private static bool Finished(System.Reflection.Emit.TypeBuilder type) {
+			if (type == null || !type.IsCreated()) return false;
+			try {
+				return type.CreateType() != null;
+			} catch {
 				return false;
 			}
 		}
