@@ -66,6 +66,8 @@ namespace ATSAccessibility.Screens.Settlement {
 				() => model.CanConstruct() && Press.Usable(slot.button), pressWhenDisabled: true);
 			node.WithValue(() => Cost(model), live: false);
 			node.With(new NodeAnnouncement(() => Built(model), kind: AnnouncementKinds.Value));
+			// "Size: 3x2", the encyclopedia's own sentence.
+			node.With(new NodeAnnouncement(() => GameData.Text("GameUI_BuildingPreview_Size", model.size.x, model.size.y).TrimEnd('.')));
 			// The glow the menu puts on a building unlocked since it was last looked at.
 			node.With(new NodeAnnouncement(() => GameMB.GameContentService.NewBuildings.Contains(model) ? Loc.T("settlement.build.new") : null));
 			// Why the game will not build it (its limit is reached), after "disabled".
