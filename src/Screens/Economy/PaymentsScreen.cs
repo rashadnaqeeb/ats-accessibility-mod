@@ -13,9 +13,9 @@ using Eremite.View.Popups.Recipes;
 
 namespace ATSAccessibility.Screens.Economy {
 	/// <summary>
-	/// The payments window: what the settlement owes. The stops:
-	/// what the collector says, the payments. Focus starts in the
-	/// payments, on a line that says how many are due, or the game's own "no payments" text.
+	/// The payments window: what the settlement owes. One stop: what the collector says, then a
+	/// line that says how many payments are due, or the game's own "no payments" text, then the
+	/// payments.
 	///
 	/// A payment is a tree group: what is owed, what it is and to whom, when it is due. Inside are
 	/// the slot's Pay button, its automatic payment dropdown and the penalty.
@@ -30,13 +30,9 @@ namespace ATSAccessibility.Screens.Economy {
 
 		public PaymentsScreen() : base(titleKey: "economy.payments.title", close: p => p.hideButton) { }
 
-		public override object InitialFocusStop => "dialogue";
-
 		protected override void Build(GraphBuilder b, PaymentsPopup popup) {
-			b.BeginStop("dialogue");
-			b.Dialogue(popup, "Dialogue With Title");
-
 			b.BeginStop(PaymentsStop);
+			b.Dialogue(popup, "Dialogue With Title");
 			// Always there, under one id: where focus lands when the last payment goes.
 			b.Line("economy:payments:due", () => GraphBuilderControls.Shown(popup.noPaymentsText)
 				? popup.noPaymentsText.text
