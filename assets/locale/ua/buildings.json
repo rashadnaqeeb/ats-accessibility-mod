@@ -45,6 +45,7 @@
   "buildings.farm.build": "Побудувати: {building}",
   "buildings.rainpunk.rate": "за хвилину {amount}",
   "buildings.rainpunk.idle": "не працює",
+  "buildings.rainpunk.total": "усього {amount}",
   "buildings.rainpunk.stopped": "Двигуни зупинено",
   "buildings.upgrade.done": "Покращено"
 }

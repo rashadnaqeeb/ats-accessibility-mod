@@ -1591,6 +1591,7 @@
     "one": "{count} Drizzlewing Nest (Small)",
     "other": "{count} Drizzlewing Nests (Small)"
   },
+  "9e6830f2849e85f3": "{amount} total",
   "9e8b9f38e9341a3c": "{species}, {count} free",
   "9ed1273e9b5a5579": "Press",
   "9eeef6c9c0158fd8": "Welcome to Against the Storm! You are now in tutorial mode. I highly recommend that you read the mod-specific tutorial, which goes much more in depth than these small boxes would allow for. It can be found by pressing {menu}, then {help}, then {tutorial}. Also helpful is the mod's context-sensitive list of available keystrokes, always accessible by pressing {keylist}. Now, explore your new settlement with the arrow keys.",

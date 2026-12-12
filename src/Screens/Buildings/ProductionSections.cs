@@ -174,8 +174,8 @@ namespace ATSAccessibility.Screens.Buildings {
 		// The counter at the end of an engine's label, in round or full-width brackets.
 		private static readonly Regex Counter = new Regex(@"\s*[(（][^(（]*/[^(（]*[)）]\s*$");
 
-		// What an engine does now: the perk of each level it runs at, added up where two levels
-		// give the same one, and the water it uses.
+		// What an engine does now: the perk of each level it runs at, as a total ("Low Strain +10
+		// total") so that it is not heard as the level's own amount again, and the water it uses.
 		private static string Running(EnginePanel engine) {
 			var workshop = engine.workshop;
 			var state = engine.state;
@@ -196,7 +196,8 @@ namespace ATSAccessibility.Screens.Buildings {
 			for (int i = 0; i < perks.Count; i++) {
 				var perk = perks[i];
 				string amount = Times(EffectFacts.OneLine(EffectFacts.Try(() => perk.GetAmountText())), counts[i]);
-				parts.Add(string.IsNullOrEmpty(amount) ? perk.DisplayName : perk.DisplayName + " " + amount);
+				parts.Add(string.IsNullOrEmpty(amount) ? perk.DisplayName
+					: perk.DisplayName + " " + Loc.T("buildings.rainpunk.total", new { amount }));
 			}
 			float perMinute = workshop.model.GetEngineFor(state.index).waterPerSec * workshop.GetEngineCurrentLevel(state.index) * 60f;
 			parts.Add(Loc.T("buildings.rainpunk.rate", new { amount = Mathf.Round(perMinute * 10f) / 10f }));

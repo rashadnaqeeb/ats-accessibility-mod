@@ -42,6 +42,7 @@
   "buildings.farm.build": "İnşa et: {building}",
   "buildings.rainpunk.rate": "dakikada {amount}",
   "buildings.rainpunk.idle": "çalışmıyor",
+  "buildings.rainpunk.total": "toplam {amount}",
   "buildings.rainpunk.stopped": "Motorlar durduruldu",
   "buildings.upgrade.done": "Yükseltildi"
 }

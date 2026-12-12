@@ -42,6 +42,7 @@
   "buildings.farm.build": "建造 {building}",
   "buildings.rainpunk.rate": "每分钟 {amount}",
   "buildings.rainpunk.idle": "未运行",
+  "buildings.rainpunk.total": "共 {amount}",
   "buildings.rainpunk.stopped": "发动机已停止",
   "buildings.upgrade.done": "已升级"
 }

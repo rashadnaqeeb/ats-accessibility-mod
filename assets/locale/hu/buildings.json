@@ -42,6 +42,7 @@
   "buildings.farm.build": "Építés: {building}",
   "buildings.rainpunk.rate": "percenként {amount}",
   "buildings.rainpunk.idle": "nem működik",
+  "buildings.rainpunk.total": "összesen {amount}",
   "buildings.rainpunk.stopped": "Motorok leállítva",
   "buildings.upgrade.done": "Fejlesztve"
 }

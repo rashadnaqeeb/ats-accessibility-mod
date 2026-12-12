@@ -42,6 +42,7 @@
   "buildings.farm.build": "Construire : {building}",
   "buildings.rainpunk.rate": "{amount} par minute",
   "buildings.rainpunk.idle": "à l’arrêt",
+  "buildings.rainpunk.total": "{amount} au total",
   "buildings.rainpunk.stopped": "Moteurs arrêtés",
   "buildings.upgrade.done": "Amélioration achetée"
 }
