@@ -113,6 +113,7 @@
   "0a5f147c26dbd591": "Periodically, you'll be assigned new orders from the Citadel. Press {open} on the map to check the new objectives.",
   "0ac2a1575bd99938": "Custom scanner categories, world map",
   "0ac9d728d7465ab9": "losses: {count}",
+  "0b2bd966bb5034b6": "{reason}, nearest {way}",
   "0c15009f2440d1f2": {
     "one": "{count} Royal Treasure Stag",
     "other": "{count} Royal Treasure Stags"

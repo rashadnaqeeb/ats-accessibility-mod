@@ -752,6 +752,7 @@
   "maptools.range.housed": "34e2bcaaee4c0e64 457d414e49c08339",
   "maptools.range.institutions": "f109c9e6dea18565 dc80bad0c318295f",
   "maptools.range.nearby": "8febed5f4e9d601f b8be6de7f3f624ca",
+  "maptools.range.nearest_fit": "0b2bd966bb5034b6 1c54e9e53b7fc14e",
   "maptools.range.no_buildings": "22cbefe712c3ea64 87ddcddab284ca6c",
   "maptools.range.no_deposits": "74da314917de9767 d3b32453ede3c954",
   "maptools.range.no_farms": "692f3a32232aad99 1d92c6ce7dc58218",

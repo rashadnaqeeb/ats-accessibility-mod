@@ -121,6 +121,7 @@
   "maptools.range.fertile_soil": "肥沃な土壌 {count}タイル",
   "maptools.range.no_fertile_soil": "範囲内に肥沃な土壌なし",
   "maptools.range.reach": "{name}、{way}",
+  "maptools.range.nearest_fit": "{reason}、最寄り {way}",
   "maptools.range.no_farms": "範囲内に農園なし",
   "maptools.range.nothing": "建物も資源もなし",
   "maptools.range.supplier": "{name}：{goods}、{way}",

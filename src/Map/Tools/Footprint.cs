@@ -125,6 +125,45 @@ namespace ATSAccessibility.Map.Tools {
 			}
 		}
 
+		/// <summary>For a mine or a geyser pump: the nearest corner tile from which the game would
+		/// take it, trying every spot that puts it on ore it can mine or over a free geyser. False
+		/// for other buildings or when there is none.</summary>
+		public static bool NearestFit(Building ghost, Vector2Int from, out Vector2Int found) {
+			found = from;
+			var size = ghost.Size;
+			var corners = new HashSet<Vector2Int>();
+			switch (ghost) {
+				case Mine mine:
+					foreach (var ore in GameMB.OreService.Ore.Values)
+						if (ore != null && mine.CanGather(ore.Model))
+							AddCorners(corners, ore.Field, Vector2Int.one, size);
+					break;
+				case Extractor _: {
+					var springs = GameMB.SpringsService;
+					foreach (var spring in springs.Springs.Values)
+						if (spring != null && spring.State.isAvailable && spring.State.extractor == 0)
+							AddCorners(corners, spring.Field, spring.Size, size);
+					break;
+				}
+				default: return false;
+			}
+			var order = new List<Vector2Int>(corners);
+			order.Sort((a, b) => (a - from).sqrMagnitude.CompareTo((b - from).sqrMagnitude));
+			foreach (var corner in order) {
+				if (!CheckAt(ghost, corner).Fits) continue;
+				found = corner;
+				return true;
+			}
+			return false;
+		}
+
+		// Every corner that makes a building of the given size overlap the object.
+		private static void AddCorners(HashSet<Vector2Int> corners, Vector2Int field, Vector2Int objectSize, Vector2Int size) {
+			for (int x = field.x - size.x + 1; x < field.x + objectSize.x; x++)
+				for (int y = field.y - size.y + 1; y < field.y + objectSize.y; y++)
+					corners.Add(new Vector2Int(x, y));
+		}
+
 		// A tile the building itself turns down (Building.CanBePlacedOn and its overrides).
 		private static Refusal SelfRefusal(Building ghost, Field field) {
 			if (!ghost.BuildingModel.allowedTerrains.Contains(field.Type)) return Refusal.Ground;

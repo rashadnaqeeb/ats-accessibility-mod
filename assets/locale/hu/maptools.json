@@ -120,6 +120,7 @@
   "maptools.range.fertile_soil": "{count} termőföld",
   "maptools.range.no_fertile_soil": "Nincs termőföld hatótávon belül",
   "maptools.range.reach": "{name}, {way}",
+  "maptools.range.nearest_fit": "{reason}, legközelebbi {way}",
   "maptools.range.no_farms": "Nincs farm hatótávon belül",
   "maptools.range.nothing": "Nincs épület vagy nyersanyag",
   "maptools.range.supplier": "{name}: {goods}, {way}",

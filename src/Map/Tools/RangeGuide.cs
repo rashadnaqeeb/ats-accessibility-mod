@@ -59,7 +59,13 @@ namespace ATSAccessibility.Map.Tools {
 		/// <paramref name="ghost"/> is the game's live placement object, off the grid, with its
 		/// field, rotation and size already where the player's cursor is.</summary>
 		public static string ForPlacement(Building ghost, Verdict verdict) {
-			if (!verdict.Fits) return Footprint.Reason(verdict);
+			if (!verdict.Fits) {
+				string reason = Footprint.Reason(verdict);
+				if ((verdict.Why == Refusal.NeedsOre || verdict.Why == Refusal.NeedsSpring)
+					&& Footprint.NearestFit(ghost, SettlementMap.Cursor.Position, out var spot))
+					return Loc.T("maptools.range.nearest_fit", new { reason, way = WayTo(spot) });
+				return reason;
+			}
 			switch (ghost) {
 				case Camp camp: return CampText(camp);
 				case GathererHut hut: return DepositsText(hut);

@@ -155,6 +155,8 @@
 	"maptools.range.no_fertile_soil": "No fertile soil in range",
 	"_maptools.range.reach": "A building that reaches the tile, or a hearth a building stands in, with the way to it.",
 	"maptools.range.reach": "{name}, {way}",
+	"_maptools.range.nearest_fit": "A mine or geyser pump that does not fit where it stands: why, then the way to the nearest spot it fits.",
+	"maptools.range.nearest_fit": "{reason}, nearest {way}",
 	"maptools.range.no_farms": "No farms in range",
 	"maptools.range.nothing": "No building or resource",
 	"_maptools.range.supplier": "A nearby building that can supply a producer: its name, the goods it gives (a list), and the way to it.",

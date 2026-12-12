@@ -126,6 +126,7 @@
   "maptools.range.fertile_soil": "Tierra fértil: {count}",
   "maptools.range.no_fertile_soil": "No hay tierra fértil al alcance",
   "maptools.range.reach": "{name}, {way}",
+  "maptools.range.nearest_fit": "{reason}, más cercano {way}",
   "maptools.range.no_farms": "No hay granjas al alcance",
   "maptools.range.nothing": "No hay edificio ni recurso",
   "maptools.range.supplier": "{name}: {goods}, {way}",

@@ -133,6 +133,7 @@
   "maptools.range.fertile_soil": "úrodná půda: {count}",
   "maptools.range.no_fertile_soil": "V dosahu není žádná úrodná půda",
   "maptools.range.reach": "{name}, {way}",
+  "maptools.range.nearest_fit": "{reason}, nejbližší {way}",
   "maptools.range.no_farms": "V dosahu nejsou žádné farmy",
   "maptools.range.nothing": "Žádná budova ani surovina",
   "maptools.range.supplier": "{name}: {goods}, {way}",

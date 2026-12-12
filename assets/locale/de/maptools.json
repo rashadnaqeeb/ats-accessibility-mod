@@ -127,6 +127,7 @@
   "maptools.range.fertile_soil": "Nährboden: {count}",
   "maptools.range.no_fertile_soil": "Kein Nährboden in Reichweite",
   "maptools.range.reach": "{name}, {way}",
+  "maptools.range.nearest_fit": "{reason}, nächste {way}",
   "maptools.range.no_farms": "Keine Farmen in Reichweite",
   "maptools.range.nothing": "Weder Gebäude noch Ressource",
   "maptools.range.supplier": "{name}: {goods}, {way}",

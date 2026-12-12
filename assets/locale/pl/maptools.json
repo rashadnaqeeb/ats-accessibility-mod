@@ -132,6 +132,7 @@
   "maptools.range.fertile_soil": "żyzna gleba: {count}",
   "maptools.range.no_fertile_soil": "Brak żyznej gleby w zasięgu",
   "maptools.range.reach": "{name}, {way}",
+  "maptools.range.nearest_fit": "{reason}, najbliższe {way}",
   "maptools.range.no_farms": "Brak farm w zasięgu",
   "maptools.range.nothing": "Brak budynku lub zasobu",
   "maptools.range.supplier": "{name}: {goods}, {way}",

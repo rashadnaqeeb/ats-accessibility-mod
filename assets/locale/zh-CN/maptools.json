@@ -120,6 +120,7 @@
   "maptools.range.fertile_soil": "{count} 格沃土",
   "maptools.range.no_fertile_soil": "范围内无沃土",
   "maptools.range.reach": "{name}，{way}",
+  "maptools.range.nearest_fit": "{reason}，最近 {way}",
   "maptools.range.no_farms": "范围内无农场",
   "maptools.range.nothing": "无建筑或资源",
   "maptools.range.supplier": "{name}：{goods}，{way}",

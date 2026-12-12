@@ -121,6 +121,7 @@
   "maptools.range.fertile_soil": "비옥토 {count}칸",
   "maptools.range.no_fertile_soil": "범위 안에 비옥토 없음",
   "maptools.range.reach": "{name}, {way}",
+  "maptools.range.nearest_fit": "{reason}, 가장 가까운 곳 {way}",
   "maptools.range.no_farms": "범위 안에 농장 없음",
   "maptools.range.nothing": "건물이나 자원 없음",
   "maptools.range.supplier": "{name}: {goods}, {way}",

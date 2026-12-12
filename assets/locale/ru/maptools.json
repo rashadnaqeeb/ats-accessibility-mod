@@ -132,6 +132,7 @@
   "maptools.range.fertile_soil": "плодородная почва: {count}",
   "maptools.range.no_fertile_soil": "Нет плодородной почвы в радиусе",
   "maptools.range.reach": "{name}, {way}",
+  "maptools.range.nearest_fit": "{reason}, ближайшее {way}",
   "maptools.range.no_farms": "Нет ферм в радиусе",
   "maptools.range.nothing": "Нет здания или ресурса",
   "maptools.range.supplier": "{name}: {goods}, {way}",

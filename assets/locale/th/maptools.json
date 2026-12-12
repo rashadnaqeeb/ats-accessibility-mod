@@ -121,6 +121,7 @@
   "maptools.range.fertile_soil": "ดินอุดมสมบูรณ์ {count} ช่อง",
   "maptools.range.no_fertile_soil": "ไม่มีดินอุดมสมบูรณ์ในระยะ",
   "maptools.range.reach": "{name}, {way}",
+  "maptools.range.nearest_fit": "{reason}, ใกล้ที่สุด {way}",
   "maptools.range.no_farms": "ไม่มีโรงนาในระยะ",
   "maptools.range.nothing": "ไม่มีสิ่งปลูกสร้างหรือทรัพยากร",
   "maptools.range.supplier": "{name}: {goods}, {way}",

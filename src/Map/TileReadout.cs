@@ -53,7 +53,22 @@ namespace ATSAccessibility.Map {
 			if (field == null) return null;
 			var obj = map.GetObjectOn(position);
 			if (obj is Field || (obj != null && obj.Destroyed)) obj = null; // the game answers the ground itself for an empty tile
+			if (obj == null) obj = LiftedSpring(position);
 			return new TileInfo(position, field, GameMB.GladesService.GetGlade(position), obj);
+		}
+
+		// While a geyser pump is being placed the game lifts every free geyser off the grid
+		// (SpringsService.RemoveSpringsFromGrid), so the tile would read empty.
+		private static IMapObject LiftedSpring(Vector2Int position) {
+			var springs = GameMB.SpringsService;
+			if (!springs.IsSpringField(position)) return null;
+			foreach (var spring in springs.Springs.Values) {
+				if (spring == null || spring.Destroyed || spring.State.extractor != 0) continue;
+				var at = spring.Field;
+				if (position.x >= at.x && position.x < at.x + spring.Size.x && position.y >= at.y && position.y < at.y + spring.Size.y)
+					return spring;
+			}
+			return null;
 		}
 	}
 

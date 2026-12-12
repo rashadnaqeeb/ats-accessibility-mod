@@ -132,6 +132,7 @@
   "maptools.range.fertile_soil": "родючий ґрунт: {count}",
   "maptools.range.no_fertile_soil": "У радіусі дії немає родючого ґрунту",
   "maptools.range.reach": "{name}, {way}",
+  "maptools.range.nearest_fit": "{reason}, найближче {way}",
   "maptools.range.no_farms": "У радіусі дії немає ферм",
   "maptools.range.nothing": "Немає ні будівлі, ні ресурсу",
   "maptools.range.supplier": "{name}: {goods}, {way}",

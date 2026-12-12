@@ -121,6 +121,7 @@
   "maptools.range.fertile_soil": "{count} kare verimli toprak",
   "maptools.range.no_fertile_soil": "Menzilde verimli toprak yok",
   "maptools.range.reach": "{name}, {way}",
+  "maptools.range.nearest_fit": "{reason}, en yakın {way}",
   "maptools.range.no_farms": "Menzilde çiftlik yok",
   "maptools.range.nothing": "Bina veya kaynak yok",
   "maptools.range.supplier": "{name}: {goods}, {way}",

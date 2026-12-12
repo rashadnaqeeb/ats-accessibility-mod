@@ -126,6 +126,7 @@
   "maptools.range.fertile_soil": "terreno fertile: {count}",
   "maptools.range.no_fertile_soil": "Nessun terreno fertile nel raggio d'azione",
   "maptools.range.reach": "{name}, {way}",
+  "maptools.range.nearest_fit": "{reason}, più vicino {way}",
   "maptools.range.no_farms": "Nessuna fattoria nel raggio d'azione",
   "maptools.range.nothing": "Nessun edificio o risorsa",
   "maptools.range.supplier": "{name}: {goods}, {way}",
