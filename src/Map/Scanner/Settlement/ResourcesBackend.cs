@@ -70,7 +70,7 @@ namespace ATSAccessibility.Map.Scanner {
 			// The game hides an ore vein while it is under fog or under a building.
 			foreach (var pair in GameMB.OreService.Ore) {
 				var ore = pair.Value;
-				if (ore == null || ore.Destroyed || !ore.ActiveSelf || fog.Contains(pair.Key)) continue;
+				if (ore == null || ore.Destroyed || !ore.ActiveSelf || fog.Contains(pair.Key) || UnderNature(ore)) continue;
 				yield return Entry(pair.Key, Extracted, ore.Model.displayName.Text, "ore:" + pair.Key.x + ":" + pair.Key.y, ore);
 			}
 			// A spring with an extractor on it is that building now.
@@ -86,6 +86,14 @@ namespace ATSAccessibility.Map.Scanner {
 				entry.NearestTo = SettlementScan.NearestOf(patch);
 				yield return entry;
 			}
+		}
+
+		// A vein can spawn under a tree or a deposit, which hides it from sight and keeps a mine
+		// off it until the tree is cut (OreService.HasAvailableOre). The game only switches it off
+		// under a building.
+		private static bool UnderNature(Ore ore) {
+			var on = GameMB.MapService.GetObjectOn(ore.Field);
+			return on != null && !(on is Eremite.View.Field) && !(on is Ore) && !(on is Building) && !on.Destroyed;
 		}
 
 		private static string SoilName(int tiles)
@@ -142,7 +150,7 @@ namespace ATSAccessibility.Map.Scanner {
 						&& GameMB.ResourcesService.NaturalResources.TryGetValue(field, out var liveResource) && ReferenceEquals(liveResource, resource);
 				case ResourceDeposit deposit: return !deposit.Destroyed && !deposit.IsRemoved.Value;
 				case Lake lake: return !lake.Destroyed && !lake.IsRemoved.Value;
-				case Ore ore: return !ore.Destroyed && ore.ActiveSelf;
+				case Ore ore: return !ore.Destroyed && ore.ActiveSelf && !UnderNature(ore);
 				case Spring spring: return !spring.Destroyed && spring.State.extractor == 0;
 				case List<Vector2Int> patch: {
 					// What is left of the patch, and its tile nearest the cursor.
