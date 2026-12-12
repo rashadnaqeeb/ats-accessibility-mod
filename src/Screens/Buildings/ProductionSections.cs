@@ -133,8 +133,8 @@ namespace ATSAccessibility.Screens.Buildings {
 		private static void Engine(GraphBuilder b, EnginePanel engine, int number) {
 			var gauge = engine.pressureButton;
 			// The game's own label carries the engine's name and the level it runs at, "Engine I
-			// (1/3)". The value is the level asked for, which is what the gauge sets, and what the
-			// perk of that level does.
+			// (1/3)". The value is the level asked for, which is what the gauge sets, and the perk of
+			// that level and what it does.
 			Func<string> name = () => engine.labelText != null && !string.IsNullOrWhiteSpace(engine.labelText.text)
 				? engine.labelText.text
 				: Loc.T("buildings.rainpunk.engine", new { number });
@@ -145,7 +145,7 @@ namespace ATSAccessibility.Screens.Buildings {
 					if (!GraphBuilderControls.Shown(perk) || ++shown != asked) continue;
 					var model = PerkOf(perk);
 					string does = model != null ? EffectFacts.OneLine(EffectFacts.Try(() => model.GetDescription(perk.workshop))) : null;
-					return Spoken.Join(asked.ToString(), does);
+					return Spoken.Join(asked.ToString(), model?.DisplayName, does);
 				}
 				return asked.ToString();
 			};
