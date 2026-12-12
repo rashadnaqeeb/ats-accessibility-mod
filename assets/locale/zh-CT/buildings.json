@@ -39,9 +39,9 @@
   "buildings.storage.always": "持續交付",
   "buildings.ingredients.return": "退回：{goods}",
   "buildings.rainpunk.engine": "引擎 {number}",
-  "buildings.rainpunk.perk": "等級 {level}：{name}",
   "buildings.blight.fuel": "{cysts}，庫存：{goods}",
   "buildings.farm.build": "建造{building}",
+  "buildings.rainpunk.rate": "每分鐘 {amount}",
   "buildings.rainpunk.stopped": "引擎已停止",
   "buildings.upgrade.done": "已升級"
 }

@@ -37,9 +37,9 @@
   "buildings.storage.always": "상시 배달",
   "buildings.ingredients.return": "{goods} 반환",
   "buildings.rainpunk.engine": "엔진 {number}",
-  "buildings.rainpunk.perk": "레벨 {level}: {name}",
   "buildings.blight.fuel": "재고 {goods}, {cysts}",
   "buildings.farm.build": "{building} 건설",
+  "buildings.rainpunk.rate": "분당 {amount}",
   "buildings.rainpunk.stopped": "엔진 정지됨",
   "buildings.upgrade.done": "업그레이드 완료"
 }

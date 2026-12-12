@@ -40,9 +40,9 @@
   "buildings.storage.always": "neustálá dodávka",
   "buildings.ingredients.return": "Vrátit: {goods}",
   "buildings.rainpunk.engine": "Motor {number}",
-  "buildings.rainpunk.perk": "Úroveň {level}: {name}",
   "buildings.blight.fuel": "{goods} na skladě, {cysts}",
   "buildings.farm.build": "Postavit: {building}",
+  "buildings.rainpunk.rate": "{amount} za minutu",
   "buildings.rainpunk.stopped": "Motory zastaveny",
   "buildings.upgrade.done": "Vylepšeno"
 }

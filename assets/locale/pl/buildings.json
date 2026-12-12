@@ -40,9 +40,9 @@
   "buildings.storage.always": "ciągły transport",
   "buildings.ingredients.return": "Zwróć: {goods}",
   "buildings.rainpunk.engine": "Silnik {number}",
-  "buildings.rainpunk.perk": "Poziom {level}: {name}",
   "buildings.blight.fuel": "{goods} w magazynie, {cysts}",
   "buildings.farm.build": "Zbuduj: {building}",
+  "buildings.rainpunk.rate": "{amount} na minutę",
   "buildings.rainpunk.stopped": "Silniki zatrzymane",
   "buildings.upgrade.done": "Ulepszono"
 }

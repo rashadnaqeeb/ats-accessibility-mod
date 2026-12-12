@@ -38,9 +38,9 @@
   "buildings.storage.always": "ส่งมอบต่อเนื่อง",
   "buildings.ingredients.return": "ส่งคืน {goods}",
   "buildings.rainpunk.engine": "เครื่องยนต์ {number}",
-  "buildings.rainpunk.perk": "เลเวล {level}: {name}",
   "buildings.blight.fuel": "มี {goods}, {cysts}",
   "buildings.farm.build": "สร้าง {building}",
+  "buildings.rainpunk.rate": "นาทีละ {amount}",
   "buildings.rainpunk.stopped": "หยุดเครื่องยนต์แล้ว",
   "buildings.upgrade.done": "อัปเกรดแล้ว"
 }

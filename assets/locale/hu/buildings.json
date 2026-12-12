@@ -38,9 +38,9 @@
   "buildings.storage.always": "állandó szállítás",
   "buildings.ingredients.return": "Visszaküldés: {goods}",
   "buildings.rainpunk.engine": "{number}. motor",
-  "buildings.rainpunk.perk": "{level}. szint: {name}",
   "buildings.blight.fuel": "raktárban {goods}, {cysts}",
   "buildings.farm.build": "Építés: {building}",
+  "buildings.rainpunk.rate": "percenként {amount}",
   "buildings.rainpunk.stopped": "Motorok leállítva",
   "buildings.upgrade.done": "Fejlesztve"
 }

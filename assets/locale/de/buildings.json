@@ -39,9 +39,9 @@
   "buildings.storage.always": "konstante Lieferung",
   "buildings.ingredients.return": "{goods} zurückbringen",
   "buildings.rainpunk.engine": "Maschine {number}",
-  "buildings.rainpunk.perk": "Stufe {level}: {name}",
   "buildings.blight.fuel": "{goods} auf Lager, {cysts}",
   "buildings.farm.build": "{building} bauen",
+  "buildings.rainpunk.rate": "{amount} pro Minute",
   "buildings.rainpunk.stopped": "Maschinen gestoppt",
   "buildings.upgrade.done": "Upgrade abgeschlossen"
 }

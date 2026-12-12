@@ -42,9 +42,9 @@
   "buildings.storage.always": "автоматическая доставка",
   "buildings.ingredients.return": "Вернуть: {goods}",
   "buildings.rainpunk.engine": "Двигатель {number}",
-  "buildings.rainpunk.perk": "Уровень {level}: {name}",
   "buildings.blight.fuel": "{goods} на складе, {cysts}",
   "buildings.farm.build": "Построить: {building}",
+  "buildings.rainpunk.rate": "{amount} в минуту",
   "buildings.rainpunk.stopped": "Двигатели остановлены",
   "buildings.upgrade.done": "Улучшено"
 }

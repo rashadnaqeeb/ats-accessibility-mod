@@ -38,9 +38,9 @@
   "buildings.storage.always": "逐一配送",
   "buildings.ingredients.return": "返却：{goods}",
   "buildings.rainpunk.engine": "エンジン {number}",
-  "buildings.rainpunk.perk": "レベル {level}：{name}",
   "buildings.blight.fuel": "在庫 {goods}、{cysts}",
   "buildings.farm.build": "{building}を建設",
+  "buildings.rainpunk.rate": "毎分 {amount}",
   "buildings.rainpunk.stopped": "エンジンを停止",
   "buildings.upgrade.done": "アップグレード完了"
 }

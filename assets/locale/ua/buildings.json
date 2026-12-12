@@ -41,9 +41,9 @@
   "buildings.storage.always": "автоматичне постачання",
   "buildings.ingredients.return": "Повернути: {goods}",
   "buildings.rainpunk.engine": "Двигун {number}",
-  "buildings.rainpunk.perk": "Рівень {level}: {name}",
   "buildings.blight.fuel": "У сховищі: {goods}, {cysts}",
   "buildings.farm.build": "Побудувати: {building}",
+  "buildings.rainpunk.rate": "за хвилину {amount}",
   "buildings.rainpunk.stopped": "Двигуни зупинено",
   "buildings.upgrade.done": "Покращено"
 }

@@ -74,8 +74,8 @@ namespace ATSAccessibility.Screens.Buildings {
 
 		/// <summary>A workshop's rainpunk: the unlock button while it is locked; otherwise one
 		/// line per engine (Left and Right lower and raise the pressure asked for, as right and
-		/// left click on the gauge do) with the perk of each level under it, the stop button, the
-		/// water left and the blightrot the water use is building up.</summary>
+		/// left click on the gauge do; the value names the perk the level adds), the stop button,
+		/// the water the engines use a minute and the blightrot the water use is building up.</summary>
 		public static void Rainpunk(GraphBuilder b, BuildingRainpunkPanel rainpunk) {
 			if (!GraphBuilderControls.Shown(rainpunk)) return;
 			if (rainpunk.lockedContent.activeSelf) {
@@ -109,15 +109,25 @@ namespace ATSAccessibility.Screens.Buildings {
 			stop.WithResult(() => Loc.T("buildings.rainpunk.stopped"))
 				.WithRefusal(() => rainpunk.GetRequestedPressure() > 0 ? null : Loc.T("maptools.engines.already_stopped"));
 			var water = rainpunk.waterSlot;
-			// The water bar: how much of the water this workshop has drawn is left.
+			// Where the game shows how much of the unit last drawn is left, which says little:
+			// how much water the engines use now.
 			if (water != null)
 				b.Line(water, "water", () => BuildingNodes.Fact(Spoken.GoodName(water.good),
-						Loc.T("common.value.percent", new { value = Mathf.RoundToInt(rainpunk.waterBar.fillAmount * 100f) })))
+						Loc.T("buildings.rainpunk.rate", new { amount = Rate(rainpunk.workshop) })))
 					.WithThing(() => water.good);
 			if (rainpunk.tankBar != null) b.Text(rainpunk.tankBar.tankCounter).WithControlDetails(rainpunk.tankBar);
 			b.Line(rainpunk.blightBar, "blight", () => BuildingNodes.Fact(Loc.T("buildings.rainpunk.blight"),
 					Loc.T("common.value.percent", new { value = Mathf.RoundToInt(rainpunk.GetBlightBar() * 100f) })))
 				.WithControlDetails(rainpunk.blightBarTrigger);
+		}
+
+		// Water a minute, as the game takes it: each engine's rate times the level it runs at, times
+		// its workers or its production cycles under way.
+		private static float Rate(Eremite.Buildings.Workshop workshop) {
+			float perSecond = 0f;
+			for (int i = 0; i < workshop.state.engines.Length; i++)
+				perSecond += workshop.model.GetEngineFor(i).waterPerSec * workshop.GetEngineCurrentLevel(i);
+			return Mathf.Round(perSecond * 600f) / 10f;
 		}
 
 		private static void Engine(GraphBuilder b, EnginePanel engine, int number) {
@@ -153,15 +163,6 @@ namespace ATSAccessibility.Screens.Buildings {
 			node.OnSecondary = () => lower(true);
 			if (engine.usageTooltipTrigger != null) node.WithControlDetails(engine.usageTooltipTrigger);
 			b.AddItem(ControlNodes.Id(gauge), node);
-
-			int level = 0;
-			foreach (var perk in engine.perksSlots) {
-				if (!GraphBuilderControls.Shown(perk)) continue;
-				int at = ++level;
-				var slot = perk;
-				b.Line(slot, "perk", () => Loc.T("buildings.rainpunk.perk", new { level = at, name = PerkOf(slot)?.DisplayName }))
-					.WithThing<object>(() => new BuildingPerkDetails(PerkOf(slot), slot.workshop));
-			}
 		}
 
 		// The perk an engine level gives in this workshop, asked the way the slot itself asks.

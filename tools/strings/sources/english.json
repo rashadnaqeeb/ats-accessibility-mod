@@ -556,7 +556,6 @@
   "37629809b3aff6d3": "Next or previous species",
   "37c44de05e73ab31": "@MenuUI_DiscordButton DISCORD",
   "37ff1eac1b74abbd": "Previous building with workers",
-  "382e8322f0ac4fd1": "Level {level}: {name}",
   "3856654d2bda0137": {
     "one": "{count} Apothecary",
     "other": "{count} Apothecaries"
@@ -1331,6 +1330,7 @@
   "8412c07002430421": "Danger",
   "8420244115e30897": "Ore and Geysers",
   "84aac93daa650ab9": "{hours} {rest}",
+  "84bfd92ca9e9d2e5": "{amount} per minute",
   "84c9c06f14654fae": {
     "one": "{count} Weaver",
     "other": "{count} Weavers"

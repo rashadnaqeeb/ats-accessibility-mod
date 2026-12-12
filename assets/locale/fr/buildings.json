@@ -38,9 +38,9 @@
   "buildings.storage.always": "livraison constante",
   "buildings.ingredients.return": "Renvoyer {goods}",
   "buildings.rainpunk.engine": "Moteur {number}",
-  "buildings.rainpunk.perk": "Niveau {level} : {name}",
   "buildings.blight.fuel": "{goods} en stock, {cysts}",
   "buildings.farm.build": "Construire : {building}",
+  "buildings.rainpunk.rate": "{amount} par minute",
   "buildings.rainpunk.stopped": "Moteurs arrêtés",
   "buildings.upgrade.done": "Amélioration achetée"
 }

@@ -38,9 +38,9 @@
   "buildings.storage.always": "sürekli teslimat",
   "buildings.ingredients.return": "Geri gönder: {goods}",
   "buildings.rainpunk.engine": "Motor {number}",
-  "buildings.rainpunk.perk": "Seviye {level}: {name}",
   "buildings.blight.fuel": "{goods} depoda, {cysts}",
   "buildings.farm.build": "İnşa et: {building}",
+  "buildings.rainpunk.rate": "dakikada {amount}",
   "buildings.rainpunk.stopped": "Motorlar durduruldu",
   "buildings.upgrade.done": "Yükseltildi"
 }

@@ -180,10 +180,21 @@ namespace ATSAccessibility.Dev {
 			string remainder;
 			try {
 				remainder = _evaluator.Compile(source, out method);
-			} catch (Exception e) {
-				error = "[compile] " + e.Message;
+			} catch (Exception) {
+				// A compile that throws rather than reporting errors: some failures (an anonymous
+				// type in an internal compiler error) leave the session holding a type that can
+				// no longer change, and every later compile throws. Start a fresh session (its
+				// variables are lost) and try once more.
 				MendAssemblies();
-				return null;
+				Reset();
+				Initialize();
+				try {
+					remainder = _evaluator.Compile(source, out method);
+				} catch (Exception e) {
+					error = "[compile] " + e.Message + " (in a fresh session)";
+					MendAssemblies();
+					return null;
+				}
 			}
 			string diagnostics = _report.ToString().Trim();
 			_report.GetStringBuilder().Length = 0;
