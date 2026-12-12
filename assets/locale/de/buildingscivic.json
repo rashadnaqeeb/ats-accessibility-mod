@@ -15,6 +15,7 @@
   "buildingscivic.hearth.level.ahead": "nicht erreicht",
   "buildingscivic.hearth.level.locked": "gesperrt",
   "buildingscivic.hearth.corrupted": "Bei voller Verderbnis: {effect}",
+  "buildingscivic.hearth.cysts": "{count} {cysts}, +{rate} pro Minute, {percent} bis Sturmende",
   "buildingscivic.relic.section.decision": "Entscheidung",
   "buildingscivic.relic.section.waiting": "Abzuholende Waren",
   "buildingscivic.relic.next": "In {time}: {effect}",

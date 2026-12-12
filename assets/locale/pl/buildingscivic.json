@@ -16,6 +16,7 @@
   "buildingscivic.hearth.level.ahead": "nie osiągnięto",
   "buildingscivic.hearth.level.locked": "zablokowane",
   "buildingscivic.hearth.corrupted": "Przy pełnym Zepsuciu: {effect}",
+  "buildingscivic.hearth.cysts": "{count} {cysts}, +{rate} na minutę, {percent} do końca burzy",
   "buildingscivic.relic.section.decision": "Decyzja",
   "buildingscivic.relic.section.waiting": "Towary do odebrania",
   "buildingscivic.relic.next": "Za {time}: {effect}",

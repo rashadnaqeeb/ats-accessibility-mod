@@ -14,6 +14,7 @@
   "buildingscivic.hearth.level.ahead": "nincs elérve",
   "buildingscivic.hearth.level.locked": "zárolt",
   "buildingscivic.hearth.corrupted": "Teljes Rontásnál: {effect}",
+  "buildingscivic.hearth.cysts": "{count} {cysts}, +{rate} percenként, {percent} a vihar végére",
   "buildingscivic.relic.section.decision": "Döntés",
   "buildingscivic.relic.section.waiting": "Begyűjthető áruk",
   "buildingscivic.relic.next": "{time} múlva: {effect}",

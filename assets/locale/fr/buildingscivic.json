@@ -15,6 +15,7 @@
   "buildingscivic.hearth.level.ahead": "non atteint",
   "buildingscivic.hearth.level.locked": "verrouillé",
   "buildingscivic.hearth.corrupted": "En cas de corruption totale : {effect}",
+  "buildingscivic.hearth.cysts": "{count} {cysts}, +{rate} par minute, {percent} à la fin de la tempête",
   "buildingscivic.relic.section.decision": "Décision",
   "buildingscivic.relic.section.waiting": "Marchandises à récupérer",
   "buildingscivic.relic.next": "Dans {time} : {effect}",

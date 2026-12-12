@@ -1541,6 +1541,7 @@
   },
   "99af6606ff9d6cd5": "Menu",
   "99fddfb64bf27c70": "Move up or down the list",
+  "9a1893e0c1b8bdc6": "{count} {cysts}, +{rate} per minute, {percent} by end of storm",
   "9a2e1f2d2519b988": "Marked",
   "9a2f8b6b5a238780": {
     "one": "{count} Rainpunk Drill",

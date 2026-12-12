@@ -14,6 +14,7 @@
   "buildingscivic.hearth.level.ahead": "未達成",
   "buildingscivic.hearth.level.locked": "已鎖定",
   "buildingscivic.hearth.corrupted": "完全變異時：{effect}",
+  "buildingscivic.hearth.cysts": "{cysts} {count}，每分鐘 +{rate}，風暴結束時 {percent}",
   "buildingscivic.relic.section.decision": "決定",
   "buildingscivic.relic.section.waiting": "待收集的貨物",
   "buildingscivic.relic.next": "{time} 後：{effect}",

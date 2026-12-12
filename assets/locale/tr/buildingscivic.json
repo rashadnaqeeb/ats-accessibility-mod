@@ -14,6 +14,7 @@
   "buildingscivic.hearth.level.ahead": "ulaşılmadı",
   "buildingscivic.hearth.level.locked": "kilitli",
   "buildingscivic.hearth.corrupted": "Tamamen çürüdüğünde: {effect}",
+  "buildingscivic.hearth.cysts": "{count} {cysts}, dakikada +{rate}, fırtına sonunda {percent}",
   "buildingscivic.relic.section.decision": "Karar",
   "buildingscivic.relic.section.waiting": "Toplanacak ürünler",
   "buildingscivic.relic.next": "{time} sonra: {effect}",

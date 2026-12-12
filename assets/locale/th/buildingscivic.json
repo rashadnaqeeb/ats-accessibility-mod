@@ -14,6 +14,7 @@
   "buildingscivic.hearth.level.ahead": "ยังไม่ถึง",
   "buildingscivic.hearth.level.locked": "ล็อก",
   "buildingscivic.hearth.corrupted": "เมื่อความวิบัติเต็ม: {effect}",
+  "buildingscivic.hearth.cysts": "{cysts} {count}, +{rate} ต่อนาที, {percent} เมื่อสิ้นสุดพายุ",
   "buildingscivic.relic.section.decision": "การตัดสินใจ",
   "buildingscivic.relic.section.waiting": "สินค้ารอเก็บ",
   "buildingscivic.relic.next": "ในอีก {time}: {effect}",

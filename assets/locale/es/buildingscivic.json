@@ -15,6 +15,7 @@
   "buildingscivic.hearth.level.ahead": "no alcanzado",
   "buildingscivic.hearth.level.locked": "bloqueado",
   "buildingscivic.hearth.corrupted": "Con la podredumbre al máximo: {effect}",
+  "buildingscivic.hearth.cysts": "{count} {cysts}, +{rate} por minuto, {percent} al final de la tormenta",
   "buildingscivic.relic.section.decision": "Decisión",
   "buildingscivic.relic.section.waiting": "Bienes por recoger",
   "buildingscivic.relic.next": "En {time}: {effect}",

@@ -17,6 +17,7 @@
   "buildingscivic.hearth.level.ahead": "не достигнуто",
   "buildingscivic.hearth.level.locked": "заблокировано",
   "buildingscivic.hearth.corrupted": "При полном поражении: {effect}",
+  "buildingscivic.hearth.cysts": "{count} {cysts}, +{rate} в минуту, {percent} к концу бури",
   "buildingscivic.relic.section.decision": "Решение",
   "buildingscivic.relic.section.waiting": "Можно забрать",
   "buildingscivic.relic.next": "Через {time}: {effect}",

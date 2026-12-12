@@ -203,7 +203,14 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 			if (!GraphBuilderControls.Shown(blight) || blight.hearth == null) return;
 			b.Line(blight, "corruption", () => BuildingNodes.Fact(GameData.Text("GameUI_HearthPanel_Blight_Tooltip_Header"), blight.barCounter.text))
 				.WithDetails(Help(blight));
-			b.Text(blight.text).WithControlDetails(blight.text);
+			// The game's "2x (cyst) = +120 / minute = 19% max.": the last figure is where the bar ends
+			// up by the end of this storm, or of the next one outside a storm (HearthBlightPanel.SetUpText).
+			b.Line(blight.text, "summary", () => Loc.T("buildingscivic.hearth.cysts", new {
+				count = Eremite.GameMB.BlightService.GetGlobalActiveCysts(),
+				cysts = GameData.Text("GameUI_CystSlotTooltip_Header"),
+				rate = Eremite.GameMB.BlightService.GetGlobalCorruptionPerMin().RoundToInt(),
+				percent = Eremite.MB.TextsService.GetPercentage(Eremite.GameMB.BlightService.GetPredictedPercentageCorruption().RoundToPerc()),
+			}));
 			var alert = blight.corruptionAlertTrigger;
 			if (GraphBuilderControls.Shown(alert))
 				b.Line(alert, "alert", blight.GetAlertTooltipName).WithControlDetails(alert);

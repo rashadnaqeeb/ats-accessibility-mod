@@ -15,6 +15,7 @@
   "buildingscivic.hearth.level.ahead": "não alcançado",
   "buildingscivic.hearth.level.locked": "bloqueado",
   "buildingscivic.hearth.corrupted": "Com a Corrupção completa: {effect}",
+  "buildingscivic.hearth.cysts": "{count} {cysts}, +{rate} por minuto, {percent} até o fim da tempestade",
   "buildingscivic.relic.section.decision": "Decisão",
   "buildingscivic.relic.section.waiting": "Materiais a coletar",
   "buildingscivic.relic.next": "Em {time}: {effect}",

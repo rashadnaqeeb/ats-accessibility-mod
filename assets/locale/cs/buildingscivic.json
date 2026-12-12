@@ -16,6 +16,7 @@
   "buildingscivic.hearth.level.ahead": "nedosaženo",
   "buildingscivic.hearth.level.locked": "zamčeno",
   "buildingscivic.hearth.corrupted": "Při úplné nákaze: {effect}",
+  "buildingscivic.hearth.cysts": "{count} {cysts}, +{rate} za minutu, {percent} do konce bouře",
   "buildingscivic.relic.section.decision": "Rozhodnutí",
   "buildingscivic.relic.section.waiting": "Zboží k vyzvednutí",
   "buildingscivic.relic.next": "Za {time}: {effect}",

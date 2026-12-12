@@ -17,6 +17,7 @@
   "buildingscivic.hearth.level.ahead": "не досягнуто",
   "buildingscivic.hearth.level.locked": "заблоковано",
   "buildingscivic.hearth.corrupted": "Коли загнивання повне: {effect}",
+  "buildingscivic.hearth.cysts": "{count} {cysts}, +{rate} за хвилину, {percent} до кінця бурі",
   "buildingscivic.relic.section.decision": "Рішення",
   "buildingscivic.relic.section.waiting": "Товари, які треба забрати",
   "buildingscivic.relic.next": "Через {time}: {effect}",

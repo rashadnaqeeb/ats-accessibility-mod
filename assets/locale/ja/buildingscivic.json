@@ -14,6 +14,7 @@
   "buildingscivic.hearth.level.ahead": "未到達",
   "buildingscivic.hearth.level.locked": "ロック中",
   "buildingscivic.hearth.corrupted": "完全に汚染されると：{effect}",
+  "buildingscivic.hearth.cysts": "{cysts} {count}、毎分 +{rate}、嵐の終わりまでに {percent}",
   "buildingscivic.relic.section.decision": "決断",
   "buildingscivic.relic.section.waiting": "回収待ちの物資",
   "buildingscivic.relic.next": "あと {time}：{effect}",

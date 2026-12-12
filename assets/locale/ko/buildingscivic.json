@@ -14,6 +14,7 @@
   "buildingscivic.hearth.level.ahead": "미도달",
   "buildingscivic.hearth.level.locked": "잠김",
   "buildingscivic.hearth.corrupted": "완전히 변질되면: {effect}",
+  "buildingscivic.hearth.cysts": "{cysts} {count}개, 분당 +{rate}, 폭풍 종료 시 {percent}",
   "buildingscivic.relic.section.decision": "결정",
   "buildingscivic.relic.section.waiting": "수거할 물품",
   "buildingscivic.relic.next": "남은 시간 {time}: {effect}",

@@ -20,6 +20,8 @@
 	"buildingscivic.hearth.level.ahead": "not reached",
 	"buildingscivic.hearth.level.locked": "locked",
 	"buildingscivic.hearth.corrupted": "When fully corrupted: {effect}",
+	"_buildingscivic.hearth.cysts": "The Hearth's corruption summary: active cysts (the game's plural name), corruption per minute, and how full the bar will be when the storm ends.",
+	"buildingscivic.hearth.cysts": "{count} {cysts}, +{rate} per minute, {percent} by end of storm",
 	"_relic": "Glade events and ruins (the panel of a glade event)",
 	"buildingscivic.relic.section.threats": "@GameUI_RelicPanel_ActiveEffectsHeader Threats",
 	"buildingscivic.relic.section.decision": "Decision",
