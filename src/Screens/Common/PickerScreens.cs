@@ -80,6 +80,7 @@ namespace ATSAccessibility.Screens.Common {
 				node.StateText = () => changed ? PriorityChanged(slot) : allowed?.Invoke();
 				node.OnAdjust = (sign, large) => changed = NextPriority(slot, sign > 0 ? 1 : 3);
 				node.OnSecondary = () => changed = NextPriority(slot, 1); // the state line says the new priority
+				node.AlsoRole(ControlTypes.Slider);
 				node.OnDetails = Details.Of(() => slot.state.good);
 			}
 		}

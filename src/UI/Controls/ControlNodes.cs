@@ -475,6 +475,15 @@ namespace ATSAccessibility.UI.Controls {
 			return node;
 		}
 
+		/// <summary>A control that is two at once, such as a switch whose Left and Right also step
+		/// a priority: its role says both ("toggle, slider"). The node's own type stays the
+		/// first, and its role setting covers both words.</summary>
+		public static NodeVtable AlsoRole(this NodeVtable node, ControlType other) {
+			string first = node.ControlType?.Key;
+			return node.With(new NodeAnnouncement(() => Spoken.Join(
+				first != null ? Loc.T("common.role." + first) : null, Loc.T("common.role." + other.Key)), kind: AnnouncementKinds.Role));
+		}
+
 		/// <summary>Set what Space reads: <c>Details.OfText(...)</c> and the like. For a thing of the
 		/// game's use <see cref="WithThing{T}"/>, which also says what it does.</summary>
 		public static NodeVtable WithDetails(this NodeVtable node, Action details) {

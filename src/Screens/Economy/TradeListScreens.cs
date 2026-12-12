@@ -88,7 +88,7 @@ namespace ATSAccessibility.Screens.Economy {
 			// Enter only opens the prompt: the state line is for the changes.
 			var state = node.StateText;
 			node.StateText = () => ScreenManager.Current is ScanPromptScreen ? null : state();
-			return node.With(GraphNodes.TooltipPart(() => Loc.T("economy.trade.each", new { price = Price(model).ToString("n2") })))
+			return node.AlsoRole(ControlTypes.TextField).With(GraphNodes.TooltipPart(() => Loc.T("economy.trade.each", new { price = Price(model).ToString("n2") })))
 				.WithDetails(Details.Of(model));
 		}
 

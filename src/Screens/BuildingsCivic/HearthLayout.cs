@@ -93,6 +93,7 @@ namespace ATSAccessibility.Screens.BuildingsCivic {
 						if (Press.Left(sign > 0 ? prio.plusButton : prio.minusButton)) _priorityFrame = Time.frameCount;
 						else ControlNodes.Refuse();
 					};
+					node.AlsoRole(ControlTypes.Slider);
 				}
 				node.WithValue(() => Loc.T("buildingscivic.hearth.burns", new { time = slot.timeText.text }), live: false)
 					.WithDetails(Details.Of(good));

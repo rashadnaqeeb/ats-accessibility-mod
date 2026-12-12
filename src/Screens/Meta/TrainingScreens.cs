@@ -148,7 +148,7 @@ namespace ATSAccessibility.Screens.Meta {
 				};
 				// Not after Enter, which has just said that the edit began.
 				node.StateText = ControlNodes.Unrefused(() => TextEntry.Active ? null : slot.input.text);
-				return node.WithThing(() => slot.good);
+				return node.AlsoRole(ControlTypes.Slider).WithThing(() => slot.good);
 			});
 
 		// One by the game's plus and minus buttons, ten by writing the amount in the field, within

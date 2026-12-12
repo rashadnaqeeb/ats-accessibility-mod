@@ -37,7 +37,7 @@ namespace ATSAccessibility.Screens.BuildingsService {
 					_quietFrame = Time.frameCount;
 					if (!open() || !TextEntry.Begin(field, name)) ControlNodes.Refuse();
 				},
-			};
+			}.AlsoRole(ControlTypes.TextField);
 		}
 	}
 }
